@@ -254,15 +254,10 @@ def analyze_corpus(corpus_path: Path):
 
     with corpus_path.open("r", encoding="utf-8", errors="ignore") as f_in,          Path("decoded_manuscript.txt").open("w", encoding="utf-8") as f_out:
 
-        f_out.write("=== VOYNICH ROSETTE -> VOLVELLE CODE STREAM ===
-")
-        f_out.write("=== Полный сброс (0°) = длинная виселица в начале абзаца ===
-")
-        f_out.write("=== Мягкий сдвиг (+1 стопор) = точка '.' ===
-")
-        f_out.write("=== Перевод каретки (граница стопора) = финальная 'm' ===
-
-")
+        f_out.write("=== VOYNICH ROSETTE -> VOLVELLE CODE STREAM ===")
+        f_out.write("=== Полный сброс (0°) = длинная виселица в начале абзаца ===")
+        f_out.write("=== Мягкий сдвиг (+1 стопор) = точка '.' ===")
+        f_out.write("=== Перевод каретки (граница стопора) = финальная 'm' ===")
 
         for line in f_in:
             line = line.strip()
@@ -350,8 +345,7 @@ def analyze_corpus(corpus_path: Path):
                     elif 67 <= folio_num <= 73:
                         zodiac_nodes[dec['node_id']] += 1
 
-            f_out.write(f"[{folio}.{locus}] {' '.join(decoded_line)}
-")
+                f_out.write(f"[{folio}.{locus}] {' '.join(decoded_line)}")
 
     shared_node_ids = sorted(set(balneo_valves.keys()) & set(zodiac_nodes.keys()))
 
