@@ -1,0 +1,11 @@
+{
+  "total_words_processed": 0,
+  "skipped_unknown_zones": 0,
+  "total_full_resets_long_gallows": 0,
+  "total_soft_shifts_on_dot": 0,
+  "total_line_resets_on_m": 0,
+  "unique_valve_ids_in_basins": 0,
+  "unique_node_ids_in_zodiac": 0,
+  "shared_valve_ids_between_basins_and_zodiac": [],
+  "basins_valves_by_folio": {}
+}
