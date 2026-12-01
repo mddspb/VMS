@@ -25,9 +25,10 @@ jobs:
           curl -fL "https://www.voynich.nu/data/ZL3b-n.txt" -o voynich_corpus.txt
           head -n 23 voynich_corpus.txt
 
-      - name: Run Voynich Oracle Decoder & Valve Extractor
+      - name: Run Rosette-Volvelle Codec & Monte Carlo Validation
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
+          python validate_hypothesis.py voynich_corpus.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
@@ -42,6 +43,6 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add docs/codec_tables.json docs/valves_registry.json
+          git add docs/codec_tables.json docs/valves_registry.json docs/validation_report.json
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
           git push
