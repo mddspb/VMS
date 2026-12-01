@@ -29,7 +29,7 @@ class RosetteVolvelleCodec:
             'l': 6, 'lk': 6, 'lt': 6, 'lp': 6, 'lf': 6, 'lch': 6, 'lsh': 6,
             'r': 7, 'rk': 7, 'rt': 7, 'rch': 7, 'rsh': 7,
             's': 8, 'sk': 8, 'st': 8, 'sch': 8, 'ssh': 8,
-            '': 0,
+            '': 0, 'checkh': 5, 'checth': 5, 'sheckh': 5, 'shecth': 5, 'chockh': 5, 'chocth': 5, 'ched': 5, 'shed': 5,
         }
 
         # 3 базовые зоны (9 * 3 * 8 = 216) + все гласные связки корпуса
@@ -43,7 +43,7 @@ class RosetteVolvelleCodec:
 
         # 8 индексов (0..7). Финальный управляющий символ 'm' исключен.
         self.RING_4_INDEX = {
-            'r': 0, 'or': 0, 'ar': 0, 'er': 0, 'eer': 0,
+            'ai': 0, 'a': 0, 'r': 0, 'or': 0, 'ar': 0, 'er': 0, 'eer': 0,
             'l': 1, 'ol': 1, 'al': 1, 'el': 1, 'eel': 1,
             'n': 2, 'in': 2, 'iin': 2, 'iiin': 2,
             'ain': 3, 'aiin': 3, 'aiiin': 3, 'oiin': 3, 'eiin': 3,
@@ -184,11 +184,14 @@ class RosetteVolvelleCodec:
             self.reset_full()
             was_reset = True
 
-        # Управляющий сигнал 'm' в конце строки отделяется ДО декодирования полезной нагрузки
+        # Управляющий сигнал 'm' в конце любого слова (конец строки или разрыв перед рисунком)
         payload = raw
-        if is_line_end and payload.endswith('m') and len(payload) > 1:
+        if payload.endswith('m') and len(payload) > 1:
             payload = payload[:-1]
             had_line_m = True
+        elif payload == 'm':
+            self.line_reset()
+            return None  # или специальный токен управления [m]
 
         w = payload
         prefix = ''
