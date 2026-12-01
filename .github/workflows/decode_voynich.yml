@@ -23,7 +23,7 @@ jobs:
       - name: Download EVA Corpus (IVTFF)
         run: |
           curl -fL "https://www.voynich.nu/data/ZL3b-n.txt" -o voynich_corpus.txt
-          head -n 20 voynich_corpus.txt
+          head -n 23 voynich_corpus.txt
 
       - name: Run Voynich Oracle Decoder & Valve Extractor
         run: |
