@@ -18,47 +18,49 @@ class RosetteVolvelleCodec:
     def __init__(self):
         # --- РОЗЕТКА: строгая каноническая матрица 9 x 3 x 8 = 216 узлов ---
         self.RING_2_BUS = {
-            'k': 0,
-            't': 1,
-            'p': 2,
-            'f': 3,
+            'k': 0, 'chk': 0, 'shk': 0,
+            't': 1, 'cht': 1, 'sht': 1,
+            'p': 2, 'chp': 2, 'shp': 2,
+            'f': 3, 'chf': 3, 'shf': 3,
             'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4,
+            'chckh': 4, 'chcth': 4, 'chcph': 4, 'chcfh': 4,
+            'shckh': 4, 'shcth': 4, 'shcph': 4, 'shcfh': 4,
             'ch': 5, 'sh': 5,
-            'l': 6,
-            'r': 7,
-            's': 8,
+            'l': 6, 'ol': 6,
+            'r': 7, 'or': 7,
+            's': 8, 'd': 8, 'chd': 8, 'shd': 8,
             '': 0,
         }
 
-        # 3 концентрические зоны: o/a-кольцо (0), e-кольцо (1), прямое безгласное (2)
+        # 3 концентрические зоны: o/a-кольцо (0), e-кольцо (1), прямое/i-кольцо (2)
         self.RING_3_ZONE = {
-            'a': 0, 'o': 0,
-            'e': 1, 'ee': 1, 'eee': 1,
-            '': 2,
+            'a': 0, 'o': 0, 'eo': 0, 'eeo': 0, 'ea': 0, 'oa': 0, 'ao': 0,
+            'e': 1, 'ee': 1, 'eee': 1, 'ei': 1, 'eei': 1,
+            '': 2, 'i': 2, 'ii': 2, 'ai': 2, 'aai': 2, 'oi': 2, 'oo': 2,
         }
 
-        # 8 строгих секторных индексов (0..7) без склейки разных окончаний
+        # 8 строгих секторных индексов (0..7)
         self.RING_4_INDEX = {
-            'r': 0,
-            'l': 1,
-            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2,
-            'ain': 3, 'aiin': 3, 'aiiin': 3,
-            'y': 4,
-            'dy': 5, 'edy': 5, 'eedy': 5,
-            'ly': 6,
-            'ry': 7,
+            'r': 0, 'or': 0, 'ar': 0, 'ir': 0, 'air': 0, 'aiir': 0,
+            'l': 1, 'ol': 1, 'al': 1, 'il': 1, 'ail': 1, 'aiil': 1,
+            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2, 'on': 2, 'an': 2,
+            'ain': 3, 'aiin': 3, 'aiiin': 3, 'oin': 3, 'oiin': 3,
+            'y': 4, 'ey': 4, 'eey': 4, 'oy': 4, 'ay': 4, 'chy': 4, 'shy': 4, 'ky': 4, 'ty': 4,
+            'dy': 5, 'edy': 5, 'eedy': 5, 'ody': 5, 'ady': 5, 'chdy': 5, 'shdy': 5, 'kdy': 5, 'tdy': 5,
+            'ly': 6, 'oly': 6, 'aly': 6, 'ely': 6,
+            'ry': 7, 'ory': 7, 'ary': 7, 'ery': 7, 's': 7, 'os': 7, 'es': 7, 'as': 7,
         }
 
         # --- ВОЛЬВЕЛЛА: 8 строгих входных каналов (mod 8) ---
         self.RING_1_ENTRY = {
             '': 0,
-            'o': 1,
-            'qo': 2,
-            'q': 3,
-            'd': 4,
-            'y': 5,
-            'so': 6,
-            'to': 7,
+            'o': 1, 'ol': 1, 'or': 1,
+            'qo': 2, 'qol': 2, 'qor': 2,
+            'q': 3, 'qa': 3, 'qe': 3,
+            'd': 4, 'da': 4, 'do': 4, 'de': 4,
+            'y': 5, 'yo': 5, 'ya': 5, 'yt': 5, 'yk': 5,
+            'so': 6, 'sa': 6, 'l': 6, 'al': 6, 'ar': 6,
+            'to': 7, 'ta': 7, 'po': 7, 'fo': 7,
         }
 
         self.SHORT_GALLOWS = {'k', 't', 'p', 'f', 'cph', 'cth', 'ckh', 'cfh'}
@@ -109,6 +111,10 @@ class RosetteVolvelleCodec:
 
     def rosette_permute(self, word: str) -> dict:
         w = word.lower().strip()
+        if w in self.RING_3_ZONE:
+            r3 = self.RING_3_ZONE[w]
+            return {'r2': 0, 'r3': r3, 'r4': 0, 'node_id': (r3 * 8) % 216}
+
         r2 = 0
         for r in sorted(self.RING_2_BUS.keys(), key=len, reverse=True):
             if r and w.startswith(r):
