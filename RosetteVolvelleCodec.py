@@ -251,14 +251,14 @@ def analyze_corpus(corpus_path: Path):
     total_full_resets = 0
     total_soft_shifts = 0
     total_line_resets = 0
-    skipped_words = 0
+    skipped_word_counts = Counter()
 
     with corpus_path.open("r", encoding="utf-8", errors="ignore") as f_in,          Path("decoded_manuscript.txt").open("w", encoding="utf-8") as f_out:
 
-        f_out.write("=== VOYNICH ROSETTE -> VOLVELLE CODE STREAM ===")
-        f_out.write("=== Полный сброс (0°) = длинная виселица в начале абзаца (<%> / ,@P) ===")
-        f_out.write("=== Мягкий сдвиг (+1 стопор) = маркер конца блока <$> ===")
-        f_out.write("=== Перевод каретки (граница стопора) = финальная 'm' ===")
+        f_out.write("=== VOYNICH ROSETTE -> VOLVELLE CODE STREAM ===\n")
+        f_out.write("=== Полный сброс (0°) = длинная виселица в начале абзаца (<%> / ,@P) ===\n")
+        f_out.write("=== Мягкий сдвиг (+1 стопор) = маркер конца блока <$> ===\n")
+        f_out.write("=== Перевод каретки (граница стопора) = финальная 'm' ===\n")
 
         for line in f_in:
             line = line.strip()
@@ -279,7 +279,7 @@ def analyze_corpus(corpus_path: Path):
             # 2. Очистка разметки IVTFF 2.0 (межсловные '.' и ',' превращаются в пробелы)
             clean_text = re.sub(r"\{[^}]*\}", "", raw_text)                  # комментарии {...}
             clean_text = re.sub(r"<[^>]*>", "", clean_text)                   # теги <%>, <$>, <!@254;>
-            clean_text = re.sub(r"\[([^:\]]+):[^\]]+\]", r"", clean_text)   # [cth:oto] -> cth
+            clean_text = re.sub(r"\[([^:\]]+):[^\]]+\]", r"\1", clean_text)   # [cth:oto] -> cth
             clean_text = re.sub(r"[.,]+", " ", clean_text)                    # межсловные пробелы '.' и ','
 
             words = re.findall(r"[a-zA-Z]+", clean_text)
@@ -312,7 +312,7 @@ def analyze_corpus(corpus_path: Path):
                         is_line_end=is_line_end,
                     )
                 except ValueError:
-                    skipped_words += 1
+                    skipped_word_counts[tok.lower()] += 1
                     continue
 
                 total_words += 1
@@ -346,13 +346,19 @@ def analyze_corpus(corpus_path: Path):
                 total_soft_shifts += 1
                 decoded_line.append("[$]")
 
-            f_out.write(f"[{folio}.{locus}] {' '.join(decoded_line)}")
+            f_out.write(f"[{folio}.{locus}] {' '.join(decoded_line)}\n")
 
+    total_skipped_words = sum(skipped_word_counts.values())
     shared_node_ids = sorted(set(balneo_valves.keys()) & set(zodiac_nodes.keys()))
 
     report = {
         "total_words_processed": total_words,
-        "skipped_unknown_zones": skipped_words,
+        "skipped_unknown_zones": total_skipped_words,
+        "unique_skipped_words": len(skipped_word_counts),
+        "most_common_skipped_words": [
+            {"word": word, "count": count}
+            for word, count in skipped_word_counts.most_common(50)
+        ],
         "total_full_resets_long_gallows": total_full_resets,
         "total_soft_shifts_on_end_marker": total_soft_shifts,
         "total_line_resets_on_m": total_line_resets,
@@ -376,7 +382,7 @@ def analyze_corpus(corpus_path: Path):
 
     codec.export_js_config(Path("docs/codec_tables.json"))
     print(
-        f"Готово! Слов: {total_words} (пропущено: {skipped_words}). "
+        f"Готово! Слов: {total_words} (пропущено: {total_skipped_words}). "
         f"Полных сбросов: {total_full_resets}. Сдвигов на <$>: {total_soft_shifts}. "
         f"Переводов строки на 'm': {total_line_resets}. Совпадающих узлов: {len(shared_node_ids)}"
     )
