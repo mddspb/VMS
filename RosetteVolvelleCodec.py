@@ -16,20 +16,31 @@ class RosetteVolvelleCodec:
     """
 
     def __init__(self):
-        # Инициализация словарей перенаправления и параметров вольвеллы (RING_2_BUS, RING_3_ZONE, RING_4_INDEX, RING_1_ENTRY, STOPPERS и др.)
-        self.RING_2_BUS = {'k': 0, 't': 1, 'p': 2, 'f': 3, 'ch': 5, 'l': 6, 'r': 7, 's': 8, '': 0}
-        self.RING_3_ZONE = {'a': 0, 'e': 1, '': 2}
-        self.RING_4_INDEX = {'r': 0, 'l': 1, 'n': 2, 'y': 4}
-        self.RING_1_ENTRY = {'': 0, 'o': 1, 'qo': 2, 'q': 3, 'd': 4, 'y': 5, 'so': 6, 'to': 7}
-        self.SHORT_GALLOWS = {'k', 't', 'p', 'f'}
-        self.STOPPERS = []
+        # --- РОЗЕТКА: словари маппинга (RING_2_BUS, RING_3_ZONE, RING_4_INDEX) ---
+        self.RING_2_BUS = {'k': 0, 't': 1, 'p': 2, 'f': 3, 'd': 4, 'ch': 5, 'l': 6, 'r': 7, 's': 8, '': 0}  # ...и сопутствующие диграфы
+        self.RING_3_ZONE = {'a': 0, 'e': 1, '': 2}  # ...расширенные гласные диграфы
+        self.RING_4_INDEX = {'r': 0, 'l': 1, 'n': 2, 'ain': 3, 'y': 4, 'dy': 5, 'ly': 6, 'ry': 7}  # ...остальные индексы
+
+        # --- ВОЛЬВЕЛЛА: входные префиксы и параметры ---
+        self.RING_1_ENTRY = {'': 0, 'o': 1, 'qo': 2, 'q': 3, 'd': 4, 'y': 5, 'so': 6, 'to': 7}  # ...вариации
+        self.SHORT_GALLOWS = {'k', 't', 'p', 'f', 'cph', 'cth', 'ckh', 'cfh'}
+        self.STOPPERS = [
+            {'name': 'N_male_V', 'arms': 'V', 'angle': 0},
+            {'name': 'W_female_45', 'arms': 'one_45', 'angle': 90},
+            {'name': 'S_female_V', 'arms': 'V', 'angle': 180},
+            {'name': 'E_male_ball', 'arms': 'ball', 'angle': 270},
+        ]
         self.STOPPER_PERIOD = 17
         self._step_counter = 0
         self._stopper_index = 0
+
+        # Обратные маппинги (REV_R1 - REV_R4)
         self.REV_R1 = {0: '', 1: 'o', 2: 'qo', 3: 'q', 4: 'd', 5: 'y', 6: 'so', 7: 'to'}
         self.REV_R2 = {0: 'k', 1: 't', 2: 'p', 3: 'f', 4: 'cph', 5: 'ch', 6: 'l', 7: 'r', 8: 's'}
         self.REV_R3 = {0: 'a', 1: 'e', 2: ''}
         self.REV_R4 = {0: 'r', 1: 'l', 2: 'in', 3: 'aiin', 4: 'y', 5: 'dy', 6: 'ly', 7: 'ry'}
+
+
 
 
     # ---------- УПРАВЛЕНИЕ: три уровня сброса ----------
