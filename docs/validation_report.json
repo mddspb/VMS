@@ -1,26 +1,52 @@
 {
   "iterations": 500,
-  "real_shared_nodes_count": 13,
-  "real_max_consecutive_series": 2,
-  "real_shared_ids": [
-    0,
-    19,
-    20,
-    27,
-    28,
-    46,
-    79,
-    87,
-    100,
-    111,
-    153,
-    189,
-    199
-  ],
-  "monte_carlo_mean_shared": 23.09,
-  "monte_carlo_max_shared": 35,
-  "p_value_shared_count": 1.0,
-  "monte_carlo_mean_consecutive_run": 2.13,
-  "monte_carlo_max_consecutive_run": 5,
-  "p_value_consecutive_series": 0.936
+  "modes": {
+    "dynamic_step17": {
+      "real_shared_count": 13,
+      "real_max_consecutive_series": 2,
+      "real_shared_ids": [
+        0,
+        19,
+        20,
+        27,
+        28,
+        46,
+        79,
+        87,
+        100,
+        111,
+        153,
+        189,
+        199
+      ],
+      "mean_random_shared": 23.09,
+      "p_value_shared": 1.0,
+      "mean_random_series": 2.13,
+      "p_value_series": 0.936
+    },
+    "static_diagram_labels": {
+      "real_shared_count": 14,
+      "real_max_consecutive_series": 2,
+      "real_shared_ids": [
+        0,
+        20,
+        27,
+        28,
+        33,
+        34,
+        46,
+        52,
+        57,
+        72,
+        99,
+        147,
+        160,
+        208
+      ],
+      "mean_random_shared": 22.08,
+      "p_value_shared": 0.998,
+      "mean_random_series": 2.26,
+      "p_value_series": 0.99
+    }
+  }
 }
