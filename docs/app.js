@@ -33,7 +33,7 @@ async function initApp() {
   }
 
   try {
-    const resReg = await fetch("../valves_registry.json");
+    const resReg = await fetch("valves_registry.json");
     if (!resReg.ok) throw new Error(resReg.statusText);
     REGISTRY = await resReg.json();
     (REGISTRY.shared_valve_ids_between_basins_and_zodiac || []).forEach((item) => {
