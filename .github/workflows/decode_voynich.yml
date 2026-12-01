@@ -28,6 +28,7 @@ jobs:
       - name: Run Rosette-Volvelle Codec & Monte Carlo Validation
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
+          python test_caption_in_prose.py voynich_corpus.txt
           python validate_hypothesis.py voynich_corpus.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
