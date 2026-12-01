@@ -425,7 +425,9 @@ def analyze_corpus(corpus_path: Path):
         "basins_valves_by_folio": dict(balneo_by_folio),
     }
 
-    with Path("valves_registry.json").open("w", encoding="utf-8") as f_rep:
+    out_reg = Path("docs/valves_registry.json")
+    out_reg.parent.mkdir(parents=True, exist_ok=True)
+    with out_reg.open("w", encoding="utf-8") as f_rep:
         json.dump(report, f_rep, ensure_ascii=False, indent=2)
 
     codec.export_js_config(Path("docs/codec_tables.json"))
