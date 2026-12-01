@@ -8,10 +8,11 @@ from pathlib import Path
 class RosetteVolvelleCodec:
     """
     Чистый кодек: Розетка (f85r-f86v) -> Вольвелла (f57v).
-    Управляющие сигналы (не являются полезной нагрузкой Розетки):
-    - Полный сброс (0° / Север): длинная виселица в начале нового абзаца
-    - Мягкий сдвиг (щелчок +1 стопор): точка '.'
-    - Перевод каретки (выравнивание на границу стопора): 'm' в конце строки
+    Управляющие сигналы по реальной разметке ZL3b-n.txt (IVTFF 2.0):
+    - Полный сброс (0° / Север): длинная виселица в начале абзаца (<%> или ,@P)
+    - Мягкий сдвиг (щелчок +1 стопор): маркер конца блока/мысли <$>
+    - Перевод каретки (выравнивание на границу стопора): финальная 'm' в конце строки
+    - Обычный ход (+1 шаг): каждое слово (межсловные точки '.' и ',' — это пробелы)
     """
 
     def __init__(self):
@@ -73,7 +74,7 @@ class RosetteVolvelleCodec:
         self._stopper_index = 0
 
     def shift_soft(self):
-        """Мягкий сдвиг на точке '.': щелчок на следующий стопор."""
+        """Мягкий сдвиг на маркере конца блока <$>: щелчок на следующий стопор."""
         self._stopper_index = (self._stopper_index + 1) % 4
         self._step_counter = (self._step_counter // self.STOPPER_PERIOD + 1) * self.STOPPER_PERIOD
 
@@ -237,7 +238,7 @@ class RosetteVolvelleCodec:
             json.dump(config, f, ensure_ascii=False, indent=2)
 
 
-# ---------- ПРИМЕР: чтение книги ----------
+# ---------- ПАРСЕР КОРПУСА ZL3b-n.txt (IVTFF 2.0) ----------
 
 def analyze_corpus(corpus_path: Path):
     codec = RosetteVolvelleCodec()
@@ -255,8 +256,8 @@ def analyze_corpus(corpus_path: Path):
     with corpus_path.open("r", encoding="utf-8", errors="ignore") as f_in,          Path("decoded_manuscript.txt").open("w", encoding="utf-8") as f_out:
 
         f_out.write("=== VOYNICH ROSETTE -> VOLVELLE CODE STREAM ===")
-        f_out.write("=== Полный сброс (0°) = длинная виселица в начале абзаца ===")
-        f_out.write("=== Мягкий сдвиг (+1 стопор) = точка '.' ===")
+        f_out.write("=== Полный сброс (0°) = длинная виселица в начале абзаца (<%> / ,@P) ===")
+        f_out.write("=== Мягкий сдвиг (+1 стопор) = маркер конца блока <$> ===")
         f_out.write("=== Перевод каретки (граница стопора) = финальная 'm' ===")
 
         for line in f_in:
@@ -271,36 +272,30 @@ def analyze_corpus(corpus_path: Path):
             if transcriber and transcriber not in ("H", "U", "T"):
                 continue
 
-            clean_text = re.sub(r"\{[^}]*\}", "", raw_text)
-            clean_text = re.sub(r"<[^>]*>", "", clean_text)
-            parts = re.findall(r"[a-zA-Z]+|[.]", clean_text)
-            if not parts:
+            # 1. Детекторы границ абзаца и конца мысли в ZL3b-n.txt
+            is_paragraph_start = (",@P" in locus) or ("<%>" in raw_text)
+            has_end_of_thought = ("<$>" in raw_text)
+
+            # 2. Очистка разметки IVTFF 2.0 (межсловные '.' и ',' превращаются в пробелы)
+            clean_text = re.sub(r"\{[^}]*\}", "", raw_text)                  # комментарии {...}
+            clean_text = re.sub(r"<[^>]*>", "", clean_text)                   # теги <%>, <$>, <!@254;>
+            clean_text = re.sub(r"\[([^:\]]+):[^\]]+\]", r"", clean_text)   # [cth:oto] -> cth
+            clean_text = re.sub(r"[.,]+", " ", clean_text)                    # межсловные пробелы '.' и ','
+
+            words = re.findall(r"[a-zA-Z]+", clean_text)
+            if not words:
                 continue
 
             folio_num = int(re.search(r"\d+", folio).group())
-            is_label = any(tag in locus for tag in (".Ln", ".Lt", ".Lz", ".Lp"))
-            is_paragraph_start = ".P" in locus
-
-            # Находим индекс последнего словесного токена в строке для детекции финального 'm'
-            word_positions = [idx for idx, p in enumerate(parts) if p != '.']
-            last_word_idx = word_positions[-1] if word_positions else -1
+            is_label = any(tag in locus for tag in (".Ln", ".Lt", ".Lz", ".Lp", ",@L", ",+L", ",=L"))
 
             decoded_line = []
             word_index_in_line = 0
+            last_idx = len(words) - 1
 
-            for idx, part in enumerate(parts):
-                if part == '.':
-                    codec.shift_soft()
-                    total_soft_shifts += 1
-                    decoded_line.append("[.]")
-                    continue
-
-                tok = re.sub(r"[^a-zA-Z]", "", part)
-                if not tok:
-                    continue
-
+            for idx, tok in enumerate(words):
                 is_new_entry = is_paragraph_start and (word_index_in_line == 0)
-                is_line_end = (idx == last_word_idx)
+                is_line_end = (idx == last_idx)
 
                 starts_with_gallows = any(
                     tok.lower().startswith(g) or
@@ -345,7 +340,13 @@ def analyze_corpus(corpus_path: Path):
                     elif 67 <= folio_num <= 73:
                         zodiac_nodes[dec['node_id']] += 1
 
-                f_out.write(f"[{folio}.{locus}] {' '.join(decoded_line)}")
+            # Мягкий сдвиг при маркере конца блока <$>
+            if has_end_of_thought:
+                codec.shift_soft()
+                total_soft_shifts += 1
+                decoded_line.append("[$]")
+
+            f_out.write(f"[{folio}.{locus}] {' '.join(decoded_line)}")
 
     shared_node_ids = sorted(set(balneo_valves.keys()) & set(zodiac_nodes.keys()))
 
@@ -353,7 +354,7 @@ def analyze_corpus(corpus_path: Path):
         "total_words_processed": total_words,
         "skipped_unknown_zones": skipped_words,
         "total_full_resets_long_gallows": total_full_resets,
-        "total_soft_shifts_on_dot": total_soft_shifts,
+        "total_soft_shifts_on_end_marker": total_soft_shifts,
         "total_line_resets_on_m": total_line_resets,
         "unique_valve_ids_in_basins": len(balneo_valves),
         "unique_node_ids_in_zodiac": len(zodiac_nodes),
@@ -376,7 +377,7 @@ def analyze_corpus(corpus_path: Path):
     codec.export_js_config(Path("docs/codec_tables.json"))
     print(
         f"Готово! Слов: {total_words} (пропущено: {skipped_words}). "
-        f"Полных сбросов: {total_full_resets}. Сдвигов на точке: {total_soft_shifts}. "
+        f"Полных сбросов: {total_full_resets}. Сдвигов на <$>: {total_soft_shifts}. "
         f"Переводов строки на 'm': {total_line_resets}. Совпадающих узлов: {len(shared_node_ids)}"
     )
 
