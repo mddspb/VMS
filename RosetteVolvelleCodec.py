@@ -172,6 +172,8 @@ class RosetteVolvelleCodec:
         is_new_entry: bool = False,
         is_long_gallows: bool = False,
         is_line_end: bool = False,
+        is_nomenclator: bool = False,
+        nomenclator_fixed_stopper: int = 0,
     ) -> dict:
         raw = word.lower().strip()
         was_reset = False
@@ -181,13 +183,14 @@ class RosetteVolvelleCodec:
             self.reset_full()
             was_reset = True
 
-        # Управляющий сигнал 'm' в конце любого слова (конец строки или разрыв перед рисунком)
+        # Управляющий сигнал 'm' в конце любого слова
         payload = raw
         if payload.endswith('m') and len(payload) > 1:
             payload = payload[:-1]
             had_line_m = True
         elif payload == 'm':
-            self.line_reset()
+            if not is_nomenclator:
+                self.line_reset()
             return {
                 'word': raw,
                 'payload': '',
@@ -201,21 +204,28 @@ class RosetteVolvelleCodec:
                 'was_reset': False,
                 'had_line_m': True,
                 'is_control': True,
+                'is_nomenclator': is_nomenclator,
             }
 
-        # Безусловный фиксатор текущего состояния ротора и сдвиг на каждое слово (даже нераспознанное)
-        current_step = self._step_counter
-        current_stopper_idx = self._stopper_index
-        stopper = self.STOPPERS[current_stopper_idx]
+        # Если это номенклатор (подпись чертежа или имя собственное в тексте):
+        # НЕ сдвигаем общий итератор _step_counter и используем фиксированный ключ (стопор)
+        if is_nomenclator:
+            current_step = self._step_counter
+            current_stopper_idx = nomenclator_fixed_stopper
+            stopper = self.STOPPERS[current_stopper_idx]
+        else:
+            current_step = self._step_counter
+            current_stopper_idx = self._stopper_index
+            stopper = self.STOPPERS[current_stopper_idx]
 
-        self._step_counter += 1
-        if self._step_counter % self.STOPPER_PERIOD == 0:
-            self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
+            self._step_counter += 1
+            if self._step_counter % self.STOPPER_PERIOD == 0:
+                self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
 
-        if had_line_m:
-            self.line_reset()
+            if had_line_m:
+                self.line_reset()
 
-        # Разбор префикса R1 и перестановка на Розетке (может выбросить ValueError, но фаза ротора уже сохранена)
+        # Разбор префикса R1 и перестановка на Розетке
         w = payload
         prefix = ''
         for p in sorted(self.RING_1_ENTRY.keys(), key=len, reverse=True):
@@ -226,14 +236,14 @@ class RosetteVolvelleCodec:
 
         rosette = self.rosette_permute(w)
 
-        # Вычисление сдвига вольвеллы по зафиксированному выше положению стопора
         r1 = self.RING_1_ENTRY.get(prefix, 0) if prefix else 0
         shift = (r1 + current_stopper_idx) % 8
         final_node_id = (rosette['node_id'] + shift * 27) % 216
+        tag_nom = "[NOM]" if is_nomenclator else ""
         label = (
-            f"VALVA_{final_node_id:03d}"
+            f"VALVA_{final_node_id:03d}{tag_nom}"
             if r1 <= 1
-            else f"VALVA_{final_node_id:03d}[M{r1}]"
+            else f"VALVA_{final_node_id:03d}[M{r1}]{tag_nom}"
         )
 
         return {
@@ -249,6 +259,7 @@ class RosetteVolvelleCodec:
             'was_reset': was_reset,
             'had_line_m': had_line_m,
             'is_control': False,
+            'is_nomenclator': is_nomenclator,
         }
 
 
@@ -295,26 +306,16 @@ class RosetteVolvelleCodec:
 
 # ---------- ПАРСЕР КОРПУСА ZL3b-n.txt (IVTFF 2.0) ----------
 
-def analyze_corpus(corpus_path: Path):
+def analyze_corpus(corpus_path: Path, nomenclator_mode: bool = True):
     codec = RosetteVolvelleCodec()
     line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
 
-    balneo_valves = Counter()
-    zodiac_nodes = Counter()
-    balneo_by_folio = defaultdict(list)
-    total_words = 0
-    total_full_resets = 0
-    total_soft_shifts = 0
-    total_line_resets = 0
-    skipped_word_counts = Counter()
+    # --- ПРОХОД 1: Сбор всех подписей чертежей по листам (словарь номенклаторов) ---
+    folio_labels = defaultdict(set)
+    all_diagram_labels = set()
+    parsed_lines = []
 
-    with corpus_path.open("r", encoding="utf-8", errors="ignore") as f_in,          Path("decoded_manuscript.txt").open("w", encoding="utf-8") as f_out:
-
-        f_out.write("=== VOYNICH ROSETTE -> VOLVELLE CODE STREAM ===\n")
-        f_out.write("=== Полный сброс (0°) = длинная виселица в начале абзаца (<%> / ,@P) ===\n")
-        f_out.write("=== Мягкий сдвиг (+1 стопор) = маркер конца блока <$> ===\n")
-        f_out.write("=== Перевод каретки (граница стопора) = финальная 'm' ===\n")
-
+    with corpus_path.open("r", encoding="utf-8", errors="ignore") as f_in:
         for line in f_in:
             line = line.strip()
             if not line or line.startswith("#"):
@@ -324,25 +325,45 @@ def analyze_corpus(corpus_path: Path):
                 continue
 
             folio, locus, transcriber, raw_text = match.groups()
-            if transcriber and transcriber not in ("H", "U", "T"):
+            # СТРОГО один транскрибер (H = Takahashi), иначе текст дублируется 3 раза!
+            if transcriber and transcriber != "H":
                 continue
 
-            # 1. Детекторы границ абзаца и конца мысли в ZL3b-n.txt
-            is_paragraph_start = (",@P" in locus) or ("<%>" in raw_text)
-            has_end_of_thought = ("<$>" in raw_text)
-
-            # 2. Очистка разметки IVTFF 2.0 (межсловные '.' и ',' превращаются в пробелы)
-            clean_text = re.sub(r"\{[^}]*\}", "", raw_text)                  # комментарии {...}
-            clean_text = re.sub(r"<[^>]*>", "", clean_text)                   # теги <%>, <$>, <!@254;>
-            clean_text = re.sub(r"\[([^:\]]+):[^\]]+\]", r"\1", clean_text)   # [cth:oto] -> cth
-            clean_text = re.sub(r"[.,]+", " ", clean_text)                    # межсловные пробелы '.' и ','
-
+            clean_text = re.sub(r"\{[^}]*\}", "", raw_text)
+            clean_text = re.sub(r"<[^>]*>", "", clean_text)
+            clean_text = re.sub(r"\[([^:\]]+):[^\]]+\]", r"\1", clean_text)
+            clean_text = re.sub(r"[.,]+", " ", clean_text)
             words = re.findall(r"[a-zA-Z]+", clean_text)
             if not words:
                 continue
 
-            folio_num = int(re.search(r"\d+", folio).group())
             is_label = any(tag in locus for tag in (".Ln", ".Lt", ".Lz", ".Lp", ",@L", ",+L", ",=L"))
+            if is_label:
+                for w in words:
+                    clean_w = w.lower().rstrip('m') if len(w) > 1 else w.lower()
+                    folio_labels[folio].add(clean_w)
+                    all_diagram_labels.add(clean_w)
+
+            parsed_lines.append((folio, locus, raw_text, words, is_label))
+
+    # --- ПРОХОД 2: Декодирование с заморозкой итератора на номенклаторах ---
+    balneo_valves = Counter()
+    zodiac_nodes = Counter()
+    balneo_by_folio = defaultdict(list)
+    total_words = 0
+    total_nomenclators = 0
+    total_full_resets = 0
+    total_soft_shifts = 0
+    total_line_resets = 0
+    skipped_word_counts = Counter()
+
+    with Path("decoded_manuscript.txt").open("w", encoding="utf-8") as f_out:
+        f_out.write("=== VOYNICH ROSETTE -> VOLVELLE CODE STREAM (NOMENCLATOR MODE) ===\n")
+
+        for folio, locus, raw_text, words, is_label in parsed_lines:
+            is_paragraph_start = (",@P" in locus) or ("<%>" in raw_text)
+            has_end_of_thought = ("<$>" in raw_text)
+            folio_num = int(re.search(r"\d+", folio).group())
 
             decoded_line = []
             word_index_in_line = 0
@@ -359,20 +380,21 @@ def analyze_corpus(corpus_path: Path):
                 )
                 is_long_gallows = is_new_entry and starts_with_gallows and len(tok) > 3
 
+                # Проверка: является ли токен самой подписью на рисунке ИЛИ номенклатором внутри абзаца
+                norm_tok = tok.lower().rstrip('m') if len(tok) > 1 else tok.lower()
+                is_nom = is_label or (nomenclator_mode and (norm_tok in folio_labels[folio]))
+
                 try:
                     dec = codec.decode_word(
                         tok,
                         is_new_entry=is_new_entry,
                         is_long_gallows=is_long_gallows,
                         is_line_end=is_line_end,
+                        is_nomenclator=is_nom,
+                        nomenclator_fixed_stopper=0,  # базовое положение ключа для подписей (0° Север)
                     )
                 except ValueError:
                     skipped_word_counts[tok.lower()] += 1
-                    continue
-
-                if dec.get('is_control'):
-                    decoded_line.append("[m]")
-                    total_line_resets += 1
                     continue
 
                 if dec['is_control']:
@@ -381,7 +403,11 @@ def analyze_corpus(corpus_path: Path):
                     continue
 
                 total_words += 1
-                word_index_in_line += 1
+                if dec['is_nomenclator']:
+                    total_nomenclators += 1
+                else:
+                    word_index_in_line += 1
+
                 if dec['was_reset']:
                     total_full_resets += 1
 
@@ -405,56 +431,14 @@ def analyze_corpus(corpus_path: Path):
                     elif 67 <= folio_num <= 73:
                         zodiac_nodes[dec['node_id']] += 1
 
-            # Мягкий сдвиг при маркере конца блока <$>
-            if has_end_of_thought:
+            if has_end_of_thought and not is_label:
                 codec.shift_soft()
                 total_soft_shifts += 1
                 decoded_line.append("[$]")
 
             f_out.write(f"[{folio}.{locus}] {' '.join(decoded_line)}\n")
 
-    total_skipped_words = sum(skipped_word_counts.values())
-    shared_node_ids = sorted(set(balneo_valves.keys()) & set(zodiac_nodes.keys()))
-
-    report = {
-        "total_words_processed": total_words,
-        "skipped_unknown_zones": total_skipped_words,
-        "unique_skipped_words": len(skipped_word_counts),
-        "most_common_skipped_words": [
-            {"word": word, "count": count}
-            for word, count in skipped_word_counts.most_common(50)
-        ],
-        "total_full_resets_long_gallows": total_full_resets,
-        "total_soft_shifts_on_end_marker": total_soft_shifts,
-        "total_line_resets_on_m": total_line_resets,
-        "unique_valve_ids_in_basins": len(balneo_valves),
-        "unique_node_ids_in_zodiac": len(zodiac_nodes),
-        "shared_valve_ids_between_basins_and_zodiac": [
-            {
-                "node_id": nid,
-                "valve_code": f"VALVA_{nid:03d}",
-                "canonical_word": codec.encode_node(nid, prefix_mod=1, stateful=False),
-                "count_in_basins": balneo_valves[nid],
-                "count_in_zodiac": zodiac_nodes[nid],
-            }
-            for nid in shared_node_ids
-        ],
-        "basins_valves_by_folio": dict(balneo_by_folio),
-    }
-
-    out_reg = Path("docs/valves_registry.json")
-    out_reg.parent.mkdir(parents=True, exist_ok=True)
-    with out_reg.open("w", encoding="utf-8") as f_rep:
-        json.dump(report, f_rep, ensure_ascii=False, indent=2)
-
-    codec.export_js_config(Path("docs/codec_tables.json"))
-    print(
-        f"Готово! Слов: {total_words} (пропущено: {total_skipped_words}). "
-        f"Полных сбросов: {total_full_resets}. Сдвигов на <$>: {total_soft_shifts}. "
-        f"Переводов строки на 'm': {total_line_resets}. Совпадающих узлов: {len(shared_node_ids)}"
-    )
-
-
 if __name__ == "__main__":
     input_file = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
-    analyze_corpus(input_file)
+    analyze_corpus(input_file, nomenclator_mode=True, suffix="_nom")
+    analyze_corpus(input_file, nomenclator_mode=False, suffix="_std")
