@@ -84,7 +84,7 @@ def max_consecutive_run(sorted_ids):
     return best
 
 
-def evaluate_stream(stream, words_override=None):
+def evaluate_stream(stream, words_override=None, static_labels=False):
     codec = RosetteVolvelleCodec()
     basins_ids, zodiac_ids = set(), set()
     w_idx = 0
@@ -96,6 +96,10 @@ def evaluate_stream(stream, words_override=None):
 
         tok = words_override[w_idx] if words_override is not None else item["word"]
         w_idx += 1
+
+        # Для подписей на чертежах в статическом режиме фиксируем стопор на 0° (N_male_V)
+        if static_labels and item["is_label"]:
+            codec.reset_full()
 
         try:
             dec = codec.decode_word(
@@ -117,57 +121,54 @@ def evaluate_stream(stream, words_override=None):
 
     shared = sorted(basins_ids & zodiac_ids)
     return len(shared), max_consecutive_run(shared), shared
+
+
 def run_monte_carlo(corpus_path: Path, iterations: int = 500):
     random.seed(42)
     stream = extract_token_stream(corpus_path)
-    real_shared_cnt, real_max_run, real_shared_ids = evaluate_stream(stream)
-
     word_items = [x for x in stream if "word" in x]
     buckets = {"RESET": [], "CARRIAGE_M": [], "REGULAR": []}
     for idx, item in enumerate(word_items):
         buckets[item["bucket"]].append((idx, item["word"]))
 
-    sim_shared_counts = []
-    sim_max_runs = []
+    modes = {}
+    for mode_name, is_static in [("dynamic_step17", False), ("static_diagram_labels", True)]:
+        real_cnt, real_run, real_ids = evaluate_stream(stream, static_labels=is_static)
+        sim_cnts, sim_runs = [], []
 
-    for _ in range(iterations):
-        shuffled_words = [None] * len(word_items)
-        for b_name, pairs in buckets.items():
-            words_only = [w for _, w in pairs]
-            random.shuffle(words_only)
-            for (orig_idx, _), new_w in zip(pairs, words_only):
-                shuffled_words[orig_idx] = new_w
+        for _ in range(iterations):
+            shuffled = [None] * len(word_items)
+            for pairs in buckets.values():
+                w_only = [w for _, w in pairs]
+                random.shuffle(w_only)
+                for (orig_idx, _), new_w in zip(pairs, w_only):
+                    shuffled[orig_idx] = new_w
 
-        s_cnt, s_run, _ = evaluate_stream(stream, shuffled_words)
-        sim_shared_counts.append(s_cnt)
-        sim_max_runs.append(s_run)
+            s_cnt, s_run, _ = evaluate_stream(stream, shuffled, static_labels=is_static)
+            sim_cnts.append(s_cnt)
+            sim_runs.append(s_run)
 
-    p_shared = sum(1 for c in sim_shared_counts if c >= real_shared_cnt) / iterations
-    p_run = sum(1 for r in sim_max_runs if r >= real_max_run) / iterations
+        p_cnt = sum(1 for c in sim_cnts if c >= real_cnt) / iterations
+        p_run = sum(1 for r in sim_runs if r >= real_run) / iterations
 
-    report = {
-        "iterations": iterations,
-        "real_shared_nodes_count": real_shared_cnt,
-        "real_max_consecutive_series": real_max_run,
-        "real_shared_ids": real_shared_ids,
-        "monte_carlo_mean_shared": round(sum(sim_shared_counts) / iterations, 2),
-        "monte_carlo_max_shared": max(sim_shared_counts),
-        "p_value_shared_count": round(p_shared, 4),
-        "monte_carlo_mean_consecutive_run": round(sum(sim_max_runs) / iterations, 2),
-        "monte_carlo_max_consecutive_run": max(sim_max_runs),
-        "p_value_consecutive_series": round(p_run, 4),
-    }
+        modes[mode_name] = {
+            "real_shared_count": real_cnt,
+            "real_max_consecutive_series": real_run,
+            "real_shared_ids": real_ids,
+            "mean_random_shared": round(sum(sim_cnts) / iterations, 2),
+            "p_value_shared": round(p_cnt, 4),
+            "mean_random_series": round(sum(sim_runs) / iterations, 2),
+            "p_value_series": round(p_run, 4),
+        }
+        print(
+            f"[{mode_name}] Общих={real_cnt} (случ.={modes[mode_name]['mean_random_shared']}, p={p_cnt:.4f}) | "
+            f"Серия={real_run} (случ.={modes[mode_name]['mean_random_series']}, p={p_run:.4f})"
+        )
 
     out_path = Path("docs/validation_report.json")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with out_path.open("w", encoding="utf-8") as f:
-        json.dump(report, f, ensure_ascii=False, indent=2)
-
-    print(
-        f"Monte Carlo ({iterations} итераций): "
-        f"Общих узлов={real_shared_cnt} (ср. случайное={report['monte_carlo_mean_shared']}, p={p_shared:.4f}) | "
-        f"Макс. серия подряд={real_max_run} (ср. случайное={report['monte_carlo_mean_consecutive_run']}, p={p_run:.4f})"
-    )
+        json.dump({"iterations": iterations, "modes": modes}, f, ensure_ascii=False, indent=2)
 
 
 if __name__ == "__main__":
