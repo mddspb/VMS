@@ -219,11 +219,44 @@ def test_basins_clustering(stream, iterations: int = 500):
             f"Серия={r_run} (случ.={sum(sim_runs)/iterations:.2f}, p={p_run:.4f})"
         )
 
+# Вывод кандидатов на «розеттский ключ» (повторяющиеся узлы и непрерывная серия из 5 узлов)
+def print_anchor_candidates(stream):
+    from collections import defaultdict
+    codec = RosetteVolvelleCodec()
+    by_node = defaultdict(list)
+
+    for item in stream:
+        if item.get("ctrl") == "SOFT_SHIFT":
+            codec.shift_soft()
+            continue
+        try:
+            dec = codec.decode_word(
+                item["word"],
+                is_new_entry=item["is_new"],
+                is_long_gallows=item["is_long_g"],
+                is_line_end=item["is_end"],
+            )
+        except ValueError:
+            continue
+        if dec.get("is_control") or not item["is_label"] or item["section"] != "basins":
+            continue
+        by_node[dec["node_id"]].append((item["word"], dec["code"], dec["stopper"]))
+
+    sorted_ids = sorted(by_node.keys())
+    print("\n=== ПОВТОРЯЮЩИЕСЯ УЗЛЫ НА ЧЕРТЕЖАХ БАССЕЙНОВ (ЯКОРЯ КЛЮЧА) ===")
+    for nid in sorted_ids:
+        if len(by_node[nid]) >= 2:
+            print(f"VALVA_{nid:03d} ({len(by_node[nid])}x): {by_node[nid]}")
+
+    print("\n=== ВСЕ ЗАНЯТЫЕ УЗЛЫ БАССЕЙНОВ ПО ПОРЯДКУ ===")
+    for nid in sorted_ids:
+        print(f"VALVA_{nid:03d}: {by_node[nid]}")
 
 if __name__ == "__main__":
     c_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
     stream = extract_token_stream(c_path)
     run_monte_carlo(c_path, iterations=500)
     test_basins_clustering(stream, iterations=500)
+    print_anchor_candidates(stream)
 
 
