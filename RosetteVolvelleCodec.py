@@ -203,6 +203,19 @@ class RosetteVolvelleCodec:
                 'is_control': True,
             }
 
+        # Безусловный фиксатор текущего состояния ротора и сдвиг на каждое слово (даже нераспознанное)
+        current_step = self._step_counter
+        current_stopper_idx = self._stopper_index
+        stopper = self.STOPPERS[current_stopper_idx]
+
+        self._step_counter += 1
+        if self._step_counter % self.STOPPER_PERIOD == 0:
+            self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
+
+        if had_line_m:
+            self.line_reset()
+
+        # Разбор префикса R1 и перестановка на Розетке (может выбросить ValueError, но фаза ротора уже сохранена)
         w = payload
         prefix = ''
         for p in sorted(self.RING_1_ENTRY.keys(), key=len, reverse=True):
@@ -212,25 +225,32 @@ class RosetteVolvelleCodec:
                 break
 
         rosette = self.rosette_permute(w)
-        volvelle = self.volvelle_shift(rosette['node_id'], prefix)
 
-        if had_line_m:
-            self.line_reset()
+        # Вычисление сдвига вольвеллы по зафиксированному выше положению стопора
+        r1 = self.RING_1_ENTRY.get(prefix, 0) if prefix else 0
+        shift = (r1 + current_stopper_idx) % 8
+        final_node_id = (rosette['node_id'] + shift * 27) % 216
+        label = (
+            f"VALVA_{final_node_id:03d}"
+            if r1 <= 1
+            else f"VALVA_{final_node_id:03d}[M{r1}]"
+        )
 
         return {
             'word': raw,
             'payload': payload,
-            'code': f"{volvelle['prefix_mod']}.{rosette['r2']}.{rosette['r3']}.{rosette['r4']}",
-            'prefix_mod': volvelle['prefix_mod'],
-            'node_id': volvelle['node_id'],
+            'code': f"{r1}.{rosette['r2']}.{rosette['r3']}.{rosette['r4']}",
+            'prefix_mod': r1,
+            'node_id': final_node_id,
             'base_node_id': rosette['node_id'],
-            'stopper': volvelle['stopper'],
-            'step': volvelle['step'],
-            'label': volvelle['label'],
+            'stopper': stopper['name'],
+            'step': current_step,
+            'label': label,
             'was_reset': was_reset,
             'had_line_m': had_line_m,
             'is_control': False,
         }
+
 
     # ---------- ОБРАТНОЕ ПРЕОБРАЗОВАНИЕ (БИЕКЦИЯ) ----------
 
