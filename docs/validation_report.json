@@ -1,25 +1,26 @@
 {
   "iterations": 500,
-  "real_shared_nodes_count": 12,
+  "real_shared_nodes_count": 13,
   "real_max_consecutive_series": 2,
   "real_shared_ids": [
+    0,
     19,
+    20,
     27,
     28,
-    33,
     46,
-    47,
-    52,
-    54,
-    72,
     79,
+    87,
+    100,
+    111,
     153,
-    214
+    189,
+    199
   ],
-  "monte_carlo_mean_shared": 22.39,
-  "monte_carlo_max_shared": 36,
+  "monte_carlo_mean_shared": 23.09,
+  "monte_carlo_max_shared": 35,
   "p_value_shared_count": 1.0,
-  "monte_carlo_mean_consecutive_run": 2.11,
+  "monte_carlo_mean_consecutive_run": 2.13,
   "monte_carlo_max_consecutive_run": 5,
-  "p_value_consecutive_series": 0.92
+  "p_value_consecutive_series": 0.936
 }
