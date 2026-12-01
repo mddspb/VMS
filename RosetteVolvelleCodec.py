@@ -306,7 +306,7 @@ class RosetteVolvelleCodec:
 
 # ---------- ПАРСЕР КОРПУСА ZL3b-n.txt (IVTFF 2.0) ----------
 
-def analyze_corpus(corpus_path: Path, nomenclator_mode: bool = True):
+def analyze_corpus(corpus_path: Path, nomenclator_mode: bool = True, suffix: str = ""):
     codec = RosetteVolvelleCodec()
     line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
 
@@ -357,7 +357,7 @@ def analyze_corpus(corpus_path: Path, nomenclator_mode: bool = True):
     total_line_resets = 0
     skipped_word_counts = Counter()
 
-    with Path("decoded_manuscript.txt").open("w", encoding="utf-8") as f_out:
+    with Path(f"decoded_manuscript{suffix}.txt").open("w", encoding="utf-8") as f_out:
         f_out.write("=== VOYNICH ROSETTE -> VOLVELLE CODE STREAM (NOMENCLATOR MODE) ===\n")
 
         for folio, locus, raw_text, words, is_label in parsed_lines:
