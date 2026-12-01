@@ -1,368 +1,270 @@
 {
-  "total_words_processed": 32004,
-  "skipped_unknown_zones": 5810,
-  "unique_skipped_words": 4228,
+  "total_words_processed": 21164,
+  "skipped_unknown_zones": 16650,
+  "unique_skipped_words": 7151,
   "most_common_skipped_words": [
+    {
+      "word": "cheol",
+      "count": 169
+    },
+    {
+      "word": "chckhy",
+      "count": 131
+    },
+    {
+      "word": "lchedy",
+      "count": 116
+    },
+    {
+      "word": "sheol",
+      "count": 109
+    },
     {
       "word": "dair",
       "count": 107
+    },
+    {
+      "word": "cheor",
+      "count": 93
+    },
+    {
+      "word": "cheody",
+      "count": 88
+    },
+    {
+      "word": "air",
+      "count": 83
+    },
+    {
+      "word": "chcthy",
+      "count": 80
+    },
+    {
+      "word": "cheo",
+      "count": 77
+    },
+    {
+      "word": "d",
+      "count": 67
+    },
+    {
+      "word": "qokchy",
+      "count": 66
+    },
+    {
+      "word": "okeol",
+      "count": 63
+    },
+    {
+      "word": "cheky",
+      "count": 62
+    },
+    {
+      "word": "qotchy",
+      "count": 61
+    },
+    {
+      "word": "odaiin",
+      "count": 60
+    },
+    {
+      "word": "shckhy",
+      "count": 56
+    },
+    {
+      "word": "qokchdy",
+      "count": 51
+    },
+    {
+      "word": "chear",
+      "count": 49
+    },
+    {
+      "word": "qokeol",
+      "count": 49
+    },
+    {
+      "word": "opchedy",
+      "count": 49
+    },
+    {
+      "word": "lchey",
+      "count": 49
+    },
+    {
+      "word": "sheo",
+      "count": 48
+    },
+    {
+      "word": "sheody",
+      "count": 48
+    },
+    {
+      "word": "lkaiin",
+      "count": 48
+    },
+    {
+      "word": "checkhy",
+      "count": 47
+    },
+    {
+      "word": "sheor",
+      "count": 46
+    },
+    {
+      "word": "olkeedy",
+      "count": 44
     },
     {
       "word": "chodaiin",
       "count": 42
     },
     {
-      "word": "aiir",
-      "count": 28
+      "word": "qodaiin",
+      "count": 42
     },
     {
-      "word": "daiir",
-      "count": 25
+      "word": "ches",
+      "count": 41
     },
     {
-      "word": "shodaiin",
-      "count": 22
+      "word": "oteody",
+      "count": 41
     },
     {
-      "word": "qokeed",
-      "count": 18
+      "word": "choky",
+      "count": 40
     },
     {
-      "word": "chokaiin",
-      "count": 15
+      "word": "otchy",
+      "count": 40
     },
     {
-      "word": "chokchy",
-      "count": 14
+      "word": "lshedy",
+      "count": 40
     },
     {
-      "word": "g",
-      "count": 14
+      "word": "qokchedy",
+      "count": 40
     },
     {
-      "word": "cheodaiin",
-      "count": 13
+      "word": "lkeey",
+      "count": 39
     },
     {
-      "word": "qokechy",
-      "count": 13
+      "word": "choty",
+      "count": 38
     },
     {
-      "word": "chodar",
-      "count": 12
+      "word": "chedaiin",
+      "count": 38
     },
     {
-      "word": "q",
-      "count": 12
+      "word": "olkeey",
+      "count": 38
     },
     {
-      "word": "chekal",
-      "count": 12
+      "word": "cheos",
+      "count": 37
     },
     {
-      "word": "v",
-      "count": 12
+      "word": "chos",
+      "count": 37
     },
     {
-      "word": "shocthy",
-      "count": 11
+      "word": "lkeedy",
+      "count": 37
     },
     {
-      "word": "chokeey",
-      "count": 11
+      "word": "oteol",
+      "count": 36
     },
     {
-      "word": "pchedar",
-      "count": 11
+      "word": "chees",
+      "count": 36
     },
     {
-      "word": "chotar",
-      "count": 11
+      "word": "olchedy",
+      "count": 36
     },
     {
-      "word": "otedar",
-      "count": 11
+      "word": "pchedy",
+      "count": 36
     },
     {
-      "word": "shod",
-      "count": 10
+      "word": "kchy",
+      "count": 35
     },
     {
-      "word": "chotaiin",
-      "count": 10
+      "word": "okeody",
+      "count": 35
     },
     {
-      "word": "sheod",
-      "count": 10
-    },
-    {
-      "word": "chekar",
-      "count": 10
-    },
-    {
-      "word": "daim",
-      "count": 10
-    },
-    {
-      "word": "chokain",
-      "count": 10
-    },
-    {
-      "word": "cheockhy",
-      "count": 10
-    },
-    {
-      "word": "x",
-      "count": 10
-    },
-    {
-      "word": "chotchy",
-      "count": 9
-    },
-    {
-      "word": "chekaiin",
-      "count": 9
-    },
-    {
-      "word": "choteey",
-      "count": 9
-    },
-    {
-      "word": "chekain",
-      "count": 8
-    },
-    {
-      "word": "chotey",
-      "count": 8
-    },
-    {
-      "word": "shokchy",
-      "count": 8
-    },
-    {
-      "word": "chod",
-      "count": 8
-    },
-    {
-      "word": "chotol",
-      "count": 8
-    },
-    {
-      "word": "qokedar",
-      "count": 8
-    },
-    {
-      "word": "chotal",
-      "count": 8
-    },
-    {
-      "word": "oteodaiin",
-      "count": 8
-    },
-    {
-      "word": "cheodain",
-      "count": 8
-    },
-    {
-      "word": "shek",
-      "count": 8
-    },
-    {
-      "word": "okaiir",
-      "count": 7
-    },
-    {
-      "word": "doiir",
-      "count": 7
-    },
-    {
-      "word": "chodal",
-      "count": 7
-    },
-    {
-      "word": "chekey",
-      "count": 7
-    },
-    {
-      "word": "cheodal",
-      "count": 7
-    },
-    {
-      "word": "polchedy",
-      "count": 7
-    },
-    {
-      "word": "oteodar",
-      "count": 7
-    },
-    {
-      "word": "chokey",
-      "count": 7
-    },
-    {
-      "word": "okedal",
-      "count": 7
+      "word": "chedar",
+      "count": 34
     }
   ],
-  "total_full_resets_long_gallows": 436,
+  "total_full_resets_long_gallows": 273,
   "total_soft_shifts_on_end_marker": 736,
-  "total_line_resets_on_m": 781,
-  "unique_valve_ids_in_basins": 66,
-  "unique_node_ids_in_zodiac": 67,
+  "total_line_resets_on_m": 492,
+  "unique_valve_ids_in_basins": 42,
+  "unique_node_ids_in_zodiac": 39,
   "shared_valve_ids_between_basins_and_zodiac": [
-    {
-      "node_id": 1,
-      "valve_code": "VALVA_001",
-      "canonical_word": "okal",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 5,
-      "valve_code": "VALVA_005",
-      "canonical_word": "okady",
-      "count_in_basins": 2,
-      "count_in_zodiac": 3
-    },
     {
       "node_id": 19,
       "valve_code": "VALVA_019",
       "canonical_word": "okaiin",
       "count_in_basins": 1,
-      "count_in_zodiac": 2
-    },
-    {
-      "node_id": 43,
-      "valve_code": "VALVA_043",
-      "canonical_word": "otaiin",
-      "count_in_basins": 1,
       "count_in_zodiac": 1
     },
     {
-      "node_id": 44,
-      "valve_code": "VALVA_044",
-      "canonical_word": "oty",
+      "node_id": 27,
+      "valve_code": "VALVA_027",
+      "canonical_word": "otaaiin",
       "count_in_basins": 1,
-      "count_in_zodiac": 2
+      "count_in_zodiac": 3
+    },
+    {
+      "node_id": 33,
+      "valve_code": "VALVA_033",
+      "canonical_word": "otel",
+      "count_in_basins": 1,
+      "count_in_zodiac": 1
     },
     {
       "node_id": 46,
       "valve_code": "VALVA_046",
       "canonical_word": "otly",
       "count_in_basins": 1,
-      "count_in_zodiac": 1
+      "count_in_zodiac": 2
     },
     {
-      "node_id": 52,
-      "valve_code": "VALVA_052",
-      "canonical_word": "opay",
-      "count_in_basins": 3,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 59,
-      "valve_code": "VALVA_059",
-      "canonical_word": "opeaiin",
+      "node_id": 47,
+      "valve_code": "VALVA_047",
+      "canonical_word": "otry",
       "count_in_basins": 1,
       "count_in_zodiac": 1
     },
     {
-      "node_id": 62,
-      "valve_code": "VALVA_062",
-      "canonical_word": "opely",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
+      "node_id": 54,
+      "valve_code": "VALVA_054",
+      "canonical_word": "opaly",
+      "count_in_basins": 2,
+      "count_in_zodiac": 4
     },
     {
       "node_id": 72,
       "valve_code": "VALVA_072",
       "canonical_word": "ofar",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 73,
-      "valve_code": "VALVA_073",
-      "canonical_word": "ofal",
-      "count_in_basins": 2,
-      "count_in_zodiac": 2
-    },
-    {
-      "node_id": 74,
-      "valve_code": "VALVA_074",
-      "canonical_word": "ofain",
-      "count_in_basins": 2,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 77,
-      "valve_code": "VALVA_077",
-      "canonical_word": "ofady",
-      "count_in_basins": 2,
-      "count_in_zodiac": 3
-    },
-    {
-      "node_id": 80,
-      "valve_code": "VALVA_080",
-      "canonical_word": "ofer",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 83,
-      "valve_code": "VALVA_083",
-      "canonical_word": "ofeaiin",
-      "count_in_basins": 2,
-      "count_in_zodiac": 2
-    },
-    {
-      "node_id": 95,
-      "valve_code": "VALVA_095",
-      "canonical_word": "ofry",
-      "count_in_basins": 1,
-      "count_in_zodiac": 2
-    },
-    {
-      "node_id": 97,
-      "valve_code": "VALVA_097",
-      "canonical_word": "ocphal",
-      "count_in_basins": 1,
-      "count_in_zodiac": 5
-    },
-    {
-      "node_id": 98,
-      "valve_code": "VALVA_098",
-      "canonical_word": "ocphain",
-      "count_in_basins": 2,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 99,
-      "valve_code": "VALVA_099",
-      "canonical_word": "ocphaaiin",
-      "count_in_basins": 2,
-      "count_in_zodiac": 2
-    },
-    {
-      "node_id": 100,
-      "valve_code": "VALVA_100",
-      "canonical_word": "ocphay",
       "count_in_basins": 3,
       "count_in_zodiac": 1
     },
     {
-      "node_id": 101,
-      "valve_code": "VALVA_101",
-      "canonical_word": "ocphady",
+      "node_id": 79,
+      "valve_code": "VALVA_079",
+      "canonical_word": "ofary",
       "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 104,
-      "valve_code": "VALVA_104",
-      "canonical_word": "ocpher",
-      "count_in_basins": 4,
-      "count_in_zodiac": 1
+      "count_in_zodiac": 2
     },
     {
       "node_id": 109,
@@ -372,31 +274,10 @@
       "count_in_zodiac": 1
     },
     {
-      "node_id": 113,
-      "valve_code": "VALVA_113",
-      "canonical_word": "ocphl",
-      "count_in_basins": 1,
-      "count_in_zodiac": 4
-    },
-    {
-      "node_id": 127,
-      "valve_code": "VALVA_127",
-      "canonical_word": "ochary",
+      "node_id": 214,
+      "valve_code": "VALVA_214",
+      "canonical_word": "osly",
       "count_in_basins": 2,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 128,
-      "valve_code": "VALVA_128",
-      "canonical_word": "ocher",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 157,
-      "valve_code": "VALVA_157",
-      "canonical_word": "oledy",
-      "count_in_basins": 1,
       "count_in_zodiac": 1
     }
   ],
@@ -431,8 +312,8 @@
         "word": "r",
         "payload": "r",
         "code": "0.7.2.0",
-        "valve_id": "VALVA_049",
-        "stopper": "E_male_ball"
+        "valve_id": "VALVA_022",
+        "stopper": "S_female_V"
       },
       {
         "locus": "11,=L0",
@@ -443,278 +324,166 @@
         "stopper": "E_male_ball"
       },
       {
-        "locus": "18,@Ln",
-        "word": "okshy",
-        "payload": "okshy",
-        "code": "1.0.2.4",
-        "valve_id": "VALVA_047",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "19,+Ln",
-        "word": "saral",
-        "payload": "saral",
-        "code": "0.8.0.1",
-        "valve_id": "VALVA_193",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "20,@Ln",
-        "word": "dokal",
-        "payload": "dokal",
-        "code": "4.0.2.1",
-        "valve_id": "VALVA_125[M4]",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "21,+Ln",
-        "word": "darol",
-        "payload": "darol",
-        "code": "4.7.2.1",
-        "valve_id": "VALVA_077[M4]",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "22,@Ln",
-        "word": "daldy",
-        "payload": "daldy",
-        "code": "4.6.2.5",
-        "valve_id": "VALVA_057[M4]",
-        "stopper": "N_male_V"
-      },
-      {
         "locus": "23,+Ln",
         "word": "dal",
         "payload": "dal",
-        "code": "4.6.2.0",
-        "valve_id": "VALVA_052[M4]",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "23,+Ln",
-        "word": "shd",
-        "payload": "shd",
-        "code": "0.5.2.0",
-        "valve_id": "VALVA_136",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "24,@Ln",
-        "word": "dalkar",
-        "payload": "dalkar",
-        "code": "4.6.2.0",
-        "valve_id": "VALVA_052[M4]",
-        "stopper": "N_male_V"
+        "code": "4.0.0.1",
+        "valve_id": "VALVA_163[M4]",
+        "stopper": "S_female_V"
       },
       {
         "locus": "25,+Ln",
         "word": "qokal",
         "payload": "qokal",
-        "code": "2.0.2.1",
-        "valve_id": "VALVA_071[M2]",
-        "stopper": "N_male_V"
+        "code": "2.0.0.1",
+        "valve_id": "VALVA_109[M2]",
+        "stopper": "S_female_V"
       },
       {
         "locus": "26,@Ln",
         "word": "dly",
         "payload": "dly",
         "code": "4.6.2.4",
-        "valve_id": "VALVA_056[M4]",
-        "stopper": "N_male_V"
+        "valve_id": "VALVA_110[M4]",
+        "stopper": "S_female_V"
       },
       {
         "locus": "27,+Ln",
         "word": "ory",
         "payload": "ory",
-        "code": "1.0.2.4",
-        "valve_id": "VALVA_047",
-        "stopper": "N_male_V"
+        "code": "1.7.2.4",
+        "valve_id": "VALVA_053",
+        "stopper": "S_female_V"
       },
       {
         "locus": "28,@Ln",
         "word": "oty",
         "payload": "oty",
         "code": "1.1.2.4",
-        "valve_id": "VALVA_071",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "29,+Ln",
-        "word": "lchy",
-        "payload": "lchy",
-        "code": "6.5.2.4",
-        "valve_id": "VALVA_086[M6]",
-        "stopper": "N_male_V"
+        "valve_id": "VALVA_125",
+        "stopper": "S_female_V"
       },
       {
         "locus": "30,@Ln",
         "word": "dary",
         "payload": "dary",
-        "code": "4.7.2.4",
-        "valve_id": "VALVA_080[M4]",
-        "stopper": "N_male_V"
+        "code": "4.0.0.7",
+        "valve_id": "VALVA_169[M4]",
+        "stopper": "S_female_V"
       },
       {
         "locus": "31,+Ln",
         "word": "dal",
         "payload": "dal",
-        "code": "4.6.2.0",
-        "valve_id": "VALVA_052[M4]",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "32,@Ln",
-        "word": "daldy",
-        "payload": "daldy",
-        "code": "4.6.2.5",
-        "valve_id": "VALVA_057[M4]",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "34,@Ln",
-        "word": "rkal",
-        "payload": "rkal",
-        "code": "7.0.2.1",
-        "valve_id": "VALVA_206[M7]",
-        "stopper": "N_male_V"
+        "code": "4.0.0.1",
+        "valve_id": "VALVA_163[M4]",
+        "stopper": "S_female_V"
       },
       {
         "locus": "35,+Ln",
         "word": "ykedy",
         "payload": "ykedy",
         "code": "5.0.2.5",
-        "valve_id": "VALVA_183[M5]",
-        "stopper": "W_female_45"
-      },
-      {
-        "locus": "36,@Ln",
-        "word": "olkchy",
-        "payload": "olkchy",
-        "code": "1.0.2.4",
-        "valve_id": "VALVA_074",
-        "stopper": "W_female_45"
+        "valve_id": "VALVA_210[M5]",
+        "stopper": "S_female_V"
       },
       {
         "locus": "37,+Ln",
         "word": "otoly",
         "payload": "otoly",
-        "code": "1.1.2.6",
-        "valve_id": "VALVA_100",
-        "stopper": "W_female_45"
+        "code": "1.1.0.6",
+        "valve_id": "VALVA_111",
+        "stopper": "S_female_V"
       },
       {
         "locus": "50,@Lt",
         "word": "otal",
         "payload": "otal",
-        "code": "1.1.2.1",
-        "valve_id": "VALVA_095",
-        "stopper": "W_female_45"
+        "code": "1.1.0.1",
+        "valve_id": "VALVA_052",
+        "stopper": "N_male_V"
       },
       {
         "locus": "50,@Lt",
         "word": "opal",
         "payload": "opal",
-        "code": "1.2.2.1",
-        "valve_id": "VALVA_119",
-        "stopper": "W_female_45"
+        "code": "1.2.0.1",
+        "valve_id": "VALVA_076",
+        "stopper": "N_male_V"
       },
       {
         "locus": "51,=Lt",
         "word": "okeey",
         "payload": "okeey",
-        "code": "1.0.2.4",
-        "valve_id": "VALVA_074",
-        "stopper": "W_female_45"
+        "code": "1.0.1.4",
+        "valve_id": "VALVA_039",
+        "stopper": "N_male_V"
       },
       {
         "locus": "51,=Lt",
         "word": "lol",
         "payload": "lol",
-        "code": "6.0.2.1",
-        "valve_id": "VALVA_206[M6]",
-        "stopper": "W_female_45"
+        "code": "0.6.0.1",
+        "valve_id": "VALVA_145",
+        "stopper": "N_male_V"
       },
       {
         "locus": "52,=Lt",
         "word": "olol",
         "payload": "olol",
-        "code": "1.0.2.1",
-        "valve_id": "VALVA_071",
-        "stopper": "W_female_45"
+        "code": "1.6.0.1",
+        "valve_id": "VALVA_172",
+        "stopper": "N_male_V"
       },
       {
         "locus": "54,+Lt",
         "word": "otedy",
         "payload": "otedy",
         "code": "1.1.2.5",
-        "valve_id": "VALVA_099",
-        "stopper": "W_female_45"
+        "valve_id": "VALVA_072",
+        "stopper": "N_male_V"
       },
       {
         "locus": "55,+Lt",
         "word": "oteey",
         "payload": "oteey",
-        "code": "1.1.2.4",
-        "valve_id": "VALVA_098",
-        "stopper": "W_female_45"
+        "code": "1.1.1.4",
+        "valve_id": "VALVA_063",
+        "stopper": "N_male_V"
       },
       {
         "locus": "56,+Lt",
         "word": "qotedy",
         "payload": "qotedy",
         "code": "2.1.2.5",
-        "valve_id": "VALVA_126[M2]",
-        "stopper": "W_female_45"
+        "valve_id": "VALVA_099[M2]",
+        "stopper": "N_male_V"
       }
     ],
     "f77r": [
-      {
-        "locus": "2,+Lt",
-        "word": "olkchs",
-        "payload": "olkchs",
-        "code": "1.0.2.7",
-        "valve_id": "VALVA_104",
-        "stopper": "S_female_V"
-      },
       {
         "locus": "3,=Lt",
         "word": "otedy",
         "payload": "otedy",
         "code": "1.1.2.5",
-        "valve_id": "VALVA_126",
-        "stopper": "S_female_V"
+        "valve_id": "VALVA_072",
+        "stopper": "N_male_V"
       },
       {
         "locus": "5,=Lt",
         "word": "otol",
         "payload": "otol",
-        "code": "1.1.2.1",
-        "valve_id": "VALVA_122",
-        "stopper": "S_female_V"
-      },
-      {
-        "locus": "49,@Ln",
-        "word": "otchdy",
-        "payload": "otchdy",
-        "code": "1.1.2.5",
-        "valve_id": "VALVA_153",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "50,@Lt",
-        "word": "otolaiin",
-        "payload": "otolaiin",
-        "code": "1.1.0.3",
-        "valve_id": "VALVA_135",
-        "stopper": "E_male_ball"
+        "code": "1.1.0.1",
+        "valve_id": "VALVA_052",
+        "stopper": "N_male_V"
       },
       {
         "locus": "50,@Lt",
         "word": "o",
         "payload": "o",
-        "code": "0.0.2.7",
-        "valve_id": "VALVA_104",
-        "stopper": "E_male_ball"
+        "code": "0.0.0.0",
+        "valve_id": "VALVA_027",
+        "stopper": "W_female_45"
       }
     ],
     "f77v": [
@@ -723,121 +492,57 @@
         "word": "okain",
         "payload": "okain",
         "code": "1.0.2.3",
-        "valve_id": "VALVA_127",
-        "stopper": "E_male_ball"
+        "valve_id": "VALVA_073",
+        "stopper": "W_female_45"
       },
       {
         "locus": "1,@Lt",
         "word": "y",
         "payload": "y",
         "code": "0.0.2.4",
-        "valve_id": "VALVA_101",
-        "stopper": "E_male_ball"
+        "valve_id": "VALVA_047",
+        "stopper": "W_female_45"
       },
       {
         "locus": "1,@Lt",
         "word": "kal",
         "payload": "kal",
-        "code": "0.0.2.1",
-        "valve_id": "VALVA_098",
-        "stopper": "E_male_ball"
+        "code": "0.0.0.1",
+        "valve_id": "VALVA_028",
+        "stopper": "W_female_45"
       },
       {
         "locus": "2,=Lt",
         "word": "otol",
         "payload": "otol",
-        "code": "1.1.2.1",
-        "valve_id": "VALVA_149",
-        "stopper": "E_male_ball"
+        "code": "1.1.0.1",
+        "valve_id": "VALVA_079",
+        "stopper": "W_female_45"
       },
       {
         "locus": "2,=Lt",
         "word": "shedy",
         "payload": "shedy",
-        "code": "0.5.2.4",
-        "valve_id": "VALVA_005",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "4,@Lt",
-        "word": "otolor",
-        "payload": "otolor",
-        "code": "1.1.0.0",
-        "valve_id": "VALVA_132",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "5,=Lt",
-        "word": "orchedal",
-        "payload": "orchedal",
-        "code": "1.5.2.1",
-        "valve_id": "VALVA_029",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "44,@Lt",
-        "word": "okalo",
-        "payload": "okalo",
-        "code": "1.0.0.7",
-        "valve_id": "VALVA_115",
-        "stopper": "E_male_ball"
+        "code": "0.5.2.5",
+        "valve_id": "VALVA_168",
+        "stopper": "W_female_45"
       },
       {
         "locus": "45,@Ln",
         "word": "o",
         "payload": "o",
-        "code": "0.0.2.7",
-        "valve_id": "VALVA_104",
-        "stopper": "E_male_ball"
+        "code": "0.0.0.0",
+        "valve_id": "VALVA_054",
+        "stopper": "S_female_V"
       }
     ],
     "f78r": [
       {
-        "locus": "2,@Lt",
-        "word": "okchdy",
-        "payload": "okchdy",
-        "code": "1.0.2.5",
-        "valve_id": "VALVA_129",
-        "stopper": "E_male_ball"
-      },
-      {
         "locus": "44,@Lt",
         "word": "dar",
         "payload": "dar",
-        "code": "4.7.2.0",
-        "valve_id": "VALVA_157[M4]",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "44,@Lt",
-        "word": "aloy",
-        "payload": "aloy",
-        "code": "1.0.2.4",
-        "valve_id": "VALVA_128",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "45,@Lt",
-        "word": "dchedaly",
-        "payload": "dchedaly",
-        "code": "4.5.2.6",
-        "valve_id": "VALVA_115[M4]",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "46,@Lt",
-        "word": "yorory",
-        "payload": "yorory",
-        "code": "5.0.0.7",
-        "valve_id": "VALVA_007[M5]",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "47,@Lt",
-        "word": "okaral",
-        "payload": "okaral",
-        "code": "1.0.0.1",
-        "valve_id": "VALVA_109",
+        "code": "4.0.0.0",
+        "valve_id": "VALVA_189[M4]",
         "stopper": "E_male_ball"
       }
     ],
@@ -846,57 +551,41 @@
         "locus": "1,@Ln",
         "word": "toroly",
         "payload": "toroly",
-        "code": "7.7.2.6",
-        "valve_id": "VALVA_001[M7]",
-        "stopper": "S_female_V"
-      },
-      {
-        "locus": "2,=Ln",
-        "word": "olchdy",
-        "payload": "olchdy",
-        "code": "1.5.2.4",
-        "valve_id": "VALVA_005",
-        "stopper": "S_female_V"
+        "code": "7.7.0.6",
+        "valve_id": "VALVA_012[M7]",
+        "stopper": "E_male_ball"
       },
       {
         "locus": "3,=Ln",
         "word": "okaly",
         "payload": "okaly",
-        "code": "1.0.2.6",
-        "valve_id": "VALVA_103",
-        "stopper": "S_female_V"
-      },
-      {
-        "locus": "4,=Ln",
-        "word": "okolo",
-        "payload": "okolo",
-        "code": "1.0.0.7",
-        "valve_id": "VALVA_088",
-        "stopper": "S_female_V"
+        "code": "1.0.0.6",
+        "valve_id": "VALVA_114",
+        "stopper": "E_male_ball"
       },
       {
         "locus": "5,=Ln",
         "word": "okary",
         "payload": "okary",
-        "code": "1.0.2.7",
-        "valve_id": "VALVA_104",
-        "stopper": "S_female_V"
+        "code": "1.0.0.7",
+        "valve_id": "VALVA_115",
+        "stopper": "E_male_ball"
       },
       {
         "locus": "6,=Ln",
         "word": "opor",
         "payload": "opor",
-        "code": "1.2.2.0",
-        "valve_id": "VALVA_145",
-        "stopper": "S_female_V"
+        "code": "1.2.0.0",
+        "valve_id": "VALVA_156",
+        "stopper": "E_male_ball"
       },
       {
         "locus": "10,+Ln",
         "word": "okan",
         "payload": "okan",
         "code": "1.0.0.2",
-        "valve_id": "VALVA_083",
-        "stopper": "S_female_V"
+        "valve_id": "VALVA_110",
+        "stopper": "E_male_ball"
       }
     ],
     "f81v": [
@@ -905,16 +594,8 @@
         "word": "otain",
         "payload": "otain",
         "code": "1.1.2.3",
-        "valve_id": "VALVA_097",
-        "stopper": "W_female_45"
-      },
-      {
-        "locus": "28,@Lt",
-        "word": "olkal",
-        "payload": "olkal",
-        "code": "1.0.2.1",
-        "valve_id": "VALVA_071",
-        "stopper": "W_female_45"
+        "valve_id": "VALVA_151",
+        "stopper": "E_male_ball"
       }
     ],
     "f82r": [
@@ -922,244 +603,38 @@
         "locus": "34,@Ln",
         "word": "okor",
         "payload": "okor",
-        "code": "1.0.2.0",
-        "valve_id": "VALVA_043",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "35,@Lt",
-        "word": "darol",
-        "payload": "darol",
-        "code": "4.7.2.1",
-        "valve_id": "VALVA_077[M4]",
-        "stopper": "N_male_V"
+        "code": "1.0.0.0",
+        "valve_id": "VALVA_054",
+        "stopper": "W_female_45"
       },
       {
         "locus": "36,@Ln",
         "word": "okal",
         "payload": "okal",
-        "code": "1.0.2.1",
-        "valve_id": "VALVA_044",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "37,@Ln",
-        "word": "okaldy",
-        "payload": "okaldy",
-        "code": "1.0.0.5",
-        "valve_id": "VALVA_032",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "38,@Lt",
-        "word": "darary",
-        "payload": "darary",
-        "code": "4.7.2.7",
-        "valve_id": "VALVA_083[M4]",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "39,+Ln",
-        "word": "okairady",
-        "payload": "okairady",
-        "code": "1.0.0.5",
-        "valve_id": "VALVA_032",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "41,=Ln",
-        "word": "olkoky",
-        "payload": "olkoky",
-        "code": "1.0.0.4",
-        "valve_id": "VALVA_031",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "42,=Ln",
-        "word": "sokoly",
-        "payload": "sokoly",
-        "code": "6.0.2.6",
-        "valve_id": "VALVA_184[M6]",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "43,=Ln",
-        "word": "dolol",
-        "payload": "dolol",
-        "code": "4.6.2.1",
-        "valve_id": "VALVA_053[M4]",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "44,=Ln",
-        "word": "olaiin",
-        "payload": "olaiin",
-        "code": "1.0.2.3",
-        "valve_id": "VALVA_046",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "45,=Ln",
-        "word": "okeear",
-        "payload": "okeear",
-        "code": "1.0.1.0",
-        "valve_id": "VALVA_035",
-        "stopper": "N_male_V"
-      }
-    ],
-    "f82v": [
-      {
-        "locus": "1,@Ln",
-        "word": "otechdy",
-        "payload": "otechdy",
-        "code": "1.1.1.5",
-        "valve_id": "VALVA_064",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "2,=Ln",
-        "word": "otedy",
-        "payload": "otedy",
-        "code": "1.1.2.5",
-        "valve_id": "VALVA_072",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "39,@Ln",
-        "word": "olkeedy",
-        "payload": "olkeedy",
-        "code": "1.0.2.5",
-        "valve_id": "VALVA_129",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "41,@Ln",
-        "word": "okain",
-        "payload": "okain",
-        "code": "1.0.2.3",
-        "valve_id": "VALVA_127",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "45,@Lt",
-        "word": "okoldy",
-        "payload": "okoldy",
-        "code": "1.0.0.5",
-        "valve_id": "VALVA_113",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "46,@Lt",
-        "word": "olkol",
-        "payload": "olkol",
-        "code": "1.0.2.1",
-        "valve_id": "VALVA_125",
-        "stopper": "E_male_ball"
-      },
-      {
-        "locus": "48,+Lt",
-        "word": "oteedy",
-        "payload": "oteedy",
-        "code": "1.1.2.5",
-        "valve_id": "VALVA_153",
-        "stopper": "E_male_ball"
-      }
-    ],
-    "f83r": [
-      {
-        "locus": "45,@Lt",
-        "word": "chtorol",
-        "payload": "chtorol",
-        "code": "0.5.0.1",
-        "valve_id": "VALVA_121",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "46,=Lt",
-        "word": "olsaiin",
-        "payload": "olsaiin",
-        "code": "1.8.2.3",
-        "valve_id": "VALVA_022",
-        "stopper": "N_male_V"
-      }
-    ],
-    "f83v": [
-      {
-        "locus": "9,@Lt",
-        "word": "ololary",
-        "payload": "ololary",
-        "code": "1.0.0.7",
-        "valve_id": "VALVA_034",
-        "stopper": "N_male_V"
-      },
-      {
-        "locus": "34,@Ln",
-        "word": "okchdy",
-        "payload": "okchdy",
-        "code": "1.0.2.5",
-        "valve_id": "VALVA_075",
-        "stopper": "W_female_45"
-      },
-      {
-        "locus": "35,@Lt",
-        "word": "okaiin",
-        "payload": "okaiin",
-        "code": "1.0.2.3",
-        "valve_id": "VALVA_073",
-        "stopper": "W_female_45"
-      }
-    ],
-    "f84r": [
-      {
-        "locus": "1,@Lt",
-        "word": "ololal",
-        "payload": "ololal",
         "code": "1.0.0.1",
         "valve_id": "VALVA_055",
         "stopper": "W_female_45"
       },
       {
-        "locus": "2,@Ln",
-        "word": "or",
-        "payload": "or",
-        "code": "1.7.2.0",
-        "valve_id": "VALVA_022",
+        "locus": "42,=Ln",
+        "word": "sokoly",
+        "payload": "sokoly",
+        "code": "6.0.0.6",
+        "valve_id": "VALVA_195[M6]",
         "stopper": "W_female_45"
       },
       {
-        "locus": "3,+Ln",
-        "word": "ydy",
-        "payload": "ydy",
-        "code": "5.4.2.4",
-        "valve_id": "VALVA_062[M5]",
+        "locus": "44,=Ln",
+        "word": "olaiin",
+        "payload": "olaiin",
+        "code": "1.6.2.3",
+        "valve_id": "VALVA_001",
         "stopper": "W_female_45"
-      },
+      }
+    ],
+    "f82v": [
       {
-        "locus": "4,@Ln",
-        "word": "okedy",
-        "payload": "okedy",
-        "code": "1.0.2.5",
-        "valve_id": "VALVA_075",
-        "stopper": "W_female_45"
-      },
-      {
-        "locus": "5,=Ln",
-        "word": "loly",
-        "payload": "loly",
-        "code": "6.0.2.6",
-        "valve_id": "VALVA_211[M6]",
-        "stopper": "W_female_45"
-      },
-      {
-        "locus": "7,=Ln",
-        "word": "olshy",
-        "payload": "olshy",
-        "code": "1.5.2.4",
-        "valve_id": "VALVA_194",
-        "stopper": "W_female_45"
-      },
-      {
-        "locus": "8,@Ln",
+        "locus": "2,=Ln",
         "word": "otedy",
         "payload": "otedy",
         "code": "1.1.2.5",
@@ -1167,35 +642,95 @@
         "stopper": "W_female_45"
       },
       {
-        "locus": "9,=Ln",
-        "word": "lkol",
-        "payload": "lkol",
-        "code": "6.0.2.1",
-        "valve_id": "VALVA_206[M6]",
+        "locus": "41,@Ln",
+        "word": "okain",
+        "payload": "okain",
+        "code": "1.0.2.3",
+        "valve_id": "VALVA_073",
         "stopper": "W_female_45"
+      },
+      {
+        "locus": "48,+Lt",
+        "word": "oteedy",
+        "payload": "oteedy",
+        "code": "1.1.2.5",
+        "valve_id": "VALVA_099",
+        "stopper": "W_female_45"
+      }
+    ],
+    "f83v": [
+      {
+        "locus": "35,@Lt",
+        "word": "okaiin",
+        "payload": "okaiin",
+        "code": "1.0.2.3",
+        "valve_id": "VALVA_046",
+        "stopper": "N_male_V"
+      }
+    ],
+    "f84r": [
+      {
+        "locus": "2,@Ln",
+        "word": "or",
+        "payload": "or",
+        "code": "1.7.2.0",
+        "valve_id": "VALVA_211",
+        "stopper": "N_male_V"
+      },
+      {
+        "locus": "3,+Ln",
+        "word": "ydy",
+        "payload": "ydy",
+        "code": "5.0.2.5",
+        "valve_id": "VALVA_156[M5]",
+        "stopper": "N_male_V"
+      },
+      {
+        "locus": "4,@Ln",
+        "word": "okedy",
+        "payload": "okedy",
+        "code": "1.0.2.5",
+        "valve_id": "VALVA_048",
+        "stopper": "N_male_V"
+      },
+      {
+        "locus": "5,=Ln",
+        "word": "loly",
+        "payload": "loly",
+        "code": "0.6.0.6",
+        "valve_id": "VALVA_150",
+        "stopper": "N_male_V"
+      },
+      {
+        "locus": "8,@Ln",
+        "word": "otedy",
+        "payload": "otedy",
+        "code": "1.1.2.5",
+        "valve_id": "VALVA_072",
+        "stopper": "N_male_V"
       },
       {
         "locus": "11,@Ln",
         "word": "otoly",
         "payload": "otoly",
-        "code": "1.1.2.6",
-        "valve_id": "VALVA_100",
-        "stopper": "W_female_45"
+        "code": "1.1.0.6",
+        "valve_id": "VALVA_057",
+        "stopper": "N_male_V"
       },
       {
         "locus": "12,@Ln",
         "word": "dshedy",
         "payload": "dshedy",
-        "code": "4.5.2.4",
-        "valve_id": "VALVA_059[M4]",
-        "stopper": "W_female_45"
+        "code": "4.5.2.5",
+        "valve_id": "VALVA_033[M4]",
+        "stopper": "N_male_V"
       },
       {
         "locus": "47,@Lt",
         "word": "otaly",
         "payload": "otaly",
-        "code": "1.1.2.6",
-        "valve_id": "VALVA_100",
+        "code": "1.1.0.6",
+        "valve_id": "VALVA_084",
         "stopper": "W_female_45"
       }
     ]
