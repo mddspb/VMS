@@ -80,7 +80,15 @@
     "st": 8,
     "sch": 8,
     "ssh": 8,
-    "": 0
+    "": 0,
+    "checkh": 5,
+    "checth": 5,
+    "sheckh": 5,
+    "shecth": 5,
+    "chockh": 5,
+    "chocth": 5,
+    "ched": 5,
+    "shed": 5
   },
   "RING_3_ZONE": {
     "a": 0,
@@ -109,6 +117,8 @@
     "": 2
   },
   "RING_4_INDEX": {
+    "ai": 0,
+    "a": 0,
     "r": 0,
     "or": 0,
     "ar": 0,
