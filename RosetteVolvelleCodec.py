@@ -191,7 +191,20 @@ class RosetteVolvelleCodec:
             had_line_m = True
         elif payload == 'm':
             self.line_reset()
-            return None  # или специальный токен управления [m]
+            return {
+                'word': raw,
+                'payload': '',
+                'code': '',
+                'prefix_mod': 0,
+                'node_id': None,
+                'base_node_id': None,
+                'stopper': '',
+                'step': self._step_counter,
+                'label': '[m]',
+                'was_reset': False,
+                'had_line_m': True,
+                'is_control': True,
+            }
 
         w = payload
         prefix = ''
@@ -219,6 +232,7 @@ class RosetteVolvelleCodec:
             'label': volvelle['label'],
             'was_reset': was_reset,
             'had_line_m': had_line_m,
+            'is_control': False,
         }
 
     # ---------- ОБРАТНОЕ ПРЕОБРАЗОВАНИЕ (БИЕКЦИЯ) ----------
@@ -337,6 +351,16 @@ def analyze_corpus(corpus_path: Path):
                     )
                 except ValueError:
                     skipped_word_counts[tok.lower()] += 1
+                    continue
+
+                if dec.get('is_control'):
+                    decoded_line.append("[m]")
+                    total_line_resets += 1
+                    continue
+
+                if dec['is_control']:
+                    decoded_line.append("[m]")
+                    total_line_resets += 1
                     continue
 
                 total_words += 1
