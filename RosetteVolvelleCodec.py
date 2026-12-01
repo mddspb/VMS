@@ -16,14 +16,57 @@ class RosetteVolvelleCodec:
     """
 
     def __init__(self):
-        # --- РОЗЕТКА: словари маппинга (RING_2_BUS, RING_3_ZONE, RING_4_INDEX) ---
-        self.RING_2_BUS = {'k': 0, 't': 1, 'p': 2, 'f': 3, 'd': 4, 'ch': 5, 'l': 6, 'r': 7, 's': 8, '': 0}  # ...и сопутствующие диграфы
-        self.RING_3_ZONE = {'a': 0, 'e': 1, '': 2}  # ...расширенные гласные диграфы
-        self.RING_4_INDEX = {'r': 0, 'l': 1, 'n': 2, 'ain': 3, 'y': 4, 'dy': 5, 'ly': 6, 'ry': 7}  # ...остальные индексы
+        # --- РОЗЕТКА: перестановка, 9 x 3 x 8 = 216 узлов ---
+        self.RING_2_BUS = {
+            'k': 0, 'kch': 0, 'ksh': 0, 'kd': 0,
+            't': 1, 'tch': 1, 'tsh': 1, 'td': 1,
+            'p': 2, 'pch': 2, 'psh': 2, 'pd': 2,
+            'f': 3, 'fch': 3, 'fsh': 3, 'fd': 3,
+            'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4, 'd': 4,
+            'ch': 5, 'sh': 5, 'chckh': 5, 'chcth': 5, 'chcph': 5, 'chcfh': 5,
+            'shckh': 5, 'shcth': 5, 'shcph': 5, 'shcfh': 5,
+            'chk': 5, 'cht': 5, 'chp': 5, 'chf': 5, 'chd': 5, 'shd': 5,
+            'l': 6, 'lk': 6, 'lt': 6, 'lp': 6, 'lf': 6, 'lch': 6, 'lsh': 6,
+            'r': 7, 'rk': 7, 'rt': 7, 'rch': 7, 'rsh': 7,
+            's': 8, 'sk': 8, 'st': 8, 'sch': 8, 'ssh': 8,
+            '': 0,
+        }
 
-        # --- ВОЛЬВЕЛЛА: входные префиксы и параметры ---
-        self.RING_1_ENTRY = {'': 0, 'o': 1, 'qo': 2, 'q': 3, 'd': 4, 'y': 5, 'so': 6, 'to': 7}  # ...вариации
+        # 3 базовые зоны (9 * 3 * 8 = 216) + все гласные связки корпуса
+        self.RING_3_ZONE = {
+            'a': 0, 'o': 0, 'ar': 0, 'al': 0, 'ol': 0, 'or': 0,
+            'ai': 0, 'oi': 0, 'oa': 0, 'ao': 0, 'air': 0, 'oir': 0,
+            'e': 1, 'ee': 1, 'eee': 1, 'y': 1,
+            'eo': 1, 'ea': 1, 'eeo': 1, 'eea': 1, 'oe': 1, 'ey': 1, 'eey': 1,
+            '': 2,
+        }
+
+        # 8 индексов (0..7). Финальный управляющий символ 'm' исключен.
+        self.RING_4_INDEX = {
+            'r': 0, 'or': 0, 'ar': 0, 'er': 0, 'eer': 0,
+            'l': 1, 'ol': 1, 'al': 1, 'el': 1, 'eel': 1,
+            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2,
+            'ain': 3, 'aiin': 3, 'aiiin': 3, 'oiin': 3, 'eiin': 3,
+            'y': 4, 'oy': 4, 'ay': 4, 'ey': 4, 'eey': 4, 'ky': 4, 'ty': 4, 'py': 4, 'fy': 4,
+            'dy': 5, 'edy': 5, 'eedy': 5, 'ody': 5, 'ady': 5, 'chdy': 5, 'shdy': 5,
+            'ly': 6, 'oly': 6, 'aly': 6, 'ely': 6, 'eely': 6,
+            'ry': 7, 'ory': 7, 'ary': 7, 'ery': 7, 's': 7, 'os': 7, 'es': 7, 'ees': 7, 'o': 7,
+        }
+
+        # --- ВОЛЬВЕЛЛА: входные префиксы (mod 8) ---
+        self.RING_1_ENTRY = {
+            '': 0,
+            'o': 1, 'ol': 1, 'or': 1, 'al': 1, 'ar': 1,
+            'qo': 2, 'qol': 2, 'qor': 2,
+            'q': 3, 'qa': 3, 'qe': 3,
+            'd': 4, 'da': 4, 'do': 4,
+            'y': 5, 'yk': 5, 'yt': 5, 'yp': 5, 'yf': 5,
+            'so': 6, 'l': 6,
+            'to': 7, 'r': 7,
+        }
+
         self.SHORT_GALLOWS = {'k', 't', 'p', 'f', 'cph', 'cth', 'ckh', 'cfh'}
+
         self.STOPPERS = [
             {'name': 'N_male_V', 'arms': 'V', 'angle': 0},
             {'name': 'W_female_45', 'arms': 'one_45', 'angle': 90},
@@ -31,14 +74,15 @@ class RosetteVolvelleCodec:
             {'name': 'E_male_ball', 'arms': 'ball', 'angle': 270},
         ]
         self.STOPPER_PERIOD = 17
+
         self._step_counter = 0
         self._stopper_index = 0
 
-        # Обратные маппинги (REV_R1 - REV_R4)
         self.REV_R1 = {0: '', 1: 'o', 2: 'qo', 3: 'q', 4: 'd', 5: 'y', 6: 'so', 7: 'to'}
         self.REV_R2 = {0: 'k', 1: 't', 2: 'p', 3: 'f', 4: 'cph', 5: 'ch', 6: 'l', 7: 'r', 8: 's'}
         self.REV_R3 = {0: 'a', 1: 'e', 2: ''}
         self.REV_R4 = {0: 'r', 1: 'l', 2: 'in', 3: 'aiin', 4: 'y', 5: 'dy', 6: 'ly', 7: 'ry'}
+
 
 
 
