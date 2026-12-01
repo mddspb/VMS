@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voynich Rosette & Volvelle Oracle (f85r–f86v → f57v)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Voynich Hydraulic &amp; Calendar Volvelle</h1>
+      <p class="subtitle">Эмулятор 4-кольцевой Розетки (f85r–f86v) и Вольвеллы (f57v) • 216 узлов</p>
+    </div>
+    <div class="status-badges">
+      <span id="status-codec" class="badge">codec_tables.json: загрузка...</span>
+      <span id="status-registry" class="badge">valves_registry.json: загрузка...</span>
+    </div>
+  </header>
+
+  <main class="grid-layout">
+    <!-- ЛЕВАЯ КОЛОНКА: Визуализатор колец и управление стопорами -->
+    <section class="card visual-card">
+      <h2>Состояние механизма (f57v)</h2>
+      <div class="svg-wrapper">
+        <svg id="volvelle-svg" viewBox="0 0 360 360" width="320" height="320">
+          <!-- Стопоры по краям -->
+          <g id="stoppers-layer"></g>
+          <!-- Кольца R1..R4 -->
+          <circle cx="180" cy="180" r="155" class="ring r1-ring" />
+          <circle cx="180" cy="180" r="120" class="ring r2-ring" />
+          <circle cx="180" cy="180" r="85" class="ring r3-ring" />
+          <circle cx="180" cy="180" r="50" class="ring r4-ring" />
+          <!-- Указатель текущего угла -->
+          <line id="rotor-needle" x1="180" y1="180" x2="180" y2="20" class="needle" />
+          <circle cx="180" cy="180" r="18" class="center-hub" />
+          <text id="hub-node-text" x="180" y="185" text-anchor="middle" class="hub-text">000</text>
+        </svg>
+      </div>
+
+      <div class="rotor-controls">
+        <div class="telemetry">
+          <div>Стопор: <strong id="tel-stopper">N_male_V (0°)</strong></div>
+          <div>Шаг: <strong id="tel-step">0 / 17</strong></div>
+          <div>Сдвиг: <strong id="tel-shift">+0 (×27)</strong></div>
+        </div>
+        <div class="btn-row">
+          <button id="btn-reset-full" class="btn danger" title="Длинная виселица в начале абзаца">Полный сброс (0°)</button>
+          <button id="btn-shift-soft" class="btn warn" title="Маркер конца блока <$>">Сдвиг стопора (&lt;$&gt;)</button>
+          <button id="btn-line-reset" class="btn secondary" title="Финальная 'm'">Каретка (m)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПРАВАЯ КОЛОНКА: Режимы Декодера и Обратного Синтезатора -->
+    <section class="card">
+      <div class="tabs">
+        <button class="tab active" data-tab="decoder">Декодер EVA → Узлы</button>
+        <button class="tab" data-tab="synthesizer">Обратный синтезатор (Узел → EVA)</button>
+      </div>
+
+      <!-- ВКЛАДКА 1: ДЕКОДЕР -->
+      <div id="tab-decoder" class="tab-panel active">
+        <label for="eva-input">Введите слово или строку в транскрипции EVA (поддерживаются <code>&lt;%&gt;</code>, <code>&lt;$&gt;</code>, <code>.</code> и финальная <code>m</code>):</label>
+        <textarea id="eva-input" rows="3" placeholder="Например: fachys.ykal.ar.ataiin.shol.shory.cthres.y.kor.sholdy<$>">fachys.ykal.ar.ataiin.shol.shory.cthres.y.kor.sholdy<$></textarea>
+        <div class="btn-row">
+          <button id="btn-decode" class="btn primary">Декодировать поток</button>
+          <button id="btn-clear-log" class="btn secondary">Очистить ленту</button>
+        </div>
+        <div id="decode-output" class="stream-output"></div>
+      </div>
+
+      <!-- ВКЛАДКА 2: ОБРАТНЫЙ СИНТЕЗАТОР -->
+      <div id="tab-synthesizer" class="tab-panel">
+        <p class="hint">Выберите целевой физический узел Розетки/клапана и положение стопора вольвеллы, чтобы сгенерировать слово Войнича:</p>
+        <div class="synth-form">
+          <div class="field">
+            <label for="synth-node">Узел (0–215):</label>
+            <input type="number" id="synth-node" min="0" max="215" value="97" />
+          </div>
+          <div class="field">
+            <label for="synth-prefix">Входной канал R1 (0–7):</label>
+            <select id="synth-prefix">
+              <option value="0">0 — пусто ('')</option>
+              <option value="1" selected>1 — o / ol / ar</option>
+              <option value="2">2 — qo</option>
+              <option value="3">3 — q</option>
+              <option value="4">4 — d</option>
+              <option value="5">5 — y</option>
+              <option value="6">6 — so / l</option>
+              <option value="7">7 — to / r</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="synth-stopper">Текущий стопор вольвеллы:</label>
+            <select id="synth-stopper">
+              <option value="0">0 — N_male_V (0°)</option>
+              <option value="1">1 — W_female_45 (90°)</option>
+              <option value="2">2 — S_female_V (180°)</option>
+              <option value="3">3 — E_male_ball (270°)</option>
+            </select>
+          </div>
+        </div>
+        <button id="btn-synth" class="btn primary">Сгенерировать слово EVA</button>
+        <div id="synth-result" class="synth-box"></div>
+      </div>
+    </section>
+
+    <!-- НИЖНЯЯ СЕКЦИЯ: Карта 216 узлов и сквозные клапаны -->
+    <section class="card full-width">
+      <div class="matrix-header">
+        <div>
+          <h2>Карта 216 узлов коллектора (VALVA_000 – VALVA_215)</h2>
+          <p class="hint">Кликните по любому узлу, чтобы передать его в Обратный синтезатор и посмотреть вхождения в рукописи.</p>
+        </div>
+        <div class="legend">
+          <span class="leg-item"><i class="dot shared"></i> Общий (Бассейны + Зодиак)</span>
+          <span class="leg-item"><i class="dot active-node"></i> Текущий узел</span>
+        </div>
+      </div>
+      <div id="nodes-grid" class="nodes-grid"></div>
+      <div id="node-inspector" class="inspector">Выберите узел на карте выше, чтобы увидеть его координаты (R2.R3.R4) и статистику.</div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
