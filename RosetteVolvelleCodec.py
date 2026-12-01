@@ -39,16 +39,16 @@ class RosetteVolvelleCodec:
             '': 2, 'i': 2, 'ii': 2, 'ai': 2, 'aai': 2, 'oi': 2, 'oo': 2,
         }
 
-        # 8 строгих секторных индексов (0..7)
+        # 8 строгих секторных индексов (0..7) БЕЗ захвата корневых гласных o/a
         self.RING_4_INDEX = {
-            'r': 0, 'or': 0, 'ar': 0, 'ir': 0, 'air': 0, 'aiir': 0,
-            'l': 1, 'ol': 1, 'al': 1, 'il': 1, 'ail': 1, 'aiil': 1,
-            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2, 'on': 2, 'an': 2,
+            'r': 0, 'ir': 0, 'air': 0, 'aiir': 0,
+            'l': 1, 'il': 1, 'ail': 1, 'aiil': 1,
+            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2,
             'ain': 3, 'aiin': 3, 'aiiin': 3, 'oin': 3, 'oiin': 3,
-            'y': 4, 'ey': 4, 'eey': 4, 'oy': 4, 'ay': 4, 'chy': 4, 'shy': 4, 'ky': 4, 'ty': 4,
-            'dy': 5, 'edy': 5, 'eedy': 5, 'ody': 5, 'ady': 5, 'chdy': 5, 'shdy': 5, 'kdy': 5, 'tdy': 5,
-            'ly': 6, 'oly': 6, 'aly': 6, 'ely': 6,
-            'ry': 7, 'ory': 7, 'ary': 7, 'ery': 7, 's': 7, 'os': 7, 'es': 7, 'as': 7,
+            'y': 4, 'ey': 4, 'eey': 4, 'chy': 4, 'shy': 4, 'ky': 4, 'ty': 4,
+            'dy': 5, 'edy': 5, 'eedy': 5, 'chdy': 5, 'shdy': 5, 'kdy': 5, 'tdy': 5,
+            'ly': 6, 'ely': 6,
+            'ry': 7, 'ery': 7, 's': 7, 'es': 7,
         }
 
         # --- ВОЛЬВЕЛЛА: 8 строгих входных каналов (mod 8) ---
