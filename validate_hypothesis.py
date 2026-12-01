@@ -170,7 +170,60 @@ def run_monte_carlo(corpus_path: Path, iterations: int = 500):
     with out_path.open("w", encoding="utf-8") as f:
         json.dump({"iterations": iterations, "modes": modes}, f, ensure_ascii=False, indent=2)
 
+def test_basins_clustering(stream, iterations: int = 500):
+    from collections import Counter
+
+    basins_labels = [
+        x for x in stream
+        if "word" in x and x["section"] == "basins" and x["is_label"]
+    ]
+
+    def score_labels(word_list, static_mode=True):
+        codec = RosetteVolvelleCodec()
+        counts = Counter()
+        for item, w in zip(basins_labels, word_list):
+            if static_mode:
+                codec.reset_full()
+            try:
+                dec = codec.decode_word(
+                    w,
+                    is_new_entry=item["is_new"],
+                    is_long_gallows=item["is_long_g"],
+                    is_line_end=item["is_end"],
+                )
+            except ValueError:
+                continue
+            if not dec.get("is_control") and dec["node_id"] is not None:
+                counts[dec["node_id"]] += 1
+
+        repeated = sum(1 for c in counts.values() if c >= 2)
+        run = max_consecutive_run(sorted(counts.keys()))
+        return repeated, run, len(counts)
+
+    real_words = [x["word"] for x in basins_labels]
+    for mode_name, is_static in [("basins_dynamic", False), ("basins_static", True)]:
+        r_rep, r_run, r_uniq = score_labels(real_words, static_mode=is_static)
+        sim_reps, sim_runs = [], []
+        for _ in range(iterations):
+            shuf = list(real_words)
+            random.shuffle(shuf)
+            s_rep, s_run, _ = score_labels(shuf, static_mode=is_static)
+            sim_reps.append(s_rep)
+            sim_runs.append(s_run)
+
+        p_rep = sum(1 for x in sim_reps if x >= r_rep) / iterations
+        p_run = sum(1 for x in sim_runs if x >= r_run) / iterations
+        print(
+            f"[{mode_name}] Уникальных={r_uniq}, Повторов(>=2)={r_rep} "
+            f"(случ.={sum(sim_reps)/iterations:.2f}, p={p_rep:.4f}) | "
+            f"Серия={r_run} (случ.={sum(sim_runs)/iterations:.2f}, p={p_run:.4f})"
+        )
+
 
 if __name__ == "__main__":
     c_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
+    stream = extract_token_stream(c_path)
     run_monte_carlo(c_path, iterations=500)
+    test_basins_clustering(stream, iterations=500)
+
+
