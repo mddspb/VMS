@@ -212,7 +212,7 @@ def generate_full_mechanism(
                     cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng)
 
             p2 = weighted_choice(r2_morphemes[cur_r2], rng)
-            word = f"{p1}{p2}{cur_p3}{p4}"
+            word = f"{p1}{p2}{cur_p3}{cur_p4}"
             if not word:
                 word = "ol"
             generated.append(word)
