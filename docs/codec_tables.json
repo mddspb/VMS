@@ -248,7 +248,7 @@
       "angle": 270
     }
   ],
-  "STOPPER_PERIOD": 17,
+  "STOPPER_PERIOD": 1,
   "REV_R1": {
     "0": "",
     "1": "o",
