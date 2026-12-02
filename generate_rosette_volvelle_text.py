@@ -159,10 +159,14 @@ def extract_full_model_stats(corpus_path: Path):
     return real_words, line_lengths, r1_by_stopper, r2_weights, r2_morphemes, r3_by_r2, r4_by_r2_r3
 
 
-def weighted_choice(counter: Counter, rng: random.Random):
-    items = tuple(counter.keys())
-    weights = tuple(counter.values())
+def weighted_choice(counter: Counter, rng: random.Random, fallback: Counter = None):
+    c = counter if counter else fallback
+    if not c:
+        return ""
+    items = tuple(c.keys())
+    weights = tuple(c.values())
     return rng.choices(items, weights=weights, k=1)[0]
+
 
 
 def generate_full_mechanism(
@@ -188,7 +192,8 @@ def generate_full_mechanism(
 
         cur_r2 = weighted_choice(r2_weights, rng)
         cur_p3 = weighted_choice(r3_by_r2[cur_r2], rng)
-        cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng)
+        cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng, fallback=r2_weights)
+
 
         for idx_in_line in range(l_len):
             if len(generated) >= n_words:
@@ -209,7 +214,7 @@ def generate_full_mechanism(
                 if rng.random() < 0.55:
                     cur_p3 = weighted_choice(r3_by_r2[cur_r2], rng)
                 if rng.random() < 0.65 or cur_p4 not in r4_by_r2_r3[(cur_r2, cur_p3)]:
-                    cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng)
+                    cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng, fallback=r2_weights)
 
             p2 = weighted_choice(r2_morphemes[cur_r2], rng)
             word = f"{p1}{p2}{cur_p3}{cur_p4}"
