@@ -34,14 +34,14 @@ class RosetteVolvelleCodec:
 
         # --- РОЗЕТКА: 9 шин x 3 зоны x 8 секторов = 216 узлов ---
         self.RING_2_BUS = {
-            'k': 0, 'chk': 0, 'shk': 0,
-            't': 1, 'cht': 1, 'sht': 1,
-            'p': 2, 'chp': 2, 'shp': 2,
-            'f': 3, 'chf': 3, 'shf': 3,
-            'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4,
+            'k': 0, 'chk': 0, 'shk': 0, 'kch': 0, 'ksh': 0, 'lk': 0,
+            't': 1, 'cht': 1, 'sht': 1, 'tch': 1, 'tsh': 1, 'lt': 1,
+            'p': 2, 'chp': 2, 'shp': 2, 'pch': 2, 'psh': 2, 'lp': 2,
+            'f': 3, 'chf': 3, 'shf': 3, 'fch': 3, 'fsh': 3, 'lf': 3,
+            'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4, 'q': 4, 'g': 4,
             'chckh': 4, 'chcth': 4, 'chcph': 4, 'chcfh': 4,
             'shckh': 4, 'shcth': 4, 'shcph': 4, 'shcfh': 4,
-            'ch': 5, 'sh': 5,
+            'ch': 5, 'sh': 5, 'lch': 5, 'lsh': 5,
             'l': 6,
             'r': 7,
             's': 8, 'd': 8, 'chd': 8, 'shd': 8,
@@ -55,17 +55,18 @@ class RosetteVolvelleCodec:
             '': 2, 'i': 2, 'ii': 2, 'ai': 2, 'aai': 2, 'oi': 2, 'oo': 2,
         }
 
-        # 8 строгих секторных индексов (0..7) без захвата корневых гласных o/a
+        # 8 строгих секторных индексов (0..7)
         self.RING_4_INDEX = {
-            'r': 0, 'ir': 0, 'air': 0, 'aiir': 0,
-            'l': 1, 'il': 1, 'ail': 1, 'aiil': 1,
-            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2,
-            'ain': 3, 'aiin': 3, 'aiiin': 3, 'oin': 3, 'oiin': 3,
-            'y': 4, 'ey': 4, 'eey': 4, 'chy': 4, 'shy': 4, 'ky': 4, 'ty': 4,
-            'dy': 5, 'edy': 5, 'eedy': 5, 'chdy': 5, 'shdy': 5, 'kdy': 5, 'tdy': 5,
-            'ly': 6, 'ely': 6,
-            'ry': 7, 'ery': 7, 's': 7, 'es': 7,
+            'r': 0, 'ir': 0, 'air': 0, 'aiir': 0, 'dar': 0, 'dor': 0, 'dir': 0,
+            'l': 1, 'il': 1, 'ail': 1, 'aiil': 1, 'dal': 1, 'dol': 1, 'dil': 1,
+            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2, 'din': 2, 'diin': 2,
+            'ain': 3, 'aiin': 3, 'aiiin': 3, 'oin': 3, 'oiin': 3, 'dain': 3, 'daiin': 3,
+            'y': 4, 'ey': 4, 'eey': 4, 'chy': 4, 'shy': 4, 'ky': 4, 'ty': 4, 'ckhy': 4, 'cthy': 4, 'cphy': 4,
+            'dy': 5, 'edy': 5, 'eedy': 5, 'chdy': 5, 'shdy': 5, 'kdy': 5, 'tdy': 5, 'd': 5, 'ed': 5, 'eed': 5,
+            'ly': 6, 'ely': 6, 'dly': 6,
+            'ry': 7, 'ery': 7, 's': 7, 'es': 7, 'dry': 7,
         }
+
 
         # --- ВОЛЬВЕЛЛА: 8 строгих входных каналов (mod 8) ---
         self.RING_1_ENTRY = {
