@@ -1,59 +1,23 @@
 {
-  "total_words_processed": 25363,
-  "skipped_unknown_zones": 12451,
-  "unique_skipped_words": 4181,
+  "total_words_processed": 31218,
+  "skipped_unknown_zones": 6596,
+  "unique_skipped_words": 3615,
   "most_common_skipped_words": [
-    {
-      "word": "chedy",
-      "count": 501
-    },
     {
       "word": "shedy",
       "count": 431
-    },
-    {
-      "word": "chol",
-      "count": 383
-    },
-    {
-      "word": "chey",
-      "count": 350
     },
     {
       "word": "shey",
       "count": 272
     },
     {
-      "word": "chor",
-      "count": 199
-    },
-    {
-      "word": "cheey",
-      "count": 186
-    },
-    {
       "word": "shol",
       "count": 174
     },
     {
-      "word": "chy",
-      "count": 170
-    },
-    {
-      "word": "cheol",
-      "count": 169
-    },
-    {
       "word": "sheey",
       "count": 147
-    },
-    {
-      "word": "chdy",
-      "count": 139
-    },
-    {
-      "word": "chckhy",
-      "count": 131
     },
     {
       "word": "sho",
@@ -64,68 +28,20 @@
       "count": 109
     },
     {
-      "word": "cthy",
-      "count": 95
-    },
-    {
       "word": "shy",
       "count": 95
-    },
-    {
-      "word": "cheor",
-      "count": 93
     },
     {
       "word": "shor",
       "count": 90
     },
     {
-      "word": "chody",
-      "count": 88
-    },
-    {
-      "word": "cheody",
-      "count": 88
-    },
-    {
-      "word": "char",
-      "count": 84
-    },
-    {
       "word": "sheedy",
       "count": 84
     },
     {
-      "word": "cho",
-      "count": 83
-    },
-    {
-      "word": "chcthy",
-      "count": 80
-    },
-    {
-      "word": "cheo",
-      "count": 77
-    },
-    {
-      "word": "cheky",
-      "count": 62
-    },
-    {
-      "word": "cheedy",
-      "count": 59
-    },
-    {
       "word": "shckhy",
       "count": 56
-    },
-    {
-      "word": "cthol",
-      "count": 54
-    },
-    {
-      "word": "chear",
-      "count": 49
     },
     {
       "word": "shody",
@@ -140,75 +56,159 @@
       "count": 48
     },
     {
-      "word": "chal",
-      "count": 47
-    },
-    {
-      "word": "checkhy",
-      "count": 47
-    },
-    {
       "word": "sheor",
       "count": 46
-    },
-    {
-      "word": "cthey",
-      "count": 45
-    },
-    {
-      "word": "chaiin",
-      "count": 45
-    },
-    {
-      "word": "chodaiin",
-      "count": 42
     },
     {
       "word": "shdy",
       "count": 42
     },
     {
-      "word": "ches",
-      "count": 41
+      "word": "shar",
+      "count": 33
     },
     {
-      "word": "choky",
-      "count": 40
+      "word": "sheky",
+      "count": 33
     },
     {
-      "word": "cthor",
-      "count": 39
+      "word": "sheckhy",
+      "count": 33
     },
     {
-      "word": "choty",
-      "count": 38
+      "word": "shcthy",
+      "count": 32
     },
     {
-      "word": "chedaiin",
-      "count": 38
+      "word": "sh",
+      "count": 30
     },
     {
-      "word": "cheos",
-      "count": 37
+      "word": "she",
+      "count": 27
     },
     {
-      "word": "chos",
-      "count": 37
+      "word": "shear",
+      "count": 22
     },
     {
-      "word": "ckhy",
-      "count": 36
+      "word": "shodaiin",
+      "count": 22
     },
     {
-      "word": "chees",
-      "count": 36
+      "word": "shaiin",
+      "count": 20
+    },
+    {
+      "word": "shecthy",
+      "count": 19
+    },
+    {
+      "word": "sheal",
+      "count": 18
+    },
+    {
+      "word": "shed",
+      "count": 18
+    },
+    {
+      "word": "shes",
+      "count": 15
+    },
+    {
+      "word": "shal",
+      "count": 15
+    },
+    {
+      "word": "sheeky",
+      "count": 15
+    },
+    {
+      "word": "shoy",
+      "count": 13
+    },
+    {
+      "word": "sheos",
+      "count": 13
+    },
+    {
+      "word": "shee",
+      "count": 13
+    },
+    {
+      "word": "shky",
+      "count": 13
+    },
+    {
+      "word": "shedaiin",
+      "count": 13
+    },
+    {
+      "word": "sheeol",
+      "count": 13
+    },
+    {
+      "word": "shckhey",
+      "count": 11
+    },
+    {
+      "word": "shocthy",
+      "count": 11
+    },
+    {
+      "word": "shedal",
+      "count": 11
+    },
+    {
+      "word": "shedain",
+      "count": 11
+    },
+    {
+      "word": "shod",
+      "count": 10
+    },
+    {
+      "word": "shees",
+      "count": 10
+    },
+    {
+      "word": "sheod",
+      "count": 10
+    },
+    {
+      "word": "sheeo",
+      "count": 10
+    },
+    {
+      "word": "shdar",
+      "count": 10
+    },
+    {
+      "word": "shos",
+      "count": 9
+    },
+    {
+      "word": "shain",
+      "count": 9
+    },
+    {
+      "word": "shety",
+      "count": 9
+    },
+    {
+      "word": "sholdy",
+      "count": 8
+    },
+    {
+      "word": "shokchy",
+      "count": 8
     }
   ],
-  "total_full_resets_long_gallows": 547,
+  "total_full_resets_long_gallows": 541,
   "total_soft_shifts_on_end_marker": 736,
-  "total_line_resets_on_m": 627,
-  "unique_valve_ids_in_basins": 70,
-  "unique_node_ids_in_zodiac": 68,
+  "total_line_resets_on_m": 702,
+  "unique_valve_ids_in_basins": 71,
+  "unique_node_ids_in_zodiac": 72,
   "shared_valve_ids_between_basins_and_zodiac": [
     {
       "node_id": 3,
@@ -218,30 +218,16 @@
       "count_in_zodiac": 2
     },
     {
-      "node_id": 6,
-      "valve_code": "VALVA_006",
-      "canonical_word": "okaly",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 27,
-      "valve_code": "VALVA_027",
-      "canonical_word": "otaaiin",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 28,
-      "valve_code": "VALVA_028",
-      "canonical_word": "otay",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
       "node_id": 34,
       "valve_code": "VALVA_034",
       "canonical_word": "otein",
+      "count_in_basins": 1,
+      "count_in_zodiac": 1
+    },
+    {
+      "node_id": 35,
+      "valve_code": "VALVA_035",
+      "canonical_word": "oteaiin",
       "count_in_basins": 1,
       "count_in_zodiac": 2
     },
@@ -253,32 +239,11 @@
       "count_in_zodiac": 1
     },
     {
-      "node_id": 49,
-      "valve_code": "VALVA_049",
-      "canonical_word": "opal",
-      "count_in_basins": 3,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 51,
-      "valve_code": "VALVA_051",
-      "canonical_word": "opaaiin",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 52,
-      "valve_code": "VALVA_052",
-      "canonical_word": "opay",
-      "count_in_basins": 2,
-      "count_in_zodiac": 1
-    },
-    {
       "node_id": 58,
       "valve_code": "VALVA_058",
       "canonical_word": "opein",
       "count_in_basins": 3,
-      "count_in_zodiac": 2
+      "count_in_zodiac": 1
     },
     {
       "node_id": 69,
@@ -309,6 +274,13 @@
       "count_in_zodiac": 2
     },
     {
+      "node_id": 87,
+      "valve_code": "VALVA_087",
+      "canonical_word": "ofery",
+      "count_in_basins": 1,
+      "count_in_zodiac": 2
+    },
+    {
       "node_id": 88,
       "valve_code": "VALVA_088",
       "canonical_word": "ofr",
@@ -330,11 +302,18 @@
       "count_in_zodiac": 1
     },
     {
+      "node_id": 98,
+      "valve_code": "VALVA_098",
+      "canonical_word": "ocphain",
+      "count_in_basins": 2,
+      "count_in_zodiac": 1
+    },
+    {
       "node_id": 99,
       "valve_code": "VALVA_099",
       "canonical_word": "ocphaaiin",
       "count_in_basins": 1,
-      "count_in_zodiac": 3
+      "count_in_zodiac": 2
     },
     {
       "node_id": 100,
@@ -362,7 +341,7 @@
       "valve_code": "VALVA_109",
       "canonical_word": "ocphedy",
       "count_in_basins": 2,
-      "count_in_zodiac": 1
+      "count_in_zodiac": 2
     },
     {
       "node_id": 111,
@@ -386,23 +365,30 @@
       "count_in_zodiac": 1
     },
     {
+      "node_id": 130,
+      "valve_code": "VALVA_130",
+      "canonical_word": "ochein",
+      "count_in_basins": 1,
+      "count_in_zodiac": 1
+    },
+    {
+      "node_id": 135,
+      "valve_code": "VALVA_135",
+      "canonical_word": "ochery",
+      "count_in_basins": 1,
+      "count_in_zodiac": 1
+    },
+    {
       "node_id": 137,
       "valve_code": "VALVA_137",
       "canonical_word": "ochl",
       "count_in_basins": 1,
-      "count_in_zodiac": 1
+      "count_in_zodiac": 2
     },
     {
       "node_id": 142,
       "valve_code": "VALVA_142",
       "canonical_word": "ochly",
-      "count_in_basins": 1,
-      "count_in_zodiac": 1
-    },
-    {
-      "node_id": 143,
-      "valve_code": "VALVA_143",
-      "canonical_word": "ochry",
       "count_in_basins": 1,
       "count_in_zodiac": 1
     },
@@ -424,6 +410,13 @@
       "node_id": 157,
       "valve_code": "VALVA_157",
       "canonical_word": "oledy",
+      "count_in_basins": 1,
+      "count_in_zodiac": 1
+    },
+    {
+      "node_id": 170,
+      "valve_code": "VALVA_170",
+      "canonical_word": "orain",
       "count_in_basins": 1,
       "count_in_zodiac": 1
     }
@@ -908,8 +901,8 @@
         "locus": "28,@Lt",
         "word": "otain",
         "payload": "otain",
-        "code": "1.1.2.3",
-        "valve_id": "VALVA_151",
+        "code": "1.1.0.3",
+        "valve_id": "VALVA_135",
         "stopper": "E_male_ball"
       },
       {
@@ -926,8 +919,8 @@
         "locus": "34,@Ln",
         "word": "okor",
         "payload": "okor",
-        "code": "1.0.0.0",
-        "valve_id": "VALVA_027",
+        "code": "1.0.1.0",
+        "valve_id": "VALVA_035",
         "stopper": "N_male_V"
       },
       {
