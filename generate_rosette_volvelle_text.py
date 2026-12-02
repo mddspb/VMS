@@ -159,13 +159,13 @@ def extract_full_model_stats(corpus_path: Path):
     return real_words, line_lengths, r1_by_stopper, r2_weights, r2_morphemes, r3_by_r2, r4_by_r2_r3
 
 
-def weighted_choice(counter: Counter, rng: random.Random, fallback: Counter = None):
-    c = counter if counter else fallback
-    if not c:
-        return ""
-    items = tuple(c.keys())
-    weights = tuple(c.values())
+def weighted_choice(counter: Counter, rng: random.Random):
+    if not counter:
+        return "y"
+    items = tuple(counter.keys())
+    weights = tuple(counter.values())
     return rng.choices(items, weights=weights, k=1)[0]
+
 
 
 
