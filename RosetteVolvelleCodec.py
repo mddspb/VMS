@@ -7,16 +7,32 @@ from pathlib import Path
 
 class RosetteVolvelleCodec:
     """
-    Чистый кодек: Розетка (f85r-f86v) -> Вольвелла (f57v).
-    Управляющие сигналы по реальной разметке ZL3b-n.txt (IVTFF 2.0):
-    - Полный сброс (0° / Север): длинная виселица в начале абзаца (<%> или ,@P)
-    - Мягкий сдвиг (щелчок +1 стопор): маркер конца блока/мысли <$>
-    - Перевод каретки (выравнивание на границу стопора): финальная 'm' в конце строки
-    - Обычный ход (+1 шаг): каждое слово (межсловные точки '.' и ',' — это пробелы)
+    Кодек: Карта 9 Розеток (f85r-f86v, связный граф 3x3) -> Вольвелла (f57v).
+    Выход: 216 омофонических узлов (9 омофонов x 24 класса букв).
     """
 
-    def __init__(self):
-        # --- РОЗЕТКА: строгая каноническая матрица 9 x 3 x 8 = 216 узлов ---
+    def __init__(self, use_rosette_graph: bool = True):
+        self.use_rosette_graph = use_rosette_graph
+
+        # Топология графа 9 розеток (f85r-f86v): сетка 3x3
+        # 0(СЗ) - 1(С) - 2(СВ)
+        #   |      |      |
+        # 3(З)  - 4(Ц) - 5(В)
+        #   |      |      |
+        # 6(ЮЗ) - 7(Ю) - 8(ЮВ)
+        self.ROSETTE_ADJACENCY = {
+            0: {1, 3, 4},
+            1: {0, 2, 4},
+            2: {1, 4, 5},
+            3: {0, 4, 6},
+            4: {0, 1, 2, 3, 5, 6, 7, 8},
+            5: {2, 4, 8},
+            6: {3, 4, 7},
+            7: {4, 6, 8},
+            8: {4, 5, 7},
+        }
+
+        # --- РОЗЕТКА: 9 шин x 3 зоны x 8 секторов = 216 узлов ---
         self.RING_2_BUS = {
             'k': 0, 'chk': 0, 'shk': 0,
             't': 1, 'cht': 1, 'sht': 1,
@@ -26,10 +42,10 @@ class RosetteVolvelleCodec:
             'chckh': 4, 'chcth': 4, 'chcph': 4, 'chcfh': 4,
             'shckh': 4, 'shcth': 4, 'shcph': 4, 'shcfh': 4,
             'ch': 5, 'sh': 5,
-            'l': 6, 'ol': 6,
-            'r': 7, 'or': 7,
+            'l': 6,
+            'r': 7,
             's': 8, 'd': 8, 'chd': 8, 'shd': 8,
-            '': 0,
+            '': 4,
         }
 
         # 3 концентрические зоны: o/a-кольцо (0), e-кольцо (1), прямое/i-кольцо (2)
@@ -39,7 +55,7 @@ class RosetteVolvelleCodec:
             '': 2, 'i': 2, 'ii': 2, 'ai': 2, 'aai': 2, 'oi': 2, 'oo': 2,
         }
 
-        # 8 строгих секторных индексов (0..7) БЕЗ захвата корневых гласных o/a
+        # 8 строгих секторных индексов (0..7) без захвата корневых гласных o/a
         self.RING_4_INDEX = {
             'r': 0, 'ir': 0, 'air': 0, 'aiir': 0,
             'l': 1, 'il': 1, 'ail': 1, 'aiil': 1,
@@ -75,23 +91,20 @@ class RosetteVolvelleCodec:
 
         self._step_counter = 0
         self._stopper_index = 0
+        self._current_rosette = 4
 
         self.REV_R1 = {0: '', 1: 'o', 2: 'qo', 3: 'q', 4: 'd', 5: 'y', 6: 'so', 7: 'to'}
         self.REV_R2 = {0: 'k', 1: 't', 2: 'p', 3: 'f', 4: 'cph', 5: 'ch', 6: 'l', 7: 'r', 8: 's'}
         self.REV_R3 = {0: 'a', 1: 'e', 2: ''}
         self.REV_R4 = {0: 'r', 1: 'l', 2: 'in', 3: 'aiin', 4: 'y', 5: 'dy', 6: 'ly', 7: 'ry'}
 
-
-
-
-
-
     # ---------- УПРАВЛЕНИЕ: три уровня сброса ----------
 
     def reset_full(self):
-        """Полный сброс на Север (0°): длинная виселица в начале абзаца."""
+        """Полный сброс на Север (0°) и в центральную розетку (4)."""
         self._step_counter = 0
         self._stopper_index = 0
+        self._current_rosette = 4
 
     def shift_soft(self):
         """Мягкий сдвиг на маркере конца блока <$>: щелчок на следующий стопор."""
@@ -107,15 +120,38 @@ class RosetteVolvelleCodec:
     def reset(self):
         self.reset_full()
 
-    # ---------- ЭТАП 1: РОЗЕТКА ----------
+    # ---------- ЭТАП 1: ГРАФ 9 РОЗЕТОК ----------
+
+    def _step_rosette_graph(self, target_bus: int) -> tuple[int, int]:
+        if not self.use_rosette_graph:
+            self._current_rosette = target_bus
+            return target_bus, 0
+
+        if target_bus == self._current_rosette:
+            return self._current_rosette, 0
+
+        if target_bus in self.ROSETTE_ADJACENCY[self._current_rosette]:
+            self._current_rosette = target_bus
+            return self._current_rosette, 0
+        else:
+            self._current_rosette = target_bus
+            return self._current_rosette, 1
 
     def rosette_permute(self, word: str) -> dict:
         w = word.lower().strip()
         if w in self.RING_3_ZONE:
             r3 = self.RING_3_ZONE[w]
-            return {'r2': 0, 'r3': r3, 'r4': 0, 'node_id': (r3 * 8) % 216}
+            active_rosette, transit_shift = self._step_rosette_graph(4)
+            eff_r3 = (r3 + transit_shift) % 3
+            return {
+                'r2': active_rosette,
+                'r3': eff_r3,
+                'r4': 0,
+                'transit': transit_shift,
+                'node_id': (active_rosette * 24 + eff_r3 * 8) % 216,
+            }
 
-        r2 = 0
+        r2 = 4
         for r in sorted(self.RING_2_BUS.keys(), key=len, reverse=True):
             if r and w.startswith(r):
                 r2 = self.RING_2_BUS[r]
@@ -136,8 +172,16 @@ class RosetteVolvelleCodec:
         else:
             raise ValueError(f"Розетка: неизвестная зона '{w}' в слове '{word}'")
 
-        base_node_id = (r2 * 24 + r3 * 8 + r4) % 216
-        return {'r2': r2, 'r3': r3, 'r4': r4, 'node_id': base_node_id}
+        active_rosette, transit_shift = self._step_rosette_graph(r2)
+        eff_r3 = (r3 + transit_shift) % 3
+        base_node_id = (active_rosette * 24 + eff_r3 * 8 + r4) % 216
+        return {
+            'r2': active_rosette,
+            'r3': eff_r3,
+            'r4': r4,
+            'transit': transit_shift,
+            'node_id': base_node_id,
+        }
 
     # ---------- ЭТАП 2: ВОЛЬВЕЛЛА ----------
 
@@ -178,8 +222,6 @@ class RosetteVolvelleCodec:
         is_new_entry: bool = False,
         is_long_gallows: bool = False,
         is_line_end: bool = False,
-        is_nomenclator: bool = False,
-        nomenclator_fixed_stopper: int = 0,
     ) -> dict:
         raw = word.lower().strip()
         was_reset = False
@@ -189,14 +231,12 @@ class RosetteVolvelleCodec:
             self.reset_full()
             was_reset = True
 
-        # Управляющий сигнал 'm' в конце любого слова
         payload = raw
         if payload.endswith('m') and len(payload) > 1:
             payload = payload[:-1]
             had_line_m = True
         elif payload == 'm':
-            if not is_nomenclator:
-                self.line_reset()
+            self.line_reset()
             return {
                 'word': raw,
                 'payload': '',
@@ -210,28 +250,19 @@ class RosetteVolvelleCodec:
                 'was_reset': False,
                 'had_line_m': True,
                 'is_control': True,
-                'is_nomenclator': is_nomenclator,
             }
 
-        # Если это номенклатор (подпись чертежа или имя собственное в тексте):
-        # НЕ сдвигаем общий итератор _step_counter и используем фиксированный ключ (стопор)
-        if is_nomenclator:
-            current_step = self._step_counter
-            current_stopper_idx = nomenclator_fixed_stopper
-            stopper = self.STOPPERS[current_stopper_idx]
-        else:
-            current_step = self._step_counter
-            current_stopper_idx = self._stopper_index
-            stopper = self.STOPPERS[current_stopper_idx]
+        current_step = self._step_counter
+        current_stopper_idx = self._stopper_index
+        stopper = self.STOPPERS[current_stopper_idx]
 
-            self._step_counter += 1
-            if self._step_counter % self.STOPPER_PERIOD == 0:
-                self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
+        self._step_counter += 1
+        if self._step_counter % self.STOPPER_PERIOD == 0:
+            self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
 
-            if had_line_m:
-                self.line_reset()
+        if had_line_m:
+            self.line_reset()
 
-        # Разбор префикса R1 и перестановка на Розетке
         w = payload
         prefix = ''
         for p in sorted(self.RING_1_ENTRY.keys(), key=len, reverse=True):
@@ -245,11 +276,10 @@ class RosetteVolvelleCodec:
         r1 = self.RING_1_ENTRY.get(prefix, 0) if prefix else 0
         shift = (r1 + current_stopper_idx) % 8
         final_node_id = (rosette['node_id'] + shift * 27) % 216
-        tag_nom = "[NOM]" if is_nomenclator else ""
         label = (
-            f"VALVA_{final_node_id:03d}{tag_nom}"
+            f"VALVA_{final_node_id:03d}"
             if r1 <= 1
-            else f"VALVA_{final_node_id:03d}[M{r1}]{tag_nom}"
+            else f"VALVA_{final_node_id:03d}[M{r1}]"
         )
 
         return {
@@ -265,17 +295,11 @@ class RosetteVolvelleCodec:
             'was_reset': was_reset,
             'had_line_m': had_line_m,
             'is_control': False,
-            'is_nomenclator': is_nomenclator,
         }
-
 
     # ---------- ОБРАТНОЕ ПРЕОБРАЗОВАНИЕ (БИЕКЦИЯ) ----------
 
     def encode_node(self, target_node_id: int, prefix_mod: int = 1, stateful: bool = True) -> str:
-        """
-        stateful=True: учитывает текущий стопор вольвеллы и двигает счетчик (строгая биекция с decode_word).
-        stateful=False: статическая форма слова без учета динамического сдвига вольвеллы.
-        """
         if stateful:
             shift = (prefix_mod + self._stopper_index) % 8
             base_node_id = (target_node_id - shift * 27) % 216
