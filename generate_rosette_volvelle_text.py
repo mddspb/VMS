@@ -74,6 +74,7 @@ def extract_full_model_stats(corpus_path: Path):
     codec = RosetteVolvelleCodec(use_rosette_graph=True)
     line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
 
+    # Строим обратные таблицы морфем по индексам (выбираем самые частые морфемы для каждого индекса)
     real_words = []
     line_lengths = []
     r1_by_stopper = defaultdict(Counter)
@@ -81,6 +82,29 @@ def extract_full_model_stats(corpus_path: Path):
     r2_morphemes = defaultdict(Counter)
     r3_by_r2 = defaultdict(Counter)
     r4_by_r2_r3 = defaultdict(Counter)
+
+    # Сортируем ключи словарей кодека от длинных к коротким для точного разбиения слова на 4 части
+    k1_list = sorted(codec.RING_1_ENTRY.keys(), key=len, reverse=True)
+    k2_list = sorted(codec.RING_2_BUS.keys(), key=len, reverse=True)
+    k3_list = sorted(codec.RING_3_ZONE.keys(), key=len, reverse=True)
+    k4_list = sorted(codec.RING_4_INDEX.keys(), key=len, reverse=True)
+
+    def split_word_4(w_low: str):
+        for p1 in k1_list:
+            if not w_low.startswith(p1):
+                continue
+            rem1 = w_low[len(p1):]
+            for p2 in k2_list:
+                if not rem1.startswith(p2):
+                    continue
+                rem2 = rem1[len(p2):]
+                for p3 in k3_list:
+                    if not rem2.startswith(p3):
+                        continue
+                    p4 = rem2[len(p3):]
+                    if p4 in codec.RING_4_INDEX:
+                        return p1, p2, p3, p4
+        return None
 
     with corpus_path.open("r", encoding="utf-8", errors="ignore") as f:
         for line in f:
@@ -112,9 +136,11 @@ def extract_full_model_stats(corpus_path: Path):
                 except ValueError:
                     continue
 
-                parts = dec.get("parts")
                 code = dec.get("code")
-                if not dec.get("is_control") and parts and len(parts) == 4 and code:
+                if not dec.get("is_control") and code:
+                    parts = split_word_4(low)
+                    if not parts:
+                        continue
                     r1, r2, r3, r4 = map(int, code.split("."))
                     p1, p2, p3, p4 = parts
                     st = idx % 4
