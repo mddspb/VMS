@@ -25,7 +25,7 @@ jobs:
           curl -fL "https://www.voynich.nu/data/ZL3b-n.txt" -o voynich_corpus.txt
           head -n 23 voynich_corpus.txt
 
-      - name: Run Rosette-Volvelle Codec & Monte Carlo Validation
+      - name: Run Rosette-Volvelle Codec & test decoding of dials and valves
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
           python decode_dials_and_valves.py voynich_corpus.txt
