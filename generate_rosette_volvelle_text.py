@@ -8,17 +8,21 @@ from RosetteVolvelleCodec import RosetteVolvelleCodec
 
 
 # Топология мостов 9 розеток (сетка 3x3: 0..8, центр = 4) по схеме f85r-f86v
-ROSETTE_GRAPH_3X3 = {
-    0:,
-    1:,
-    2:,
-    3:,
-    4:,  # Центральная розетка связана со всеми
-    5:,
-    6:,
-    7:,
-    8:,
-}
+ROSETTE_GRAPH_3X3 = dict(zip(
+    range(9),
+    (
+        (1, 3, 4),
+        (0, 2, 4),
+        (1, 5, 4),
+        (0, 6, 4),
+        (0, 1, 2, 3, 5, 6, 7, 8),
+        (2, 8, 4),
+        (3, 7, 4),
+        (6, 8, 4),
+        (5, 7, 4),
+    )
+))
+
 
 
 def levenshtein_le2(s1: str, s2: str) -> bool:
