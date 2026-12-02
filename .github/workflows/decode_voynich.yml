@@ -28,7 +28,7 @@ jobs:
       - name: Run Rosette-Volvelle Codec & test Roman Numerals
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
-          python extract_360_zodiac.py voynich_corpus.txt
+          python map_zodiac_valve_links.py voynich_corpus.txt
           
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
