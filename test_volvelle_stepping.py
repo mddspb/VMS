@@ -171,7 +171,7 @@ def score_stream_latin(flat_stream: list, steps: int = 20000, seed: int = 42):
 
 
 if __name__ == "__main__":
-    c_path = Path(sys.argv) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
+    c_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
     lines = extract_lines_raw_codes(c_path, target_section="basins")
     total_w = sum(len(l) for l in lines)
     print(f"Загружено строк в секции бассейнов (f75-f84): {len(lines)}, слов: {total_w}\n")
