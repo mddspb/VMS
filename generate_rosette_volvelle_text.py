@@ -7,7 +7,6 @@ from pathlib import Path
 from RosetteVolvelleCodec import RosetteVolvelleCodec
 
 
-# Топология мостов 9 розеток (сетка 3x3: 0..8, центр = 4) по схеме f85r-f86v
 ROSETTE_GRAPH_3X3 = dict(zip(
     range(9),
     (
@@ -22,7 +21,6 @@ ROSETTE_GRAPH_3X3 = dict(zip(
         (5, 7, 4),
     )
 ))
-
 
 
 def levenshtein_le2(s1: str, s2: str) -> bool:
@@ -73,13 +71,11 @@ def measure_corpus_metrics(words: list, label: str):
 
 
 def extract_full_model_stats(corpus_path: Path):
-    """Извлекает реальные веса колец, условные вероятности внутри розеток и длины строк."""
     codec = RosetteVolvelleCodec(use_rosette_graph=True)
     line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
 
     real_words = []
     line_lengths = []
-    # Веса морфем по позициям: r1 (с учетом стопора), r2 (розетка), r3 (зона), r4 (сектор)
     r1_by_stopper = defaultdict(Counter)
     r2_weights = Counter()
     r2_morphemes = defaultdict(Counter)
@@ -116,9 +112,11 @@ def extract_full_model_stats(corpus_path: Path):
                 except ValueError:
                     continue
 
-                if not dec.get("is_control") and dec["parts"] and dec["code"]:
-                    r1, r2, r3, r4 = map(int, dec["code"].split("."))
-                    p1, p2, p3, p4 = dec["parts"]
+                parts = dec.get("parts")
+                code = dec.get("code")
+                if not dec.get("is_control") and parts and len(parts) == 4 and code:
+                    r1, r2, r3, r4 = map(int, code.split("."))
+                    p1, p2, p3, p4 = parts
                     st = idx % 4
 
                     real_words.append(low)
@@ -136,8 +134,8 @@ def extract_full_model_stats(corpus_path: Path):
 
 
 def weighted_choice(counter: Counter, rng: random.Random):
-    items = list(counter.keys())
-    weights = list(counter.values())
+    items = tuple(counter.keys())
+    weights = tuple(counter.values())
     return rng.choices(items, weights=weights, k=1)[0]
 
 
@@ -153,24 +151,15 @@ def generate_full_mechanism(
     stay_prob: float = 0.45,
     seed: int = 42,
 ) -> list:
-    """
-    Генерирует корпус полным механизмом:
-    - Вольвелла (стопор st = idx_in_line % 4, сброс на начале каждой строки) задаёт r1.
-    - Граф 9 розеток (ROSETTE_GRAPH_3X3) задаёт переход между розетками r2 с весами узлов.
-    - Внутри розетки r2 считывается зона r3 и сектор r4.
-    """
     rng = random.Random(seed)
     generated = []
-    cur_r2 = weighted_choice(r2_weights, rng)
-    cur_p3 = weighted_choice(r3_by_r2[cur_r2], rng)
-    cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng)
-
+    n_lines = len(line_lengths)
     line_idx = 0
+
     while len(generated) < n_words:
-        l_len = line_lengths[line_idx % len(line_lengths)]
+        l_len = line_lengths[line_idx % n_lines]
         line_idx += 1
 
-        # В начале каждой строки вольвелла сбрасывается на стопор 0, розетка выбирается по весам
         cur_r2 = weighted_choice(r2_weights, rng)
         cur_p3 = weighted_choice(r3_by_r2[cur_r2], rng)
         cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng)
@@ -179,28 +168,25 @@ def generate_full_mechanism(
             if len(generated) >= n_words:
                 break
 
-            # 1. Вольвелла поворачивается на шаг строки и выбирает префикс r1
             st = idx_in_line % 4
             p1 = weighted_choice(r1_by_stopper[st], rng)
 
-            # 2. Переход по графу 9 розеток (если use_graph=True)
             if idx_in_line > 0:
                 if use_graph:
                     if rng.random() > stay_prob:
                         neighbors = ROSETTE_GRAPH_3X3[cur_r2]
-                        n_weights = [r2_weights[nb] for nb in neighbors]
+                        n_weights = tuple(r2_weights[nb] for nb in neighbors)
                         cur_r2 = rng.choices(neighbors, weights=n_weights, k=1)[0]
                 else:
                     cur_r2 = weighted_choice(r2_weights, rng)
 
-                # 3. Плавное обновление зоны r3 и сектора r4 внутри текущей розетки
                 if rng.random() < 0.55:
                     cur_p3 = weighted_choice(r3_by_r2[cur_r2], rng)
                 if rng.random() < 0.65 or cur_p4 not in r4_by_r2_r3[(cur_r2, cur_p3)]:
                     cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng)
 
             p2 = weighted_choice(r2_morphemes[cur_r2], rng)
-            word = f"{p1}{p2}{cur_p3}{cur_p4}"
+            word = f"{p1}{p2}{cur_p3}{p4}"
             if not word:
                 word = "ol"
             generated.append(word)
@@ -208,9 +194,17 @@ def generate_full_mechanism(
     return generated
 
 
-if __name__ == "__main__":
-    c_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
-    real_words, l_lens, r1_st, r2_w, r2_m, r3_r2, r4_r23 = extract_full_model_stats(c_path)
+def main():
+    arg_path = next(iter(sys.argv[1:]), "voynich_corpus.txt")
+    c_path = Path(arg_path)
+    stats = extract_full_model_stats(c_path)
+    real_words = stats[0]
+    l_lens = stats[1]
+    r1_st = stats[2]
+    r2_w = stats[3]
+    r2_m = stats[4]
+    r3_r2 = stats[5]
+    r4_r23 = stats[6]
     n = len(real_words)
 
     measure_corpus_metrics(real_words, "1. НАСТОЯЩИЙ КОРПУС ВОЙНИЧА (ЭТАЛОН)")
@@ -227,3 +221,7 @@ if __name__ == "__main__":
 
     print("Пример текста, порождённого полным механизмом (первые 35 слов):")
     print(" ".join(full_mech_words[:35]))
+
+
+if __name__ == "__main__":
+    main()
