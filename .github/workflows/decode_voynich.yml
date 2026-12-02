@@ -29,6 +29,7 @@ jobs:
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
           python test_calibrated_generator.py voynich_corpus.txt
+          python test_radial_spokes_generator.py voynich_corpus.txt
           
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
