@@ -56,8 +56,13 @@ STOPPER_NAME_TO_IDX = {
 }
 
 
-def encode_with_updated_codec(lines_words: list, use_graph: bool = True) -> list:
-    """Прогоняет список строк слов через обновлённый RosetteVolvelleCodec."""
+def encode_with_radial_spokes(lines_words: list, use_graph: bool = True, radial_mode: bool = True) -> list:
+    """
+    Прогоняет список строк слов через обновлённый RosetteVolvelleCodec.
+    При radial_mode=True использует радиальные спицы розеток:
+      - Входная спица: SPOKE_IN_{r2}_{eff_r1}
+      - Выходная спица: SPOKE_OUT_{r2}_{r3}_{eff_r4}
+    """
     codec = RosetteVolvelleCodec(use_rosette_graph=use_graph)
     stream = []
     for words, is_para in lines_words:
@@ -85,7 +90,12 @@ def encode_with_updated_codec(lines_words: list, use_graph: bool = True) -> list
             st = STOPPER_NAME_TO_IDX.get(dec['stopper'], 0)
             eff_r1 = (r1 + st) % 8
             eff_r4 = (r4 + st) % 8
-            stream.extend([f"R1_{eff_r1}", f"R2_{r2}", f"R3_{r3}", f"R4_{eff_r4}"])
+
+            if radial_mode:
+                stream.append(f"SIN_{r2}_{eff_r1}")
+                stream.append(f"SOUT_{r2}_{r3}_{eff_r4}")
+            else:
+                stream.extend([f"R1_{eff_r1}", f"R2_{r2}", f"R3_{r3}", f"R4_{eff_r4}"])
     return stream
 
 
@@ -119,7 +129,7 @@ def load_section_lines(corpus_path: Path, target_section: str = "basins") -> lis
     return lines
 
 
-def simulated_annealing_latin(flat_stream: list, steps: int = 25000, seed: int = 42):
+def simulated_annealing_latin(flat_stream: list, steps: int = 35000, seed: int = 42):
     random.seed(seed)
     vocab = sorted(set(flat_stream))
     idx_map = {tok: i for i, tok in enumerate(vocab)}
@@ -161,34 +171,61 @@ def simulated_annealing_latin(flat_stream: list, steps: int = 25000, seed: int =
             key[i], key[j] = key[j], key[i]
 
     decoded = "".join(best_key[x] for x in num_stream)
-    return decoded, best_score / max(1, len(num_stream))
+    return decoded, best_score / max(1, len(num_stream)), {vocab[i]: best_key[i] for i in range(n_tok)}
+
+
+def score_with_fixed_key(flat_stream: list, key_map: dict) -> float:
+    chars = [key_map.get(tok, 'E') for tok in flat_stream]
+    if len(chars) < 2:
+        return 0.0
+    total = sum(BIGRAM_SCORE[chars[i] + chars[i + 1]] for i in range(len(chars) - 1))
+    return total / len(chars)
 
 
 if __name__ == "__main__":
     arg_path = next(iter(sys.argv[1:]), "voynich_corpus.txt")
     c_path = Path(arg_path)
-    lines = load_section_lines(c_path, target_section="basins")
-    print(f"[SA TEST — ОБНОВЛЁННЫЙ КОДЕК] Загружено строк (f75-f84): {len(lines)}\n")
+    basins_lines = load_section_lines(c_path, target_section="basins")
+    zodiac_lines = load_section_lines(c_path, target_section="zodiac")
+    print(f"[SA TEST — КОДЕК + РАДИАЛЬНЫЕ СПИЦЫ] Строк в бассейнах: {len(basins_lines)}, в зодиаке: {len(zodiac_lines)}\n")
 
-    real_stream = encode_with_updated_codec(lines, use_graph=True)
-    r_txt, r_score = simulated_annealing_latin(real_stream, steps=25000, seed=42)
-    print(f"  [РЕАЛЬНЫЙ ПОТОК (виселицы + ограничители + граф)] балл биграмм = {r_score:.4f}")
-    print(f"  Образец: {' '.join(r_txt[i:i+4] for i in range(0, 120, 4))}\n")
+    real_stream = encode_with_radial_spokes(basins_lines, use_graph=True, radial_mode=True)
+    r_txt, r_score, trained_key = simulated_annealing_latin(real_stream, steps=35000, seed=42)
+    print(f"  [1. РЕАЛЬНЫЙ ПОТОК (радиальные спицы)] балл биграмм = {r_score:.4f} (уникальных спиц: {len(trained_key)})")
+    print(f"      Образец (по 2 буквы на слово): {' '.join(r_txt[i:i+2] for i in range(0, 90, 2))}\n")
 
-    # 10 случайных перестановок слов внутри строк через тот же обновлённый кодек
+    # 15 случайных перестановок слов внутри строк через тот же радиальный кодек
     ctrl_scores = []
-    for s in range(10):
-        rng = random.Random(200 + s)
+    for s in range(15):
+        rng = random.Random(300 + s)
         shuf_lines = []
-        for words, is_para in lines:
+        for words, is_para in basins_lines:
             wc = list(words)
             rng.shuffle(wc)
             shuf_lines.append((wc, is_para))
-        c_stream = encode_with_updated_codec(shuf_lines, use_graph=True)
-        _, c_score = simulated_annealing_latin(c_stream, steps=15000, seed=42)
+        c_stream = encode_with_radial_spokes(shuf_lines, use_graph=True, radial_mode=True)
+        _, c_score, _ = simulated_annealing_latin(c_stream, steps=20000, seed=42)
         ctrl_scores.append(c_score)
 
     mean_c = sum(ctrl_scores) / len(ctrl_scores)
     std_c = (sum((x - mean_c) ** 2 for x in ctrl_scores) / len(ctrl_scores)) ** 0.5
     z_score = (r_score - mean_c) / max(1e-6, std_c)
-    print(f"  [КОНТРОЛЬ (10 перестановок)] среднее = {mean_c:.4f} ± {std_c:.4f} | Z-score = {z_score:+.2f}")
+    p_val = sum(1 for x in ctrl_scores if x >= r_score) / len(ctrl_scores)
+    print(f"  [2. КОНТРОЛЬ МОНТЕ-КАРЛО (15 прогонов)] среднее = {mean_c:.4f} ± {std_c:.4f} | Z-score = {z_score:+.2f} | p-value = {p_val:.3f}\n")
+
+    # 3. Кросс-секционный тест: ключ радиальных спиц с Бассейнов -> Зодиак
+    z_real_stream = encode_with_radial_spokes(zodiac_lines, use_graph=True, radial_mode=True)
+    z_real_score = score_with_fixed_key(z_real_stream, trained_key)
+
+    rng = random.Random(777)
+    z_shuf_lines = []
+    for words, is_para in zodiac_lines:
+        wc = list(words)
+        rng.shuffle(wc)
+        z_shuf_lines.append((wc, is_para))
+    z_shuf_stream = encode_with_radial_spokes(z_shuf_lines, use_graph=True, radial_mode=True)
+    z_shuf_score = score_with_fixed_key(z_shuf_stream, trained_key)
+
+    print(f"  [3. КРОСС-СЕКЦИОННЫЙ ТЕСТ (ключ с Бассейнов -> Зодиак)]")
+    print(f"      Реальный Зодиак:     {z_real_score:.4f}")
+    print(f"      Перемешанный Зодиак: {z_shuf_score:.4f} | Разница = {z_real_score - z_shuf_score:+.4f}")
