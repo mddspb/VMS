@@ -192,7 +192,7 @@ def generate_full_mechanism(
 
         cur_r2 = weighted_choice(r2_weights, rng)
         cur_p3 = weighted_choice(r3_by_r2[cur_r2], rng)
-        cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng, fallback=r2_weights)
+        cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng)
 
 
         for idx_in_line in range(l_len):
@@ -214,7 +214,7 @@ def generate_full_mechanism(
                 if rng.random() < 0.55:
                     cur_p3 = weighted_choice(r3_by_r2[cur_r2], rng)
                 if rng.random() < 0.65 or cur_p4 not in r4_by_r2_r3[(cur_r2, cur_p3)]:
-                    cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng, fallback=r2_weights)
+                    cur_p4 = weighted_choice(r4_by_r2_r3[(cur_r2, cur_p3)], rng)
 
             p2 = weighted_choice(r2_morphemes[cur_r2], rng)
             word = f"{p1}{p2}{cur_p3}{cur_p4}"
