@@ -45,6 +45,7 @@ class RosetteVolvelleCodec:
             'l': 6,
             'r': 7,
             's': 8, 'd': 8, 'chd': 8, 'shd': 8,
+            'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4, 'c': 4, 'q': 4, 'g': 4, 'v': 4, 'x': 4,
             '': 4,
         }
 
@@ -57,14 +58,14 @@ class RosetteVolvelleCodec:
 
         # 8 строгих секторных индексов (0..7)
         self.RING_4_INDEX = {
-            'r': 0, 'ir': 0, 'air': 0, 'aiir': 0, 'dar': 0, 'dor': 0, 'dir': 0, 'kar': 0, 'tar': 0, 'par': 0,
-            'l': 1, 'il': 1, 'ail': 1, 'aiil': 1, 'dal': 1, 'dol': 1, 'dil': 1, 'kal': 1, 'tal': 1, 'kol': 1, 'tol': 1,
-            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2, 'din': 2, 'diin': 2, 'kain': 2, 'tain': 2,
-            'ain': 3, 'aiin': 3, 'aiiin': 3, 'oin': 3, 'oiin': 3, 'dain': 3, 'daiin': 3, 'kaiin': 3, 'taiin': 3,
-            'y': 4, 'ey': 4, 'eey': 4, 'chy': 4, 'shy': 4, 'ky': 4, 'ty': 4, 'py': 4, 'ckhy': 4, 'cthy': 4, 'cphy': 4, 'keey': 4, 'teey': 4, 'key': 4, 'tey': 4,
-            'dy': 5, 'edy': 5, 'eedy': 5, 'chdy': 5, 'shdy': 5, 'kdy': 5, 'tdy': 5, 'd': 5, 'ed': 5, 'eed': 5, 'kedy': 5, 'tedy': 5, 'keedy': 5, 'teedy': 5,
-            'ly': 6, 'ely': 6, 'dly': 6, 'ldy': 6, 'aldy': 6, 'oldy': 6,
-            'ry': 7, 'ery': 7, 's': 7, 'es': 7, 'dry': 7, 'k': 7, 't': 7,
+            'r': 0, 'ir': 0, 'air': 0, 'aiir': 0, 'dar': 0, 'dor': 0, 'dir': 0, 'kar': 0, 'tar': 0, 'par': 0, 'lar': 0, 'lor': 0,
+            'l': 1, 'il': 1, 'ail': 1, 'aiil': 1, 'dal': 1, 'dol': 1, 'dil': 1, 'kal': 1, 'tal': 1, 'kol': 1, 'tol': 1, 'lal': 1, 'lol': 1, 'chol': 1,
+            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2, 'din': 2, 'diin': 2, 'kain': 2, 'tain': 2, 'lain': 2, 'am': 2, 'om': 2, 'im': 2,
+            'ain': 3, 'aiin': 3, 'aiiin': 3, 'oin': 3, 'oiin': 3, 'dain': 3, 'daiin': 3, 'kaiin': 3, 'taiin': 3, 'laiin': 3, 'saiin': 3,
+            'y': 4, 'ey': 4, 'eey': 4, 'chy': 4, 'shy': 4, 'ky': 4, 'ty': 4, 'py': 4, 'ckhy': 4, 'cthy': 4, 'cphy': 4, 'keey': 4, 'teey': 4, 'key': 4, 'tey': 4, 'kchy': 4, 'tchy': 4, 'pchy': 4, 'ckhey': 4, 'cthey': 4, 'chey': 4, 'shey': 4,
+            'dy': 5, 'edy': 5, 'eedy': 5, 'chdy': 5, 'shdy': 5, 'kdy': 5, 'tdy': 5, 'd': 5, 'ed': 5, 'eed': 5, 'kedy': 5, 'tedy': 5, 'keedy': 5, 'teedy': 5, 'dchy': 5, 'lody': 5, 'keody': 5,
+            'ly': 6, 'ely': 6, 'dly': 6, 'ldy': 6, 'aldy': 6, 'oldy': 6, 'ls': 6,
+            'ry': 7, 'ery': 7, 's': 7, 'es': 7, 'dry': 7, 'k': 7, 't': 7, 'p': 7,
         }
 
 
@@ -74,10 +75,10 @@ class RosetteVolvelleCodec:
             'o': 1, 'ol': 1, 'or': 1,
             'qo': 2, 'qol': 2, 'qor': 2,
             'q': 3, 'qa': 3, 'qe': 3,
-            'd': 4, 'da': 4, 'do': 4, 'de': 4,
+            'd': 4, 'da': 4, 'do': 4, 'de': 4, 'dy': 4,
             'y': 5, 'yo': 5, 'ya': 5, 'yt': 5, 'yk': 5,
-            'so': 6, 'sa': 6, 'l': 6, 'al': 6, 'ar': 6,
-            'to': 7, 'ta': 7, 'po': 7, 'fo': 7,
+            'so': 6, 'sa': 6, 'l': 6, 'al': 6, 'ar': 6, 'r': 6, 's': 6,
+            'to': 7, 'ta': 7, 'po': 7, 'fo': 7, 'c': 7,
         }
 
         self.SHORT_GALLOWS = {'k', 't', 'p', 'f', 'cph', 'cth', 'ckh', 'cfh'}
