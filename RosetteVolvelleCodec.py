@@ -78,8 +78,9 @@ class RosetteVolvelleCodec:
             'd': 4, 'da': 4, 'do': 4, 'de': 4, 'dy': 4,
             'y': 5, 'yo': 5, 'ya': 5, 'yt': 5, 'yk': 5,
             'so': 6, 'sa': 6, 'l': 6, 'al': 6, 'ar': 6, 'r': 6, 's': 6,
-            'to': 7, 'ta': 7, 'po': 7, 'fo': 7, 'c': 7,
+            'to': 7, 'ta': 7, 'po': 7, 'fo': 7,
         }
+
 
         self.SHORT_GALLOWS = {'k', 't', 'p', 'f', 'cph', 'cth', 'ckh', 'cfh'}
 

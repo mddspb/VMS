@@ -1,0 +1,176 @@
+import math
+import random
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+from RosetteVolvelleCodec import RosetteVolvelleCodec
+
+# Эталонная частотность и лог-вероятности латинских биграмм (медицинская/ботаническая латынь XV в.)
+LATIN_FREQ = {
+    'E': 0.115, 'I': 0.105, 'A': 0.088, 'U': 0.082, 'T': 0.080, 'S': 0.075,
+    'R': 0.065, 'N': 0.062, 'O': 0.055, 'M': 0.052, 'C': 0.042, 'L': 0.036,
+    'P': 0.030, 'D': 0.028, 'B': 0.016, 'Q': 0.015, 'G': 0.014, 'F': 0.012,
+    'H': 0.008, 'X': 0.004, 'Z': 0.001, 'K': 0.001
+}
+ALPHABET = sorted(LATIN_FREQ.keys())
+
+TOP_LATIN_BIGRAMS = {
+    'QU': 3.2, 'ET': 2.6, 'IN': 2.5, 'ER': 2.4, 'ES': 2.3, 'IS': 2.3,
+    'AT': 2.2, 'EN': 2.2, 'TI': 2.2, 'US': 2.2, 'UM': 2.2, 'OR': 2.1,
+    'AR': 2.0, 'RE': 2.0, 'NT': 2.0, 'TE': 2.0, 'IT': 1.9, 'AL': 1.9,
+    'AN': 1.9, 'ON': 1.9, 'TA': 1.8, 'RA': 1.8, 'DE': 1.8, 'AD': 1.8,
+    'PER': 1.8, 'CO': 1.7, 'SE': 1.7, 'NE': 1.7, 'AM': 1.7, 'EM': 1.7,
+    'UA': 2.0, 'UI': 1.9, 'UE': 1.9, 'IA': 1.6, 'IO': 1.6, 'IU': 1.6,
+    'RI': 1.7, 'RO': 1.7, 'LA': 1.6, 'LI': 1.6, 'LE': 1.6, 'LU': 1.5,
+    'CA': 1.6, 'CU': 1.6, 'BA': 1.5, 'AQU': 2.5
+}
+
+FORBIDDEN_BIGRAMS = {
+    'QQ', 'QX', 'QZ', 'QJ', 'QK', 'BQ', 'FQ', 'GQ', 'HQ', 'KQ', 'PQ', 'VQ', 'XQ', 'ZQ',
+    'XX', 'ZZ', 'KK', 'HH', 'WW', 'BX', 'CX', 'DX', 'FX', 'GX', 'HX', 'PX', 'TX', 'VX',
+    'KZ', 'TZ', 'PZ', 'FZ', 'GZ', 'HZ'
+}
+
+
+def build_bigram_matrix():
+    mat = {}
+    for a in ALPHABET:
+        for b in ALPHABET:
+            bg = a + b
+            if bg in FORBIDDEN_BIGRAMS:
+                mat[bg] = -4.5
+            elif bg in TOP_LATIN_BIGRAMS:
+                mat[bg] = TOP_LATIN_BIGRAMS[bg]
+            else:
+                mat[bg] = math.log(LATIN_FREQ[a] * LATIN_FREQ[b] + 1e-6) + 5.5
+    return mat
+
+
+BIGRAM_SCORE = build_bigram_matrix()
+
+
+def compute_ic(seq):
+    n = len(seq)
+    if n < 2:
+        return 0.0
+    cnt = Counter(seq)
+    return sum(c * (c - 1) for c in cnt.values()) / (n * (n - 1))
+
+
+def extract_section_nodes(corpus_path: Path, target_section: str = "basins"):
+    codec = RosetteVolvelleCodec(use_rosette_graph=False)
+    line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
+    nodes = []
+
+    with corpus_path.open("r", encoding="utf-8", errors="ignore") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            m = line_pattern.match(line)
+            if not m:
+                continue
+            folio, locus, trans, raw = m.groups()
+            if trans and trans != "H":
+                continue
+
+            f_num = int(re.search(r"\d+", folio).group())
+            sec = "basins" if 75 <= f_num <= 84 else ("zodiac" if 67 <= f_num <= 73 else "other")
+
+            is_para = (",@P" in locus) or ("<%>" in raw)
+            has_end = "<$>" in raw
+            clean = re.sub(r"\{[^}]*\}", "", raw)
+            clean = re.sub(r"<[^>]*>", "", clean)
+            clean = re.sub(r"\[([^:\]]+):[^\]]+\]", r"\1", clean)
+            clean = re.sub(r"[.,]+", " ", clean)
+            words = re.findall(r"[a-zA-Z]+", clean)
+            if not words:
+                continue
+
+            for idx, w in enumerate(words):
+                low = w.lower()
+                is_new = is_para and (idx == 0)
+                starts_g = any(
+                    low.startswith(g) or any(low.startswith(p + g) for p in ("o", "qo", "q", "d", "y"))
+                    for g in ("k", "t", "p", "f", "cph", "cth", "ckh", "cfh")
+                )
+                try:
+                    dec = codec.decode_word(
+                        w,
+                        is_new_entry=is_new,
+                        is_long_gallows=is_new and starts_g and len(low) > 3,
+                        is_line_end=idx == len(words) - 1,
+                    )
+                except ValueError:
+                    continue
+                if not dec.get("is_control") and dec["node_id"] is not None:
+                    if target_section == "all" or sec == target_section:
+                        nodes.append(dec["node_id"])
+            if has_end:
+                codec.shift_soft()
+
+    return nodes
+
+
+def optimize_homophonic_key(node_stream: list, steps: int = 25000, seed: int = 42):
+    random.seed(seed)
+    # Инициализируем 216 узлов пропорционально частотам латинского алфавита
+    pool = []
+    for ch, freq in LATIN_FREQ.items():
+        pool.extend([ch] * max(1, round(freq * 216)))
+    while len(pool) < 216:
+        pool.append('E')
+    pool = pool[:216]
+    random.shuffle(pool)
+    key = list(pool)
+
+    # Предрасчет пар соседних узлов для мгновенной оценки биграмм
+    pair_counts = Counter(zip(node_stream[:-1], node_stream[1:]))
+
+    def eval_key(k):
+        total = 0.0
+        for (u, v), cnt in pair_counts.items():
+            total += cnt * BIGRAM_SCORE[k[u] + k[v]]
+        return total
+
+    cur_score = eval_key(key)
+    best_key = list(key)
+    best_score = cur_score
+
+    for step in range(steps):
+        temp = max(0.05, 2.5 * (1.0 - step / steps))
+        i, j = random.sample(range(216), 2)
+        if key[i] == key[j]:
+            continue
+        key[i], key[j] = key[j], key[i]
+        new_score = eval_key(key)
+        delta = new_score - cur_score
+        if delta > 0 or random.random() < math.exp(delta / temp):
+            cur_score = new_score
+            if new_score > best_score:
+                best_score = new_score
+                best_key = list(key)
+        else:
+            key[i], key[j] = key[j], key[i]
+
+    decoded_chars = [best_key[n] for n in node_stream]
+    return "".join(decoded_chars), best_score / max(1, len(node_stream)), compute_ic(decoded_chars), best_key
+
+
+if __name__ == "__main__":
+    c_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
+    basins_nodes = extract_section_nodes(c_path, target_section="basins")
+    print(f"Извлечено узлов VALVA в секции бассейнов (f75-f84): {len(basins_nodes)}")
+
+    real_text, real_bg, real_ic, _ = optimize_homophonic_key(basins_nodes, steps=30000, seed=42)
+    print(f"\n[РЕАЛЬНЫЙ ПОТОК] Средний балл биграмм = {real_bg:.4f} | Итоговый IC = {real_ic:.5f}")
+    print(f"Образец текста (первые 300 символов):\n{real_text[:300]}\n")
+
+    # Контрольный прогон на перемешанном потоке тех же узлов (защита от переобучения)
+    shuffled_nodes = list(basins_nodes)
+    random.seed(123)
+    random.shuffle(shuffled_nodes)
+    rand_text, rand_bg, rand_ic, _ = optimize_homophonic_key(shuffled_nodes, steps=30000, seed=42)
+    print(f"[СЛУЧАЙНЫЙ КОНТРОЛЬ] Средний балл биграмм = {rand_bg:.4f} | Итоговый IC = {rand_ic:.5f}")
+    print(f"Образец контроля (первые 300 символов):\n{rand_text[:300]}")
