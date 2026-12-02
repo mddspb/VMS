@@ -83,6 +83,8 @@ class RosetteVolvelleCodec:
 
 
         self.SHORT_GALLOWS = {'k', 't', 'p', 'f', 'cph', 'cth', 'ckh', 'cfh'}
+        self.GALLOWS_SELECTORS = {'k': 0, 't': 1, 'p': 2, 'f': 3}
+        self.COMPOUND_GALLOWS = {'ckh': 0, 'cth': 1, 'cph': 2, 'cfh': 3}
 
         self.STOPPERS = [
             {'name': 'N_male_V', 'arms': 'V', 'angle': 0},
@@ -90,7 +92,8 @@ class RosetteVolvelleCodec:
             {'name': 'S_female_V', 'arms': 'V', 'angle': 180},
             {'name': 'E_male_ball', 'arms': 'ball', 'angle': 270},
         ]
-        self.STOPPER_PERIOD = 17
+        # Поворот на 1 деление после каждого слова
+        self.STOPPER_PERIOD = 1
 
         self._step_counter = 0
         self._stopper_index = 0
@@ -101,27 +104,55 @@ class RosetteVolvelleCodec:
         self.REV_R3 = {0: 'a', 1: 'e', 2: ''}
         self.REV_R4 = {0: 'r', 1: 'l', 2: 'in', 3: 'aiin', 4: 'y', 5: 'dy', 6: 'ly', 7: 'ry'}
 
-    # ---------- УПРАВЛЕНИЕ: три уровня сброса ----------
+    # ---------- УПРАВЛЕНИЕ: виселицы-селекторы и финальные ограничители ----------
 
-    def reset_full(self):
-        """Полный сброс на Север (0°) и в центральную розетку (4)."""
+    def reset_full(self, stopper_idx: int = 0, to_center: bool = True):
+        """Установка вольвеллы на заданный стопор (0..3) и при необходимости в центральную розетку (4)."""
         self._step_counter = 0
-        self._stopper_index = 0
-        self._current_rosette = 4
+        self._stopper_index = stopper_idx % 4
+        if to_center:
+            self._current_rosette = 4
+
+    def detect_gallows_command(self, word: str) -> tuple[int | None, bool]:
+        """Возвращает (stopper_idx, is_compound) по виселице в слове или (None, False)."""
+        w = word.lower().strip()
+        for comp, st_idx in self.COMPOUND_GALLOWS.items():
+            if comp in w:
+                return st_idx, True
+        for g_char, st_idx in self.GALLOWS_SELECTORS.items():
+            if w.startswith(g_char) or (len(w) > 2 and w[1] == g_char and w[0] in 'oqdys'):
+                return st_idx, False
+        return None, False
+
+    def apply_line_terminal(self, last_word: str) -> str:
+        """
+        Применяет правило финального ограничителя последнего слова в строке:
+        - HOLD (-m, -n, -g): заморозка стопора и розетки для следующей строки
+        - SHIFT_BUS (-r, -l, -s): переход по мосту графа 3x3 в соседнюю розетку
+        - STEP (-y и др.): штатный перевод строки (+1 стопор)
+        """
+        w = last_word.lower().strip()
+        if w.endswith(('m', 'g', 'n')):
+            return 'HOLD'
+        if w.endswith(('r', 'l', 's')):
+            if self.use_rosette_graph:
+                neighbors = sorted(self.ROSETTE_ADJACENCY[self._current_rosette])
+                self._current_rosette = neighbors[self._step_counter % len(neighbors)]
+            return 'SHIFT_BUS'
+        self._stopper_index = (self._stopper_index + 1) % 4
+        return 'STEP'
 
     def shift_soft(self):
         """Мягкий сдвиг на маркере конца блока <$>: щелчок на следующий стопор."""
         self._stopper_index = (self._stopper_index + 1) % 4
-        self._step_counter = (self._step_counter // self.STOPPER_PERIOD + 1) * self.STOPPER_PERIOD
+        self._step_counter += 1
 
     def line_reset(self):
-        """Перевод каретки по финальному 'm': выравнивание на границу ближайшего стопора."""
-        if self._step_counter % self.STOPPER_PERIOD != 0:
-            self._step_counter = (self._step_counter // self.STOPPER_PERIOD + 1) * self.STOPPER_PERIOD
-            self._stopper_index = (self._stopper_index + 1) % 4
+        """Фиксация каретки на изолированном токене 'm' (режим HOLD)."""
+        pass
 
     def reset(self):
-        self.reset_full()
+        self.reset_full(stopper_idx=0, to_center=True)
 
     # ---------- ЭТАП 1: ГРАФ 9 РОЗЕТОК ----------
 
@@ -218,7 +249,6 @@ class RosetteVolvelleCodec:
         }
 
     # ---------- ПОЛНЫЙ ПРОХОД (ДЕКОДИРОВАНИЕ) ----------
-
     def decode_word(
         self,
         word: str,
@@ -229,9 +259,12 @@ class RosetteVolvelleCodec:
         raw = word.lower().strip()
         was_reset = False
         had_line_m = False
+        terminal_action = ''
 
-        if is_new_entry and is_long_gallows:
-            self.reset_full()
+        # 1. Начало строки/абзаца: проверяем, задаёт ли виселица начальный стопор и центр розетки
+        g_stopper, is_compound = self.detect_gallows_command(raw)
+        if g_stopper is not None and (is_new_entry or is_long_gallows):
+            self.reset_full(stopper_idx=g_stopper, to_center=is_compound)
             was_reset = True
 
         payload = raw
@@ -252,6 +285,7 @@ class RosetteVolvelleCodec:
                 'label': '[m]',
                 'was_reset': False,
                 'had_line_m': True,
+                'terminal_action': 'HOLD',
                 'is_control': True,
             }
 
@@ -259,12 +293,9 @@ class RosetteVolvelleCodec:
         current_stopper_idx = self._stopper_index
         stopper = self.STOPPERS[current_stopper_idx]
 
+        # 2. Внутри строки: после каждого слова вольвелла поворачивается на +1 деление
         self._step_counter += 1
-        if self._step_counter % self.STOPPER_PERIOD == 0:
-            self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
-
-        if had_line_m:
-            self.line_reset()
+        self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
 
         w = payload
         prefix = ''
@@ -285,6 +316,10 @@ class RosetteVolvelleCodec:
             else f"VALVA_{final_node_id:03d}[M{r1}]"
         )
 
+        # 3. Конец строки: применяем правило финального ограничителя (HOLD / SHIFT_BUS / STEP)
+        if is_line_end:
+            terminal_action = self.apply_line_terminal(raw)
+
         return {
             'word': raw,
             'payload': payload,
@@ -297,6 +332,7 @@ class RosetteVolvelleCodec:
             'label': label,
             'was_reset': was_reset,
             'had_line_m': had_line_m,
+            'terminal_action': terminal_action,
             'is_control': False,
         }
 
@@ -391,12 +427,8 @@ def analyze_corpus(corpus_path: Path):
                 is_new_entry = is_paragraph_start and (word_index_in_line == 0)
                 is_line_end = (idx == last_idx)
 
-                starts_with_gallows = any(
-                    tok.lower().startswith(g) or
-                    any(tok.lower().startswith(p + g) for p in ('o', 'qo', 'q', 'd', 'y'))
-                    for g in ('k', 't', 'p', 'f', 'cph', 'cth', 'ckh', 'cfh')
-                )
-                is_long_gallows = is_new_entry and starts_with_gallows and len(tok) > 3
+                g_st, _ = codec.detect_gallows_command(tok)
+                is_long_gallows = (word_index_in_line == 0) and (g_st is not None)
 
                 try:
                     dec = codec.decode_word(
