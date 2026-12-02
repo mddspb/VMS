@@ -1,194 +1,26 @@
 {
-  "total_words_processed": 32598,
-  "skipped_unknown_zones": 5216,
-  "unique_skipped_words": 4146,
+  "total_words_processed": 33507,
+  "skipped_unknown_zones": 4307,
+  "unique_skipped_words": 3717,
   "most_common_skipped_words": [
-    {
-      "word": "chokaiin",
-      "count": 15
-    },
     {
       "word": "chokchy",
       "count": 14
-    },
-    {
-      "word": "chekal",
-      "count": 12
-    },
-    {
-      "word": "v",
-      "count": 12
-    },
-    {
-      "word": "chokeey",
-      "count": 11
     },
     {
       "word": "checkhey",
       "count": 11
     },
     {
-      "word": "chotar",
-      "count": 11
-    },
-    {
-      "word": "chotaiin",
-      "count": 10
-    },
-    {
-      "word": "choldy",
-      "count": 10
-    },
-    {
-      "word": "rchedy",
-      "count": 10
-    },
-    {
-      "word": "qokaldy",
-      "count": 10
-    },
-    {
-      "word": "chekar",
-      "count": 10
-    },
-    {
-      "word": "chokain",
-      "count": 10
-    },
-    {
-      "word": "x",
-      "count": 10
-    },
-    {
       "word": "chotchy",
       "count": 9
-    },
-    {
-      "word": "chekaiin",
-      "count": 9
-    },
-    {
-      "word": "okaldy",
-      "count": 9
-    },
-    {
-      "word": "choteey",
-      "count": 9
-    },
-    {
-      "word": "sholdy",
-      "count": 8
-    },
-    {
-      "word": "chekain",
-      "count": 8
-    },
-    {
-      "word": "chotey",
-      "count": 8
     },
     {
       "word": "shokchy",
       "count": 8
     },
     {
-      "word": "chotol",
-      "count": 8
-    },
-    {
-      "word": "otoldy",
-      "count": 8
-    },
-    {
-      "word": "rchey",
-      "count": 8
-    },
-    {
-      "word": "chepy",
-      "count": 8
-    },
-    {
-      "word": "chotal",
-      "count": 8
-    },
-    {
-      "word": "otaldy",
-      "count": 8
-    },
-    {
-      "word": "shek",
-      "count": 8
-    },
-    {
-      "word": "chekey",
-      "count": 7
-    },
-    {
-      "word": "schedy",
-      "count": 7
-    },
-    {
-      "word": "chokey",
-      "count": 7
-    },
-    {
-      "word": "koldy",
-      "count": 7
-    },
-    {
-      "word": "chokar",
-      "count": 7
-    },
-    {
-      "word": "schey",
-      "count": 6
-    },
-    {
-      "word": "sshey",
-      "count": 6
-    },
-    {
-      "word": "cheokeey",
-      "count": 6
-    },
-    {
-      "word": "cheoldy",
-      "count": 6
-    },
-    {
-      "word": "shekeey",
-      "count": 6
-    },
-    {
-      "word": "chek",
-      "count": 6
-    },
-    {
-      "word": "okoldy",
-      "count": 6
-    },
-    {
-      "word": "chetar",
-      "count": 6
-    },
-    {
       "word": "okalal",
-      "count": 6
-    },
-    {
-      "word": "cheekey",
-      "count": 6
-    },
-    {
-      "word": "chokal",
-      "count": 6
-    },
-    {
-      "word": "chekeey",
-      "count": 6
-    },
-    {
-      "word": "rshedy",
       "count": 6
     },
     {
@@ -196,19 +28,187 @@
       "count": 6
     },
     {
-      "word": "shok",
+      "word": "chopchy",
       "count": 5
     },
     {
-      "word": "chok",
+      "word": "chokeody",
       "count": 5
+    },
+    {
+      "word": "chep",
+      "count": 5
+    },
+    {
+      "word": "chokor",
+      "count": 5
+    },
+    {
+      "word": "shekchy",
+      "count": 5
+    },
+    {
+      "word": "pchdair",
+      "count": 5
+    },
+    {
+      "word": "dairal",
+      "count": 5
+    },
+    {
+      "word": "c",
+      "count": 5
+    },
+    {
+      "word": "chockhey",
+      "count": 5
+    },
+    {
+      "word": "chekchy",
+      "count": 5
+    },
+    {
+      "word": "okechedy",
+      "count": 5
+    },
+    {
+      "word": "otaram",
+      "count": 5
+    },
+    {
+      "word": "cholkaiin",
+      "count": 5
+    },
+    {
+      "word": "otarar",
+      "count": 5
+    },
+    {
+      "word": "chydaiin",
+      "count": 4
+    },
+    {
+      "word": "chokeo",
+      "count": 4
+    },
+    {
+      "word": "chotchey",
+      "count": 4
+    },
+    {
+      "word": "cholaiin",
+      "count": 4
+    },
+    {
+      "word": "chols",
+      "count": 4
+    },
+    {
+      "word": "cholor",
+      "count": 4
+    },
+    {
+      "word": "oeear",
+      "count": 4
+    },
+    {
+      "word": "chsey",
+      "count": 4
+    },
+    {
+      "word": "chyty",
+      "count": 4
+    },
+    {
+      "word": "otydy",
+      "count": 4
+    },
+    {
+      "word": "dchokchy",
+      "count": 4
+    },
+    {
+      "word": "dydy",
+      "count": 4
+    },
+    {
+      "word": "dyky",
+      "count": 4
+    },
+    {
+      "word": "chodchy",
+      "count": 4
+    },
+    {
+      "word": "shosaiin",
+      "count": 4
+    },
+    {
+      "word": "chetchy",
+      "count": 4
+    },
+    {
+      "word": "cholody",
+      "count": 4
+    },
+    {
+      "word": "chocthey",
+      "count": 4
+    },
+    {
+      "word": "chepchy",
+      "count": 4
+    },
+    {
+      "word": "chokeol",
+      "count": 4
+    },
+    {
+      "word": "chotor",
+      "count": 4
+    },
+    {
+      "word": "cholky",
+      "count": 4
+    },
+    {
+      "word": "chokchol",
+      "count": 4
+    },
+    {
+      "word": "cheoar",
+      "count": 4
+    },
+    {
+      "word": "otalal",
+      "count": 4
+    },
+    {
+      "word": "chotam",
+      "count": 4
+    },
+    {
+      "word": "otalor",
+      "count": 4
+    },
+    {
+      "word": "otalam",
+      "count": 4
+    },
+    {
+      "word": "okeear",
+      "count": 4
+    },
+    {
+      "word": "otalaiin",
+      "count": 4
     }
   ],
-  "total_full_resets_long_gallows": 500,
+  "total_full_resets_long_gallows": 506,
   "total_soft_shifts_on_end_marker": 736,
-  "total_line_resets_on_m": 715,
-  "unique_valve_ids_in_basins": 69,
-  "unique_node_ids_in_zodiac": 69,
+  "total_line_resets_on_m": 718,
+  "unique_valve_ids_in_basins": 73,
+  "unique_node_ids_in_zodiac": 70,
   "shared_valve_ids_between_basins_and_zodiac": [
     {
       "node_id": 3,
@@ -222,7 +222,7 @@
       "valve_code": "VALVA_034",
       "canonical_word": "otein",
       "count_in_basins": 1,
-      "count_in_zodiac": 1
+      "count_in_zodiac": 2
     },
     {
       "node_id": 35,
@@ -362,6 +362,13 @@
       "valve_code": "VALVA_127",
       "canonical_word": "ochary",
       "count_in_basins": 2,
+      "count_in_zodiac": 1
+    },
+    {
+      "node_id": 130,
+      "valve_code": "VALVA_130",
+      "canonical_word": "ochein",
+      "count_in_basins": 1,
       "count_in_zodiac": 1
     },
     {
@@ -579,6 +586,14 @@
         "stopper": "W_female_45"
       },
       {
+        "locus": "34,@Ln",
+        "word": "rkal",
+        "payload": "rkal",
+        "code": "0.7.0.1",
+        "valve_id": "VALVA_007",
+        "stopper": "S_female_V"
+      },
+      {
         "locus": "35,+Ln",
         "word": "ykedy",
         "payload": "ykedy",
@@ -668,6 +683,14 @@
       }
     ],
     "f77r": [
+      {
+        "locus": "1,@Ln",
+        "word": "darchdar",
+        "payload": "darchdar",
+        "code": "4.5.2.0",
+        "valve_id": "VALVA_028[M4]",
+        "stopper": "N_male_V"
+      },
       {
         "locus": "2,+Lt",
         "word": "olkchs",
@@ -903,6 +926,14 @@
         "stopper": "N_male_V"
       },
       {
+        "locus": "37,@Ln",
+        "word": "okaldy",
+        "payload": "okaldy",
+        "code": "1.0.2.6",
+        "valve_id": "VALVA_049",
+        "stopper": "N_male_V"
+      },
+      {
         "locus": "38,@Lt",
         "word": "darary",
         "payload": "darary",
@@ -972,8 +1003,8 @@
         "locus": "39,@Ln",
         "word": "olkeedy",
         "payload": "olkeedy",
-        "code": "1.0.2.5",
-        "valve_id": "VALVA_129",
+        "code": "1.0.0.5",
+        "valve_id": "VALVA_113",
         "stopper": "E_male_ball"
       },
       {
@@ -982,6 +1013,14 @@
         "payload": "okain",
         "code": "1.0.2.3",
         "valve_id": "VALVA_127",
+        "stopper": "E_male_ball"
+      },
+      {
+        "locus": "45,@Lt",
+        "word": "okoldy",
+        "payload": "okoldy",
+        "code": "1.0.2.6",
+        "valve_id": "VALVA_130",
         "stopper": "E_male_ball"
       },
       {
@@ -1044,6 +1083,14 @@
         "payload": "or",
         "code": "1.7.0.0",
         "valve_id": "VALVA_033",
+        "stopper": "S_female_V"
+      },
+      {
+        "locus": "2,@Ln",
+        "word": "shekar",
+        "payload": "shekar",
+        "code": "0.5.2.0",
+        "valve_id": "VALVA_190",
         "stopper": "S_female_V"
       },
       {
