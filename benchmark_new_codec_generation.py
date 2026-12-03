@@ -51,6 +51,7 @@ def calc_text_metrics(words: list[str]) -> dict:
     }
 
 def run_generation_benchmark(corpus_path: Path):
+    dec_rng = random.Random(42)
     line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
     real_words = []
 
@@ -86,7 +87,7 @@ def run_generation_benchmark(corpus_path: Path):
                 enc_codec.apply_control_token(w)
                 reconstructed.append(w)
             else:
-                gen_w = enc_codec.encode_node(d["node_id"], prefix_mod=d["prefix_mod"], stateful=True)
+                gen_w = enc_codec.encode_node(d["node_id"], prefix_mod=d["prefix_mod"], stateful=True, homophonic=True, rng=dec_rng)
                 reconstructed.append(gen_w)
         except ValueError:
             pass
@@ -122,7 +123,7 @@ def run_generation_benchmark(corpus_path: Path):
         p_mod = rng.choice(prefix_weights)
         shift = (p_mod + gen_codec._stopper_index) % 8
         target_node = (base_node + shift * 27) % 216
-        w_gen = gen_codec.encode_node(target_node, prefix_mod=p_mod, stateful=True)
+        w_gen = gen_codec.encode_node(target_node, prefix_mod=p_mod, stateful=True, homophonic=True, rng=rng)
         synthetic.append(w_gen)
 
     synth_stats = calc_text_metrics(synthetic)

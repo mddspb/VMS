@@ -133,6 +133,45 @@ class RosetteVolvelleCodec:
         self.REV_R3 = {0: 'a', 1: 'e', 2: ''}
         self.REV_R4 = {0: 'r', 1: 'l', 2: 'in', 3: 'aiin', 4: 'y', 5: 'dy', 6: 'ly', 7: 'ry'}
 
+        # Омофонические корзины для генерации живого текста писца (с весами аллографов)
+        self.HOMOPHONES_R1 = {
+            0: [('', 10)],
+            1: [('o', 6), ('ol', 2), ('or', 2)],
+            2: [('qo', 7), ('qol', 2), ('qor', 1)],
+            3: [('q', 5), ('qa', 3), ('qe', 2)],
+            4: [('d', 5), ('da', 3), ('do', 1), ('de', 1)],
+            5: [('y', 5), ('yo', 2), ('ya', 1), ('yt', 1), ('yk', 1)],
+            6: [('al', 3), ('ar', 3), ('so', 2), ('sa', 1), ('l', 1)],
+            7: [('to', 4), ('ta', 3), ('po', 2), ('fo', 1)],
+        }
+        self.HOMOPHONES_R2 = {
+            0: [('k', 5), ('ckh', 2), ('chk', 1), ('kch', 1), ('lk', 1)],
+            1: [('t', 5), ('cth', 2), ('cht', 1), ('tch', 1), ('lt', 1)],
+            2: [('p', 5), ('cph', 2), ('chp', 1), ('pch', 1), ('lp', 1)],
+            3: [('f', 5), ('cfh', 2), ('chf', 1), ('fch', 1), ('lf', 1)],
+            4: [('', 6), ('q', 2), ('cth', 1), ('ckh', 1)],
+            5: [('ch', 6), ('sh', 4), ('lch', 1), ('rch', 1)],
+            6: [('l', 10)],
+            7: [('r', 10)],
+            8: [('d', 6), ('s', 4), ('shd', 1)],
+        }
+        self.HOMOPHONES_R3 = {
+            0: [('a', 4), ('o', 4), ('ol', 1), ('or', 1), ('al', 1), ('ar', 1), ('eo', 1)],
+            1: [('e', 4), ('ee', 3), ('ed', 2), ('ey', 1), ('eol', 1), ('eee', 1)],
+            2: [('', 7), ('i', 2), ('ai', 2), ('ii', 1)],
+        }
+        self.HOMOPHONES_R4 = {
+            0: [('r', 4), ('ar', 3), ('or', 2), ('air', 2), ('dar', 1), ('kar', 1)],
+            1: [('l', 3), ('ol', 3), ('al', 3), ('chol', 2), ('dal', 1), ('kal', 1)],
+            2: [('in', 4), ('iin', 3), ('am', 2), ('om', 1), ('din', 1)],
+            3: [('aiin', 5), ('daiin', 4), ('ain', 2), ('kaiin', 1), ('saiin', 1)],
+            4: [('y', 4), ('ey', 3), ('chy', 2), ('shy', 2), ('ky', 1), ('chey', 1), ('shey', 1)],
+            5: [('dy', 4), ('edy', 3), ('eedy', 2), ('chdy', 2), ('shdy', 2), ('kedy', 1)],
+            6: [('ly', 4), ('ldy', 3), ('aldy', 2), ('oldy', 1), ('dly', 1)],
+            7: [('s', 4), ('ry', 3), ('es', 2), ('ery', 2), ('k', 1)],
+        }
+
+
     # ---------- УПРАВЛЕНИЕ: виселицы-селекторы и финальные ограничители ----------
 
     def reset_full(self, stopper_idx: int = 0, to_center: bool = True):
@@ -432,7 +471,20 @@ class RosetteVolvelleCodec:
 
     # ---------- ОБРАТНОЕ ПРЕОБРАЗОВАНИЕ (БИЕКЦИЯ) ----------
 
-    def encode_node(self, target_node_id: int, prefix_mod: int = 1, stateful: bool = True) -> str:
+    def _pick_homophone(self, table: dict, slot: int, rng) -> str:
+        choices = table.get(slot, [('', 1)])
+        tokens = [t for t, _ in choices]
+        weights = [w for _, w in choices]
+        return rng.choices(tokens, weights=weights, k=1)[0]
+
+    def encode_node(
+        self,
+        target_node_id: int,
+        prefix_mod: int = 1,
+        stateful: bool = True,
+        homophonic: bool = False,
+        rng=None,
+    ) -> str:
         if stateful:
             shift = (prefix_mod + self._stopper_index) % 8
             base_node_id = (target_node_id - shift * 27) % 216
@@ -446,7 +498,22 @@ class RosetteVolvelleCodec:
         rem = base_node_id % 24
         r3 = rem // 8
         r4 = rem % 8
-        return f"{self.REV_R1.get(prefix_mod, 'o')}{self.REV_R2[r2]}{self.REV_R3[r3]}{self.REV_R4[r4]}"
+
+        if not homophonic:
+            return f"{self.REV_R1.get(prefix_mod, 'o')}{self.REV_R2[r2]}{self.REV_R3[r3]}{self.REV_R4[r4]}"
+
+        import random
+        r_gen = rng or random
+        p1 = self._pick_homophone(self.HOMOPHONES_R1, prefix_mod, r_gen)
+        p2 = self._pick_homophone(self.HOMOPHONES_R2, r2, r_gen)
+        p3 = self._pick_homophone(self.HOMOPHONES_R3, r3, r_gen)
+        p4 = self._pick_homophone(self.HOMOPHONES_R4, r4, r_gen)
+
+        # Защита от невозможных в почерке стыков при случайной сборке омофонов
+        word = f"{p1}{p2}{p3}{p4}"
+        if not word:
+            word = "o"
+        return word
 
     def export_js_config(self, out_path: Path):
         config = {
