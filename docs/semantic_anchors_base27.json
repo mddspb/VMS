@@ -1,0 +1,3914 @@
+{
+  "zodiac_clean_medallions": {
+    "PISCES": {
+      "total_words": 35,
+      "enriched_bases": [
+        {
+          "base": "B25",
+          "lift": 4.3,
+          "count": 2
+        },
+        {
+          "base": "B11",
+          "lift": 4.0,
+          "count": 1
+        },
+        {
+          "base": "B13",
+          "lift": 3.92,
+          "count": 4
+        },
+        {
+          "base": "B24",
+          "lift": 3.0,
+          "count": 3
+        },
+        {
+          "base": "B22",
+          "lift": 2.3,
+          "count": 1
+        },
+        {
+          "base": "B15",
+          "lift": 2.2,
+          "count": 5
+        },
+        {
+          "base": "B14",
+          "lift": 1.9,
+          "count": 1
+        },
+        {
+          "base": "B02",
+          "lift": 1.72,
+          "count": 2
+        },
+        {
+          "base": "B08",
+          "lift": 1.58,
+          "count": 2
+        },
+        {
+          "base": "B09",
+          "lift": 1.55,
+          "count": 1
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f70v2",
+          "locus": "2,@Lz",
+          "words": [
+            "otalalg"
+          ],
+          "base_seq": [
+            "B04"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "3,&Lz",
+          "words": [
+            "ykary"
+          ],
+          "base_seq": [
+            "B22"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "4,&Lz",
+          "words": [
+            "otar"
+          ],
+          "base_seq": [
+            "B13"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "5,&Lz",
+          "words": [
+            "oty"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "6,&Lz",
+          "words": [
+            "oky",
+            "ody"
+          ],
+          "base_seq": [
+            "B20",
+            "B07"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "7,&Lz",
+          "words": [
+            "oty",
+            "ar"
+          ],
+          "base_seq": [
+            "B01",
+            "B15"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "8,&Lz",
+          "words": [
+            "okala"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "9,&Lz",
+          "words": [
+            "otody"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "10,&Lz",
+          "words": [
+            "otald"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "11,&Lz",
+          "words": [
+            "otaldar"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "12,&Lz",
+          "words": [
+            "okody"
+          ],
+          "base_seq": [
+            "B13"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "13,&Lz",
+          "words": [
+            "opysa"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "14,&Lz",
+          "words": [
+            "chy"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "15,&Lz",
+          "words": [
+            "otaly"
+          ],
+          "base_seq": [
+            "B11"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "16,&Lz",
+          "words": [
+            "otal",
+            "arar"
+          ],
+          "base_seq": [
+            "B14",
+            "B15"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "17,&Lz",
+          "words": [
+            "otaldy"
+          ],
+          "base_seq": [
+            "B19"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "18,&Lz",
+          "words": [
+            "okeoly"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "19,&Lz",
+          "words": [
+            "okydy"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "20,&Lz",
+          "words": [
+            "okees"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "22,@Lz",
+          "words": [
+            "otar",
+            "a"
+          ],
+          "base_seq": [
+            "B13",
+            "B15"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "23,&Lz",
+          "words": [
+            "otar",
+            "al"
+          ],
+          "base_seq": [
+            "B13",
+            "B15"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "24,&Lz",
+          "words": [
+            "otalar"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "25,&Lz",
+          "words": [
+            "otala"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "26,&Lz",
+          "words": [
+            "dolara"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "27,&Lz",
+          "words": [
+            "okara"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "28,&Lz",
+          "words": [
+            "oteosal"
+          ],
+          "base_seq": [
+            "B25"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "29,&Lz",
+          "words": [
+            "salols"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "30,&Lz",
+          "words": [
+            "okaldal"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "31,&Lz",
+          "words": [
+            "ykolaiin"
+          ],
+          "base_seq": [
+            "B18"
+          ]
+        },
+        {
+          "folio": "f70v2",
+          "locus": "33,@Lz",
+          "words": [
+            "otolal"
+          ],
+          "base_seq": [
+            "B25"
+          ]
+        }
+      ]
+    },
+    "ARIES": {
+      "total_words": 42,
+      "enriched_bases": [
+        {
+          "base": "B14",
+          "lift": 6.33,
+          "count": 4
+        },
+        {
+          "base": "B22",
+          "lift": 5.74,
+          "count": 3
+        },
+        {
+          "base": "B24",
+          "lift": 4.17,
+          "count": 5
+        },
+        {
+          "base": "B11",
+          "lift": 3.33,
+          "count": 1
+        },
+        {
+          "base": "B26",
+          "lift": 3.25,
+          "count": 1
+        },
+        {
+          "base": "B03",
+          "lift": 2.91,
+          "count": 3
+        },
+        {
+          "base": "B09",
+          "lift": 2.58,
+          "count": 2
+        },
+        {
+          "base": "B00",
+          "lift": 2.42,
+          "count": 3
+        },
+        {
+          "base": "B01",
+          "lift": 1.94,
+          "count": 3
+        },
+        {
+          "base": "B12",
+          "lift": 1.71,
+          "count": 2
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f70v1",
+          "locus": "2,@Lz",
+          "words": [
+            "otalchy",
+            "tar",
+            "a",
+            "dy"
+          ],
+          "base_seq": [
+            "B09",
+            "B04",
+            "B15",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "3,&Lz",
+          "words": [
+            "opchey",
+            "sal"
+          ],
+          "base_seq": [
+            "B14",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "4,&Lz",
+          "words": [
+            "otakaizan"
+          ],
+          "base_seq": [
+            "B26"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "5,&Lz",
+          "words": [
+            "okalal"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "6,&Lz",
+          "words": [
+            "otaly"
+          ],
+          "base_seq": [
+            "B11"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "7,&Lz",
+          "words": [
+            "oalcheg"
+          ],
+          "base_seq": [
+            "B22"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "8,&Lz",
+          "words": [
+            "otchodals"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "9,&Lz",
+          "words": [
+            "okolshy"
+          ],
+          "base_seq": [
+            "B12"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "10,&Lz",
+          "words": [
+            "otshshdy"
+          ],
+          "base_seq": [
+            "B18"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "11,&Lz",
+          "words": [
+            "otal",
+            "ypsharal"
+          ],
+          "base_seq": [
+            "B14",
+            "B22"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "13,@Lz",
+          "words": [
+            "okoly"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "14,&Lz",
+          "words": [
+            "otalaiin"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "15,&Lz",
+          "words": [
+            "oteo",
+            "alals",
+            "araly"
+          ],
+          "base_seq": [
+            "B24",
+            "B21",
+            "B21"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "16,&Lz",
+          "words": [
+            "oteoeey",
+            "otal",
+            "okealar"
+          ],
+          "base_seq": [
+            "B01",
+            "B14",
+            "B00"
+          ]
+        },
+        {
+          "folio": "f70v1",
+          "locus": "17,&Lz",
+          "words": [
+            "otear",
+            "araydy"
+          ],
+          "base_seq": [
+            "B05",
+            "B20"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "2,@Lz",
+          "words": [
+            "oteos",
+            "arar"
+          ],
+          "base_seq": [
+            "B12",
+            "B15"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "3,&Lz",
+          "words": [
+            "oklda"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "4,&Lz",
+          "words": [
+            "oteoaldy"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "5,&Lz",
+          "words": [
+            "oteolar"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "6,&Lz",
+          "words": [
+            "okeoaly"
+          ],
+          "base_seq": [
+            "B14"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "7,&Lz",
+          "words": [
+            "otaleky"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "8,&Lz",
+          "words": [
+            "otalsar"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "9,&Lz",
+          "words": [
+            "cheary"
+          ],
+          "base_seq": [
+            "B19"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "10,&Lz",
+          "words": [
+            "oteotey",
+            "rary"
+          ],
+          "base_seq": [
+            "B09",
+            "B22"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "11,&Lz",
+          "words": [
+            "otalaly"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "13,@Lz",
+          "words": [
+            "otolchdy"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "14,&Lz",
+          "words": [
+            "otoloara"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "15,&Lz",
+          "words": [
+            "oteeol"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "16,&Lz",
+          "words": [
+            "otolchd"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f71r",
+          "locus": "17,&Lz",
+          "words": [
+            "otaldar"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        }
+      ]
+    },
+    "TAURUS": {
+      "total_words": 45,
+      "enriched_bases": [
+        {
+          "base": "B10",
+          "lift": 4.8,
+          "count": 2
+        },
+        {
+          "base": "B11",
+          "lift": 3.11,
+          "count": 1
+        },
+        {
+          "base": "B26",
+          "lift": 3.04,
+          "count": 1
+        },
+        {
+          "base": "B12",
+          "lift": 2.4,
+          "count": 3
+        },
+        {
+          "base": "B00",
+          "lift": 2.26,
+          "count": 3
+        },
+        {
+          "base": "B03",
+          "lift": 1.81,
+          "count": 2
+        },
+        {
+          "base": "B15",
+          "lift": 1.71,
+          "count": 5
+        },
+        {
+          "base": "B25",
+          "lift": 1.67,
+          "count": 1
+        },
+        {
+          "base": "B13",
+          "lift": 1.52,
+          "count": 2
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f71v",
+          "locus": "2,@Lz",
+          "words": [
+            "char",
+            "aro"
+          ],
+          "base_seq": [
+            "B12",
+            "B15"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "3,&Lz",
+          "words": [
+            "chfaly"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "4,&Lz",
+          "words": [
+            "okolar"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "5,&Lz",
+          "words": [
+            "otchody"
+          ],
+          "base_seq": [
+            "B10"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "6,&Lz",
+          "words": [
+            "alcphy"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "7,&Lz",
+          "words": [
+            "otaiin"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "8,&Lz",
+          "words": [
+            "okaraiin"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "9,&Lz",
+          "words": [
+            "otar",
+            "ar",
+            "aly"
+          ],
+          "base_seq": [
+            "B13",
+            "B15",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "10,&Lz",
+          "words": [
+            "opalar",
+            "a",
+            "dan"
+          ],
+          "base_seq": [
+            "B21",
+            "B15",
+            "B06"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "11,&Lz",
+          "words": [
+            "opalor",
+            "ar"
+          ],
+          "base_seq": [
+            "B21",
+            "B15"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "13,@Lz",
+          "words": [
+            "ofao"
+          ],
+          "base_seq": [
+            "B26"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "14,&Lz",
+          "words": [
+            "otalody"
+          ],
+          "base_seq": [
+            "B10"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "15,&Lz",
+          "words": [
+            "otalaiin"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "16,&Lz",
+          "words": [
+            "otar",
+            "shar"
+          ],
+          "base_seq": [
+            "B13",
+            "B12"
+          ]
+        },
+        {
+          "folio": "f71v",
+          "locus": "17,&Lz",
+          "words": [
+            "sholshdy"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "2,@Lz",
+          "words": [
+            "oshodady"
+          ],
+          "base_seq": [
+            "B25"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "3,&Lz",
+          "words": [
+            "ch"
+          ],
+          "base_seq": [
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "4,&Lz",
+          "words": [
+            "oaiin",
+            "ar",
+            "ary"
+          ],
+          "base_seq": [
+            "B07",
+            "B15",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "5,&Lz",
+          "words": [
+            "okala"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "6,&Lz",
+          "words": [
+            "ytalshdy"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "7,&Lz",
+          "words": [
+            "char",
+            "alif"
+          ],
+          "base_seq": [
+            "B01",
+            "B11"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "8,&Lz",
+          "words": [
+            "otaraldy"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "9,&Lz",
+          "words": [
+            "otaiin",
+            "otain"
+          ],
+          "base_seq": [
+            "B16",
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "10,&Lz",
+          "words": [
+            "otalef",
+            "ys",
+            "aina"
+          ],
+          "base_seq": [
+            "B04",
+            "B04",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "11,&Lz",
+          "words": [
+            "ochol",
+            "shara"
+          ],
+          "base_seq": [
+            "B02",
+            "B12"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "13,@Lz",
+          "words": [
+            "ofaralar"
+          ],
+          "base_seq": [
+            "B18"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "14,&Lz",
+          "words": [
+            "otchoshy"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "15,&Lz",
+          "words": [
+            "otchdal"
+          ],
+          "base_seq": [
+            "B14"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "16,&Lz",
+          "words": [
+            "okeey",
+            "ary"
+          ],
+          "base_seq": [
+            "B04",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72r1",
+          "locus": "17,&Lz",
+          "words": [
+            "otainy"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        }
+      ]
+    },
+    "GEMINI": {
+      "total_words": 31,
+      "enriched_bases": [
+        {
+          "base": "B22",
+          "lift": 5.19,
+          "count": 2
+        },
+        {
+          "base": "B11",
+          "lift": 4.51,
+          "count": 1
+        },
+        {
+          "base": "B00",
+          "lift": 4.38,
+          "count": 4
+        },
+        {
+          "base": "B14",
+          "lift": 4.29,
+          "count": 2
+        },
+        {
+          "base": "B10",
+          "lift": 3.48,
+          "count": 1
+        },
+        {
+          "base": "B24",
+          "lift": 2.26,
+          "count": 2
+        },
+        {
+          "base": "B09",
+          "lift": 1.75,
+          "count": 1
+        },
+        {
+          "base": "B21",
+          "lift": 1.62,
+          "count": 2
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f72r2",
+          "locus": "1,@Lz",
+          "words": [
+            "ofchdamy"
+          ],
+          "base_seq": [
+            "B11"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "2,&Lz",
+          "words": [
+            "oklairdy"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "3,&Lz",
+          "words": [
+            "okara"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "4,&Lz",
+          "words": [
+            "okairy"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "5,&Lz",
+          "words": [
+            "okealar"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "7,@Lz",
+          "words": [
+            "otaraldy"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "8,&Lz",
+          "words": [
+            "okalar"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "9,&Lz",
+          "words": [
+            "okal"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "10,&Lz",
+          "words": [
+            "okaly"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "11,&Lz",
+          "words": [
+            "okal"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "12,&Lz",
+          "words": [
+            "okeey",
+            "ary"
+          ],
+          "base_seq": [
+            "B20",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "13,&Lz",
+          "words": [
+            "oteeary"
+          ],
+          "base_seq": [
+            "B12"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "14,&Lz",
+          "words": [
+            "otair",
+            "dy"
+          ],
+          "base_seq": [
+            "B13",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "15,&Lz",
+          "words": [
+            "okaircha"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "16,&Lz",
+          "words": [
+            "okeal"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "17,&Lz",
+          "words": [
+            "otar"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "18,&Lz",
+          "words": [
+            "okaly"
+          ],
+          "base_seq": [
+            "B14"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "19,&Lz",
+          "words": [
+            "orary"
+          ],
+          "base_seq": [
+            "B22"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "20,&Lz",
+          "words": [
+            "okyd"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "21,&Lz",
+          "words": [
+            "otola"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "23,@Lz",
+          "words": [
+            "otal"
+          ],
+          "base_seq": [
+            "B14"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "24,&Lz",
+          "words": [
+            "ralal"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "25,&Lz",
+          "words": [
+            "oka"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "26,&Lz",
+          "words": [
+            "otalshy"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "27,&Lz",
+          "words": [
+            "okaldy"
+          ],
+          "base_seq": [
+            "B22"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "28,&Lz",
+          "words": [
+            "chosar"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "29,&Lz",
+          "words": [
+            "ota"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "30,&Lz",
+          "words": [
+            "ainaly"
+          ],
+          "base_seq": [
+            "B10"
+          ]
+        },
+        {
+          "folio": "f72r2",
+          "locus": "31,&Lz",
+          "words": [
+            "okarcha"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        }
+      ]
+    },
+    "CANCER": {
+      "total_words": 42,
+      "enriched_bases": [
+        {
+          "base": "B11",
+          "lift": 3.33,
+          "count": 1
+        },
+        {
+          "base": "B26",
+          "lift": 3.25,
+          "count": 1
+        },
+        {
+          "base": "B13",
+          "lift": 2.45,
+          "count": 3
+        },
+        {
+          "base": "B18",
+          "lift": 2.38,
+          "count": 2
+        },
+        {
+          "base": "B15",
+          "lift": 2.2,
+          "count": 6
+        },
+        {
+          "base": "B19",
+          "lift": 1.95,
+          "count": 3
+        },
+        {
+          "base": "B03",
+          "lift": 1.94,
+          "count": 2
+        },
+        {
+          "base": "B25",
+          "lift": 1.79,
+          "count": 1
+        },
+        {
+          "base": "B05",
+          "lift": 1.68,
+          "count": 5
+        },
+        {
+          "base": "B07",
+          "lift": 1.65,
+          "count": 3
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f72r3",
+          "locus": "2,@Lz",
+          "words": [
+            "olkalaiin"
+          ],
+          "base_seq": [
+            "B11"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "3,&Lz",
+          "words": [
+            "olalsy"
+          ],
+          "base_seq": [
+            "B19"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "4,&Lz",
+          "words": [
+            "oraiina"
+          ],
+          "base_seq": [
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "5,&Lz",
+          "words": [
+            "osar",
+            "sheeeo"
+          ],
+          "base_seq": [
+            "B19",
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "6,&Lz",
+          "words": [
+            "oto",
+            "aiin"
+          ],
+          "base_seq": [
+            "B05",
+            "B07"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "7,&Lz",
+          "words": [
+            "opoiiinoin",
+            "al",
+            "ches"
+          ],
+          "base_seq": [
+            "B13",
+            "B15",
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "8,&Lz",
+          "words": [
+            "ypaiin",
+            "alaly"
+          ],
+          "base_seq": [
+            "B13",
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "9,&Lz",
+          "words": [
+            "oteey",
+            "daiin"
+          ],
+          "base_seq": [
+            "B17",
+            "B06"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "10,&Lz",
+          "words": [
+            "oeeodaiin"
+          ],
+          "base_seq": [
+            "B18"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "11,&Lz",
+          "words": [
+            "ofsholdy"
+          ],
+          "base_seq": [
+            "B13"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "12,&Lz",
+          "words": [
+            "opoeey",
+            "okaiin"
+          ],
+          "base_seq": [
+            "B06",
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "13,&Lz",
+          "words": [
+            "ykolairol"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "15,@Lz",
+          "words": [
+            "oralka"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "16,&Lz",
+          "words": [
+            "ytairal"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "17,&Lz",
+          "words": [
+            "oeeesaiin"
+          ],
+          "base_seq": [
+            "B26"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "18,&Lz",
+          "words": [
+            "ory"
+          ],
+          "base_seq": [
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "19,&Lz",
+          "words": [
+            "ochey",
+            "fydy"
+          ],
+          "base_seq": [
+            "B05",
+            "B23"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "20,&Lz",
+          "words": [
+            "of",
+            "eeesaly"
+          ],
+          "base_seq": [
+            "B07",
+            "B02"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "21,&Lz",
+          "words": [
+            "ykaraiin",
+            "airal"
+          ],
+          "base_seq": [
+            "B18",
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "22,&Lz",
+          "words": [
+            "okalar"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "23,&Lz",
+          "words": [
+            "orara"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "24,&Lz",
+          "words": [
+            "olaiin",
+            "olay"
+          ],
+          "base_seq": [
+            "B07",
+            "B19"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "25,&Lz",
+          "words": [
+            "olfsheoral"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "27,@Lz",
+          "words": [
+            "opalal"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "28,&Lz",
+          "words": [
+            "yfary"
+          ],
+          "base_seq": [
+            "B25"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "29,&Lz",
+          "words": [
+            "oraiiral"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "30,&Lz",
+          "words": [
+            "ytoar",
+            "shar"
+          ],
+          "base_seq": [
+            "B15",
+            "B01"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "31,&Lz",
+          "words": [
+            "octho"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "32,&Lz",
+          "words": [
+            "aral"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f72r3",
+          "locus": "33,&Lz",
+          "words": [
+            "oletal"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        }
+      ]
+    },
+    "LEO": {
+      "total_words": 34,
+      "enriched_bases": [
+        {
+          "base": "B10",
+          "lift": 6.35,
+          "count": 2
+        },
+        {
+          "base": "B11",
+          "lift": 4.11,
+          "count": 1
+        },
+        {
+          "base": "B26",
+          "lift": 4.02,
+          "count": 1
+        },
+        {
+          "base": "B03",
+          "lift": 3.59,
+          "count": 3
+        },
+        {
+          "base": "B24",
+          "lift": 3.09,
+          "count": 3
+        },
+        {
+          "base": "B22",
+          "lift": 2.36,
+          "count": 1
+        },
+        {
+          "base": "B09",
+          "lift": 1.59,
+          "count": 1
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f72v3",
+          "locus": "2,@Lz",
+          "words": [
+            "ocha"
+          ],
+          "base_seq": [
+            "B12"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "3,&Lz",
+          "words": [
+            "orchey"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "4,&Lz",
+          "words": [
+            "oka"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "5,&Lz",
+          "words": [
+            "okey"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "6,&Lz",
+          "words": [
+            "otcheody"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "7,&Lz",
+          "words": [
+            "okyeeshy"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "8,&Lz",
+          "words": [
+            "ofaiin"
+          ],
+          "base_seq": [
+            "B10"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "9,&Lz",
+          "words": [
+            "okaly"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "10,&Lz",
+          "words": [
+            "otoly"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "11,&Lz",
+          "words": [
+            "ofalals"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "12,&Lz",
+          "words": [
+            "sheeos",
+            "oy"
+          ],
+          "base_seq": [
+            "B19",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "13,&Lz",
+          "words": [
+            "daiin",
+            "chepy"
+          ],
+          "base_seq": [
+            "B06",
+            "B24"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "14,&Lz",
+          "words": [
+            "oteey",
+            "deeal"
+          ],
+          "base_seq": [
+            "B01",
+            "B24"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "15,&Lz",
+          "words": [
+            "chealpy"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "16,&Lz",
+          "words": [
+            "okeeol"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "17,&Lz",
+          "words": [
+            "okaly"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "18,&Lz",
+          "words": [
+            "okaldy"
+          ],
+          "base_seq": [
+            "B22"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "19,&Lz",
+          "words": [
+            "okeolyd"
+          ],
+          "base_seq": [
+            "B13"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "21,@Lz",
+          "words": [
+            "choleey"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "22,&Lz",
+          "words": [
+            "oky"
+          ],
+          "base_seq": [
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "23,&Lz",
+          "words": [
+            "chy"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "24,&Lz",
+          "words": [
+            "laly"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "25,&Lz",
+          "words": [
+            "oeedy"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "26,&Lz",
+          "words": [
+            "odairan"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "27,&Lz",
+          "words": [
+            "okary"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "28,&Lz",
+          "words": [
+            "oeesaiin"
+          ],
+          "base_seq": [
+            "B26"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "29,&Lz",
+          "words": [
+            "oteesed"
+          ],
+          "base_seq": [
+            "B10"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "30,&Lz",
+          "words": [
+            "opal"
+          ],
+          "base_seq": [
+            "B11"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "31,&Lz",
+          "words": [
+            "otaly"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72v3",
+          "locus": "32,&Lz",
+          "words": [
+            "otaly",
+            "yty"
+          ],
+          "base_seq": [
+            "B03",
+            "B04"
+          ]
+        }
+      ]
+    },
+    "VIRGO": {
+      "total_words": 30,
+      "enriched_bases": [
+        {
+          "base": "B26",
+          "lift": 9.11,
+          "count": 2
+        },
+        {
+          "base": "B10",
+          "lift": 7.2,
+          "count": 2
+        },
+        {
+          "base": "B09",
+          "lift": 3.61,
+          "count": 2
+        },
+        {
+          "base": "B08",
+          "lift": 2.77,
+          "count": 3
+        },
+        {
+          "base": "B03",
+          "lift": 2.71,
+          "count": 2
+        },
+        {
+          "base": "B23",
+          "lift": 2.48,
+          "count": 2
+        },
+        {
+          "base": "B24",
+          "lift": 2.33,
+          "count": 2
+        },
+        {
+          "base": "B14",
+          "lift": 2.22,
+          "count": 1
+        },
+        {
+          "base": "B16",
+          "lift": 1.88,
+          "count": 3
+        },
+        {
+          "base": "B18",
+          "lift": 1.67,
+          "count": 1
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f72v2",
+          "locus": "2,@Lz",
+          "words": [
+            "oeedey"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "3,&Lz",
+          "words": [
+            "oeeodaiin"
+          ],
+          "base_seq": [
+            "B18"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "4,&Lz",
+          "words": [
+            "okeora"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "5,&Lz",
+          "words": [
+            "air",
+            "ai"
+          ],
+          "base_seq": [
+            "B04",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "6,&Lz",
+          "words": [
+            "oshesy"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "7,&Lz",
+          "words": [
+            "okeary"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "8,&Lz",
+          "words": [
+            "cheoetey"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "9,&Lz",
+          "words": [
+            "cheoldy"
+          ],
+          "base_seq": [
+            "B26"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "10,&Lz",
+          "words": [
+            "sheoeky"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "11,&Lz",
+          "words": [
+            "oteodar"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "12,&Lz",
+          "words": [
+            "ofchdysd"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "13,&Lz",
+          "words": [
+            "oteoyd"
+          ],
+          "base_seq": [
+            "B10"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "14,&Lz",
+          "words": [
+            "yteody"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "15,&Lz",
+          "words": [
+            "okeody"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "16,&Lz",
+          "words": [
+            "okeoldy"
+          ],
+          "base_seq": [
+            "B14"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "17,&Lz",
+          "words": [
+            "ykeeor"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "18,&Lz",
+          "words": [
+            "opaiina"
+          ],
+          "base_seq": [
+            "B10"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "19,&Lz",
+          "words": [
+            "cheoldy"
+          ],
+          "base_seq": [
+            "B26"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "21,@Lz",
+          "words": [
+            "okaiin"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "22,&Lz",
+          "words": [
+            "ockhol"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "23,&Lz",
+          "words": [
+            "oeedy"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "24,&Lz",
+          "words": [
+            "opalg"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "25,&Lz",
+          "words": [
+            "okeeo"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "26,&Lz",
+          "words": [
+            "olkar"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "27,&Lz",
+          "words": [
+            "oeedaly"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "28,&Lz",
+          "words": [
+            "cheosy"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "29,&Lz",
+          "words": [
+            "ofcheay"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "30,&Lz",
+          "words": [
+            "yteedy"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f72v2",
+          "locus": "32,&Lz",
+          "words": [
+            "okeorar"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        }
+      ]
+    },
+    "LIBRA": {
+      "total_words": 32,
+      "enriched_bases": [
+        {
+          "base": "B09",
+          "lift": 5.08,
+          "count": 3
+        },
+        {
+          "base": "B21",
+          "lift": 3.93,
+          "count": 5
+        },
+        {
+          "base": "B03",
+          "lift": 3.81,
+          "count": 3
+        },
+        {
+          "base": "B08",
+          "lift": 2.6,
+          "count": 3
+        },
+        {
+          "base": "B23",
+          "lift": 2.33,
+          "count": 2
+        },
+        {
+          "base": "B14",
+          "lift": 2.08,
+          "count": 1
+        },
+        {
+          "base": "B20",
+          "lift": 1.71,
+          "count": 3
+        },
+        {
+          "base": "B01",
+          "lift": 1.7,
+          "count": 2
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f72v1",
+          "locus": "2,@Lz",
+          "words": [
+            "oeeoty"
+          ],
+          "base_seq": [
+            "B19"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "3,&Lz",
+          "words": [
+            "octhy"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "4,&Lz",
+          "words": [
+            "oteoly"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "5,&Lz",
+          "words": [
+            "okeoly"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "6,&Lz",
+          "words": [
+            "oeees"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "7,&Lz",
+          "words": [
+            "oy"
+          ],
+          "base_seq": [
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "8,&Lz",
+          "words": [
+            "oees"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "9,&Lz",
+          "words": [
+            "okeeoly"
+          ],
+          "base_seq": [
+            "B14"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "10,&Lz",
+          "words": [
+            "odal"
+          ],
+          "base_seq": [
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "11,&Lz",
+          "words": [
+            "aiinod"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "12,&Lz",
+          "words": [
+            "od",
+            "dy"
+          ],
+          "base_seq": [
+            "B04",
+            "B04"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "13,&Lz",
+          "words": [
+            "oteod"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "14,&Lz",
+          "words": [
+            "yteod"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "15,&Lz",
+          "words": [
+            "ok",
+            "ody"
+          ],
+          "base_seq": [
+            "B16",
+            "B07"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "16,&Lz",
+          "words": [
+            "okal"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "17,&Lz",
+          "words": [
+            "ytaly"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "18,&Lz",
+          "words": [
+            "oeeeos"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "19,&Lz",
+          "words": [
+            "oteofy"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "20,&Lz",
+          "words": [
+            "cheoepy"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "21,&Lz",
+          "words": [
+            "ykeedy"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "23,@Lz",
+          "words": [
+            "oeeoly"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "24,&Lz",
+          "words": [
+            "okydy"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "25,&Lz",
+          "words": [
+            "okeey"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "26,&Lz",
+          "words": [
+            "oiiny"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "27,&Lz",
+          "words": [
+            "oeey"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "28,&Lz",
+          "words": [
+            "okedy"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "29,&Lz",
+          "words": [
+            "ypai"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "30,&Lz",
+          "words": [
+            "okalair"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "31,&Lz",
+          "words": [
+            "oeeody"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f72v1",
+          "locus": "32,&Lz",
+          "words": [
+            "okeol"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        }
+      ]
+    },
+    "SCORPIO": {
+      "total_words": 30,
+      "enriched_bases": [
+        {
+          "base": "B09",
+          "lift": 5.42,
+          "count": 3
+        },
+        {
+          "base": "B11",
+          "lift": 4.66,
+          "count": 1
+        },
+        {
+          "base": "B22",
+          "lift": 2.68,
+          "count": 1
+        },
+        {
+          "base": "B25",
+          "lift": 2.51,
+          "count": 1
+        },
+        {
+          "base": "B02",
+          "lift": 2.01,
+          "count": 2
+        },
+        {
+          "base": "B05",
+          "lift": 1.88,
+          "count": 4
+        },
+        {
+          "base": "B20",
+          "lift": 1.82,
+          "count": 3
+        },
+        {
+          "base": "B01",
+          "lift": 1.81,
+          "count": 2
+        },
+        {
+          "base": "B15",
+          "lift": 1.54,
+          "count": 3
+        },
+        {
+          "base": "B07",
+          "lift": 1.54,
+          "count": 2
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f73r",
+          "locus": "1,@Lz",
+          "words": [
+            "otaly"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "2,&Lz",
+          "words": [
+            "chockhy"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "3,&Lz",
+          "words": [
+            "otedy"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "4,&Lz",
+          "words": [
+            "yteeody"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "6,@Lz",
+          "words": [
+            "otaly"
+          ],
+          "base_seq": [
+            "B11"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "7,&Lz",
+          "words": [
+            "okeody"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "8,&Lz",
+          "words": [
+            "oteedyl"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "9,&Lz",
+          "words": [
+            "ykeedy"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "10,&Lz",
+          "words": [
+            "okeey"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "11,&Lz",
+          "words": [
+            "okeedy"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "12,&Lz",
+          "words": [
+            "ykeeory"
+          ],
+          "base_seq": [
+            "B22"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "13,&Lz",
+          "words": [
+            "oteeosy"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "14,&Lz",
+          "words": [
+            "shekal"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "15,&Lz",
+          "words": [
+            "oteedyy"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "16,&Lz",
+          "words": [
+            "okedal"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "17,&Lz",
+          "words": [
+            "chdy"
+          ],
+          "base_seq": [
+            "B07"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "18,&Lz",
+          "words": [
+            "dalshey"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "19,&Lz",
+          "words": [
+            "opaiin"
+          ],
+          "base_seq": [
+            "B13"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "20,&Lz",
+          "words": [
+            "okeos"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "21,&Lz",
+          "words": [
+            "otey"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "23,@Lz",
+          "words": [
+            "okary"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "24,&Lz",
+          "words": [
+            "okeeody"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "25,&Lz",
+          "words": [
+            "oyteedy"
+          ],
+          "base_seq": [
+            "B09"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "26,&Lz",
+          "words": [
+            "oky"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "27,&Lz",
+          "words": [
+            "chefy"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "28,&Lz",
+          "words": [
+            "otal"
+          ],
+          "base_seq": [
+            "B25"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "29,&Lz",
+          "words": [
+            "chek"
+          ],
+          "base_seq": [
+            "B00"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "30,&Lz",
+          "words": [
+            "ar"
+          ],
+          "base_seq": [
+            "B15"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "31,&Lz",
+          "words": [
+            "kar"
+          ],
+          "base_seq": [
+            "B16"
+          ]
+        },
+        {
+          "folio": "f73r",
+          "locus": "32,&Lz",
+          "words": [
+            "okeeos"
+          ],
+          "base_seq": [
+            "B07"
+          ]
+        }
+      ]
+    },
+    "SAGITTARIUS": {
+      "total_words": 30,
+      "enriched_bases": [
+        {
+          "base": "B23",
+          "lift": 4.96,
+          "count": 4
+        },
+        {
+          "base": "B11",
+          "lift": 4.66,
+          "count": 1
+        },
+        {
+          "base": "B10",
+          "lift": 3.6,
+          "count": 1
+        },
+        {
+          "base": "B18",
+          "lift": 3.34,
+          "count": 2
+        },
+        {
+          "base": "B02",
+          "lift": 3.02,
+          "count": 3
+        },
+        {
+          "base": "B01",
+          "lift": 2.72,
+          "count": 3
+        },
+        {
+          "base": "B03",
+          "lift": 2.71,
+          "count": 2
+        },
+        {
+          "base": "B08",
+          "lift": 1.85,
+          "count": 2
+        },
+        {
+          "base": "B20",
+          "lift": 1.82,
+          "count": 3
+        }
+      ],
+      "medallions": [
+        {
+          "folio": "f73v",
+          "locus": "1,@Lz",
+          "words": [
+            "okol"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "2,&Lz",
+          "words": [
+            "oteody"
+          ],
+          "base_seq": [
+            "B10"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "3,&Lz",
+          "words": [
+            "oteedy"
+          ],
+          "base_seq": [
+            "B18"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "4,&Lz",
+          "words": [
+            "eeeody"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "6,@Lz",
+          "words": [
+            "okeody"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "7,&Lz",
+          "words": [
+            "sheol"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "8,&Lz",
+          "words": [
+            "odees"
+          ],
+          "base_seq": [
+            "B18"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "9,&Lz",
+          "words": [
+            "eery"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "10,&Lz",
+          "words": [
+            "okeor"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "11,&Lz",
+          "words": [
+            "ofals"
+          ],
+          "base_seq": [
+            "B24"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "12,&Lz",
+          "words": [
+            "ykeody"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "13,&Lz",
+          "words": [
+            "oteody"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "14,&Lz",
+          "words": [
+            "ypaiin"
+          ],
+          "base_seq": [
+            "B13"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "15,&Lz",
+          "words": [
+            "yfaiin"
+          ],
+          "base_seq": [
+            "B21"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "16,&Lz",
+          "words": [
+            "ofcheesy"
+          ],
+          "base_seq": [
+            "B03"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "17,&Lz",
+          "words": [
+            "oraiiny"
+          ],
+          "base_seq": [
+            "B08"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "18,&Lz",
+          "words": [
+            "ykeeody"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "19,&Lz",
+          "words": [
+            "okeos"
+          ],
+          "base_seq": [
+            "B07"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "20,&Lz",
+          "words": [
+            "ykeear"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "21,&Lz",
+          "words": [
+            "qokeoly"
+          ],
+          "base_seq": [
+            "B06"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "23,@Lz",
+          "words": [
+            "otedy"
+          ],
+          "base_seq": [
+            "B02"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "24,&Lz",
+          "words": [
+            "eeed"
+          ],
+          "base_seq": [
+            "B01"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "25,&Lz",
+          "words": [
+            "oky"
+          ],
+          "base_seq": [
+            "B20"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "26,&Lz",
+          "words": [
+            "oia"
+          ],
+          "base_seq": [
+            "B04"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "27,&Lz",
+          "words": [
+            "okal"
+          ],
+          "base_seq": [
+            "B17"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "28,&Lz",
+          "words": [
+            "ykey"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "29,&Lz",
+          "words": [
+            "ykeee"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "30,&Lz",
+          "words": [
+            "okeod"
+          ],
+          "base_seq": [
+            "B05"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "31,&Lz",
+          "words": [
+            "ykey"
+          ],
+          "base_seq": [
+            "B23"
+          ]
+        },
+        {
+          "folio": "f73v",
+          "locus": "32,&Lz",
+          "words": [
+            "ypal"
+          ],
+          "base_seq": [
+            "B11"
+          ]
+        }
+      ]
+    }
+  },
+  "top_base_pairs": [
+    {
+      "pair": [
+        "B04",
+        "B04"
+      ],
+      "count": 467,
+      "example": "or ol"
+    },
+    {
+      "pair": [
+        "B04",
+        "B06"
+      ],
+      "count": 365,
+      "example": "ol shedy"
+    },
+    {
+      "pair": [
+        "B05",
+        "B04"
+      ],
+      "count": 330,
+      "example": "chey qokeey"
+    },
+    {
+      "pair": [
+        "B04",
+        "B15"
+      ],
+      "count": 311,
+      "example": "dar ar"
+    },
+    {
+      "pair": [
+        "B06",
+        "B04"
+      ],
+      "count": 309,
+      "example": "daiin dal"
+    },
+    {
+      "pair": [
+        "B04",
+        "B07"
+      ],
+      "count": 293,
+      "example": "or aiin"
+    },
+    {
+      "pair": [
+        "B04",
+        "B05"
+      ],
+      "count": 289,
+      "example": "ol sheey"
+    },
+    {
+      "pair": [
+        "B06",
+        "B05"
+      ],
+      "count": 283,
+      "example": "shedy qokedy"
+    },
+    {
+      "pair": [
+        "B17",
+        "B04"
+      ],
+      "count": 271,
+      "example": "chedy qokeey"
+    },
+    {
+      "pair": [
+        "B16",
+        "B04"
+      ],
+      "count": 262,
+      "example": "chey keey"
+    },
+    {
+      "pair": [
+        "B04",
+        "B20"
+      ],
+      "count": 244,
+      "example": "ol keey"
+    },
+    {
+      "pair": [
+        "B04",
+        "B17"
+      ],
+      "count": 214,
+      "example": "dar oty"
+    },
+    {
+      "pair": [
+        "B06",
+        "B06"
+      ],
+      "count": 208,
+      "example": "daiin daiin"
+    },
+    {
+      "pair": [
+        "B20",
+        "B04"
+      ],
+      "count": 205,
+      "example": "qokeey ol"
+    },
+    {
+      "pair": [
+        "B15",
+        "B04"
+      ],
+      "count": 201,
+      "example": "ar or"
+    },
+    {
+      "pair": [
+        "B15",
+        "B15"
+      ],
+      "count": 197,
+      "example": "ar al"
+    },
+    {
+      "pair": [
+        "B05",
+        "B05"
+      ],
+      "count": 184,
+      "example": "chey qokeedy"
+    },
+    {
+      "pair": [
+        "B04",
+        "B19"
+      ],
+      "count": 175,
+      "example": "ol kaiin"
+    },
+    {
+      "pair": [
+        "B04",
+        "B21"
+      ],
+      "count": 170,
+      "example": "ol cheol"
+    },
+    {
+      "pair": [
+        "B17",
+        "B05"
+      ],
+      "count": 170,
+      "example": "shedy qokeedy"
+    }
+  ],
+  "top_base_triples": [
+    {
+      "triple": [
+        "B04",
+        "B04",
+        "B04"
+      ],
+      "count": 56,
+      "example": "v v c"
+    },
+    {
+      "triple": [
+        "B04",
+        "B06",
+        "B04"
+      ],
+      "count": 54,
+      "example": "ol chedy qol"
+    },
+    {
+      "triple": [
+        "B04",
+        "B06",
+        "B05"
+      ],
+      "count": 49,
+      "example": "ol shedy qokedy"
+    },
+    {
+      "triple": [
+        "B04",
+        "B05",
+        "B04"
+      ],
+      "count": 46,
+      "example": "dar shey cthar"
+    },
+    {
+      "triple": [
+        "B06",
+        "B05",
+        "B04"
+      ],
+      "count": 44,
+      "example": "dain cthal dar"
+    },
+    {
+      "triple": [
+        "B06",
+        "B04",
+        "B06"
+      ],
+      "count": 36,
+      "example": "dain dy daiin"
+    },
+    {
+      "triple": [
+        "B04",
+        "B04",
+        "B07"
+      ],
+      "count": 35,
+      "example": "or or aiin"
+    },
+    {
+      "triple": [
+        "B04",
+        "B15",
+        "B15"
+      ],
+      "count": 34,
+      "example": "dar ar al"
+    },
+    {
+      "triple": [
+        "B04",
+        "B06",
+        "B06"
+      ],
+      "count": 34,
+      "example": "shoiin daiin dain"
+    },
+    {
+      "triple": [
+        "B16",
+        "B04",
+        "B04"
+      ],
+      "count": 33,
+      "example": "cheey or ol"
+    },
+    {
+      "triple": [
+        "B04",
+        "B04",
+        "B05"
+      ],
+      "count": 32,
+      "example": "ol ol sheey"
+    },
+    {
+      "triple": [
+        "B06",
+        "B04",
+        "B04"
+      ],
+      "count": 32,
+      "example": "soiin chaiin chaiin"
+    },
+    {
+      "triple": [
+        "B04",
+        "B04",
+        "B15"
+      ],
+      "count": 32,
+      "example": "ol dy choldaiin"
+    },
+    {
+      "triple": [
+        "B04",
+        "B04",
+        "B06"
+      ],
+      "count": 31,
+      "example": "cthar cthar dan"
+    },
+    {
+      "triple": [
+        "B05",
+        "B04",
+        "B20"
+      ],
+      "count": 31,
+      "example": "chey qokeey okeey"
+    }
+  ]
+}
