@@ -39,12 +39,13 @@ jobs:
             decoded_manuscript.txt
             docs/valves_registry.json
             docs/codec_tables.json
+            docs/semantic_anchors_base27.json
 
       - name: Commit generated JSON tables for GitHub Pages
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git pull
-          git add docs/codec_tables.json docs/valves_registry.json docs/validation_report.json
+          git add docs/codec_tables.json docs/valves_registry.json docs/validation_report.json docs/semantic_anchors_base27.json
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
           git push
