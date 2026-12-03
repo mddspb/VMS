@@ -28,6 +28,7 @@ jobs:
       - name: Run Rosette-Volvelle Codec and Benchmark
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
+          python test_latin_bigram_fit.py
           python build_bigram_anchor_profile.py
           
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
