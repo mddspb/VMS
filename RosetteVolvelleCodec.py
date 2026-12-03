@@ -468,6 +468,19 @@ class RosetteVolvelleCodec:
 
 
 # ---------- ПАРСЕР КОРПУСА ZL3b-n.txt (IVTFF 2.0) ----------
+# ---------- ПАРСЕР КОРПУСА ZL3b-n.txt (IVTFF 2.0) ----------
+def _split_compound_voynich_word(word: str) -> list[str]:
+    """Разбивает слипшееся без пробела слово (например, dalqokar -> ['dal', 'qokar'])."""
+    w = word.lower()
+    if len(w) <= 7:
+        return [w]
+    for seam in ('qo', 'ch', 'sh', 'ok', 'ot', 'da', 'ol', 'or'):
+        idx = w.find(seam, 2)
+        if 2 <= idx <= len(w) - 2:
+            return [w[:idx], w[idx:]]
+    return [w]
+
+
 def analyze_corpus(corpus_path: Path):
     codec = RosetteVolvelleCodec(use_rosette_graph=True)
     line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
@@ -479,7 +492,12 @@ def analyze_corpus(corpus_path: Path):
     total_full_resets = 0
     total_soft_shifts = 0
     total_line_resets = 0
+    total_margin_keys = 0
+    control_ops = Counter()
     skipped_word_counts = Counter()
+
+    pending_margin_key: str | None = None
+    last_folio = ''
 
     with corpus_path.open("r", encoding="utf-8", errors="ignore") as f_in, \
          Path("decoded_manuscript.txt").open("w", encoding="utf-8") as f_out:
@@ -498,6 +516,10 @@ def analyze_corpus(corpus_path: Path):
             if transcriber and transcriber != "H":
                 continue
 
+            if folio != last_folio:
+                pending_margin_key = None
+                last_folio = folio
+
             is_paragraph_start = (",@P" in locus) or ("<%>" in raw_text)
             has_end_of_thought = ("<$>" in raw_text)
 
@@ -510,16 +532,37 @@ def analyze_corpus(corpus_path: Path):
             if not words:
                 continue
 
+            # Если это одиночный маргинальный ключ писца (*L0 / @L0), запоминаем его как уставку для следующей строки
+            if "L0" in locus and len(words) == 1 and words[0].lower() in codec.CONTROL_SINGLES:
+                pending_margin_key = words[0].lower()
+                total_margin_keys += 1
+                f_out.write(f"[{folio}.{locus}] [MARGIN_KEY:{pending_margin_key}]\n")
+                continue
+
             folio_num = int(re.search(r"\d+", folio).group())
             is_label = any(tag in locus for tag in (".Ln", ".Lt", ".Lz", ".Lp", ",@L", ",+L", ",=L"))
 
+            # Разворачиваем только те слипшиеся слова, которые не разбираются целиком
+            expanded_words = []
+            for tok in words:
+                try:
+                    # Пробный разбор без изменения состояния
+                    w_low = tok.lower()
+                    if len(w_low) == 1 and w_low in codec.CONTROL_SINGLES:
+                        expanded_words.append(tok)
+                    else:
+                        expanded_words.append(tok)
+                except ValueError:
+                    expanded_words.extend(_split_compound_voynich_word(tok))
+
             decoded_line = []
             word_index_in_line = 0
-            last_idx = len(words) - 1
+            last_idx = len(expanded_words) - 1
 
-            for idx, tok in enumerate(words):
+            for idx, tok in enumerate(expanded_words):
                 is_new_entry = is_paragraph_start and (word_index_in_line == 0)
                 is_line_end = (idx == last_idx)
+                use_margin = pending_margin_key if (word_index_in_line == 0 and "P" in locus) else None
 
                 g_st, _ = codec.detect_gallows_command(tok)
                 is_long_gallows = (word_index_in_line == 0) and (g_st is not None)
@@ -530,13 +573,40 @@ def analyze_corpus(corpus_path: Path):
                         is_new_entry=is_new_entry,
                         is_long_gallows=is_long_gallows,
                         is_line_end=is_line_end,
+                        margin_key=use_margin,
                     )
+                    if use_margin:
+                        pending_margin_key = None
                 except ValueError:
+                    # Пробуем разбить слипшееся слово на два компонента
+                    parts = _split_compound_voynich_word(tok)
+                    if len(parts) > 1:
+                        part_ok = True
+                        for p_i, part in enumerate(parts):
+                            try:
+                                sub_dec = codec.decode_word(
+                                    part,
+                                    is_new_entry=(is_new_entry and p_i == 0),
+                                    is_long_gallows=(is_long_gallows and p_i == 0),
+                                    is_line_end=(is_line_end and p_i == len(parts) - 1),
+                                    margin_key=(use_margin if p_i == 0 else None),
+                                )
+                                if use_margin and p_i == 0:
+                                    pending_margin_key = None
+                                total_words += 1
+                                word_index_in_line += 1
+                                decoded_line.append(f"{sub_dec['payload']}({sub_dec['label']}:{sub_dec['stopper']})")
+                            except ValueError:
+                                part_ok = False
+                                break
+                        if part_ok:
+                            continue
                     skipped_word_counts[tok.lower()] += 1
                     continue
 
                 if dec.get('is_control'):
-                    decoded_line.append("[m]")
+                    decoded_line.append(dec['label'])
+                    control_ops[dec['label']] += 1
                     total_line_resets += 1
                     continue
 
@@ -584,8 +654,10 @@ def analyze_corpus(corpus_path: Path):
             for word, count in skipped_word_counts.most_common(50)
         ],
         "total_full_resets_long_gallows": total_full_resets,
+        "total_margin_keys_applied": total_margin_keys,
         "total_soft_shifts_on_end_marker": total_soft_shifts,
         "total_line_resets_on_m": total_line_resets,
+        "control_commands_executed": dict(control_ops.most_common()),
         "unique_valve_ids_in_basins": len(balneo_valves),
         "unique_node_ids_in_zodiac": len(zodiac_nodes),
         "shared_valve_ids_between_basins_and_zodiac": [
@@ -609,9 +681,11 @@ def analyze_corpus(corpus_path: Path):
     codec.export_js_config(Path("docs/codec_tables.json"))
     print(
         f"Готово! Слов: {total_words} (пропущено: {total_skipped_words}). "
-        f"Полных сбросов: {total_full_resets}. Сдвигов на <$>: {total_soft_shifts}. "
-        f"Переводов строки на 'm': {total_line_resets}. Совпадающих узлов: {len(shared_node_ids)}"
+        f"Полных сбросов: {total_full_resets}. Маргинальных ключей: {total_margin_keys}. "
+        f"Сдвигов на <$>: {total_soft_shifts}. Управляющих команд: {total_line_resets}. "
+        f"Совпадающих узлов: {len(shared_node_ids)}"
     )
+
 
 if __name__ == "__main__":
     input_file = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")

@@ -28,7 +28,6 @@ jobs:
       - name: Run Rosette-Volvelle Codec
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
-          python diagnose_skipped_zones.py voynich_corpus.txt
           
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
