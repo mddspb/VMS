@@ -23,9 +23,6 @@ def extract_all_dial_items(corpus_path: Path):
                 continue
 
             f_num = int(re.search(r"\d+", folio).group())
-            is_label = any(tag in locus for tag in (".Ln", ".Lt", ".Lz", ".Lp", ",@L", ",+L", ",=L"))
-            if not is_label:
-                continue
 
             clean = re.sub(r"\{[^}]*\}", "", raw)
             clean = re.sub(r"<[^>]*>", "", clean)
@@ -36,13 +33,19 @@ def extract_all_dial_items(corpus_path: Path):
                 continue
 
             if 67 <= f_num <= 73:
-                # Выделяем тип кольца/слоя из locus (например, @Lz, +Lz, Ln) для разделения концентрических кругов
-                ring_tag_m = re.search(r"([@+=]?L[a-z]*)", locus)
+                # В астрономии/Зодиаке (f67-f73) берем все подписи вокруг кругов (кроме длинных абзацев текста @P)
+                is_text_para = (",@P" in locus or ",+P" in locus) and len(words) > 4
+                if is_text_para:
+                    continue
+                ring_tag_m = re.search(r"([@+=*]?[LP][a-z0-9]*)", locus)
                 ring_tag = ring_tag_m.group(1) if ring_tag_m else locus
                 for w in words:
                     zodiac_rings[folio].append((locus, ring_tag, w))
+
             elif 75 <= f_num <= 84:
-                basins_valves[folio].append((locus, words))
+                is_label = any(tag in locus for tag in (".Ln", ".Lt", ".Lz", ".Lp", ".Lc", ",@L", ",+L", ",=L", ",*L"))
+                if is_label:
+                    basins_valves[folio].append((locus, words))
 
     return zodiac_rings, basins_valves
 
@@ -50,7 +53,6 @@ def extract_all_dial_items(corpus_path: Path):
 def analyze_dials(zodiac_rings: dict, basins_valves: dict):
     codec = RosetteVolvelleCodec(use_rosette_graph=True)
 
-    # Сначала собираем узлы бассейнов (девушек у клапанов), чтобы пометить их в матрице зодиака
     basins_node_map = defaultdict(list)
     basins_tooth_map = defaultdict(list)
 
@@ -59,7 +61,6 @@ def analyze_dials(zodiac_rings: dict, basins_valves: dict):
             w_main = words[0]
             codec.reset_full(stopper_idx=0, to_center=True)
             try:
-                # is_new_entry=False исключает скрытый автосброс стопора от начальной виселицы
                 dec = codec.decode_word(w_main, is_new_entry=False, is_line_end=True)
             except ValueError:
                 continue
@@ -72,7 +73,7 @@ def analyze_dials(zodiac_rings: dict, basins_valves: dict):
     print("=== 1. ДЕЛЕНИЯ ПО КРУГАМ ЗОДИАКА (f67-f73) И РАЗБИВКА ПО КОЛЬЦАМ ===")
     zodiac_node_map = defaultdict(list)
     zodiac_tooth_map = defaultdict(list)
-    folio_sequences = defaultdict(list)  # folio -> list of (idx, ring_tag, word, nid, tooth, code)
+    folio_sequences = defaultdict(list)
 
     for folio in sorted(zodiac_rings.keys()):
         items = zodiac_rings[folio]
@@ -89,29 +90,30 @@ def analyze_dials(zodiac_rings: dict, basins_valves: dict):
             if dec.get("code") and dec["node_id"] is not None:
                 nid = dec["node_id"]
                 tooth = nid % 27
+                # Кортеж из 6 элементов: (folio, idx, total, r_tag, w, code)
                 zodiac_node_map[nid].append((folio, idx, len(items), r_tag, w, dec["code"]))
                 zodiac_tooth_map[tooth].append((folio, idx, len(items), r_tag, w, nid, dec["code"]))
                 folio_sequences[folio].append((idx, locus, r_tag, w, nid, tooth, dec["code"]))
 
-    # Выбираем опорный полный круг (~30 делений) для детальной развертки с шагом mod 27
-    full_30 = [f for f, it in sorted(zodiac_rings.items()) if 28 <= len(it) <= 32]
-    target_f = full_30[0] if full_30 else sorted(zodiac_rings.keys(), key=lambda k: len(zodiac_rings[k]), reverse=True)[0]
+    # Выбираем классический знак Зодиака из f70v-f73v (где ~30 делений), если есть, иначе самый полный круг
+    z_sign_folios = [f for f in sorted(folio_sequences.keys()) if f.startswith(("f70", "f71", "f72", "f73")) and len(folio_sequences[f]) >= 20]
+    target_f = z_sign_folios[0] if z_sign_folios else sorted(folio_sequences.keys(), key=lambda k: len(folio_sequences[k]), reverse=True)[0]
 
-    print(f"\n=== 2. ДЕТАЛЬНАЯ ШКАЛА ШЕСТЕРЕНКИ (mod 27) ДЛЯ {target_f} ({len(zodiac_rings[target_f])} ДЕЛЕНИЙ) ===")
+    print(f"\n=== 2. ДЕТАЛЬНАЯ ШКАЛА ШЕСТЕРЕНКИ (mod 27) ДЛЯ {target_f} ({len(folio_sequences[target_f])} ДЕЛЕНИЙ) ===")
     prev_tooth = None
     for idx, locus, r_tag, w, nid, tooth, code in folio_sequences[target_f]:
         step_str = f"+{(tooth - prev_tooth) % 27:02d}" if prev_tooth is not None else " --"
         prev_tooth = tooth
         in_basin = "*" if nid in basins_node_map else ("~" if tooth in basins_tooth_map else " ")
         print(
-            f"  #{idx:02d} [{r_tag:4s} | {locus:7s}] {w:12s} | код {code:8s} | "
+            f"  #{idx:02d} [{r_tag:5s} | {locus:8s}] {w:12s} | код {code:8s} | "
             f"VALVA_{nid:03d} | ЗУБ {tooth:02d}/27 (шаг {step_str}) {in_basin}"
         )
-    print("  (* = точное совпадение VALVA с бассейнами; ~ = совпадение по зубу mod 27)")
 
-    print("\n=== 3. СВОДНАЯ МАТРИЦА ШЕСТЕРЕНКИ (ЗУБ 00..26) ПО ВСЕМ ЗНАКАМ ЗОДИАКА ===")
-    # Берем знаки зодиака, где не менее 12 делений, чтобы не засорять таблицу обрывками
-    major_folios = [f for f in sorted(folio_sequences.keys()) if len(folio_sequences[f]) >= 12]
+    print("\n=== 3. СВОДНАЯ МАТРИЦА ШЕСТЕРЕНКИ (ЗУБ 00..26) ПО ЗНАКАМ ЗОДИАКА (f70-f73) ===")
+    major_folios = [f for f in sorted(folio_sequences.keys()) if f.startswith(("f70", "f71", "f72", "f73")) and len(folio_sequences[f]) >= 12]
+    if not major_folios:
+        major_folios = [f for f in sorted(folio_sequences.keys()) if len(folio_sequences[f]) >= 12]
     max_len = max((len(folio_sequences[f]) for f in major_folios), default=0)
 
     header = "Поз | " + " | ".join(f"{f:6s}" for f in major_folios)
@@ -130,25 +132,28 @@ def analyze_dials(zodiac_rings: dict, basins_valves: dict):
                 row_cells.append("  .   ")
         print(f"#{pos + 1:02d} | " + " | ".join(row_cells))
 
-    print("\n=== 4. ПРЯМОЕ СООТВЕТСТВИЕ: ДЕВУШКИ-КЛАПАНЫ (БАССЕЙНЫ) <-> ГРАДУСЫ ЗОДИАКА ===")
+    print("\n=== 4. ТАБЛИЦА 27 ЗУБЬЕВ ШЕСТЕРЕНКИ (00..26): СОВПАДЕНИЯ БАССЕЙНЫ <-> ЗОДИАК ===")
     shared_ids = sorted(set(zodiac_node_map.keys()) & set(basins_node_map.keys()))
     shared_teeth = sorted(set(zodiac_tooth_map.keys()) & set(basins_tooth_map.keys()))
     print(f"Точных общих узлов (VALVA 0..215): {len(shared_ids)}")
-    print(f"Общих зубьев шестеренки (mod 27):  {len(shared_teeth)} из 27 -> {shared_teeth}\n")
+    print(f"Общих зубьев шестеренки (mod 27):  {len(shared_teeth)} из 27\n")
 
-    for nid in shared_ids:
-        tooth = nid % 27
-        b_list = basins_node_map[nid]
-        z_list = zodiac_node_map[nid]
-        b_str = "; ".join(f"{f}.{loc}: '{w}'" for f, loc, w, _ in b_list[:3])
-        z_str = "; ".join(f"{f}[{rt}] #{pos}/{tot}: '{w}'" for f, pos, tot, rt, w, _, _ in z_list[:3])
-        code_ex = b_list[0][3]
-        print(f"  [VALVA_{nid:03d} | ЗУБ {tooth:02d}/27 | код {code_ex}]")
-        print(f"     Бассейны ({len(b_list):2d}x): {b_str}")
-        print(f"     Зодиак   ({len(z_list):2d}x): {z_str}")
+    for tooth in range(27):
+        z_entries = zodiac_tooth_map.get(tooth, [])
+        b_entries = basins_tooth_map.get(tooth, [])
+        z_words = sorted({w for _, _, _, _, w, _, _ in z_entries})
+        b_words = sorted({w.split()[0] for _, _, w, _, _ in b_entries})
+        z_pos_sample = ", ".join(f"{f}#{pos}" for f, pos, _, _, _, _, _ in z_entries[:5])
+        print(
+            f"  ЗУБ {tooth:02d} | Зодиак ({len(z_entries):2d}x): {', '.join(z_words[:4]):32s} [{z_pos_sample}]"
+        )
+        print(
+            f"         | Бассейн({len(b_entries):2d}x): {', '.join(b_words[:4])}"
+        )
 
 
 if __name__ == "__main__":
     arg_path = next(iter(sys.argv[1:]), "voynich_corpus.txt")
     z_rings, b_valves = extract_all_dial_items(Path(arg_path))
     analyze_dials(z_rings, b_valves)
+
