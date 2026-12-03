@@ -31,6 +31,7 @@ jobs:
           python build_bigram_anchor_profile.py
           python test_latin_bigram_fit.py
           python test_zodiac_known_plaintext.py
+          python extract_semantic_anchors.py
           
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
