@@ -471,11 +471,10 @@ class RosetteVolvelleCodec:
 
     # ---------- ОБРАТНОЕ ПРЕОБРАЗОВАНИЕ (БИЕКЦИЯ) ----------
 
-    def _pick_homophone(self, table: dict, slot: int, rng) -> str:
+    def _pick_track_by_stopper(self, table: dict, slot: int, track_idx: int) -> str:
+        """Детерминированный выбор гравированной дорожки кольца по текущему положению стопора (0..3)."""
         choices = table.get(slot, [('', 1)])
-        tokens = [t for t, _ in choices]
-        weights = [w for _, w in choices]
-        return rng.choices(tokens, weights=weights, k=1)[0]
+        return choices[track_idx % len(choices)][0]
 
     def encode_node(
         self,
@@ -485,6 +484,7 @@ class RosetteVolvelleCodec:
         homophonic: bool = False,
         rng=None,
     ) -> str:
+        cur_stopper = self._stopper_index
         if stateful:
             shift = (prefix_mod + self._stopper_index) % 8
             base_node_id = (target_node_id - shift * 27) % 216
@@ -502,18 +502,14 @@ class RosetteVolvelleCodec:
         if not homophonic:
             return f"{self.REV_R1.get(prefix_mod, 'o')}{self.REV_R2[r2]}{self.REV_R3[r3]}{self.REV_R4[r4]}"
 
-        import random
-        r_gen = rng or random
-        p1 = self._pick_homophone(self.HOMOPHONES_R1, prefix_mod, r_gen)
-        p2 = self._pick_homophone(self.HOMOPHONES_R2, r2, r_gen)
-        p3 = self._pick_homophone(self.HOMOPHONES_R3, r3, r_gen)
-        p4 = self._pick_homophone(self.HOMOPHONES_R4, r4, r_gen)
+        p1 = self._pick_track_by_stopper(self.HOMOPHONES_R1, prefix_mod, cur_stopper)
+        p2 = self._pick_track_by_stopper(self.HOMOPHONES_R2, r2, cur_stopper)
+        p3 = self._pick_track_by_stopper(self.HOMOPHONES_R3, r3, cur_stopper)
+        p4 = self._pick_track_by_stopper(self.HOMOPHONES_R4, r4, cur_stopper)
 
-        # Защита от невозможных в почерке стыков при случайной сборке омофонов
         word = f"{p1}{p2}{p3}{p4}"
-        if not word:
-            word = "o"
-        return word
+        return word if word else "o"
+
 
     def export_js_config(self, out_path: Path):
         config = {
