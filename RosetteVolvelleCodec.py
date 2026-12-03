@@ -34,42 +34,55 @@ class RosetteVolvelleCodec:
 
         # --- РОЗЕТКА: 9 шин x 3 зоны x 8 секторов = 216 узлов ---
         self.RING_2_BUS = {
-            'k': 0, 'chk': 0, 'shk': 0, 'kch': 0, 'ksh': 0, 'lk': 0,
-            't': 1, 'cht': 1, 'sht': 1, 'tch': 1, 'tsh': 1, 'lt': 1,
-            'p': 2, 'chp': 2, 'shp': 2, 'pch': 2, 'psh': 2, 'lp': 2,
-            'f': 3, 'chf': 3, 'shf': 3, 'fch': 3, 'fsh': 3, 'lf': 3,
-            'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4, 'q': 4, 'g': 4, 'v': 4, 'x': 4,
+            'k': 0, 'chk': 0, 'shk': 0, 'kch': 0, 'ksh': 0, 'lk': 0, 'rk': 0,
+            't': 1, 'cht': 1, 'sht': 1, 'tch': 1, 'tsh': 1, 'lt': 1, 'rt': 1,
+            'p': 2, 'chp': 2, 'shp': 2, 'pch': 2, 'psh': 2, 'lp': 2, 'rp': 2,
+            'f': 3, 'chf': 3, 'shf': 3, 'fch': 3, 'fsh': 3, 'lf': 3, 'rf': 3,
+            'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4, 'c': 4, 'q': 4, 'g': 4, 'v': 4, 'x': 4,
             'chckh': 4, 'chcth': 4, 'chcph': 4, 'chcfh': 4,
             'shckh': 4, 'shcth': 4, 'shcph': 4, 'shcfh': 4,
             'ch': 5, 'sh': 5, 'lch': 5, 'lsh': 5, 'rch': 5, 'rsh': 5, 'sch': 5, 'ssh': 5,
             'l': 6,
             'r': 7,
-            's': 8, 'd': 8, 'chd': 8, 'shd': 8,
-            'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4, 'c': 4, 'q': 4, 'g': 4, 'v': 4, 'x': 4,
+            's': 8, 'd': 8, 'chd': 8, 'shd': 8, 'ld': 8, 'rd': 8,
             '': 4,
         }
 
-        # 3 концентрические зоны: o/a-кольцо (0), e-кольцо (1), прямое/i-кольцо (2)
+        # 3 концентрические зоны:
+        # 0: o/a-кольцо (включая связки ol/or/al/ar/od/aro/oro/oda/aira/ara)
+        # 1: e-кольцо (включая связки ee/eee/ed/eda/eol/ey/es/ech/oe/eea/eeeo)
+        # 2: прямое/i-кольцо (включая i/ii/ai/aii/oi/y/s)
         self.RING_3_ZONE = {
+            # Зона 0 (o / a)
             'a': 0, 'o': 0, 'eo': 0, 'eeo': 0, 'ea': 0, 'oa': 0, 'ao': 0,
+            'ol': 0, 'al': 0, 'or': 0, 'ar': 0, 'od': 0, 'ad': 0,
+            'ara': 0, 'aro': 0, 'oro': 0, 'ora': 0, 'oda': 0, 'odo': 0,
+            'aira': 0, 'airo': 0, 'oai': 0, 'aai': 0, 'olai': 0, 'orai': 0,
+            # Зона 1 (e)
             'e': 1, 'ee': 1, 'eee': 1, 'ei': 1, 'eei': 1,
-            '': 2, 'i': 2, 'ii': 2, 'ai': 2, 'aai': 2, 'oi': 2, 'oo': 2,
+            'ed': 1, 'eed': 1, 'eda': 1, 'edo': 1, 'eeda': 1, 'eedo': 1,
+            'eol': 1, 'eor': 1, 'eeol': 1, 'eeor': 1,
+            'ey': 1, 'eey': 1, 'es': 1, 'ees': 1, 'ech': 1, 'eech': 1,
+            'oe': 1, 'oee': 1, 'eea': 1, 'eeea': 1, 'eeeo': 1, 'eoai': 1,
+            # Зона 2 (прямой / i / транзитные маркеры)
+            '': 2, 'i': 2, 'ii': 2, 'iii': 2, 'ai': 2, 'aii': 2, 'oi': 2, 'oo': 2,
+            'y': 2, 's': 2, 'ch': 2, 'sh': 2, 'd': 2, 'l': 2, 'r': 2,
         }
 
         # 8 строгих секторных индексов (0..7)
         self.RING_4_INDEX = {
-            'r': 0, 'ir': 0, 'air': 0, 'aiir': 0, 'dar': 0, 'dor': 0, 'dir': 0, 'kar': 0, 'tar': 0, 'par': 0, 'lar': 0, 'lor': 0,
-            'l': 1, 'il': 1, 'ail': 1, 'aiil': 1, 'dal': 1, 'dol': 1, 'dil': 1, 'kal': 1, 'tal': 1, 'kol': 1, 'tol': 1, 'lal': 1, 'lol': 1, 'chol': 1,
-            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2, 'din': 2, 'diin': 2, 'kain': 2, 'tain': 2, 'lain': 2, 'am': 2, 'om': 2, 'im': 2,
+            'r': 0, 'ir': 0, 'air': 0, 'aiir': 0, 'dar': 0, 'dor': 0, 'dir': 0, 'kar': 0, 'tar': 0, 'par': 0, 'lar': 0, 'lor': 0, 'or': 0, 'ar': 0,
+            'l': 1, 'il': 1, 'ail': 1, 'aiil': 1, 'dal': 1, 'dol': 1, 'dil': 1, 'kal': 1, 'tal': 1, 'kol': 1, 'tol': 1, 'lal': 1, 'lol': 1, 'chol': 1, 'ol': 1, 'al': 1,
+            'n': 2, 'in': 2, 'iin': 2, 'iiin': 2, 'din': 2, 'diin': 2, 'kain': 2, 'tain': 2, 'lain': 2, 'am': 2, 'om': 2, 'im': 2, 'an': 2, 'on': 2,
             'ain': 3, 'aiin': 3, 'aiiin': 3, 'oin': 3, 'oiin': 3, 'dain': 3, 'daiin': 3, 'kaiin': 3, 'taiin': 3, 'laiin': 3, 'saiin': 3,
             'y': 4, 'ey': 4, 'eey': 4, 'chy': 4, 'shy': 4, 'ky': 4, 'ty': 4, 'py': 4, 'ckhy': 4, 'cthy': 4, 'cphy': 4, 'keey': 4, 'teey': 4, 'key': 4, 'tey': 4, 'kchy': 4, 'tchy': 4, 'pchy': 4, 'ckhey': 4, 'cthey': 4, 'chey': 4, 'shey': 4,
             'dy': 5, 'edy': 5, 'eedy': 5, 'chdy': 5, 'shdy': 5, 'kdy': 5, 'tdy': 5, 'd': 5, 'ed': 5, 'eed': 5, 'kedy': 5, 'tedy': 5, 'keedy': 5, 'teedy': 5, 'dchy': 5, 'lody': 5, 'keody': 5,
             'ly': 6, 'ely': 6, 'dly': 6, 'ldy': 6, 'aldy': 6, 'oldy': 6, 'ls': 6,
-            'ry': 7, 'ery': 7, 's': 7, 'es': 7, 'dry': 7, 'k': 7, 't': 7, 'p': 7,
+            'ry': 7, 'ery': 7, 's': 7, 'es': 7, 'dry': 7, 'k': 7, 't': 7, 'p': 7, 'f': 7, 'g': 7, 'x': 7,
         }
 
-
         # --- ВОЛЬВЕЛЛА: 8 строгих входных каналов (mod 8) ---
+        # ВАЖНО: одиночный 's' убран из префиксов входа, чтобы не разрывать диграф 'sh-'!
         self.RING_1_ENTRY = {
             '': 0,
             'o': 1, 'ol': 1, 'or': 1,
@@ -77,10 +90,26 @@ class RosetteVolvelleCodec:
             'q': 3, 'qa': 3, 'qe': 3,
             'd': 4, 'da': 4, 'do': 4, 'de': 4, 'dy': 4,
             'y': 5, 'yo': 5, 'ya': 5, 'yt': 5, 'yk': 5,
-            'so': 6, 'sa': 6, 'l': 6, 'al': 6, 'ar': 6, 'r': 6, 's': 6,
+            'so': 6, 'sa': 6, 'l': 6, 'al': 6, 'ar': 6, 'r': 6,
             'to': 7, 'ta': 7, 'po': 7, 'fo': 7,
         }
 
+        # Одиночные управляющие символы (команды сдвига/фиксации внутри строки и на полях)
+        self.CONTROL_SINGLES = {
+            'y': ('STEP', 1),
+            'o': ('CENTER', 0),
+            's': ('BUS_SHIFT', 8),
+            'd': ('BUS_SHIFT', 8),
+            'l': ('BUS_SHIFT', 6),
+            'r': ('BUS_SHIFT', 7),
+            'k': ('STOPPER_SET', 0),
+            't': ('STOPPER_SET', 1),
+            'p': ('STOPPER_SET', 2),
+            'f': ('STOPPER_SET', 3),
+            'q': ('CENTER', 0),
+            'e': ('STEP', 1),
+            'x': ('BUS_SHIFT', 4),
+        }
 
         self.SHORT_GALLOWS = {'k', 't', 'p', 'f', 'cph', 'cth', 'ckh', 'cfh'}
         self.GALLOWS_SELECTORS = {'k': 0, 't': 1, 'p': 2, 'f': 3}

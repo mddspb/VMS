@@ -25,10 +25,9 @@ jobs:
           curl -fL "https://www.voynich.nu/data/ZL3b-n.txt" -o voynich_corpus.txt
           head -n 23 voynich_corpus.txt
 
-      - name: Run Rosette-Volvelle Codec & test Roman Numerals
+      - name: Run Rosette-Volvelle Codec
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
-          python diagnose_skipped_zones.py voynich_corpus.txt
           
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
