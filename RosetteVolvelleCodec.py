@@ -142,8 +142,48 @@ class RosetteVolvelleCodec:
         if to_center:
             self._current_rosette = 4
 
+    def apply_control_token(self, token: str) -> dict | None:
+        """
+        Выполняет управляющую команду одиночного символа (на полях *L0/@L0 или внутри строки).
+        Возвращает словарь действия или None, если токен не является управляющим.
+        """
+        ch = token.lower().strip()
+        if ch not in self.CONTROL_SINGLES:
+            return None
+
+        cmd, arg = self.CONTROL_SINGLES[ch]
+        if cmd == 'STOPPER_SET':
+            self._stopper_index = arg % len(self.STOPPERS)
+        elif cmd == 'BUS_SHIFT':
+            self._step_rosette_graph(arg)
+        elif cmd == 'CENTER':
+            self._current_rosette = 4
+        elif cmd == 'STEP':
+            self._stopper_index = (self._stopper_index + arg) % len(self.STOPPERS)
+            self._step_counter += 1
+
+        return {
+            'word': ch,
+            'payload': '',
+            'code': f"{self._stopper_index}.{self._current_rosette}.2.0",
+            'prefix_mod': 0,
+            'node_id': None,
+            'base_node_id': None,
+            'stopper': self.STOPPERS[self._stopper_index]['name'],
+            'step': self._step_counter,
+            'label': f"[{ch}:{cmd}]",
+            'was_reset': cmd in ('STOPPER_SET', 'CENTER'),
+            'had_line_m': False,
+            'terminal_action': cmd,
+            'is_control': True,
+        }
+
     def detect_gallows_command(self, word: str) -> tuple[int | None, bool]:
-        """Возвращает (stopper_idx, is_compound) по виселице в слове или (None, False)."""
+        """
+        Возвращает (stopper_idx, is_compound) по виселице в слове или (None, False):
+        - Составная виселица на скамейке (ckh, cth, cph, cfh) -> (st_idx, True) [сброс через центр]
+        - Одиночная виселица (k, t, p, f) -> (st_idx, False) [прямая установка стопора]
+        """
         w = word.lower().strip()
         for comp, st_idx in self.COMPOUND_GALLOWS.items():
             if comp in w:
@@ -152,6 +192,7 @@ class RosetteVolvelleCodec:
             if w.startswith(g_char) or (len(w) > 2 and w[1] == g_char and w[0] in 'oqdys'):
                 return st_idx, False
         return None, False
+
 
     def apply_line_terminal(self, last_word: str) -> str:
         """
@@ -200,6 +241,37 @@ class RosetteVolvelleCodec:
             self._current_rosette = target_bus
             return self._current_rosette, 1
 
+    # ---------- ЭТАП 2: ВОЛЬВЕЛЛА ----------
+
+    def volvelle_shift(self, base_node_id: int, prefix: str) -> dict:
+        r1 = 0
+        matched = ''
+        for p in sorted(self.RING_1_ENTRY.keys(), key=len, reverse=True):
+            if p and prefix.startswith(p):
+                r1 = self.RING_1_ENTRY[p]
+                matched = p
+                break
+
+        stopper = self.STOPPERS[self._stopper_index]
+        shift = (r1 + self._stopper_index) % 8
+        shifted_node_id = (base_node_id + shift * 27) % 216
+
+        self._step_counter += 1
+        if self._step_counter % self.STOPPER_PERIOD == 0:
+            self._stopper_index = (self._stopper_index + 1) % 4
+
+        return {
+            'prefix_mod': r1,
+            'prefix_matched': matched,
+            'stopper': stopper['name'],
+            'stopper_index': self._stopper_index,
+            'step': self._step_counter,
+            'shift': shift,
+            'base_node_id': base_node_id,
+            'node_id': shifted_node_id,
+            'label': f"VALVA_{shifted_node_id:03d}" if r1 in (0, 1) else f"VALVA_{shifted_node_id:03d}[M{r1}]",
+        }
+
     def rosette_permute(self, word: str) -> dict:
         w = word.lower().strip()
         if w in self.RING_3_ZONE:
@@ -233,7 +305,16 @@ class RosetteVolvelleCodec:
         elif w == '':
             r3 = self.RING_3_ZONE['']
         else:
-            raise ValueError(f"Розетка: неизвестная зона '{w}' в слове '{word}'")
+            # Разбор составного внутреннего моста (гласная зона + внутренний согласный переход)
+            matched_prefix_zone = None
+            for z_key in sorted(self.RING_3_ZONE.keys(), key=len, reverse=True):
+                if z_key and w.startswith(z_key):
+                    matched_prefix_zone = self.RING_3_ZONE[z_key]
+                    break
+            if matched_prefix_zone is not None and len(w) <= 6:
+                r3 = matched_prefix_zone
+            else:
+                raise ValueError(f"Розетка: неизвестная зона '{w}' в слове '{word}'")
 
         active_rosette, transit_shift = self._step_rosette_graph(r2)
         eff_r3 = (r3 + transit_shift) % 3
@@ -246,37 +327,6 @@ class RosetteVolvelleCodec:
             'node_id': base_node_id,
         }
 
-    # ---------- ЭТАП 2: ВОЛЬВЕЛЛА ----------
-
-    def volvelle_shift(self, base_node_id: int, prefix: str) -> dict:
-        r1 = 0
-        matched = ''
-        for p in sorted(self.RING_1_ENTRY.keys(), key=len, reverse=True):
-            if p and prefix.startswith(p):
-                r1 = self.RING_1_ENTRY[p]
-                matched = p
-                break
-
-        stopper = self.STOPPERS[self._stopper_index]
-        shift = (r1 + self._stopper_index) % 8
-        shifted_node_id = (base_node_id + shift * 27) % 216
-
-        self._step_counter += 1
-        if self._step_counter % self.STOPPER_PERIOD == 0:
-            self._stopper_index = (self._stopper_index + 1) % 4
-
-        return {
-            'prefix_mod': r1,
-            'prefix_matched': matched,
-            'stopper': stopper['name'],
-            'stopper_index': self._stopper_index,
-            'step': self._step_counter,
-            'shift': shift,
-            'base_node_id': base_node_id,
-            'node_id': shifted_node_id,
-            'label': f"VALVA_{shifted_node_id:03d}" if r1 in (0, 1) else f"VALVA_{shifted_node_id:03d}[M{r1}]",
-        }
-
     # ---------- ПОЛНЫЙ ПРОХОД (ДЕКОДИРОВАНИЕ) ----------
     def decode_word(
         self,
@@ -284,15 +334,29 @@ class RosetteVolvelleCodec:
         is_new_entry: bool = False,
         is_long_gallows: bool = False,
         is_line_end: bool = False,
+        margin_key: str | None = None,
     ) -> dict:
         raw = word.lower().strip()
         was_reset = False
         had_line_m = False
         terminal_action = ''
 
-        # 1. Начало строки/абзаца: проверяем, задаёт ли виселица начальный стопор и центр розетки
+        # 0. Если строке предшествует маргинальный ключ писца (*L0/@L0), выставляем ротор по нему
+        if margin_key:
+            ctrl_margin = self.apply_control_token(margin_key)
+            if ctrl_margin is not None:
+                was_reset = True
+
+        # 1. Изолированные управляющие символы внутри строки (y, o, s, d, l, r, k, t, p, f, q, e, x)
+        if len(raw) == 1 and raw in self.CONTROL_SINGLES:
+            ctrl_res = self.apply_control_token(raw)
+            if is_line_end:
+                ctrl_res['terminal_action'] = self.apply_line_terminal(raw)
+            return ctrl_res
+
+        # 2. Начало строки/абзаца: проверяем, задаёт ли виселица начальный стопор и центр розетки
         g_stopper, is_compound = self.detect_gallows_command(raw)
-        if g_stopper is not None and (is_new_entry or is_long_gallows):
+        if g_stopper is not None and (is_new_entry or is_long_gallows) and not margin_key:
             self.reset_full(stopper_idx=g_stopper, to_center=is_compound)
             was_reset = True
 
@@ -322,7 +386,7 @@ class RosetteVolvelleCodec:
         current_stopper_idx = self._stopper_index
         stopper = self.STOPPERS[current_stopper_idx]
 
-        # 2. Внутри строки: после каждого слова вольвелла поворачивается на +1 деление
+        # 3. Внутри строки: после каждого слова вольвелла поворачивается на +1 деление
         self._step_counter += 1
         self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
 
@@ -345,7 +409,7 @@ class RosetteVolvelleCodec:
             else f"VALVA_{final_node_id:03d}[M{r1}]"
         )
 
-        # 3. Конец строки: применяем правило финального ограничителя (HOLD / SHIFT_BUS / STEP)
+        # 4. Конец строки: применяем правило финального ограничителя (HOLD / SHIFT_BUS / STEP)
         if is_line_end:
             terminal_action = self.apply_line_terminal(raw)
 
@@ -364,6 +428,7 @@ class RosetteVolvelleCodec:
             'terminal_action': terminal_action,
             'is_control': False,
         }
+
 
     # ---------- ОБРАТНОЕ ПРЕОБРАЗОВАНИЕ (БИЕКЦИЯ) ----------
 
