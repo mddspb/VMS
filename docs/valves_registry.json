@@ -1,7 +1,7 @@
 {
-  "total_words_processed": 36171,
-  "skipped_unknown_zones": 256,
-  "unique_skipped_words": 255,
+  "total_words_processed": 36499,
+  "skipped_unknown_zones": 101,
+  "unique_skipped_words": 100,
   "most_common_skipped_words": [
     {
       "word": "du",
@@ -12,27 +12,7 @@
       "count": 1
     },
     {
-      "word": "chodyschody",
-      "count": 1
-    },
-    {
-      "word": "aiidychtod",
-      "count": 1
-    },
-    {
       "word": "danytchaiin",
-      "count": 1
-    },
-    {
-      "word": "sorytoldydchol",
-      "count": 1
-    },
-    {
-      "word": "danolsaiin",
-      "count": 1
-    },
-    {
-      "word": "chodainchcthy",
       "count": 1
     },
     {
@@ -40,19 +20,7 @@
       "count": 1
     },
     {
-      "word": "chokeoschees",
-      "count": 1
-    },
-    {
-      "word": "chokoishe",
-      "count": 1
-    },
-    {
       "word": "damo",
-      "count": 1
-    },
-    {
-      "word": "daiinsoleeg",
       "count": 1
     },
     {
@@ -64,15 +32,7 @@
       "count": 1
     },
     {
-      "word": "cthaiinodam",
-      "count": 1
-    },
-    {
       "word": "skaiiodar",
-      "count": 1
-    },
-    {
-      "word": "okolrychos",
       "count": 1
     },
     {
@@ -80,47 +40,7 @@
       "count": 1
     },
     {
-      "word": "sheeyytcheey",
-      "count": 1
-    },
-    {
-      "word": "chkoldyotchor",
-      "count": 1
-    },
-    {
-      "word": "koltoldyshy",
-      "count": 1
-    },
-    {
-      "word": "shotokodychotol",
-      "count": 1
-    },
-    {
-      "word": "chofydysho",
-      "count": 1
-    },
-    {
       "word": "kcchy",
-      "count": 1
-    },
-    {
-      "word": "sychorychear",
-      "count": 1
-    },
-    {
-      "word": "sholdolchean",
-      "count": 1
-    },
-    {
-      "word": "scharchyoeesody",
-      "count": 1
-    },
-    {
-      "word": "lokaiinshol",
-      "count": 1
-    },
-    {
-      "word": "sharsyshydal",
       "count": 1
     },
     {
@@ -140,43 +60,7 @@
       "count": 1
     },
     {
-      "word": "ykolyokchal",
-      "count": 1
-    },
-    {
-      "word": "qotyddairod",
-      "count": 1
-    },
-    {
-      "word": "kokydaiinshon",
-      "count": 1
-    },
-    {
       "word": "tchtod",
-      "count": 1
-    },
-    {
-      "word": "tchykychodalg",
-      "count": 1
-    },
-    {
-      "word": "daiinokshody",
-      "count": 1
-    },
-    {
-      "word": "ctholdgdchckhy",
-      "count": 1
-    },
-    {
-      "word": "chycthaiinshan",
-      "count": 1
-    },
-    {
-      "word": "dainskyshor",
-      "count": 1
-    },
-    {
-      "word": "qoyoeesordy",
       "count": 1
     },
     {
@@ -200,15 +84,148 @@
       "count": 1
     },
     {
-      "word": "daiinotshor",
+      "word": "damchor",
+      "count": 1
+    },
+    {
+      "word": "adeeodyykecthey",
+      "count": 1
+    },
+    {
+      "word": "sdydyykeechy",
+      "count": 1
+    },
+    {
+      "word": "okeedydchschysotchdy",
+      "count": 1
+    },
+    {
+      "word": "shdydchdchschsyotchdy",
+      "count": 1
+    },
+    {
+      "word": "choykeeboaiin",
+      "count": 1
+    },
+    {
+      "word": "qotchychctho",
+      "count": 1
+    },
+    {
+      "word": "soeebydeysor",
+      "count": 1
+    },
+    {
+      "word": "damokar",
+      "count": 1
+    },
+    {
+      "word": "chdyolchyykchyykedy",
+      "count": 1
+    },
+    {
+      "word": "chefalchhs",
+      "count": 1
+    },
+    {
+      "word": "spaiin",
+      "count": 1
+    },
+    {
+      "word": "somchy",
+      "count": 1
+    },
+    {
+      "word": "okchyytororysold",
+      "count": 1
+    },
+    {
+      "word": "cphhofy",
+      "count": 1
+    },
+    {
+      "word": "seekeeeyopshes",
+      "count": 1
+    },
+    {
+      "word": "yteychkeeodypchedpy",
+      "count": 1
+    },
+    {
+      "word": "lkedylkeeody",
+      "count": 1
+    },
+    {
+      "word": "dandain",
+      "count": 1
+    },
+    {
+      "word": "dyodaiilykchy",
+      "count": 1
+    },
+    {
+      "word": "tchtcho",
+      "count": 1
+    },
+    {
+      "word": "otchodardcho",
+      "count": 1
+    },
+    {
+      "word": "solkaiinopalke",
+      "count": 1
+    },
+    {
+      "word": "oloeedyykeeod",
+      "count": 1
+    },
+    {
+      "word": "kaiiidalcphodals",
+      "count": 1
+    },
+    {
+      "word": "ycphko",
+      "count": 1
+    },
+    {
+      "word": "damychcthod",
+      "count": 1
+    },
+    {
+      "word": "qokchodotcho",
+      "count": 1
+    },
+    {
+      "word": "damor",
+      "count": 1
+    },
+    {
+      "word": "tcfhy",
       "count": 1
     }
   ],
-  "total_full_resets_long_gallows": 2086,
+  "total_full_resets_long_gallows": 2111,
+  "total_margin_keys_applied": 67,
   "total_soft_shifts_on_end_marker": 736,
-  "total_line_resets_on_m": 2371,
+  "total_line_resets_on_m": 2304,
+  "control_commands_executed": {
+    "[y:STEP]": 339,
+    "[s:BUS_SHIFT]": 308,
+    "[o:CENTER]": 202,
+    "[l:BUS_SHIFT]": 189,
+    "[r:BUS_SHIFT]": 162,
+    "[d:BUS_SHIFT]": 60,
+    "[k:STOPPER_SET]": 16,
+    "[m]": 13,
+    "[t:STOPPER_SET]": 13,
+    "[q:CENTER]": 11,
+    "[x:BUS_SHIFT]": 7,
+    "[f:STOPPER_SET]": 5,
+    "[e:STEP]": 4,
+    "[p:STOPPER_SET]": 4
+  },
   "unique_valve_ids_in_basins": 67,
-  "unique_node_ids_in_zodiac": 84,
+  "unique_node_ids_in_zodiac": 83,
   "shared_valve_ids_between_basins_and_zodiac": [
     {
       "node_id": 4,
@@ -229,7 +246,7 @@
       "valve_code": "VALVA_028",
       "canonical_word": "otay",
       "count_in_basins": 2,
-      "count_in_zodiac": 2
+      "count_in_zodiac": 3
     },
     {
       "node_id": 31,
@@ -286,13 +303,6 @@
       "canonical_word": "otaiin",
       "count_in_basins": 1,
       "count_in_zodiac": 3
-    },
-    {
-      "node_id": 44,
-      "valve_code": "VALVA_044",
-      "canonical_word": "oty",
-      "count_in_basins": 2,
-      "count_in_zodiac": 1
     },
     {
       "node_id": 45,
