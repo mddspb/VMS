@@ -1,83 +1,43 @@
-=== ЛАТИНСКАЯ ВОЛЬВЕЛЛА XV ВЕКА (Индекс: 0.2620) ===
-  R1: ['', 'S', 'T', 'R', 'P', 'D', 'B', 'F'] | R2: ['E', 'L', 'I', 'O', 'S', 'V', 'N', 'A', 'R'] | R4: ['', 'D', 'T', 'B', 'X', 'C', 'R', 'N'] | s2=+5, s4=+1, mid='A'
+=== ОПТИМИЗАТОР СВЯЗНЫХ ЛАТИНСКИХ СТРОК (Скор: 0.1670) ===
+  R1: ['', 'C', 'N', 'M', 'D', 'R', 'S', 'T']
+  R2: ['E', 'I', 'C', 'O', 'R', 'S', 'V', 'T', 'A']
+  R3: s2=+7, s4=+0, mid='E'
+  R4: ['', 'D', 'T', 'I', 'X', 'S', 'A', 'N']
 
-=== КОНТРОЛЬ: ВВЕДЕНИЕ f1r ===
-  [1,@P0 ] AD v AD v b i AT ET v n a AB s d v r
-  [2,+P0 ] b l a n l b s r d l o d a r o AT i s d p a AC
-  [3,+P0 ] e i AD s r d d v c v c o x s c p n e r
-  [4,+P0 ] b a AC s s t SVB v n i p n AT s s x s EX s IN
-  [5,+P0 ] b a AB o a n e AC o s r
-  [6,=Pt ] d v c
-  [7,*P0 ] s l c a r e AB s EX v e a n r n
-  [8,+P0 ] d a a x i a s s n s n c l AC s AD r t p r AD n i x
-  [9,+P0 ] PER i AB v n e d
-  [10,=Pt] PER s AD r a x
+=== 1. ВВЕДЕНИЕ f1r (СВЯЗНЫЕ ЦЕПОЧКИ СЛОВ) ===
+  [1,@P0 ] c r t e n s i r e d ET s n e ET r d s a
+  [2,+P0 ] s o e a i i c AD s t a t a SED v a a DE EX
+  [3,+P0 ] r r e n c AD REI s s t t r s d v r x
+  [4,+P0 ] s e EX c r t c e s s n v d a e d c r x c EX c v s
+  [5,+P0 ] s e ET s e AC EX t r a
+  [6,=Pt ] REI
+  [7,*P0 ] c SIC x c ET c EX e c e a o s
+  [8,+P0 ] r e e i r e c a s c v s o EX c c a a t DIE n i v t
+  [9,+P0 ] DE a r ET s n r a
+  [10,=Pt] DE AC c a i e i
+  [11,*P0] r o ET a AC AD v s r a ET v n r n o d
+  [12,+P0] c i i IN c SIC i s c v s r e AC t DIE n
+  [13,+P0] s x IN e e d o e s c a t n s e AC r n
+  [14,+P0] DE AC t o n c r n s i s n c i EX a i v x a e
+  [15,+P0] DE a v n v a v e d i x i x t n i DE v x
+  [16,+P0] s c x s e i e s s x c c a SED v e d s
 
-=== СЛЕПОЙ ТЕСТ БОТАНИКИ (f2r - f5r) ===
-
---- Лист f2r ---
-  [1,@P0 ] l r DE c p a AC s l AD EX
-  [2,+P0 ] p v AC AC r AB
-  [3,+P0 ] t v c d s NEC d l AB
-  [4,+P0 ] p s a x p s n
-  [5,+P0 ] s o r b l AT PER
-  [6,+P0 ] b a AC p n AT p i a x p n a IN
-  [7,+P0 ] n l n p a a x p r AD
-  [8,+P0 ] l c n r t EX ET f a n s r t p o
-
---- Лист f2v ---
-  [1,@P0 ] e b i a x v d s n n s e r n b r AB
-  [2,+P0 ] e i t o a n ET t r a n b r AC t n x p r AD
-  [3,+P0 ] s s t a r b AT n b i a p r AD
-  [4,+P0 ] v n b o a n s AC
-  [5,+P0 ] l n n p a AC n r p l n r t p r AD
-  [6,+P0 ] p EX a r r d ET l b n n r AT v d v t
-  [7,+P0 ] PER n n t i a v i a n
-  [8,+P0 ] AC o AD ET p i d
-
---- Лист f3r ---
-  [1,@P0 ] a AB t AC ET l d p n a n
-  [2,+P0 ] d ITA c p i x t i AD l a
-  [3,+P0 ] s AC t e b r t p r AD i r
-  [4,+P0 ] n r AC r t e v n b
-  [5,+P0 ] TOTA b a r e AB
-  [6,+P0 ] d o AB n b r a n s l AC
-  [7,+P0 ] s s t t r AD s AT v
-  [8,+P0 ] d ITA c r t s v p s AC
-
---- Лист f3v ---
-  [1,@P0 ] e b o b t n e b e d d IN s r d
-  [2,+P0 ] p v AT t v x s s b s v x s n r p l n p a AB
-  [3,+P0 ] s l b n x r t o v i a x s r AT
-  [4,+P0 ] t i d l a x i a n s x s i r p v AD r d r c
-  [5,+P0 ] d i t s o n o a n s AT v a
-  [6,+P0 ] s n c i a x i r ET v
-  [7,+P0 ] o c s e AT s AT r a
-  [8,+P0 ] d a a x n a x a r r AB s l b
-
---- Лист f4r ---
-  [1,@P0 ] EX s o AD s EX n r t v x a r d s x
-  [2,+P0 ] p l x a r ET e AB i r n r o AT s AT
-  [3,+P0 ] s s t a NEC n c t e AC o AT
-  [4,+P0 ] t s t n n d r a r p r AD s i d o t
-  [5,+P0 ] v d t o a x p EX o
-  [6,+P0 ] n AT p r d
-  [7,+P0 ] t s d o r p a AC e AT
-  [8,+P0 ] n a r ET e a r o d
-
---- Лист f5r ---
-  [1,@P0 ] e c s n a AB s e n SVB SIT o a x p r d p EX
-  [2,+P0 ] s AT s a AB t v n e b v AC o t o AB SVB s o r
-  [3,+P0 ] t AD s s o AB p r AD s a a x i AD s e a r t a r
-  [4,+P0 ] s s d r c e b l a n n
-  [5,+P0 ] o t r c t n AB v r n b t n r p r AD v b
-  [6,+P0 ] v i a x r t t l b t AT t r b s t e n p EX
-  [7,+P0 ] t r AB i t o a n r a r l a r
-
-=== ТОП СЛОВ В БОТАНИЧЕСКОМ РАЗДЕЛЕ ===
-  NEC         : 2
-  PER         : 2
-  ITA         : 2
-  SVB         : 2
-  TOTA        : 1
-  SIT         : 1
+=== 2. ПЕРВЫЕ СТРОКИ БОТАНИКИ (f2r - f3r) ===
+  f2r  [1,@P0 ] s x r r i DE EX c o e n EX
+  f2r  [2,+P0 ] d t EX c i i ET
+  f2r  [3,+P0 ] n s s r a s e s r o ET
+  f2r  [4,+P0 ] d v e i d a s
+  f2r  [5,+P0 ] c o a s o e d DE a
+  f2r  [6,+P0 ] s e EX d a e d d REI d a e c n
+  f2r  [7,+P0 ] i IN DE e i DIE n
+  f2r  [8,+P0 ] s i v a n EX ET t c s c a t d t
+  f2r  [9,+P0 ] DE e i REI c n v e s n e ET r v n s i d r e DE AD a e
+  f2r  [10,+P0] m SED v n o d ET o EX d a e i e e n s i s SIT
+  f2r  [11,+P0] r e ET d IN a t DE s s t a t i e d
+  f2r  [12,+P0] c v x v n o AC e d r IN i s SED r s i x s i e s
+  f2r  [13,+P0] s r c t a t DIE n v x
+  f2r  [14,@Lp] r v i
+  f2r  [15,@L0] e n i s c a i
+  f2v  [1,@P0 ] e i REI e AC v n c e a v i i ET
+  f2v  [2,+P0 ] e v n s e a ET n i e a s i EX n v x DIE n
+  f2v  [3,+P0 ] c r t t a s c n i d r e DIE n
