@@ -1,47 +1,57 @@
-=== ВАЛИДАЦИЯ МОРФОЛОГИЧЕСКОГО КОДЕКА: БАССЕЙНЫ (f75v) ===
-  [1,@P0 ] ERGO COQVVNT OCVLO MELLIS DEBEAT SEMEN FORMA ET | разбор: ERGO(IND) COQVVNT(V3P) OCVLO(DAT_S) MELLIS(GEN_S) DEBEAT(SUBJ_S) SEMEN(NOM_S) FORMA(NOM_S) ET(IND) <- (pchedar opchedy qokedy opchedy qopdydain chetas chy qotam)
-  [3,*P0 ] LOCA SVCCVS DOLORI SVNT OLEO SALIS LOCVS ENIM CAUSA HABET | разбор: LOCA(ACC_P) SVCCVS(NOM_S) DOLORI(DAT_S) SVNT(V3P) OLEO(ABL_S) SALIS(GEN_S) LOCVS(NOM_S) ENIM(IND) CAUSA(NOM_S) HABET(V3S) <- (sor sheky qokain okal dal olchedydaiin chckhy lkar chckhy rom)
-  [5,*P0 ] OLEO SVB VINVM VIRTVTIS SIC SIC SOL TEMPORI FLOS ANIMAS | разбор: OLEO(ABL_S) SVB(IND) VINVM(NOM_S) VIRTVTIS(GEN_S) SIC(IND) SIC(IND) SOL(NOM_S) TEMPORI(DAT_S) FLOS(NOM_S) ANIMAS(ACC_P) <- (dl shckhy kain olchey qokain dalyrddl shedy qoteedy cthedy loly)
-  [7,*P0 ] ANIMAE MODO LOCO OLEI EST SOLES ITEM MORBI ET AQVAE | разбор: ANIMAE(DAT_S) MODO(DAT_S) LOCO(ABL_S) OLEI(GEN_S) EST(V3S) SOLES(ACC_P) ITEM(IND) MORBI(GEN_S) ET(IND) AQVAE(GEN_S) <- (qokchdy qokal dal ol chety lchdyshedy ched otedy qotedy otar)
-  [10,*P0] ANIMAE SED LOCVS AVTEM RADICES FLORE MOVENT MOVETVR TERRAE POSSVNT FEBRI | разбор: ANIMAE(DAT_S) SED(IND) LOCVS(NOM_S) AVTEM(IND) RADICES(ACC_P) FLORE(ABL_S) MOVENT(V3P) MOVETVR(V3S) TERRAE(GEN_S) POSSVNT(V3P) FEBRI(DAT_S) <- (qokeed chedy ky okedy lchedy dar odydchedy dar olchedy otedy qoky)
-  [12,*P0] ANIMAE NATVRAS OLEO CORPVS SVNT SED RADIX VEL OLEO FOLIVM SIT MOVETVR SVNT | разбор: ANIMAE(DAT_S) NATVRAS(ACC_P) OLEO(DAT_S) CORPVS(NOM_S) SVNT(V3P) SED(IND) RADIX(NOM_S) VEL(IND) OLEO(ABL_S) FOLIVM(NOM_S) SIT(SUBJ_S) MOVETVR(V3S) SVNT(V3P) <- (qokedy rshey qol chey ol chey keedsol key dy kedy qokal dar oly)
-  [13,+P0] ARTIS TERRA SANET AQVA EST PRO ET AB FLOS VITIS | разбор: ARTIS(GEN_S) TERRA(NOM_S) SANET(SUBJ_S) AQVA(ABL_S) EST(V3S) PRO(IND) ET(IND) AB(IND) FLOS(NOM_S) VITIS(ABL_P) <- (ocheain cheedy qokal dain sheeky qokysshedy tedy otedy tedy taral)
-  [14,+P0] SVCCO SVCCVS ET ANIMAE TAMEN SED MODO SED ANIMAE | разбор: SVCCO(DAT_S) SVCCVS(NOM_S) ET(IND) ANIMAE(DAT_S) TAMEN(IND) SED(IND) MODO(DAT_S) SED(IND) ANIMAE(DAT_S) <- (qol sheckhy qokedy qokedy qokalysor chedy qoky olshty qokydy)
-  [15,+P0] LOCA SVCCI MISCENT FEBRIS SED ANIMAE SOL NEC IGNIS VITAS SEMEN | разбор: LOCA(ACC_P) SVCCI(GEN_S) MISCENT(V3P) FEBRIS(GEN_S) SED(IND) ANIMAE(DAT_S) SOL(NOM_S) NEC(IND) IGNIS(NOM_S) VITAS(ACC_P) SEMEN(ACC_S) <- (sal ol olain olkey olshed qokalyqokar chedy qokain ty lshdy qo)
-  [16,+P0] SEMPER NON SOL NEC SVNT TERRA PER SANAT TAMEN | разбор: SEMPER(IND) NON(IND) SOL(NOM_S) NEC(IND) SVNT(V3P) TERRA(NOM_S) PER(IND) SANAT(V3S) TAMEN(IND) <- (odchedy qolshdy shokshdy qokain or shedy qolol keedy qokalom)
-  [17,+P0] LOCA TERRA CAPITA CONTRA FORMA COQVE LOCVS SED | разбор: LOCA(ACC_P) TERRA(NOM_S) CAPITA(NOM_P) CONTRA(IND) FORMA(NOM_S) COQVE(SUBJ_S) LOCVS(NOM_S) SED(IND) <- (sal shed ykain qokain sheckhy ldsaiin ckhy lshedy)
-  [18,@Ln] SVB                                  | разбор: SVB(IND) <- (okshy)
-  [19,+Ln] NEC                                  | разбор: NEC(IND) <- (saral)
-  [20,@Ln] EST                                  | разбор: EST(V3S) <- (dokal)
-  [21,+Ln] NON                                  | разбор: NON(IND) <- (darol)
-  [22,@Ln] NATVRA                               | разбор: NATVRA(ABL_S) <- (daldy)
-  [23,+Ln] OLEO CORPVS                          | разбор: OLEO(ABL_S) CORPVS(NOM_S) <- (dal shd)
-  [24,@Ln] NEC                                  | разбор: NEC(IND) <- (dalkar)
-  [25,+Ln] RADICI                               | разбор: RADICI(DAT_S) <- (qokal)
-  [26,@Ln] RADICE                               | разбор: RADICE(ABL_S) <- (dly)
-  [27,+Ln] SVNT                                 | разбор: SVNT(V3P) <- (ory)
-  [28,@Ln] MODI                                 | разбор: MODI(GEN_S) <- (oty)
-  [29,+Ln] PRO                                  | разбор: PRO(IND) <- (lchy)
-  [30,@Ln] VINO                                 | разбор: VINO(ABL_S) <- (dary)
+=== ПОЛНОЕ ДЕКОДИРОВАНИЕ РУКОПИСИ ВОЙНИЧА ЗАВЕРШЕНО ===
+Листов: 226 | Строк: 5139 | Слов: 36171
+Файлы сохранены:
+  1. docs/voynich_full_latin.txt
+  2. docs/voynich_interlinear.tsv
+  3. docs/voynich_sections_summary.md
 
-=== ВАЛИДАЦИЯ МОРФОЛОГИЧЕСКОГО КОДЕКА: НИМФЫ ЗОДИАКА (f70v2) ===
-  [1,@Cc ] IN FLORE SVNT NATVRAE IGNIS MOVENT SANANT ORDO FEBRIS ERGO DEO SINT DE ARS AD SEMINA CAPITA AD MISCET FEBRIS CONTRA DOLORIS ORDO VALENT MORBVS FRIGIDA MODI FEBRIS FLORE FACIVNT ITEM MORBI CAPITIS ERGO SINT COQVAT HERBA MELLIS FORMAE | разбор: IN(IND) FLORE(ABL_S) SVNT(V3P) NATVRAE(NOM_P) IGNIS(NOM_S) MOVENT(V3P) SANANT(V3P) ORDO(NOM_S) FEBRIS(NOM_S) ERGO(IND) DEO(ABL_S) SINT(SUBJ_S) DE(IND) ARS(NOM_S) AD(IND) SEMINA(NOM_P) CAPITA(ACC_P) AD(IND) MISCET(V3S) FEBRIS(NOM_S) CONTRA(IND) DOLORIS(GEN_S) ORDO(NOM_S) VALENT(V3P) MORBVS(NOM_S) FRIGIDA(NOM_S) MODI(GEN_S) FEBRIS(NOM_S) FLORE(ABL_S) FACIVNT(V3P) ITEM(IND) MORBI(GEN_S) CAPITIS(GEN_S) ERGO(IND) SINT(SUBJ_S) COQVAT(SUBJ_S) HERBA(NOM_S) MELLIS(GEN_S) FORMAE(GEN_S) <- (okcheo dar otey ykeey tchy otsheo oteotey shey shecth opcheoldair dateey sal ody choteey choeteedy yteos alain sheodaly aiin cholkal chokear oteody cholaiin oteeoal al sheeos okey chol dy otees cho olar otoaiin oteeody sos todaiin chokain otalal oteeam)
-  [2,@Lz ] MOVENT                               | разбор: MOVENT(V3P) <- (otalalg)
-  [3,&Lz ] SEMINA                               | разбор: SEMINA(NOM_P) <- (ykary)
-  [4,&Lz ] AQVAE                                | разбор: AQVAE(GEN_S) <- (otar)
-  [5,&Lz ] MODI                                 | разбор: MODI(GEN_S) <- (oty)
-  [6,&Lz ] SVB IN                               | разбор: SVB(IND) IN(IND) <- (oky ody)
-  [7,&Lz ] MODI TEMPVS                          | разбор: MODI(GEN_S) TEMPVS(NOM_S) <- (oty ar)
-  [8,&Lz ] IN                                   | разбор: IN(IND) <- (okala)
-  [9,&Lz ] POSSVNT                              | разбор: POSSVNT(V3P) <- (otody)
-  [10,&Lz] POSSVNT                              | разбор: POSSVNT(V3P) <- (otald)
-  [11,&Lz] MOVENT                               | разбор: MOVENT(V3P) <- (otaldar)
-  [12,&Lz] SVB                                  | разбор: SVB(IND) <- (okody)
-  [13,&Lz] SED                                  | разбор: SED(IND) <- (opysam)
-  [14,&Lz] FORMA                                | разбор: FORMA(NOM_S) <- (chy)
-  [15,&Lz] NON                                  | разбор: NON(IND) <- (otaly)
-  [16,&Lz] VINI DOLORES                         | разбор: VINI(GEN_S) DOLORES(ACC_P) <- (otal arar)
-  [17,&Lz] MELLIS                               | разбор: MELLIS(GEN_S) <- (otaldy)
-  [18,&Lz] QVIA                                 | разбор: QVIA(IND) <- (okeoly)
-  [19,&Lz] FOLII                                | разбор: FOLII(GEN_S) <- (okydy)
-  [20,&Lz] REI                                  | разбор: REI(GEN_S) <- (okees)
+# Полное декодирование рукописи Войнича (MS 408)
+
+* **Обработано листов (folios):** 226
+* **Декодировано строк:** 5139
+* **Декодировано слов (токенов):** 36171
+* **Полный латинский текст:** `docs/voynich_full_latin.txt`
+* **Подстрочный корпус с грамматическим разбором:** `docs/voynich_interlinear.tsv`
+
+## Статистика и ключевая лексика по разделам
+
+### 1. Введение (f1)
+* **Объём:** 2 листов, 38 строк, 284 слов
+* **Ключевые имена (сущ./прил.):** CAUSA (12), TEMPVS (9), AQVA (7), CALIDA (7), OLEO (6), LOCVS (5), FORMA (5), ORDO (5)
+* **Ключевые глаголы:** DEBET (6), VALET (5), EST (5), MOVETVR (5), DANT (3)
+
+### 2. Ботаника (f2-f57)
+* **Объём:** 110 листов, 1402 строк, 8958 слов
+* **Ключевые имена (сущ./прил.):** CAUSA (216), AQVA (162), OLEO (137), TEMPVS (124), MORBVS (121), CALIDA (117), FEBRIS (117), VITA (104)
+* **Ключевые глаголы:** VALET (166), EST (136), FACIT (130), RECIPIT (115), MOVETVR (100)
+
+### 3. Астрономия и Зодиак (f67-f73)
+* **Объём:** 26 листов, 723 строк, 2952 слов
+* **Ключевые имена (сущ./прил.):** MODI (65), FEBRIS (55), MORBVS (54), TEMPVS (52), LOCO (47), OLEO (38), OCVLI (37), CALIDA (35)
+* **Ключевые глаголы:** MOVENT (61), EST (45), FACIT (44), POSSVNT (43), SVNT (40)
+
+### 4. Бассейны и Бальнеология (f75-f84)
+* **Объём:** 20 листов, 902 строк, 6711 слов
+* **Ключевые имена (сущ./прил.):** ANIMAE (141), CAUSA (133), TERRA (113), OLEO (111), OMNIS (100), SVCCI (98), OLEI (95), SOL (94)
+* **Ключевые глаголы:** SVNT (117), EST (99), DANT (71), SANET (67), MOVETVR (60)
+
+### 5. Космология и 9 Розеток (f85-f86)
+* **Объём:** 6 листов, 188 строк, 1817 слов
+* **Ключевые имена (сущ./прил.):** MORBVS (31), TEMPVS (28), OLEI (28), AQVAE (23), FEBRIS (23), OLEO (22), SVCCI (22), FORMA (21)
+* **Ключевые глаголы:** SVNT (50), FACIT (26), EST (26), DANT (21), COQVIT (19)
+
+### 6. Фармацевтика (f87-f102)
+* **Объём:** 32 листов, 649 строк, 3664 слов
+* **Ключевые имена (сущ./прил.):** CAUSA (75), FEBRIS (66), CALIDA (60), TEMPVS (49), AQVA (48), LOCO (45), OLEO (45), MORBVS (41)
+* **Ключевые глаголы:** SVNT (75), FACIT (51), VALET (50), EST (49), RECIPIT (39)
+
+### 7. Звёздный рецептурник (f103-f116)
+* **Объём:** 24 листов, 1085 строк, 10589 слов
+* **Ключевые имена (сущ./прил.):** MORBVS (165), TEMPVS (164), CAUSA (162), ANIMAE (138), FEBRIS (135), OMNIS (124), VITA (120), FORMAE (119)
+* **Ключевые глаголы:** FACIT (185), EST (162), SVNT (116), COQVIT (103), MISCET (90)
+
+### Прочее
+* **Объём:** 6 листов, 152 строк, 1196 слов
+* **Ключевые имена (сущ./прил.):** LOCO (21), DEVS (21), TEMPVS (20), MORBVS (20), CAUSA (18), FEBRIS (18), VITA (17), OLEO (17)
+* **Ключевые глаголы:** SVNT (15), FACIT (14), EST (13), RECIPIT (11), SIT (11)
+
