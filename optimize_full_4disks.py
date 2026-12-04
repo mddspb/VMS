@@ -222,7 +222,7 @@ def run_full_4disk_optimizer(corpus_path: Path):
 
     for _ in range(20):
         r2_map = random.sample(R2_NUC_POOL, 9)
-        rem_pool = [c for c in ["H", "F", "P", "B", "G", "Q", "C", "M", "T", "D", "X", "K"] if c not in r2_map]
+        rem_pool = [c for c in ["H", "F", "P", "B", "G", "Q", "C", "M", "T", "D", "X", "K", "Z", "W"] if c not in r2_map]
         random.shuffle(rem_pool)
         r1_map = [""] + rem_pool[:7]
         r4_map = [""] + rem_pool[7:14]
