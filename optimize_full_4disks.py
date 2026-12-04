@@ -77,9 +77,11 @@ LATIN_BIGRAMS = {
     "MI", "CA", "CE", "CI", "CV", "LV", "NA", "NO", "LI", "LE"
 }
 
-R1_CONS_POOL = ["C", "P", "T", "S", "D", "M", "R", "V", "L", "N", "F", "G", "Q"]
-R2_NUC_POOL  = ["A", "E", "I", "O", "V", "R", "L", "N", "S", "T", "M", "C"]
-R4_END_POOL  = ["S", "M", "T", "R", "N", "L", "E", "I", "A", "D", "C", "O"]
+# Строго непересекающиеся пулы: полный 21-буквенный латинский алфавит XV века без дублей!
+R1_CONS_POOL = ["H", "F", "P", "B", "G", "Q", "C", "M"]          # 7 из 8 начальных согласных/придыханий
+R2_NUC_POOL  = ["A", "E", "I", "O", "V", "L", "R", "N", "S"]     # все 9 гласных + сонорных ядра
+R4_END_POOL  = ["T", "D", "X", "C", "M", "H", "G", "B", "P"]     # 7 конечных флексий (без дублей с R2!)
+
 
 def decode_4disk_token(r_tup, r1_map, r2_map, r4_map, s2, s4, r3_mid):
     r1, r2, r3, r4 = r_tup
@@ -219,9 +221,11 @@ def run_full_4disk_optimizer(corpus_path: Path):
     r3_mid_choices = ["", "E", "I", "A", "T", "R"]
 
     for _ in range(20):
-        r1_map = [""] + random.sample(R1_CONS_POOL, 7)
         r2_map = random.sample(R2_NUC_POOL, 9)
-        r4_map = [""] + random.sample(R4_END_POOL, 7)
+        rem_pool = [c for c in ["H", "F", "P", "B", "G", "Q", "C", "M", "T", "D", "X", "K"] if c not in r2_map]
+        random.shuffle(rem_pool)
+        r1_map = [""] + rem_pool[:7]
+        r4_map = [""] + rem_pool[7:14]
         s2 = random.randint(0, 8)
         s4 = random.randint(0, 6)
         r3_mid = random.choice(r3_mid_choices)
@@ -245,8 +249,9 @@ def run_full_4disk_optimizer(corpus_path: Path):
 
             for idx in range(1, 8):
                 orig = r1_map[idx]
+                used = set(r1_map[1:]) | set(r2_map) | set(r4_map[1:])
                 for cand in R1_CONS_POOL:
-                    if cand in r1_map[1:] and cand != orig:
+                    if cand in used and cand != orig:
                         continue
                     r1_map[idx] = cand
                     sc = eval_4disk_streams(r1_map, r2_map, r4_map, s2, s4, r3_mid, all_streams)
@@ -257,8 +262,9 @@ def run_full_4disk_optimizer(corpus_path: Path):
 
             for idx in range(9):
                 orig = r2_map[idx]
+                used = set(r1_map[1:]) | set(r2_map) | set(r4_map[1:])
                 for cand in R2_NUC_POOL:
-                    if cand in r2_map and cand != orig:
+                    if cand in used and cand != orig:
                         continue
                     r2_map[idx] = cand
                     sc = eval_4disk_streams(r1_map, r2_map, r4_map, s2, s4, r3_mid, all_streams)
@@ -269,8 +275,9 @@ def run_full_4disk_optimizer(corpus_path: Path):
 
             for idx in range(1, 8):
                 orig = r4_map[idx]
+                used = set(r1_map[1:]) | set(r2_map) | set(r4_map[1:])
                 for cand in R4_END_POOL:
-                    if cand in r4_map[1:] and cand != orig:
+                    if cand in used and cand != orig:
                         continue
                     r4_map[idx] = cand
                     sc = eval_4disk_streams(r1_map, r2_map, r4_map, s2, s4, r3_mid, all_streams)

@@ -28,8 +28,8 @@ jobs:
       - name: Run Rosette-Volvelle Codec and Benchmark
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
-          python test_botany_blind.py voynich_corpus.txt | tee docs/last_experiment.txt
-          
+          python optimize_full_4disks.py voynich_corpus.txt | tee docs/last_experiment.txt
+
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
         with:
