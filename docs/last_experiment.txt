@@ -1,116 +1,83 @@
-=== ПОЛНАЯ 4-ДИСКОВАЯ ВОЛЬВЕЛЛА (R1 + R2 + R3-СДВИГ + R4) ===
-Индекс связной латыни (словарь + биграммы - повторы): 0.2041
-Всего слов рукописи: 36171 -> Открытый текст: 101674 букв (~20334 слов)
-  Диск R1 (начало, 0..7): ['', 'C', 'W', 'K', 'P', 'G', 'X', 'Z']
-  Диск R2 (ядро,   0..8): ['O', 'A', 'S', 'R', 'I', 'E', 'N', 'V', 'L']
-  Диск R3 (режим,  0..2): сдвиг R2 = +2, сдвиг R4 = +3, вставка(r3=1) = 'A'
-  Диск R4 (конец,  0..7): ['', 'M', 'B', 'T', 'H', 'D', 'Q', 'F']
+=== ЛАТИНСКАЯ ВОЛЬВЕЛЛА XV ВЕКА (Индекс: 0.2620) ===
+  R1: ['', 'S', 'T', 'R', 'P', 'D', 'B', 'F'] | R2: ['E', 'L', 'I', 'O', 'S', 'V', 'N', 'A', 'R'] | R4: ['', 'D', 'T', 'B', 'X', 'C', 'R', 'N'] | s2=+5, s4=+1, mid='A'
 
-=== 1. ПЕРВЫЕ 16 СТРОК f1r (ЗАГЛАВНЫМИ — СЛОВАРНЫЕ ЛАТИНСКИЕ СЛОВА) ===
-  [1,@P0 ] a g s AT ET l a h o b e f i AD i m e q
-           поток : A-GSAT-ET-LAH-OB-EF-IAD-IM-EQ
-           ориг  : fachys ykal ar ataiin shol shory cthres kor sholdy
+=== КОНТРОЛЬ: ВВЕДЕНИЕ f1r ===
+  [1,@P0 ] AD v AD v b i AT ET v n a AB s d v r
+  [2,+P0 ] b l a n l b s r d l o d a r o AT i s d p a AC
+  [3,+P0 ] e i AD s r d d v c v c o x s c p n e r
+  [4,+P0 ] b a AC s s t SVB v n i p n AT s s x s EX s IN
+  [5,+P0 ] b a AB o a n e AC o s r
+  [6,=Pt ] d v c
+  [7,*P0 ] s l c a r e AB s EX v e a n r n
+  [8,+P0 ] d a a x i a s s n s n c l AC s AD r t p r AD n i x
+  [9,+P0 ] PER i AB v n e d
+  [10,=Pt] PER s AD r a x
 
-  [2,+P0 ] x v AB AT c l m IN d v q o a h e v d p i a f
-           поток : XVAB-AT-CLM-I-ND-VQ-OAH-E-VD-PIAF
-           ориг  : sory ckhar or kair chtaiin shar ase cthar cthar dan
+=== СЛЕПОЙ ТЕСТ БОТАНИКИ (f2r - f5r) ===
 
-  [3,+P0 ] r l AT c l m g l b e d n m ID p n r t
-           поток : R-LAT-CLM-GLB-ED-NM-ID-PN-RT
-           ориг  : syaiir sheky or ykaiin shod cthoary cthes daraiin sy
+--- Лист f2r ---
+  [1,@P0 ] l r DE c p a AC s l AD EX
+  [2,+P0 ] p v AC AC r AB
+  [3,+P0 ] t v c d s NEC d l AB
+  [4,+P0 ] p s a x p s n
+  [5,+P0 ] s o r b l AT PER
+  [6,+P0 ] b a AC p n AT p i a x p n a IN
+  [7,+P0 ] n l n p a a x p r AD
+  [8,+P0 ] l c n r t EX ET f a n s r t p o
 
-  [4,+P0 ] x i a f c i b c l x e f e p r a h c i h c o h c e h
-           поток : XIAF-CIB-CL-XEF-E-PRAH-CIH-COH-CEH
-           ориг  : soiin oteey oteos roloty cthiar daiin okaiin or okan
+--- Лист f2v ---
+  [1,@P0 ] e b i a x v d s n n s e r n b r AB
+  [2,+P0 ] e i t o a n ET t r a n b r AC t n x p r AD
+  [3,+P0 ] s s t a r b AT n b i a p r AD
+  [4,+P0 ] v n b o a n s AC
+  [5,+P0 ] l n n p a AC n r p l n r t p r AD
+  [6,+P0 ] p EX a r r d ET l b n n r AT v d v t
+  [7,+P0 ] PER n n t i a v i a n
+  [8,+P0 ] AC o AD ET p i d
 
-  [5,+P0 ] x i AD o AB n a f n i q
-           поток : XIAD-OAB-NAF-N-IQ
-           ориг  : sair chear cthaiin cphar cfhaiin
+--- Лист f3r ---
+  [1,@P0 ] a AB t AC ET l d p n a n
+  [2,+P0 ] d ITA c p i x t i AD l a
+  [3,+P0 ] s AC t e b r t p r AD i r
+  [4,+P0 ] n r AC r t e v n b
+  [5,+P0 ] TOTA b a r e AB
+  [6,+P0 ] d o AB n b r a n s l AC
+  [7,+P0 ] s s t t r AD s AT v
+  [8,+P0 ] d ITA c r t s v p s AC
 
-  [6,=Pt ] g l b
-           поток : GLB
-           ориг  : ydaraishy
+--- Лист f3v ---
+  [1,@P0 ] e b o b t n e b e d d IN s r d
+  [2,+P0 ] p v AT t v x s s b s v x s n r p l n p a AB
+  [3,+P0 ] s l b n x r t o v i a x s r AT
+  [4,+P0 ] t i d l a x i a n s x s i r p v AD r d r c
+  [5,+P0 ] d i t s o n o a n s AT v a
+  [6,+P0 ] s n c i a x i r ET v
+  [7,+P0 ] o c s e AT s AT r a
+  [8,+P0 ] d a a x n a x a r r AB s l b
 
-  [7,*P0 ] c i b AT n AD c o h l n AB s h
-           поток : CIB-AT-NAD-COH-L-NAB-SH
-           ориг  : odar shol cphoy oydar sh cfhoaiin shodary
+--- Лист f4r ---
+  [1,@P0 ] EX s o AD s EX n r t v x a r d s x
+  [2,+P0 ] p l x a r ET e AB i r n r o AT s AT
+  [3,+P0 ] s s t a NEC n c t e AC o AT
+  [4,+P0 ] t s t n n d r a r p r AD s i d o t
+  [5,+P0 ] v d t o a x p EX o
+  [6,+P0 ] n AT p r d
+  [7,+P0 ] t s d o r p a AC e AT
+  [8,+P0 ] n a r ET e a r o d
 
-  [8,+P0 ] g i a q l AC v h c n d v a f c AD l b p e AT o e m
-           поток : GIAQ-LA-CVH-CND-VAF-CAD-LB-PEAT-O-EM
-           ориг  : yshey shody okchoy otchol chocthy os chy dain chor kos
+--- Лист f5r ---
+  [1,@P0 ] e c s n a AB s e n SVB SIT o a x p r d p EX
+  [2,+P0 ] s AT s a AB t v n e b v AC o t o AB SVB s o r
+  [3,+P0 ] t AD s s o AB p r AD s a a x i AD s e a r t a r
+  [4,+P0 ] s s d r c e b l a n n
+  [5,+P0 ] o t r c t n AB v r n b t n r p r AD v b
+  [6,+P0 ] v i a x r t t l b t AT t r b s t e n p EX
+  [7,+P0 ] t r AB i t o a n r a r l a r
 
-  [9,+P0 ] p o q l a DE f r d
-           поток : POQ-LAD-EF-RD
-           ориг  : daiin shos cfhol shody
-
-  [10,=Pt] p o q c AD EA q
-           поток : POQ-CAD-EAQ
-           ориг  : dain os teody
-
-  [11,*P0] g v AD v d c l m n d g r AD n f i f s f
-           поток : GVAD-VD-CLM-ND-GRAD-NF-IF-SF
-           ориг  : ydain cphesaiin ols cphey ytain shoshy cphodal es
-
-  [12,+P0] c AT a f c ET c o h c e h l AB s b p e AT
-           поток : CAT-AF-CET-COH-CEH-LAB-SB-PEAT
-           ориг  : oksho kshoy otairin oteol okan shodain sckhey daiin
-
-  [13,+P0] e h a f i a h v a m s q n q o AB c i f
-           поток : EH-AF-IAH-VAM-SQ-NQ-OAB-CIF
-           ориг  : shoy ckhey kodaiin cphy cphodaiils cthey sho oldain
-
-  [14,+P0] p o q c v s q c i f ET i q c EA f l t ET r a
-           поток : POQ-CV-SQ-CIF-ET-IQ-CEAF-LT-ET-RA
-           ориг  : dain oiin chol odaiin chodain chdy okain n cthy kod
-
-  [15,+P0] p o q e q n q a a h o t a h v f o f o n h
-           поток : POQ-EQ-NQ-AAH-OT-AH-VF-OF-O-NH
-           ориг  : daiin shckhey eo char shey kol chol chol kor chal
-
-  [16,+P0] e AT o a EAM i t c AD o a h a a h i
-           поток : E-AT-OA-EAM-IT-CAD-OAH-AAH-I
-           ориг  : sho chol shodan kshy kchy or chodaiin sho koeam
-
-=== 2. ДЕВУШКИ-КЛАПАНЫ В БАССЕЙНАХ (f75v, метки L) ===
-  f75v   [18,@Ln]: c e q           | слоги: CEQ          <- (okshy)
-  f75v   [19,+Ln]: x v a q         | слоги: XVAQ         <- (saral)
-  f75v   [20,@Ln]: p e d           | слоги: PED          <- (dokal)
-  f75v   [21,+Ln]: p r d           | слоги: PRD          <- (darol)
-  f75v   [22,@Ln]: p n a           | слоги: PNA          <- (daldy)
-  f75v   [23,+Ln]: p o h r         | слоги: POH-R        <- (dal shd)
-  f75v   [24,@Ln]: p e h           | слоги: PEH          <- (dalkar)
-  f75v   [25,+Ln]: w n q           | слоги: WNQ          <- (qokal)
-  f75v   [26,@Ln]: p i a           | слоги: PIA          <- (dly)
-  f75v   [27,+Ln]: c o b           | слоги: COB          <- (ory)
-  f75v   [28,@Ln]: c i b           | слоги: CIB          <- (oty)
-  f75v   [29,+Ln]: x e AB          | слоги: XEAB         <- (lchy)
-  f75v   [30,@Ln]: p EA            | слоги: PEA          <- (dary)
-  f75v   [31,+Ln]: p o h           | слоги: POH          <- (dal)
-  f75v   [32,@Ln]: p n a           | слоги: PNA          <- (daldy)
-  f75v   [33,+Ln]: w i t           | слоги: WIT          <- (qoted)
-  f75v   [34,@Ln]: x o a q         | слоги: XOAQ         <- (rkal)
-  f75v   [35,+Ln]: g r a f         | слоги: GRAF         <- (ykedy)
-  f75v   [36,@Ln]: c e q           | слоги: CEQ          <- (olkchy)
-  f75v   [37,+Ln]: c EA f          | слоги: CEAF         <- (otoly)
-
-=== 3. НИМФЫ ЗОДИАКА (f70v2, метки Lz) ===
-  f70v2  [2,@Lz ]: c EAM           | слоги: CEAM         <- (otalalg)
-  f70v2  [3,&Lz ]: g ID            | слоги: GID          <- (ykary)
-  f70v2  [4,&Lz ]: c v d           | слоги: CVD          <- (otar)
-  f70v2  [5,&Lz ]: c i b           | слоги: CIB          <- (oty)
-  f70v2  [6,&Lz ]: c e q c i q     | слоги: CEQ-CIQ      <- (oky ody)
-  f70v2  [7,&Lz ]: c i b i         | слоги: CIB-I        <- (oty ar)
-  f70v2  [8,&Lz ]: c AT            | слоги: CAT          <- (okala)
-  f70v2  [9,&Lz ]: c EA q          | слоги: CEAQ         <- (otody)
-  f70v2  [10,&Lz]: c EA q          | слоги: CEAQ         <- (otald)
-  f70v2  [11,&Lz]: c r q           | слоги: CRQ          <- (otaldar)
-  f70v2  [12,&Lz]: c r a           | слоги: CRA          <- (okody)
-  f70v2  [13,&Lz]: c n m           | слоги: CNM          <- (opysam)
-  f70v2  [14,&Lz]: o t             | слоги: OT           <- (chy)
-  f70v2  [15,&Lz]: c EA f          | слоги: CEAF         <- (otaly)
-  f70v2  [16,&Lz]: c v q x e m     | слоги: CVQ-XEM      <- (otal arar)
-  f70v2  [17,&Lz]: c i h           | слоги: CIH          <- (otaldy)
-  f70v2  [18,&Lz]: c r a h         | слоги: CRAH         <- (okeoly)
-  f70v2  [19,&Lz]: c s             | слоги: CS           <- (okydy)
-  f70v2  [20,&Lz]: c e m           | слоги: CEM          <- (okees)
-  f70v2  [22,@Lz]: c v d i         | слоги: CVD-I        <- (otar am)
+=== ТОП СЛОВ В БОТАНИЧЕСКОМ РАЗДЕЛЕ ===
+  NEC         : 2
+  PER         : 2
+  ITA         : 2
+  SVB         : 2
+  TOTA        : 1
+  SIT         : 1
