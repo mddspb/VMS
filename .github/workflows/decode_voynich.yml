@@ -28,7 +28,7 @@ jobs:
       - name: Run Rosette-Volvelle Codec and Benchmark
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
-          python test_stem_inflection_grid.py voynich_corpus.txt | tee docs/last_experiment.txt
+          python calibrate_72_grammar.py voynich_corpus.txt | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
@@ -45,6 +45,6 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git pull
-          git add docs/codec_tables.json docs/valves_registry.json docs/validation_report.json docs/last_experiment.txt
+          git add docs/codec_tables.json docs/valves_registry.json docs/validation_report.json docs/last_experiment.txt  docs/calibrated_grid_72.json 
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
           git push
