@@ -25,26 +25,25 @@ jobs:
           curl -fL "https://www.voynich.nu/data/ZL3b-n.txt" -o voynich_corpus.txt
           head -n 23 voynich_corpus.txt
 
-      - name: Run Rosette-Volvelle Codec and Benchmark
+      - name: Run Voynich Oracle Decoder
         run: |
-          python RosetteVolvelleCodec.py voynich_corpus.txt
-          python LatinMorphologyDecoder.py voynich_corpus.txt | tee docs/last_experiment.txt
+          python decode_full_manuscript.py voynich_corpus.txt | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
         with:
           name: voynich-oracle-output
           path: |
-            decoded_manuscript.txt
-            docs/valves_registry.json
-            docs/codec_tables.json
-            docs/last_experiment.txt
+            docs/voynich_full_latin.txt
+            docs/voynich_interlinear.tsv
+            docs/voynich_sections_summary.md
+
 
       - name: Commit generated JSON tables for GitHub Pages
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git pull
-          git add docs/codec_tables.json docs/valves_registry.json docs/validation_report.json docs/last_experiment.txt  docs/calibrated_grid_72.json 
+          git add docs/voynich_full_latin.txt docs/voynich_interlinear.tsv docs/voynich_sections_summary.md docs/last_experiment.txt  docs/calibrated_grid_72.json 
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
           git push
