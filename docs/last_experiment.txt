@@ -1,34 +1,116 @@
-=== СРАВНЕНИЕ 5 РЕЖИМОВ АВТОКЛЮЧА АЛЬБЕРТИ НА 4-ДИСКОВОЙ ВОЛЬВЕЛЛЕ ===
-  MODE_0_STATIC            -> Индекс латыни: 0.4407
-  MODE_1_PREV_R2           -> Индекс латыни: 0.3609
-  MODE_2_PREV_R4           -> Индекс латыни: 0.3977
-  MODE_3_CUMULATIVE_SUM    -> Индекс латыни: 0.3297
-  MODE_4_STEP_INDEX        -> Индекс латыни: 0.3228
+=== ПОЛНАЯ 4-ДИСКОВАЯ ВОЛЬВЕЛЛА (R1 + R2 + R3-СДВИГ + R4) ===
+Индекс связной латыни (словарь + биграммы - повторы): 0.3922
+Всего слов рукописи: 36171 -> Открытый текст: 101674 букв (~20334 слов)
+  Диск R1 (начало, 0..7): ['', 'R', 'S', 'T', 'D', 'C', 'M', 'N']
+  Диск R2 (ядро,   0..8): ['E', 'I', 'A', 'N', 'S', 'R', 'T', 'O', 'V']
+  Диск R3 (режим,  0..2): сдвиг R2 = +7, сдвиг R4 = +0, вставка(r3=1) = 'E'
+  Диск R4 (конец,  0..7): ['', 'A', 'I', 'T', 'O', 'E', 'S', 'D']
 
-=== ПОБЕДИТЕЛЬ: MODE_0_STATIC (Индекс: 0.4407) ===
-  R1: ['', 'S', 'C', 'M', 'T', 'D', 'R', 'L'] | R2: ['O', 'I', 'N', 'R', 'A', 'E', 'T', 'S', 'V'] | R4: ['', 'I', 'A', 'T', 'D', 'R', 'M', 'O'] | s2=+0, s4=+4, mid='T'
+=== 1. ПЕРВЫЕ 16 СТРОК f1r (ЗАГЛАВНЫМИ — СЛОВАРНЫЕ ЛАТИНСКИЕ СЛОВА) ===
+  [1,@P0 ] AC o e d r t s EA EI r DE EIS ARS
+           поток : A-COED-RT-SEA-EI-RD-EEI-SA-RS
+           ориг  : fachys ykal ar ataiin shol shory cthres kor sholdy
 
-  [1,@P0 ] r o d a a AT EA EO a i o e m
-           поток: RO-DA-A-AT-EA-EO-AI-O-EM
-  [2,+P0 ] r s r a s a o ID EA a AT AT
-           поток: RSR-A-SA-O-ID-E-A-A-A-TAT
-  [3,+P0 ] v ET IS AD a DE r a o a i t s d v r
-           поток: V-ETI-SA-DAD-ER-AO-AI-TSD-VR
-  [4,+P0 ] r AT s i r s i o r AD AT AT s o d s a s o t
-           поток: RAT-SIR-SIO-RAD-A-TAT-SOD-SA-SOT
-  [5,+P0 ] r a ET AD a AD
-           поток: RA-ET-AD-A-AD
-  [6,=Pt ] d v d
-           поток: DVD
-  [7,*P0 ] s v EA AD s a a AT EO
-           поток: SV-EA-AD-SA-A-AT-EO
-  [8,+P0 ] DE r e r s o t IS i a ET IS AER t AT EO t d
-           поток: DER-ER-SOTI-SIA-ETI-SA-ER-TAT-E-OTD
-  [9,+P0 ] t AT EO a AER
-           поток: TAT-EO-AA-ER
-  [10,=Pt] t AT s a i r
-           поток: TAT-SA-IR
-  [11,*P0] d v DAT o s a a r d a DE d a i AT
-           поток: DVD-ATO-SA-AR-DAD-ED-AI-AT
-  [12,+P0] s o o d SIT SIT r s o t ET o v r t AT
-           поток: SO-OD-SIT-SITR-SOT-ETO-VR-TAT
+  [2,+P0 ] m n e SIT r v a r o s o s r e AT v s DE EO
+           поток : MNES-IT-RVA-R-OS-OS-REA-T-VS-DEEO
+           ориг  : sory ckhar or kair chtaiin shar ase cthar cthar dan
+
+  [3,+P0 ] s SED r v AC ET r EO i SED t s o
+           поток : S-SED-RVA-CET-RE-OI-SE-DT-SO
+           ориг  : syaiir sheky or ykaiin shod cthoary cthes daraiin sy
+
+  [4,+P0 ] m e EO r s i REM r d t d v e ARS o r EO r t e
+           поток : MEEO-RSI-RE-MRD-T-DVEA-RSO-REO-RTE
+           ориг  : soiin oteey oteos roloty cthiar daiin okaiin or okan
+
+  [5,+P0 ] m e EI RES a EO o s s
+           поток : MEEI-RES-AEO-O-SS
+           ориг  : sair chear cthaiin cphar cfhaiin
+
+  [6,=Pt ] c ET
+           поток : CET
+           ориг  : ydaraishy
+
+  [7,*P0 ] r r t a o a EI r EO EA e s n e
+           поток : RRT-AO-AEI-REO-E-AES-NE
+           ориг  : odar shol cphoy oydar sh cfhoaiin shodary
+
+  [8,+P0 ] c e ET s e r v e r t e n EO r a s v i DIE d i t i
+           поток : CEET-SE-RVE-RTE-NEO-RAS-VI-DIED-I-TI
+           ориг  : yshey shody okchoy otchol chocthy os chy dain chor kos
+
+  [9,+P0 ] d ESSE i r d s s
+           поток : DES-SEI-RD-SS
+           ориг  : daiin shos cfhol shody
+
+  [10,=Pt] DE s r a s i ET
+           поток : DES-RAS-IET
+           ориг  : dain os teody
+
+  [11,*P0] c n EIVS r v AT e c v EI t d s d n a
+           поток : CNEI-VS-RVA-TE-CVEI-TD-SD-NA
+           ориг  : ydain cphesaiin ols cphey ytain shoshy cphodal es
+
+  [12,+P0] r i t ID r r t r i e r t e s e s a i DIE d
+           поток : RIT-ID-RRT-RIE-RTE-SES-AI-DIED
+           ориг  : oksho kshoy otairin oteol okan shodain sckhey daiin
+
+  [13,+P0] r o i DE EA n e EAS o d RES r s d
+           поток : RO-ID-EEA-NEE-AS-OD-RES-RSD
+           ориг  : shoy ckhey kodaiin cphy cphodaiils cthey sho oldain
+
+  [14,+P0] DE s r o n d r s d r t r d r i EO v t t o v e
+           поток : DES-RO-ND-RSD-RT-RD-RIEO-VT-TO-VE
+           ориг  : dain oiin chol odaiin chodain chdy okain n cthy kod
+
+  [15,+P0] d EST d t s t EA i o i o o d i a ET o
+           поток : DES-TD-TS-TEA-IO-IO-OD-IA-E-TO
+           ориг  : daiin shckhey eo char shey kol chol chol kor chal
+
+  [16,+P0] r a o REI e e r o r a s r e AT EA r
+           поток : R-AO-RE-IEE-RO-RAS-REA-TEA-R
+           ориг  : sho chol shodan kshy kchy or chodaiin sho koeam
+
+=== 2. ДЕВУШКИ-КЛАПАНЫ В БАССЕЙНАХ (f75v, метки L) ===
+  f75v   [18,@Ln]: r t d           | слоги: RTD          <- (okshy)
+  f75v   [19,+Ln]: m n ET          | слоги: MNET         <- (saral)
+  f75v   [20,@Ln]: d r e           | слоги: DRE          <- (dokal)
+  f75v   [21,+Ln]: d n e           | слоги: DNE          <- (darol)
+  f75v   [22,@Ln]: d a e           | слоги: DAE          <- (daldy)
+  f75v   [23,+Ln]: DEO s           | слоги: DEO-S        <- (dal shd)
+  f75v   [24,@Ln]: d r o           | слоги: DRO          <- (dalkar)
+  f75v   [25,+Ln]: s o d           | слоги: SOD          <- (qokal)
+  f75v   [26,@Ln]: DE e            | слоги: DEE          <- (dly)
+  f75v   [27,+Ln]: r i t           | слоги: RIT          <- (ory)
+  f75v   [28,@Ln]: r s i           | слоги: RSI          <- (oty)
+  f75v   [29,+Ln]: m i e s         | слоги: MIES         <- (lchy)
+  f75v   [30,@Ln]: DIE             | слоги: DIE          <- (dary)
+  f75v   [31,+Ln]: DEO             | слоги: DEO          <- (dal)
+  f75v   [32,@Ln]: d a e           | слоги: DAE          <- (daldy)
+  f75v   [33,+Ln]: s s t           | слоги: SST          <- (qoted)
+  f75v   [34,@Ln]: m r ET          | слоги: MRET         <- (rkal)
+  f75v   [35,+Ln]: c v EO          | слоги: CVEO         <- (ykedy)
+  f75v   [36,@Ln]: r t d           | слоги: RTD          <- (olkchy)
+  f75v   [37,+Ln]: r i EO          | слоги: RIEO         <- (otoly)
+
+=== 3. НИМФЫ ЗОДИАКА (f70v2, метки Lz) ===
+  f70v2  [2,@Lz ]: r i e e         | слоги: RIEE         <- (otalalg)
+  f70v2  [3,&Lz ]: c r s           | слоги: CRS          <- (ykary)
+  f70v2  [4,&Lz ]: r v s           | слоги: RVS          <- (otar)
+  f70v2  [5,&Lz ]: r s i           | слоги: RSI          <- (oty)
+  f70v2  [6,&Lz ]: r t d r r d     | слоги: RTD-RRD      <- (oky ody)
+  f70v2  [7,&Lz ]: r s IS          | слоги: RSI-S        <- (oty ar)
+  f70v2  [8,&Lz ]: r i t           | слоги: RIT          <- (okala)
+  f70v2  [9,&Lz ]: r i ET          | слоги: RIET         <- (otody)
+  f70v2  [10,&Lz]: r i ET          | слоги: RIET         <- (otald)
+  f70v2  [11,&Lz]: r n s           | слоги: RNS          <- (otaldar)
+  f70v2  [12,&Lz]: r v e           | слоги: RVE          <- (okody)
+  f70v2  [13,&Lz]: r t a           | слоги: RTA          <- (opysam)
+  f70v2  [14,&Lz]: i o             | слоги: IO           <- (chy)
+  f70v2  [15,&Lz]: r i EO          | слоги: RIEO         <- (otaly)
+  f70v2  [16,&Lz]: r v d m t i     | слоги: RVD-MTI      <- (otal arar)
+  f70v2  [17,&Lz]: r s o           | слоги: RSO          <- (otaldy)
+  f70v2  [18,&Lz]: r v EA          | слоги: RVEA         <- (okeoly)
+  f70v2  [19,&Lz]: r a             | слоги: RA           <- (okydy)
+  f70v2  [20,&Lz]: r t i           | слоги: RTI          <- (okees)
+  f70v2  [22,@Lz]: r v s s         | слоги: RVS-S        <- (otar am)
