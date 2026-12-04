@@ -1,86 +1,73 @@
-  Прогон 1/6 -> Скор наборного поля 9x8: 0.5932 (r3_shift=+4)
-  Прогон 2/6 -> Скор наборного поля 9x8: 0.5894 (r3_shift=+1)
-  Прогон 3/6 -> Скор наборного поля 9x8: 0.6069 (r3_shift=+8)
-  Прогон 4/6 -> Скор наборного поля 9x8: 0.6041 (r3_shift=+3)
-  Прогон 5/6 -> Скор наборного поля 9x8: 0.5919 (r3_shift=+1)
-  Прогон 6/6 -> Скор наборного поля 9x8: 0.5995 (r3_shift=+8)
+  Прогон 1/6 -> Синтаксический индекс латыни: 1.2658 (r3_shift=+4)
+  Прогон 2/6 -> Синтаксический индекс латыни: 1.2725 (r3_shift=+1)
+  Прогон 3/6 -> Синтаксический индекс латыни: 1.2710 (r3_shift=+5)
+  Прогон 4/6 -> Синтаксический индекс латыни: 1.2558 (r3_shift=+5)
+  Прогон 5/6 -> Синтаксический индекс латыни: 1.2667 (r3_shift=+0)
+  Прогон 6/6 -> Синтаксический индекс латыни: 1.2683 (r3_shift=+8)
 
-=== ЛУЧШЕЕ НАБОРНОЕ ПОЛЕ 9x8 = 72 СЛОГА (Скор: 0.6069, r3_shift=+8) ===
-  Розетка R2=0: ARS  VEL  TA   LET  FLOS PVS  SE   VS  
-  Розетка R2=1: O    SA   COR  DE   A    IG   PE   IN  
-  Розетка R2=2: TV   NON  SVNT LI   CA   AB   DE   TER 
-  Розетка R2=3: CI   LV   QVE  ET   RA   EST  SIC  VM  
-  Розетка R2=4: ESSE SVB  QVE  NO   LE   CO   NA   OM  
-  Розетка R2=5: ERIT CVM  MEN  QVAE QVI  ITEM BA   SOL 
-  Розетка R2=6: DIX  VIR  SIT  PER  VI   NVM  AQ   QVOD
-  Розетка R2=7: DO   AD   VA   NIS  MEN  NAT  PRO  DA  
-  Розетка R2=8: FO   SED  EX   LOR  REI  RE   TVS  HER 
+=== НАБОРНОЕ ПОЛЕ ОСНОВ 9x8 + ФЛЕКСИИ ВОЛЬВЕЛЛЫ (Индекс: 1.2725, r3_shift=+1) ===
+  Розетка R2=0: VEL    VIN    ORDIN  ENIM   CAPIT  QVIA   ART    HAB   
+  Розетка R2=1: IGN    SVB    AB     DE     IN     INTER  CVM    RERVM 
+  Розетка R2=2: AD     FRIGID ET     PER    EX     NATVR  LOC    ERGO  
+  Розетка R2=3: PRO    DE     TEMPOR MOD    SOL    OMN    CONTRA TAMEN 
+  Розетка R2=4: RADIC  MELL   OCVL   MORB   FOLI   DAT    FORM   CORPOR
+  Розетка R2=5: SVNT   ARBOR  DOLOR  VAL    ANIM   HERB   EST    SIT   
+  Розетка R2=6: SED    MOV    FEBR   AQV    VIT    FAC    ESSE   SEMIN 
+  Розетка R2=7: NON    SIC    SVCC   DEB    FLOR   ITEM   AVTEM  CALID 
+  Розетка R2=8: SAN    VIRTVT CAUS   SEMPER POTEST SAL    TERR   NEC   
 
 === 1. КОНТРОЛЬ: ВВЕДЕНИЕ f1r ===
-  [1,@P0 ] QVE ET f o QVAE m e n t a SOL DE SVB b a
-           слогами: QVE-ETFO-QVAE-MEN-TA-SOL-DE-SVB-BA
-  [2,+P0 ] PER o m DE IN SED v a ARS PRO SIT EX o REI g
-           слогами: PEROM-DE-INSED-VA-ARS-PRO-SIT-EX-O-REIG
-  [3,+P0 ] SIT ERIT IN SED ET AB ITEM FLOS c o r e d i x a q
-           слогами: SIT-ERIT-INSED-ETAB-ITEM-FLOS-CO-REDIX-AQ
-  [4,+P0 ] PER i g IN QVE IN SVNT PER SOL EX r ET a IN l e IN FLOS IN h e r
-           слогами: PERIG-INQVE-INSVNT-PERSOL-EX-RETA-INLE-INFLOS-INHER
-  [5,+P0 ] PER DE QVOD EST t a n a
-           слогами: PERDE-QVOD-EST-TA-NA
-  [6,=Pt ] ET AB
-           слогами: ETAB
-  [7,*P0 ] IN n a t n a ET IN FLOS SVNT v m SOL
-           слогами: INNAT-NA-ET-INFLOS-SVNT-VM-SOL
-  [8,+P0 ] ET a CVM IN IN IN n v m c o IN ESSE EX r ET v QVE REI
-           слогами: ETA-CVM-ININ-INNVM-CO-INESSE-EX-RETV-QVE-REI
-  [9,+P0 ] RES e QVAE SOL d i x
-           слогами: RESE-QVAE-SOL-DIX
-  [10,=Pt] RES e IN ESSE c a
-           слогами: RESE-INESSE-CA
-  [11,*P0] ET n o o IN SED n v m ET l ET QVOD o m QVAE
-           слогами: ETNO-O-INSED-NVM-ETLET-QVOD-OM-QVAE
-  [12,+P0] IN DE IN IN QVAE IN v m IN h e r SOL SVNT r ET v
-           слогами: INDE-IN-INQVAE-INVM-INHER-SOL-SVNT-RETV
+  [1,@P0 ] CAUSAE IGNIBVS VALET SVCCO ORDO SIT MODO MEL EST
+  [2,+P0 ] SEMEN DEVS VIRTVTIS ET RADICE AVTEM CAUSAM TEMPORE SVNT OMNVM
+  [3,+P0 ] AB NON VIRTVTIS FACVNT HERBA FOLIO DAT SED CVM
+  [4,+P0 ] OMNIS OCVLI FEBRES SIT TEMPORE ET FOLII CAPITIS TAMEN
+  [5,+P0 ] MODVS NEC HERBAM OCVLO FORMA
+  [6,=Pt ] FACVNT
+  [7,*P0 ] NATVRIS TERRAE VALEAT CAPITIS FEBRE SIT HABETVR
+  [8,+P0 ] SOLIBVS SIC SIT FACVNT FACAT SANARE CAUSA RADICVM SVCCO SOLE
+  [9,+P0 ] ARTE DEBEAT SIT IGNE
+  [10,=Pt] ARTE SANARE FOLIO
+  [11,*P0] AQVARVM SVNT VIRTVTIS FACIT PER SEMEN CORPVS ENIM
+  [12,+P0] DEI RERVM VALENT CALIDIS TAMEN CALIDAM ET RADICVM
+  [13,+P0] ANIMA RERVM TEMPORI ESSE LOCVS MELLE NEC CORPORIS
+  [14,+P0] ARTE NON VINO CORPORIS VALET FRIGIDAE DAT SEMPER CONTRA FRIGIDAM
 
 === 2. СЛЕПОЙ ТЕСТ БОТАНИКИ (f2r - f3v, БЕЗ ПЕРЕОБУЧЕНИЯ) ===
-  f2r  [1,@P0 ] PRO ET n v m REI g IN ESSE FLOS
-               слогами: PRO-ETNVM-REIG-INESSE-FLOS
-  f2r  [2,+P0 ] r e r e c o l i
-               слогами: RERE-CO-LI
-  f2r  [3,+P0 ] AD ITEM ET IN p v s ET n o
-               слогами: ADITEM-ETIN-PVS-ETNO
-  f2r  [4,+P0 ] REM e n REI n
-               слогами: REMEN-REIN
-  f2r  [5,+P0 ] IN SIC PER QVE RES e
-               слогами: INSIC-PERQVE-RESE
-  f2r  [6,+P0 ] PER i g r ET a r e QVI r e VEL t e r
-               слогами: PERIG-RETA-REQVI-REVEL-TER
-  f2r  [7,+P0 ] QVE IN r e a r ET v
-               слогами: QVE-IN-REA-RETV
-  f2r  [8,+P0 ] n a t a q AD FLOS t a c o n o m IN EX r ET a
-               слогами: NAT-AQ-ADFLOS-TA-CONOM-INEX-RETA
-  f2r  [9,+P0 ] r e a QVI t e r PRO AD DE ET SED PER ET ET SVNT RES e r e VEL
-               слогами: REA-QVI-TER-PRO-ADDE-ETSED-PERET-ETSVNT-RESE-REVEL
-  f2r  [10,+P0] DE SIT SED QVAE t a c o r e FLOS o PER v m QVAE d o
-               слогами: DESIT-SED-QVAE-TA-CO-REFLOS-O-PERVM-QVAE-DO
-  f2r  [11,+P0] ET DE REI n EX r ET e r m e n EX SVNT
-               слогами: ETDE-REIN-EX-RETER-MEN-EX-SVNT
-  f2r  [12,+P0] IN t v s QVOD ERIT QVE ET IN v m SIT QVOD SIC PER DE
-               слогами: INTVS-QVOD-ERIT-QVE-ETIN-VM-SIT-QVOD-SIC-PERDE
-  f2r  [13,+P0] ERIT ET SVNT EX r ET v t v s
-               слогами: ERIT-ETSVNT-EX-RETV-TVS
-  f2r  [14,@Lp] ET r e
-               слогами: ETRE
-  f2r  [15,@L0] NON v m IN l o r
-               слогами: NON-VM-INLOR
-  f2v  [1,@P0 ] l ET QVI t v IN QVOD IN s e PER l i
-               слогами: LET-QVI-TV-INQVOD-INSE-PER-LI
+  f2r  [1,@P0 ] LOCO INTER OMNVM SED CAPVT
+  f2r  [2,+P0 ] INTER SALE MORBO
+  f2r  [3,+P0 ] HERBAM SIT QVIA AQVARVM
+  f2r  [4,+P0 ] CAPITVM SIT
+  f2r  [5,+P0 ] CONTRA FEBRIS ARTE
+  f2r  [6,+P0 ] OMNIS ET FLORVM FRIGIDAS ERGO
+  f2r  [7,+P0 ] SVCCO RERVM SOLVM RADICVM
+  f2r  [8,+P0 ] NATVRAE ESSE CAPITI ORDO NEC CAUSAE OCVLVS
+  f2r  [9,+P0 ] SOLVM FLORI ERGO ARTI MODO DE DEBEAT FEBRIS ARTE FRIGIDAS
+  f2r  [10,+P0] CAUSIS DE ENIM ORDO FACAT EX PRO CALIDAM VALET NON
+  f2r  [11,+P0] MODA RERVM CAUSA SEMEN DOLOR CAUSA OCVLO
+  f2r  [12,+P0] CONTRA SEMEN VEL DOLORI RERVM CALIDAE CAUSAM RERVM AVTEM FORMA
+  f2r  [13,+P0] SVNT ET CAUSA RADICVM CONTRA
+  f2r  [14,@Lp] OMNIS
+  f2r  [15,@L0] MOVETVR CALIDAE SEMPER
+  f2v  [1,@P0 ] ENIM FLORI SED SEMINIS ARTIS AQVA MORBO
 
-=== ДЛИННЫЕ СЛОВА (>=4 БУКВ), ВСПЛЫВШИЕ В БОТАНИКЕ ===
-  FLOS        : 3
-  SVNT        : 3
-  QVOD        : 3
-  QVAE        : 2
-  ERIT        : 2
-  ESSE        : 1
-  ITEM        : 1
+=== ЧАСТОТНЫЕ СУЩЕСТВИТЕЛЬНЫЕ И ПРИЛАГАТЕЛЬНЫЕ В БОТАНИКЕ ===
+  RERVM         : 4
+  CAUSA         : 3
+  MORBO         : 2
+  FEBRIS        : 2
+  ARTE          : 2
+  OMNIS         : 2
+  FRIGIDAS      : 2
+  SOLVM         : 2
+  RADICVM       : 2
+  ORDO          : 2
+  FLORI         : 2
+  SEMEN         : 2
+  CALIDAE       : 2
+  LOCO          : 1
+  OMNVM         : 1
+  CAPVT         : 1
+  SALE          : 1
+  HERBAM        : 1
+  AQVARVM       : 1
+  CAPITVM       : 1
