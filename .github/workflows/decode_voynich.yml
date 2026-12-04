@@ -28,7 +28,7 @@ jobs:
       - name: Run Rosette-Volvelle Codec and Benchmark
         run: |
           python RosetteVolvelleCodec.py voynich_corpus.txt
-          python test_72_syllable_grid.py voynich_corpus.txt | tee docs/last_experiment.txt
+          python test_stem_inflection_grid.py voynich_corpus.txt | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
