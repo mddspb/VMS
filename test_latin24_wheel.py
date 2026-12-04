@@ -39,18 +39,18 @@ def cosine_sim(v1, v2):
     return dot / (n1 * n2) if n1 and n2 else 0.0
 
 def parse_code(code_str: str):
-    parts = [int(x) for x in code_str.split(".")]
-    return parts  # [r1 (0..7), r2 (0..8), r3 (0..2), r4 (0..2)]
+    return [int(x) for x in code_str.split(".")]  # [r1(0..7), r2(0..8), r3(0..2), r4(0..7)]
 
 def run_latin24_test(corpus_path: Path):
     codec = RosetteVolvelleCodec(use_rosette_graph=True)
     line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
 
-    # Три способа проекции 4 колец (r1, r2, r3, r4) на 24-позиционную шкалу (0..23)
+    # Все чистые 24-позиционные комбинации колец (8 x 3 = 24 и циклический сдвиг mod 24)
     modes = {
-        "A: r1*3 + r3 (8 секторов x 3 дуги)": lambda r: r[0] * 3 + r[2],
-        "B: r1*3 + r4 (8 секторов x 3 конца)": lambda r: r[0] * 3 + r[3],
-        "C: r3*8 + r1 (3 круга x 8 секторов)": lambda r: r[2] * 8 + r[0],
+        "A: r1*3 + r3 (8 секторов x 3 дуги)": lambda r: (r[0] * 3 + r[2]) % 24,
+        "B: r4*3 + r3 (8 окончаний x 3 дуги)": lambda r: (r[3] * 3 + r[2]) % 24,
+        "C: r3*8 + r4 (3 дуги x 8 окончаний)": lambda r: (r[2] * 8 + r[3]) % 24,
+        "D: (r1*3 + r4) mod 24 (сдвиг 8x8 по кругу 24)": lambda r: (r[0] * 3 + r[3]) % 24,
     }
 
     counts = {m: Counter() for m in modes}
@@ -100,9 +100,9 @@ def run_latin24_test(corpus_path: Path):
 
             if 70 <= f_num <= 73 and "Lz" in locus and line_regs:
                 for m_name, fn in modes.items():
-                    zodiac_lz[m_name].append((folio, locus, [fn(r) for _, r in line_regs]))
+                    zodiac_lz[m_name].append((folio, locus, [w for w, _ in line_regs], [fn(r) for _, r in line_regs]))
 
-    valid_k = [k for k in range(1, 24) if math.gcd(k, 24) == 1]  # 8 шагов: 1, 5, 7, 11, 13, 17, 19, 23
+    valid_k = [k for k in range(1, 24) if math.gcd(k, 24) == 1]
 
     for m_name in modes:
         print(f"\n=======================================================================")
@@ -127,20 +127,24 @@ def run_latin24_test(corpus_path: Path):
                             bg_hits += 1
                 bg_rate = (bg_hits * 100.0 / bg_tot) if bg_tot else 0.0
 
-                # Считаем, сколько подписей нимф превращается в валидные римские цифры I..XXX
                 rom_hits = 0
-                for _, _, zseq in zodiac_lz[m_name]:
+                rom_samples = []
+                for folio, locus, words, zseq in zodiac_lz[m_name]:
                     token = "".join(lets[i] for i in zseq)
                     if token in ROMAN_1_30:
                         rom_hits += 1
+                        if len(rom_samples) < 8:
+                            rom_samples.append(f"{folio}:{' '.join(words)}={token}")
 
-                combo = f_sim * 0.45 + (bg_rate / 30.0) * 0.35 + (rom_hits / 40.0) * 0.20
-                results.append((combo, f_sim, bg_rate, rom_hits, k, shift, lets))
+                combo = f_sim * 0.45 + (bg_rate / 30.0) * 0.35 + (rom_hits / 150.0) * 0.20
+                results.append((combo, f_sim, bg_rate, rom_hits, k, shift, lets, rom_samples))
 
         results.sort(reverse=True)
-        for rank, (combo, f_sim, bg_rate, rom_hits, k, shift, lets) in enumerate(results[:3], 1):
-            print(f"\nТОП-{rank} | Шаг k={k:02d} | Сдвиг={shift:02d} | Частоты: {f_sim:.4f} | Биграммы: {bg_rate:.2f}% | Римских Lz: {rom_hits}")
+        for rank, (combo, f_sim, bg_rate, rom_hits, k, shift, lets, rom_samples) in enumerate(results[:2], 1):
+            print(f"\nТОП-{rank} | Шаг k={k:02d} | Сдвиг={shift:02d} | Частоты: {f_sim:.4f} | Биграммы: {bg_rate:.2f}% | Римских Lz: {rom_hits}/287")
             print("  Шкала 00..23: " + " ".join(f"{i:02d}:{lets[i]}" for i in range(24)))
+            if rom_samples:
+                print("  Примеры римских Lz: " + ", ".join(rom_samples))
             for folio, locus, seq in lines_data[m_name][:4]:
                 print(f"    {folio:6s} [{locus:7s}]: " + "".join(lets[i] for i in seq))
 
