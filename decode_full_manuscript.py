@@ -2,7 +2,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
-from latin_morph_codec import LatinMorphologyCodec
+from LatinMorphologyDecoder import LatinMorphologyCodec
 
 
 def classify_section(folio: str) -> str:
