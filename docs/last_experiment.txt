@@ -1,77 +1,115 @@
-=== ОПТИМАЛЬНАЯ РАЗМЕТКА 3 РАБОЧИХ КОЛЕЦ ВОЛЬВЕЛЛЫ (R1, R2, R4) ===
-Индекс латинской читаемости: 0.9511
-Всего декодировано слов рукописи: 36171
-Суммарный объем открытого латинского текста: 83487 букв (~16697 слов, коэф. сжатия ~2.31 букв/слово)
-  Диск R1 (0..7): ['', 'A', 'O', 'T', 'V', 'C', 'R', 'M']
-  Диск R2 (0..8): ['R', 'L', 'T', 'N', 'I', 'V', 'M', 'E', 'D']
-  Диск R4 (0..7): ['', 'I', 'T', 'N', 'E', 'A', 'S', 'M']
+=== ДЕШИФРОВКА НЕПРЕРЫВНОГО ЛАТИНСКОГО ТЕКСТА (ВОЛЬВЕЛЛА R1 + R2 + R4) ===
+Покрытие словарём средневековой латыни + биграммы: 0.3292
+Всего слов рукописи: 36171 -> Открытый текст: 83487 букв (~16697 слов)
+  Диск R1 (начало, 0..7): ['', 'D', 'R', 'S', 'Q', 'L', 'C', 'V']
+  Диск R2 (ядро,   0..8): ['E', 'A', 'N', 'L', 'V', 'I', 'C', 'O', 'M']
+  Диск R4 (конец,  0..7): ['', 'N', 'I', 'D', 'S', 'C', 'E', 'T']
 
-=== 1. ПЕРВЫЕ 12 СТРОК РУКОПИСИ (f1r) В ДЕКОДИРОВАННОЙ ЛАТЫНИ ===
-  [1,@P0 ] NM CI I IN VI VM IM R VS
-           (ориг: fachys ykal ar ataiin shol shory cthres kor sholdy)
-  [2,+P0 ] REE I AI R LN V I I I VIT
-           (ориг: sory ckhar or kair chtaiin shar ase cthar cthar dan)
-  [3,+P0 ] D [VE] AI CIN VA IM IM VEN DE
-           (ориг: syaiir sheky or ykaiin shod cthoary cthes daraiin sy)
-  [4,+P0 ] RIT ALE ALM RIE I VIT ARN AI ART
-           (ориг: soiin oteey oteos roloty cthiar daiin okaiin or okan)
-  [5,+P0 ] RI [V] IN I IN
-           (ориг: sair chear cthaiin cphar cfhaiin)
-  [6,=Pt ] CDE
-           (ориг: ydaraishy)
-  [7,*P0 ] AD VI IE AI I IN VM
-           (ориг: odar shol cphoy oydar sh cfhoaiin shodary)
-  [8,+P0 ] CVE VA [ARE] ALI [VE] AI VE VIT V [RM]
-           (ориг: yshey shody okchoy otchol chocthy os chy dain chor kos)
-  [9,+P0 ] VIT VM II VA
-           (ориг: daiin shos cfhol shody)
-  [10,=Pt] VIT AI LA
-           (ориг: dain os teody)
-  [11,*P0] CDN [IN] AI IE CIN VE II [I]
-           (ориг: ydain cphesaiin ols cphey ytain shoshy cphodal es)
-  [12,+P0] AR RE ALT [ALI] ART [VN] DE VIT
-           (ориг: oksho kshoy otairin oteol okan shodain sckhey daiin)
+=== 1. ПЕРВЫЕ 16 СТРОК f1r (ЗАГЛАВНЫМИ — СЛОВАРНЫЕ ЛАТИНСКИЕ СЛОВА) ===
+  [1,@P0 ] l t l v v v d IN i t v t e i e
+           поток : LT-LV-V-VD-IN-IT-VT-E-IE
+           ориг  : fachys ykal ar ataiin shol shory cthres kor sholdy
 
-=== 2. ДЕВУШКИ-КЛАПАНЫ В БАССЕЙНАХ (f75r..f84v, метки L) ===
-  f75v   [18,@Ln]: ARE   <- (okshy)
-  f75v   [19,+Ln]: REI   <- (saral)
-  f75v   [20,@Ln]: VRI   <- (dokal)
-  f75v   [21,+Ln]: VEI   <- (darol)
-  f75v   [22,@Ln]: VDE   <- (daldy)
-  f75v   [23,+Ln]: VI D   <- (dal shd)
-  f75v   [24,@Ln]: VR   <- (dalkar)
-  f75v   [25,+Ln]: ORI   <- (qokal)
-  f75v   [26,@Ln]: VME   <- (dly)
-  f75v   [27,+Ln]: AI   <- (ory)
-  f75v   [28,@Ln]: ALE   <- (oty)
-  f75v   [29,+Ln]: RVE   <- (lchy)
-  f75v   [30,@Ln]: VEE   <- (dary)
-  f75v   [31,+Ln]: VI   <- (dal)
-  f75v   [32,@Ln]: VDE   <- (daldy)
-  f75v   [33,+Ln]: OLA   <- (qoted)
-  f75v   [34,@Ln]: RRI   <- (rkal)
-  f75v   [35,+Ln]: CIA   <- (ykedy)
-  f75v   [36,@Ln]: ARE   <- (olkchy)
-  f75v   [37,+Ln]: ALS   <- (otoly)
+  [2,+P0 ] c o s v d v e AD i v v v QVI
+           поток : COS-V-DV-E-AD-I-V-V-V-QVI
+           ориг  : sory ckhar or kair chtaiin shar ase cthar cthar dan
 
-=== 3. НИМФЫ ЗОДИАКА (f70v..f73v, метки Lz) ===
-  f70v2  [2,@Lz ]: ALM   <- (otalalg)
-  f70v2  [3,&Lz ]: CIM   <- (ykary)
-  f70v2  [4,&Lz ]: AL   <- (otar)
-  f70v2  [5,&Lz ]: ALE   <- (oty)
-  f70v2  [6,&Lz ]: ARE ADE   <- (oky ody)
-  f70v2  [7,&Lz ]: ALE I   <- (oty ar)
-  f70v2  [8,&Lz ]: AR   <- (okala)
-  f70v2  [9,&Lz ]: ALA   <- (otody)
-  f70v2  [10,&Lz]: ALA   <- (otald)
-  f70v2  [11,&Lz]: AL   <- (otaldar)
-  f70v2  [12,&Lz]: ARA   <- (okody)
-  f70v2  [13,&Lz]: AT   <- (opysam)
-  f70v2  [14,&Lz]: VE   <- (chy)
-  f70v2  [15,&Lz]: ALS   <- (otaly)
-  f70v2  [16,&Lz]: ALI RI   <- (otal arar)
-  f70v2  [17,&Lz]: ALS   <- (otaldy)
-  f70v2  [18,&Lz]: ARS   <- (okeoly)
-  f70v2  [19,&Lz]: ARA   <- (okydy)
-  f70v2  [20,&Lz]: [ARM]   <- (okees)
-  f70v2  [22,@Lz]: AL I   <- (otar am)
+  [3,+P0 ] m i s d v l v d i c v t v t q o d m s
+           поток : M-IS-DV-LVD-IC-VT-VT-QOD-MS
+           ориг  : syaiir sheky or ykaiin shod cthoary cthes daraiin sy
+
+  [4,+P0 ] CVI d a s d a t c v s v QVI DE d d v DEI
+           поток : CVI-DAS-DAT-CVS-V-QVI-DED-DV-DEI
+           ориг  : soiin oteey oteos roloty cthiar daiin okaiin or okan
+
+  [5,+P0 ] CVI v d v v d
+           поток : CV-I-VD-V-VD
+           ориг  : sair chear cthaiin cphar cfhaiin
+
+  [6,=Pt ] l m s
+           поток : LMS
+           ориг  : ydaraishy
+
+  [7,*P0 ] d MINVS d v v v d i t
+           поток : DM-IN-VS-DV-V-VD-IT
+           ориг  : odar shol cphoy oydar sh cfhoaiin shodary
+
+  [8,+P0 ] l i SIC DE s d a n i s d v i s QVI i ET
+           поток : LIS-IC-DES-DAN-IS-DV-IS-QVI-I-ET
+           ориг  : yshey shody okchoy otchol chocthy os chy dain chor kos
+
+  [9,+P0 ] QVI i t v n i c
+           поток : QVI-IT-VN-IC
+           ориг  : daiin shos cfhol shody
+
+  [10,=Pt] QVI d v a c
+           поток : QVI-DV-AC
+           ориг  : dain os teody
+
+  [11,*P0] l m d v d d v v s l v d i s v n v
+           поток : LMD-VD-DV-VS-LVD-IS-VN-V
+           ориг  : ydain cphesaiin ols cphey ytain shoshy cphodal es
+
+  [12,+P0] DE e s d a i d a n DEI i d m s QVI
+           поток : DE-ES-DAI-DAN-DEI-ID-MS-QVI
+           ориг  : oksho kshoy otairin oteol okan shodain sckhey daiin
+
+  [13,+P0] i s v SED v s v e v s i d m d
+           поток : IS-VS-ED-VS-VE-VS-I-DMD
+           ориг  : shoy ckhey kodaiin cphy cphodaiils cthey sho oldain
+
+  [14,+P0] QVI d v i IN d m d i d m s DE d v i v s e c
+           поток : QVI-DVI-IN-DMD-ID-MS-DED-VI-VS-EC
+           ориг  : dain oiin chol odaiin chodain chdy okain n cthy kod
+
+  [15,+P0] QVI v s v i i s e n IN IN e IN
+           поток : QVI-VS-V-I-IS-EN-IN-IN-E-IN
+           ориг  : daiin shckhey eo char shey kol chol chol kor chal
+
+  [16,+P0] i IN i i e s e s d v i DIE
+           поток : I-IN-II-ES-ES-DV-ID-I-E
+           ориг  : sho chol shodan kshy kchy or chodaiin sho koeam
+
+=== 2. ДЕВУШКИ-КЛАПАНЫ В БАССЕЙНАХ (f75v, метки L) ===
+  f75v   [18,@Ln]: DE s            | слоги: DES          <- (okshy)
+  f75v   [19,+Ln]: c o n           | слоги: CON          <- (saral)
+  f75v   [20,@Ln]: q e n           | слоги: QEN          <- (dokal)
+  f75v   [21,+Ln]: q o n           | слоги: QON          <- (darol)
+  f75v   [22,@Ln]: q m s           | слоги: QMS          <- (daldy)
+  f75v   [23,+Ln]: q v m           | слоги: QV-M         <- (dal shd)
+  f75v   [24,@Ln]: q e             | слоги: QE           <- (dalkar)
+  f75v   [25,+Ln]: r e n           | слоги: REN          <- (qokal)
+  f75v   [26,@Ln]: q c s           | слоги: QCS          <- (dly)
+  f75v   [27,+Ln]: d v             | слоги: DV           <- (ory)
+  f75v   [28,@Ln]: d a s           | слоги: DAS          <- (oty)
+  f75v   [29,+Ln]: c i s           | слоги: CIS          <- (lchy)
+  f75v   [30,@Ln]: q o s           | слоги: QOS          <- (dary)
+  f75v   [31,+Ln]: q v             | слоги: QV           <- (dal)
+  f75v   [32,@Ln]: q m s           | слоги: QMS          <- (daldy)
+  f75v   [33,+Ln]: r a c           | слоги: RAC          <- (qoted)
+  f75v   [34,@Ln]: c e n           | слоги: CEN          <- (rkal)
+  f75v   [35,+Ln]: l v c           | слоги: LVC          <- (ykedy)
+  f75v   [36,@Ln]: DE s            | слоги: DES          <- (olkchy)
+  f75v   [37,+Ln]: d a e           | слоги: DAE          <- (otoly)
+
+=== 3. НИМФЫ ЗОДИАКА (f70v2, метки Lz) ===
+  f70v2  [2,@Lz ]: d a t           | слоги: DAT          <- (otalalg)
+  f70v2  [3,&Lz ]: l v t           | слоги: LVT          <- (ykary)
+  f70v2  [4,&Lz ]: d a             | слоги: DA           <- (otar)
+  f70v2  [5,&Lz ]: d a s           | слоги: DAS          <- (oty)
+  f70v2  [6,&Lz ]: DE s d m s      | слоги: DES-DMS      <- (oky ody)
+  f70v2  [7,&Lz ]: d a s v         | слоги: DAS-V        <- (oty ar)
+  f70v2  [8,&Lz ]: DE              | слоги: DE           <- (okala)
+  f70v2  [9,&Lz ]: d a c           | слоги: DAC          <- (otody)
+  f70v2  [10,&Lz]: d a c           | слоги: DAC          <- (otald)
+  f70v2  [11,&Lz]: d a             | слоги: DA           <- (otaldar)
+  f70v2  [12,&Lz]: DE c            | слоги: DEC          <- (okody)
+  f70v2  [13,&Lz]: d n             | слоги: DN           <- (opysam)
+  f70v2  [14,&Lz]: i s             | слоги: IS           <- (chy)
+  f70v2  [15,&Lz]: d a e           | слоги: DAE          <- (otaly)
+  f70v2  [16,&Lz]: d a n c v       | слоги: DAN-CV       <- (otal arar)
+  f70v2  [17,&Lz]: d a e           | слоги: DAE          <- (otaldy)
+  f70v2  [18,&Lz]: DE e            | слоги: DEE          <- (okeoly)
+  f70v2  [19,&Lz]: DE c            | слоги: DEC          <- (okydy)
+  f70v2  [20,&Lz]: d ET            | слоги: DET          <- (okees)
+  f70v2  [22,@Lz]: d a v           | слоги: DA-V         <- (otar am)
