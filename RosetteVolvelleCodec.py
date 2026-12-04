@@ -33,20 +33,25 @@ class RosetteVolvelleCodec:
         }
 
         # --- РОЗЕТКА: 9 шин x 3 зоны x 8 секторов = 216 узлов ---
+        # Разводим составные виселицы по их базовым осям (k->0, t->1, p->2, f->3),
+        # чтобы ckh / cth / cph / cfh не слипались в один узел 4!
         self.RING_2_BUS = {
             'k': 0, 'chk': 0, 'shk': 0, 'kch': 0, 'ksh': 0, 'lk': 0, 'rk': 0,
+            'ckh': 0, 'chckh': 0, 'shckh': 0,
             't': 1, 'cht': 1, 'sht': 1, 'tch': 1, 'tsh': 1, 'lt': 1, 'rt': 1,
+            'cth': 1, 'chcth': 1, 'shcth': 1,
             'p': 2, 'chp': 2, 'shp': 2, 'pch': 2, 'psh': 2, 'lp': 2, 'rp': 2,
+            'cph': 2, 'chcph': 2, 'shcph': 2,
             'f': 3, 'chf': 3, 'shf': 3, 'fch': 3, 'fsh': 3, 'lf': 3, 'rf': 3,
-            'cph': 4, 'cth': 4, 'ckh': 4, 'cfh': 4, 'c': 4, 'q': 4, 'g': 4, 'v': 4, 'x': 4,
-            'chckh': 4, 'chcth': 4, 'chcph': 4, 'chcfh': 4,
-            'shckh': 4, 'shcth': 4, 'shcph': 4, 'shcfh': 4,
+            'cfh': 3, 'chcfh': 3, 'shcfh': 3,
+            'c': 4, 'q': 4, 'g': 4, 'v': 4, 'x': 4,
             'ch': 5, 'sh': 5, 'lch': 5, 'lsh': 5, 'rch': 5, 'rsh': 5, 'sch': 5, 'ssh': 5,
             'l': 6,
             'r': 7,
             's': 8, 'd': 8, 'chd': 8, 'shd': 8, 'ld': 8, 'rd': 8,
             '': 4,
         }
+
 
         # 3 концентрические зоны:
         # 0: o/a-кольцо (включая связки ol/or/al/ar/od/aro/oro/oda/aira/ara)
@@ -127,6 +132,8 @@ class RosetteVolvelleCodec:
         self._step_counter = 0
         self._stopper_index = 0
         self._current_rosette = 4
+        self._last_word = ''
+        self._repeat_streak = 0
 
         self.REV_R1 = {0: '', 1: 'o', 2: 'qo', 3: 'q', 4: 'd', 5: 'y', 6: 'so', 7: 'to'}
         self.REV_R2 = {0: 'k', 1: 't', 2: 'p', 3: 'f', 4: 'cph', 5: 'ch', 6: 'l', 7: 'r', 8: 's'}
@@ -178,8 +185,11 @@ class RosetteVolvelleCodec:
         """Установка вольвеллы на заданный стопор (0..3) и при необходимости в центральную розетку (4)."""
         self._step_counter = 0
         self._stopper_index = stopper_idx % 4
+        self._last_word = ''
+        self._repeat_streak = 0
         if to_center:
             self._current_rosette = 4
+
 
     def apply_control_token(self, token: str) -> dict | None:
         """
@@ -391,6 +401,7 @@ class RosetteVolvelleCodec:
             ctrl_res = self.apply_control_token(raw)
             if is_line_end:
                 ctrl_res['terminal_action'] = self.apply_line_terminal(raw)
+            self._last_word = raw
             return ctrl_res
 
         # 2. Начало строки/абзаца: проверяем, задаёт ли виселица начальный стопор и центр розетки
@@ -421,8 +432,15 @@ class RosetteVolvelleCodec:
                 'is_control': True,
             }
 
+        # Отслеживание редупликации (повтор идентичного слова подряд, напр. cthar cthar)
+        if raw == self._last_word and not is_new_entry:
+            self._repeat_streak += 1
+        else:
+            self._repeat_streak = 0
+        self._last_word = raw
+
         current_step = self._step_counter
-        current_stopper_idx = self._stopper_index
+        current_stopper_idx = (self._stopper_index + self._repeat_streak) % len(self.STOPPERS)
         stopper = self.STOPPERS[current_stopper_idx]
 
         # 3. Внутри строки: после каждого слова вольвелла поворачивается на +1 деление
@@ -442,6 +460,13 @@ class RosetteVolvelleCodec:
         r1 = self.RING_1_ENTRY.get(prefix, 0) if prefix else 0
         shift = (r1 + current_stopper_idx) % 8
         final_node_id = (rosette['node_id'] + shift * 27) % 216
+
+        # Декомпозиция РЕАЛЬНОГО сдвинутого узла вольвеллы на координаты 4 колец
+        eff_r2 = (final_node_id // 24) % 9
+        rem = final_node_id % 24
+        eff_r3 = rem // 8
+        eff_r4 = rem % 8
+
         label = (
             f"VALVA_{final_node_id:03d}"
             if r1 <= 1
@@ -455,7 +480,8 @@ class RosetteVolvelleCodec:
         return {
             'word': raw,
             'payload': payload,
-            'code': f"{r1}.{rosette['r2']}.{rosette['r3']}.{rosette['r4']}",
+            'code': f"{r1}.{eff_r2}.{eff_r3}.{eff_r4}",
+            'raw_code': f"{r1}.{rosette['r2']}.{rosette['r3']}.{rosette['r4']}",
             'prefix_mod': r1,
             'node_id': final_node_id,
             'base_node_id': rosette['node_id'],
@@ -467,7 +493,6 @@ class RosetteVolvelleCodec:
             'terminal_action': terminal_action,
             'is_control': False,
         }
-
 
     # ---------- ОБРАТНОЕ ПРЕОБРАЗОВАНИЕ (БИЕКЦИЯ) ----------
 
