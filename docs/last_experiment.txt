@@ -1,59 +1,47 @@
-  Прогон 1/8 -> Морфосинтаксический индекс: 1.0820 (r3_shift=+4, r1_mult=+0)
-  Прогон 2/8 -> Морфосинтаксический индекс: 0.9985 (r3_shift=+5, r1_mult=+1)
-  Прогон 3/8 -> Морфосинтаксический индекс: 1.0487 (r3_shift=+5, r1_mult=+0)
-  Прогон 4/8 -> Морфосинтаксический индекс: 1.0447 (r3_shift=+6, r1_mult=+7)
-  Прогон 5/8 -> Морфосинтаксический индекс: 1.0556 (r3_shift=+4, r1_mult=+0)
-  Прогон 6/8 -> Морфосинтаксический индекс: 1.0615 (r3_shift=+8, r1_mult=+0)
-  Прогон 7/8 -> Морфосинтаксический индекс: 1.1078 (r3_shift=+0, r1_mult=+0)
-  Прогон 8/8 -> Морфосинтаксический индекс: 1.0081 (r3_shift=+5, r1_mult=+6)
+=== ВАЛИДАЦИЯ МОРФОЛОГИЧЕСКОГО КОДЕКА: БАССЕЙНЫ (f75v) ===
+  [1,@P0 ] ERGO COQVVNT OCVLO MELLIS DEBEAT SEMEN FORMA ET | разбор: ERGO(IND) COQVVNT(V3P) OCVLO(DAT_S) MELLIS(GEN_S) DEBEAT(SUBJ_S) SEMEN(NOM_S) FORMA(NOM_S) ET(IND) <- (pchedar opchedy qokedy opchedy qopdydain chetas chy qotam)
+  [3,*P0 ] LOCA SVCCVS DOLORI SVNT OLEO SALIS LOCVS ENIM CAUSA HABET | разбор: LOCA(ACC_P) SVCCVS(NOM_S) DOLORI(DAT_S) SVNT(V3P) OLEO(ABL_S) SALIS(GEN_S) LOCVS(NOM_S) ENIM(IND) CAUSA(NOM_S) HABET(V3S) <- (sor sheky qokain okal dal olchedydaiin chckhy lkar chckhy rom)
+  [5,*P0 ] OLEO SVB VINVM VIRTVTIS SIC SIC SOL TEMPORI FLOS ANIMAS | разбор: OLEO(ABL_S) SVB(IND) VINVM(NOM_S) VIRTVTIS(GEN_S) SIC(IND) SIC(IND) SOL(NOM_S) TEMPORI(DAT_S) FLOS(NOM_S) ANIMAS(ACC_P) <- (dl shckhy kain olchey qokain dalyrddl shedy qoteedy cthedy loly)
+  [7,*P0 ] ANIMAE MODO LOCO OLEI EST SOLES ITEM MORBI ET AQVAE | разбор: ANIMAE(DAT_S) MODO(DAT_S) LOCO(ABL_S) OLEI(GEN_S) EST(V3S) SOLES(ACC_P) ITEM(IND) MORBI(GEN_S) ET(IND) AQVAE(GEN_S) <- (qokchdy qokal dal ol chety lchdyshedy ched otedy qotedy otar)
+  [10,*P0] ANIMAE SED LOCVS AVTEM RADICES FLORE MOVENT MOVETVR TERRAE POSSVNT FEBRI | разбор: ANIMAE(DAT_S) SED(IND) LOCVS(NOM_S) AVTEM(IND) RADICES(ACC_P) FLORE(ABL_S) MOVENT(V3P) MOVETVR(V3S) TERRAE(GEN_S) POSSVNT(V3P) FEBRI(DAT_S) <- (qokeed chedy ky okedy lchedy dar odydchedy dar olchedy otedy qoky)
+  [12,*P0] ANIMAE NATVRAS OLEO CORPVS SVNT SED RADIX VEL OLEO FOLIVM SIT MOVETVR SVNT | разбор: ANIMAE(DAT_S) NATVRAS(ACC_P) OLEO(DAT_S) CORPVS(NOM_S) SVNT(V3P) SED(IND) RADIX(NOM_S) VEL(IND) OLEO(ABL_S) FOLIVM(NOM_S) SIT(SUBJ_S) MOVETVR(V3S) SVNT(V3P) <- (qokedy rshey qol chey ol chey keedsol key dy kedy qokal dar oly)
+  [13,+P0] ARTIS TERRA SANET AQVA EST PRO ET AB FLOS VITIS | разбор: ARTIS(GEN_S) TERRA(NOM_S) SANET(SUBJ_S) AQVA(ABL_S) EST(V3S) PRO(IND) ET(IND) AB(IND) FLOS(NOM_S) VITIS(ABL_P) <- (ocheain cheedy qokal dain sheeky qokysshedy tedy otedy tedy taral)
+  [14,+P0] SVCCO SVCCVS ET ANIMAE TAMEN SED MODO SED ANIMAE | разбор: SVCCO(DAT_S) SVCCVS(NOM_S) ET(IND) ANIMAE(DAT_S) TAMEN(IND) SED(IND) MODO(DAT_S) SED(IND) ANIMAE(DAT_S) <- (qol sheckhy qokedy qokedy qokalysor chedy qoky olshty qokydy)
+  [15,+P0] LOCA SVCCI MISCENT FEBRIS SED ANIMAE SOL NEC IGNIS VITAS SEMEN | разбор: LOCA(ACC_P) SVCCI(GEN_S) MISCENT(V3P) FEBRIS(GEN_S) SED(IND) ANIMAE(DAT_S) SOL(NOM_S) NEC(IND) IGNIS(NOM_S) VITAS(ACC_P) SEMEN(ACC_S) <- (sal ol olain olkey olshed qokalyqokar chedy qokain ty lshdy qo)
+  [16,+P0] SEMPER NON SOL NEC SVNT TERRA PER SANAT TAMEN | разбор: SEMPER(IND) NON(IND) SOL(NOM_S) NEC(IND) SVNT(V3P) TERRA(NOM_S) PER(IND) SANAT(V3S) TAMEN(IND) <- (odchedy qolshdy shokshdy qokain or shedy qolol keedy qokalom)
+  [17,+P0] LOCA TERRA CAPITA CONTRA FORMA COQVE LOCVS SED | разбор: LOCA(ACC_P) TERRA(NOM_S) CAPITA(NOM_P) CONTRA(IND) FORMA(NOM_S) COQVE(SUBJ_S) LOCVS(NOM_S) SED(IND) <- (sal shed ykain qokain sheckhy ldsaiin ckhy lshedy)
+  [18,@Ln] SVB                                  | разбор: SVB(IND) <- (okshy)
+  [19,+Ln] NEC                                  | разбор: NEC(IND) <- (saral)
+  [20,@Ln] EST                                  | разбор: EST(V3S) <- (dokal)
+  [21,+Ln] NON                                  | разбор: NON(IND) <- (darol)
+  [22,@Ln] NATVRA                               | разбор: NATVRA(ABL_S) <- (daldy)
+  [23,+Ln] OLEO CORPVS                          | разбор: OLEO(ABL_S) CORPVS(NOM_S) <- (dal shd)
+  [24,@Ln] NEC                                  | разбор: NEC(IND) <- (dalkar)
+  [25,+Ln] RADICI                               | разбор: RADICI(DAT_S) <- (qokal)
+  [26,@Ln] RADICE                               | разбор: RADICE(ABL_S) <- (dly)
+  [27,+Ln] SVNT                                 | разбор: SVNT(V3P) <- (ory)
+  [28,@Ln] MODI                                 | разбор: MODI(GEN_S) <- (oty)
+  [29,+Ln] PRO                                  | разбор: PRO(IND) <- (lchy)
+  [30,@Ln] VINO                                 | разбор: VINO(ABL_S) <- (dary)
 
-=== ОТКАЛИБРОВАННОЕ ПОЛЕ 9x8 С ПАДЕЖНЫМ СОГЛАСОВАНИЕМ (Индекс: 1.1078) ===
-Параметры ротора: r3_shift=+0, r1_mult=+0
-
-  Розетка R2=0: SEMIN  DE     VIRTVT CVM    OLE    CORPOR CAUS   EX    
-  Розетка R2=1: SEMPER SVB    QVIA   IN     RES    ENIM   IGN    FLOR  
-  Розетка R2=2: FOLI   RADIC  SIC    LOC    OCVL   VAL    TAMEN  HAB   
-  Розетка R2=3: AQV    VIN    CAPIT  ANIM   POT    NON    MOV    PRO   
-  Розетка R2=4: DOLOR  NATVR  MOD    ET     MELL   VEL    SAN    ERGO  
-  Розетка R2=5: FAC    FEBR   AVTEM  MORB   NEC    EST    FORM   OMN   
-  Розетка R2=6: SVCC   SED    AB     CONTRA RECIP  HERB   TEMPOR ART   
-  Розетка R2=7: TERR   VIT    COQ    SAL    SOL    AD     FRIGID DEB   
-  Розетка R2=8: INTER  DAT    CALID  ITEM   MISC   PER    ORDIN  DE    
-
-=== 1. КОНТРОЛЬ: ВВЕДЕНИЕ f1r ===
-  [1,@P0 ] AB SEMINA MORBVS AB VIRTVS OMNIS LOCVS NATVRA FORMA
-  [2,+P0 ] OMNES IN DANT VIRTVS FOLIVM FRIGIDA COQVIT QVIA AQVA VALET
-  [3,+P0 ] CALIDA SVCCVS DANT VEL EST OCVLVS VEL SVCCO ORDO
-  [4,+P0 ] VALEAT MODI MODI OMNES QVIA QVIA MELLIS OLEI FLORIS
-  [5,+P0 ] LOCA DEBET VEL SIC SANAT
-  [6,=Pt ] VEL
-  [7,*P0 ] CORPORIS TEMPVS ET OLEI MODVS ERGO DEBET
-  [8,+P0 ] OCVLI SED PRO HERBAE EST SVCCI CALIDA AQVA AVTEM RES
-  [9,+P0 ] CAUSA CONTRA OMNIS INTER
-  [10,=Pt] CAUSA SVCCI POTEST
-  [11,*P0] MORBI AQVA DANT HERBA IN ARS ERGO SAL
-  [12,+P0] IN FLOS MORBI OMNIS FLORIS ARS SIC AQVA
-  [13,+P0] NEC FLOS SIC FORMA TAMEN RADIX DEBET ERGO
-  [14,+P0] CAUSA TERRAE VITA ERGO MORBVS DE NON ITEM IGNIS SVB
-  [15,+P0] CAUSA SVB TEMPVS CALIDA FORMA RES DEBET MORBVS SEMEN RECIPIT
-  [16,+P0] FACIT TEMPVS VITA MOVET CAUSA SVCCI COQVIT CALIDA VIRTVS
-
-=== 2. СЛЕПОЙ ТЕСТ БОТАНИКИ (f2r - f3v) ===
-  f2r  [1,@P0 ] CAUSA PER VALET FACIVNT OLEVM
-  f2r  [2,+P0 ] CORPORE HERBA ANIMA
-  f2r  [3,+P0 ] SIT PRO CORPVS MORBI
-  f2r  [4,+P0 ] MISCETVR PRO
-  f2r  [5,+P0 ] MOVENT AVTEM CAUSA
-  f2r  [6,+P0 ] VALEAT QVIA RECIPE SVB HABET
-  f2r  [7,+P0 ] AVTEM FLOS OCVLO AQVA
-  f2r  [8,+P0 ] CORPVS TEMPVS OLEO VIRTVS ARTIBVS CALIDAE SIC
-  f2r  [9,+P0 ] OCVLO RECIPIT HABET ORDO LOCO SVB MORBOS MODI CAUSA SVB
-  f2r  [10,+P0] COQVERE SVB SAL VIRTVS EST RE FOLIVM OMNES MORBVS TERRA
-  f2r  [11,+P0] LOCA FLORE CALIDA ERGO AVTEM CALIDA CAPVT
-  f2r  [12,+P0] IGNIS ARS TERRA MODVS FLORES OMNIS COQVIT DEVS FORMA MOVET
-  f2r  [13,+P0] FACIT SIC CALIDA AQVA IGNIS
-  f2r  [14,@Lp] ENIM
-  f2r  [15,@L0] NATVRA OMNIS ITEM
-  f2v  [1,@P0 ] CVM RECIPIT DOLOR ARTIS CAUSAE CONTRA ANIMA
-
-Калиброванная карта 9x8 сохранена в docs/calibrated_grid_72.json!
+=== ВАЛИДАЦИЯ МОРФОЛОГИЧЕСКОГО КОДЕКА: НИМФЫ ЗОДИАКА (f70v2) ===
+  [1,@Cc ] IN FLORE SVNT NATVRAE IGNIS MOVENT SANANT ORDO FEBRIS ERGO DEO SINT DE ARS AD SEMINA CAPITA AD MISCET FEBRIS CONTRA DOLORIS ORDO VALENT MORBVS FRIGIDA MODI FEBRIS FLORE FACIVNT ITEM MORBI CAPITIS ERGO SINT COQVAT HERBA MELLIS FORMAE | разбор: IN(IND) FLORE(ABL_S) SVNT(V3P) NATVRAE(NOM_P) IGNIS(NOM_S) MOVENT(V3P) SANANT(V3P) ORDO(NOM_S) FEBRIS(NOM_S) ERGO(IND) DEO(ABL_S) SINT(SUBJ_S) DE(IND) ARS(NOM_S) AD(IND) SEMINA(NOM_P) CAPITA(ACC_P) AD(IND) MISCET(V3S) FEBRIS(NOM_S) CONTRA(IND) DOLORIS(GEN_S) ORDO(NOM_S) VALENT(V3P) MORBVS(NOM_S) FRIGIDA(NOM_S) MODI(GEN_S) FEBRIS(NOM_S) FLORE(ABL_S) FACIVNT(V3P) ITEM(IND) MORBI(GEN_S) CAPITIS(GEN_S) ERGO(IND) SINT(SUBJ_S) COQVAT(SUBJ_S) HERBA(NOM_S) MELLIS(GEN_S) FORMAE(GEN_S) <- (okcheo dar otey ykeey tchy otsheo oteotey shey shecth opcheoldair dateey sal ody choteey choeteedy yteos alain sheodaly aiin cholkal chokear oteody cholaiin oteeoal al sheeos okey chol dy otees cho olar otoaiin oteeody sos todaiin chokain otalal oteeam)
+  [2,@Lz ] MOVENT                               | разбор: MOVENT(V3P) <- (otalalg)
+  [3,&Lz ] SEMINA                               | разбор: SEMINA(NOM_P) <- (ykary)
+  [4,&Lz ] AQVAE                                | разбор: AQVAE(GEN_S) <- (otar)
+  [5,&Lz ] MODI                                 | разбор: MODI(GEN_S) <- (oty)
+  [6,&Lz ] SVB IN                               | разбор: SVB(IND) IN(IND) <- (oky ody)
+  [7,&Lz ] MODI TEMPVS                          | разбор: MODI(GEN_S) TEMPVS(NOM_S) <- (oty ar)
+  [8,&Lz ] IN                                   | разбор: IN(IND) <- (okala)
+  [9,&Lz ] POSSVNT                              | разбор: POSSVNT(V3P) <- (otody)
+  [10,&Lz] POSSVNT                              | разбор: POSSVNT(V3P) <- (otald)
+  [11,&Lz] MOVENT                               | разбор: MOVENT(V3P) <- (otaldar)
+  [12,&Lz] SVB                                  | разбор: SVB(IND) <- (okody)
+  [13,&Lz] SED                                  | разбор: SED(IND) <- (opysam)
+  [14,&Lz] FORMA                                | разбор: FORMA(NOM_S) <- (chy)
+  [15,&Lz] NON                                  | разбор: NON(IND) <- (otaly)
+  [16,&Lz] VINI DOLORES                         | разбор: VINI(GEN_S) DOLORES(ACC_P) <- (otal arar)
+  [17,&Lz] MELLIS                               | разбор: MELLIS(GEN_S) <- (otaldy)
+  [18,&Lz] QVIA                                 | разбор: QVIA(IND) <- (okeoly)
+  [19,&Lz] FOLII                                | разбор: FOLII(GEN_S) <- (okydy)
+  [20,&Lz] REI                                  | разбор: REI(GEN_S) <- (okees)
