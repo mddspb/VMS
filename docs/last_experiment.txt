@@ -1,73 +1,59 @@
-  Прогон 1/6 -> Синтаксический индекс латыни: 1.2658 (r3_shift=+4)
-  Прогон 2/6 -> Синтаксический индекс латыни: 1.2725 (r3_shift=+1)
-  Прогон 3/6 -> Синтаксический индекс латыни: 1.2710 (r3_shift=+5)
-  Прогон 4/6 -> Синтаксический индекс латыни: 1.2558 (r3_shift=+5)
-  Прогон 5/6 -> Синтаксический индекс латыни: 1.2667 (r3_shift=+0)
-  Прогон 6/6 -> Синтаксический индекс латыни: 1.2683 (r3_shift=+8)
+  Прогон 1/8 -> Морфосинтаксический индекс: 1.0820 (r3_shift=+4, r1_mult=+0)
+  Прогон 2/8 -> Морфосинтаксический индекс: 0.9985 (r3_shift=+5, r1_mult=+1)
+  Прогон 3/8 -> Морфосинтаксический индекс: 1.0487 (r3_shift=+5, r1_mult=+0)
+  Прогон 4/8 -> Морфосинтаксический индекс: 1.0447 (r3_shift=+6, r1_mult=+7)
+  Прогон 5/8 -> Морфосинтаксический индекс: 1.0556 (r3_shift=+4, r1_mult=+0)
+  Прогон 6/8 -> Морфосинтаксический индекс: 1.0615 (r3_shift=+8, r1_mult=+0)
+  Прогон 7/8 -> Морфосинтаксический индекс: 1.1078 (r3_shift=+0, r1_mult=+0)
+  Прогон 8/8 -> Морфосинтаксический индекс: 1.0081 (r3_shift=+5, r1_mult=+6)
 
-=== НАБОРНОЕ ПОЛЕ ОСНОВ 9x8 + ФЛЕКСИИ ВОЛЬВЕЛЛЫ (Индекс: 1.2725, r3_shift=+1) ===
-  Розетка R2=0: VEL    VIN    ORDIN  ENIM   CAPIT  QVIA   ART    HAB   
-  Розетка R2=1: IGN    SVB    AB     DE     IN     INTER  CVM    RERVM 
-  Розетка R2=2: AD     FRIGID ET     PER    EX     NATVR  LOC    ERGO  
-  Розетка R2=3: PRO    DE     TEMPOR MOD    SOL    OMN    CONTRA TAMEN 
-  Розетка R2=4: RADIC  MELL   OCVL   MORB   FOLI   DAT    FORM   CORPOR
-  Розетка R2=5: SVNT   ARBOR  DOLOR  VAL    ANIM   HERB   EST    SIT   
-  Розетка R2=6: SED    MOV    FEBR   AQV    VIT    FAC    ESSE   SEMIN 
-  Розетка R2=7: NON    SIC    SVCC   DEB    FLOR   ITEM   AVTEM  CALID 
-  Розетка R2=8: SAN    VIRTVT CAUS   SEMPER POTEST SAL    TERR   NEC   
+=== ОТКАЛИБРОВАННОЕ ПОЛЕ 9x8 С ПАДЕЖНЫМ СОГЛАСОВАНИЕМ (Индекс: 1.1078) ===
+Параметры ротора: r3_shift=+0, r1_mult=+0
+
+  Розетка R2=0: SEMIN  DE     VIRTVT CVM    OLE    CORPOR CAUS   EX    
+  Розетка R2=1: SEMPER SVB    QVIA   IN     RES    ENIM   IGN    FLOR  
+  Розетка R2=2: FOLI   RADIC  SIC    LOC    OCVL   VAL    TAMEN  HAB   
+  Розетка R2=3: AQV    VIN    CAPIT  ANIM   POT    NON    MOV    PRO   
+  Розетка R2=4: DOLOR  NATVR  MOD    ET     MELL   VEL    SAN    ERGO  
+  Розетка R2=5: FAC    FEBR   AVTEM  MORB   NEC    EST    FORM   OMN   
+  Розетка R2=6: SVCC   SED    AB     CONTRA RECIP  HERB   TEMPOR ART   
+  Розетка R2=7: TERR   VIT    COQ    SAL    SOL    AD     FRIGID DEB   
+  Розетка R2=8: INTER  DAT    CALID  ITEM   MISC   PER    ORDIN  DE    
 
 === 1. КОНТРОЛЬ: ВВЕДЕНИЕ f1r ===
-  [1,@P0 ] CAUSAE IGNIBVS VALET SVCCO ORDO SIT MODO MEL EST
-  [2,+P0 ] SEMEN DEVS VIRTVTIS ET RADICE AVTEM CAUSAM TEMPORE SVNT OMNVM
-  [3,+P0 ] AB NON VIRTVTIS FACVNT HERBA FOLIO DAT SED CVM
-  [4,+P0 ] OMNIS OCVLI FEBRES SIT TEMPORE ET FOLII CAPITIS TAMEN
-  [5,+P0 ] MODVS NEC HERBAM OCVLO FORMA
-  [6,=Pt ] FACVNT
-  [7,*P0 ] NATVRIS TERRAE VALEAT CAPITIS FEBRE SIT HABETVR
-  [8,+P0 ] SOLIBVS SIC SIT FACVNT FACAT SANARE CAUSA RADICVM SVCCO SOLE
-  [9,+P0 ] ARTE DEBEAT SIT IGNE
-  [10,=Pt] ARTE SANARE FOLIO
-  [11,*P0] AQVARVM SVNT VIRTVTIS FACIT PER SEMEN CORPVS ENIM
-  [12,+P0] DEI RERVM VALENT CALIDIS TAMEN CALIDAM ET RADICVM
-  [13,+P0] ANIMA RERVM TEMPORI ESSE LOCVS MELLE NEC CORPORIS
-  [14,+P0] ARTE NON VINO CORPORIS VALET FRIGIDAE DAT SEMPER CONTRA FRIGIDAM
+  [1,@P0 ] AB SEMINA MORBVS AB VIRTVS OMNIS LOCVS NATVRA FORMA
+  [2,+P0 ] OMNES IN DANT VIRTVS FOLIVM FRIGIDA COQVIT QVIA AQVA VALET
+  [3,+P0 ] CALIDA SVCCVS DANT VEL EST OCVLVS VEL SVCCO ORDO
+  [4,+P0 ] VALEAT MODI MODI OMNES QVIA QVIA MELLIS OLEI FLORIS
+  [5,+P0 ] LOCA DEBET VEL SIC SANAT
+  [6,=Pt ] VEL
+  [7,*P0 ] CORPORIS TEMPVS ET OLEI MODVS ERGO DEBET
+  [8,+P0 ] OCVLI SED PRO HERBAE EST SVCCI CALIDA AQVA AVTEM RES
+  [9,+P0 ] CAUSA CONTRA OMNIS INTER
+  [10,=Pt] CAUSA SVCCI POTEST
+  [11,*P0] MORBI AQVA DANT HERBA IN ARS ERGO SAL
+  [12,+P0] IN FLOS MORBI OMNIS FLORIS ARS SIC AQVA
+  [13,+P0] NEC FLOS SIC FORMA TAMEN RADIX DEBET ERGO
+  [14,+P0] CAUSA TERRAE VITA ERGO MORBVS DE NON ITEM IGNIS SVB
+  [15,+P0] CAUSA SVB TEMPVS CALIDA FORMA RES DEBET MORBVS SEMEN RECIPIT
+  [16,+P0] FACIT TEMPVS VITA MOVET CAUSA SVCCI COQVIT CALIDA VIRTVS
 
-=== 2. СЛЕПОЙ ТЕСТ БОТАНИКИ (f2r - f3v, БЕЗ ПЕРЕОБУЧЕНИЯ) ===
-  f2r  [1,@P0 ] LOCO INTER OMNVM SED CAPVT
-  f2r  [2,+P0 ] INTER SALE MORBO
-  f2r  [3,+P0 ] HERBAM SIT QVIA AQVARVM
-  f2r  [4,+P0 ] CAPITVM SIT
-  f2r  [5,+P0 ] CONTRA FEBRIS ARTE
-  f2r  [6,+P0 ] OMNIS ET FLORVM FRIGIDAS ERGO
-  f2r  [7,+P0 ] SVCCO RERVM SOLVM RADICVM
-  f2r  [8,+P0 ] NATVRAE ESSE CAPITI ORDO NEC CAUSAE OCVLVS
-  f2r  [9,+P0 ] SOLVM FLORI ERGO ARTI MODO DE DEBEAT FEBRIS ARTE FRIGIDAS
-  f2r  [10,+P0] CAUSIS DE ENIM ORDO FACAT EX PRO CALIDAM VALET NON
-  f2r  [11,+P0] MODA RERVM CAUSA SEMEN DOLOR CAUSA OCVLO
-  f2r  [12,+P0] CONTRA SEMEN VEL DOLORI RERVM CALIDAE CAUSAM RERVM AVTEM FORMA
-  f2r  [13,+P0] SVNT ET CAUSA RADICVM CONTRA
-  f2r  [14,@Lp] OMNIS
-  f2r  [15,@L0] MOVETVR CALIDAE SEMPER
-  f2v  [1,@P0 ] ENIM FLORI SED SEMINIS ARTIS AQVA MORBO
+=== 2. СЛЕПОЙ ТЕСТ БОТАНИКИ (f2r - f3v) ===
+  f2r  [1,@P0 ] CAUSA PER VALET FACIVNT OLEVM
+  f2r  [2,+P0 ] CORPORE HERBA ANIMA
+  f2r  [3,+P0 ] SIT PRO CORPVS MORBI
+  f2r  [4,+P0 ] MISCETVR PRO
+  f2r  [5,+P0 ] MOVENT AVTEM CAUSA
+  f2r  [6,+P0 ] VALEAT QVIA RECIPE SVB HABET
+  f2r  [7,+P0 ] AVTEM FLOS OCVLO AQVA
+  f2r  [8,+P0 ] CORPVS TEMPVS OLEO VIRTVS ARTIBVS CALIDAE SIC
+  f2r  [9,+P0 ] OCVLO RECIPIT HABET ORDO LOCO SVB MORBOS MODI CAUSA SVB
+  f2r  [10,+P0] COQVERE SVB SAL VIRTVS EST RE FOLIVM OMNES MORBVS TERRA
+  f2r  [11,+P0] LOCA FLORE CALIDA ERGO AVTEM CALIDA CAPVT
+  f2r  [12,+P0] IGNIS ARS TERRA MODVS FLORES OMNIS COQVIT DEVS FORMA MOVET
+  f2r  [13,+P0] FACIT SIC CALIDA AQVA IGNIS
+  f2r  [14,@Lp] ENIM
+  f2r  [15,@L0] NATVRA OMNIS ITEM
+  f2v  [1,@P0 ] CVM RECIPIT DOLOR ARTIS CAUSAE CONTRA ANIMA
 
-=== ЧАСТОТНЫЕ СУЩЕСТВИТЕЛЬНЫЕ И ПРИЛАГАТЕЛЬНЫЕ В БОТАНИКЕ ===
-  RERVM         : 4
-  CAUSA         : 3
-  MORBO         : 2
-  FEBRIS        : 2
-  ARTE          : 2
-  OMNIS         : 2
-  FRIGIDAS      : 2
-  SOLVM         : 2
-  RADICVM       : 2
-  ORDO          : 2
-  FLORI         : 2
-  SEMEN         : 2
-  CALIDAE       : 2
-  LOCO          : 1
-  OMNVM         : 1
-  CAPVT         : 1
-  SALE          : 1
-  HERBAM        : 1
-  AQVARVM       : 1
-  CAPITVM       : 1
+Калиброванная карта 9x8 сохранена в docs/calibrated_grid_72.json!

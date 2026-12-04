@@ -1,0 +1,1951 @@
+{
+  "morpho_syntax_score": 1.1078,
+  "r3_shift": 0,
+  "r1_mult": 0,
+  "grid_72": [
+    {
+      "cell": 0,
+      "r2": 0,
+      "r4": 0,
+      "stem": "SEMIN",
+      "pos": "NOUN",
+      "forms": [
+        "SEMEN",
+        "SEMINIS",
+        "SEMINI",
+        "SEMEN",
+        "SEMINE",
+        "SEMINA",
+        "SEMINA",
+        "SEMINIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 1,
+      "r2": 0,
+      "r4": 1,
+      "stem": "DE",
+      "pos": "PREP_ABL",
+      "forms": [
+        "DE",
+        "DE",
+        "DE",
+        "DE",
+        "DE",
+        "DE",
+        "DE",
+        "DE"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 2,
+      "r2": 0,
+      "r4": 2,
+      "stem": "VIRTVT",
+      "pos": "NOUN",
+      "forms": [
+        "VIRTVS",
+        "VIRTVTIS",
+        "VIRTVTI",
+        "VIRTVTEM",
+        "VIRTVTE",
+        "VIRTVTES",
+        "VIRTVTES",
+        "VIRTVTIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 3,
+      "r2": 0,
+      "r4": 3,
+      "stem": "CVM",
+      "pos": "PREP_ABL",
+      "forms": [
+        "CVM",
+        "CVM",
+        "CVM",
+        "CVM",
+        "CVM",
+        "CVM",
+        "CVM",
+        "CVM"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 4,
+      "r2": 0,
+      "r4": 4,
+      "stem": "OLE",
+      "pos": "NOUN",
+      "forms": [
+        "OLEVM",
+        "OLEI",
+        "OLEO",
+        "OLEVM",
+        "OLEO",
+        "OLEA",
+        "OLEA",
+        "OLEIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 5,
+      "r2": 0,
+      "r4": 5,
+      "stem": "CORPOR",
+      "pos": "NOUN",
+      "forms": [
+        "CORPVS",
+        "CORPORIS",
+        "CORPORI",
+        "CORPVS",
+        "CORPORE",
+        "CORPORA",
+        "CORPORA",
+        "CORPORIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 6,
+      "r2": 0,
+      "r4": 6,
+      "stem": "CAUS",
+      "pos": "NOUN",
+      "forms": [
+        "CAUSA",
+        "CAUSAE",
+        "CAUSAE",
+        "CAUSAM",
+        "CAUSA",
+        "CAUSAE",
+        "CAUSAS",
+        "CAUSIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 7,
+      "r2": 0,
+      "r4": 7,
+      "stem": "EX",
+      "pos": "PREP_ABL",
+      "forms": [
+        "EX",
+        "EX",
+        "EX",
+        "EX",
+        "EX",
+        "EX",
+        "EX",
+        "EX"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 8,
+      "r2": 1,
+      "r4": 0,
+      "stem": "SEMPER",
+      "pos": "ADV",
+      "forms": [
+        "SEMPER",
+        "SEMPER",
+        "SEMPER",
+        "SEMPER",
+        "SEMPER",
+        "SEMPER",
+        "SEMPER",
+        "SEMPER"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 9,
+      "r2": 1,
+      "r4": 1,
+      "stem": "SVB",
+      "pos": "PREP_ABL",
+      "forms": [
+        "SVB",
+        "SVB",
+        "SVB",
+        "SVB",
+        "SVB",
+        "SVB",
+        "SVB",
+        "SVB"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 10,
+      "r2": 1,
+      "r4": 2,
+      "stem": "QVIA",
+      "pos": "CONJ",
+      "forms": [
+        "QVIA",
+        "QVIA",
+        "QVIA",
+        "QVIA",
+        "QVIA",
+        "QVIA",
+        "QVIA",
+        "QVIA"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 11,
+      "r2": 1,
+      "r4": 3,
+      "stem": "IN",
+      "pos": "PREP_ABL",
+      "forms": [
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN",
+        "IN"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 12,
+      "r2": 1,
+      "r4": 4,
+      "stem": "RES",
+      "pos": "NOUN",
+      "forms": [
+        "RES",
+        "REI",
+        "REI",
+        "REM",
+        "RE",
+        "RES",
+        "RES",
+        "REBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 13,
+      "r2": 1,
+      "r4": 5,
+      "stem": "ENIM",
+      "pos": "CONJ",
+      "forms": [
+        "ENIM",
+        "ENIM",
+        "ENIM",
+        "ENIM",
+        "ENIM",
+        "ENIM",
+        "ENIM",
+        "ENIM"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 14,
+      "r2": 1,
+      "r4": 6,
+      "stem": "IGN",
+      "pos": "NOUN",
+      "forms": [
+        "IGNIS",
+        "IGNIS",
+        "IGNI",
+        "IGNEM",
+        "IGNE",
+        "IGNES",
+        "IGNES",
+        "IGNIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 15,
+      "r2": 1,
+      "r4": 7,
+      "stem": "FLOR",
+      "pos": "NOUN",
+      "forms": [
+        "FLOS",
+        "FLORIS",
+        "FLORI",
+        "FLOREM",
+        "FLORE",
+        "FLORES",
+        "FLORES",
+        "FLORIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 16,
+      "r2": 2,
+      "r4": 0,
+      "stem": "FOLI",
+      "pos": "NOUN",
+      "forms": [
+        "FOLIVM",
+        "FOLII",
+        "FOLIO",
+        "FOLIVM",
+        "FOLIO",
+        "FOLIA",
+        "FOLIA",
+        "FOLIIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 17,
+      "r2": 2,
+      "r4": 1,
+      "stem": "RADIC",
+      "pos": "NOUN",
+      "forms": [
+        "RADIX",
+        "RADICIS",
+        "RADICI",
+        "RADICEM",
+        "RADICE",
+        "RADICES",
+        "RADICES",
+        "RADICIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 18,
+      "r2": 2,
+      "r4": 2,
+      "stem": "SIC",
+      "pos": "ADV",
+      "forms": [
+        "SIC",
+        "SIC",
+        "SIC",
+        "SIC",
+        "SIC",
+        "SIC",
+        "SIC",
+        "SIC"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 19,
+      "r2": 2,
+      "r4": 3,
+      "stem": "LOC",
+      "pos": "NOUN",
+      "forms": [
+        "LOCVS",
+        "LOCI",
+        "LOCO",
+        "LOCVM",
+        "LOCO",
+        "LOCA",
+        "LOCA",
+        "LOCIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 20,
+      "r2": 2,
+      "r4": 4,
+      "stem": "OCVL",
+      "pos": "NOUN",
+      "forms": [
+        "OCVLVS",
+        "OCVLI",
+        "OCVLO",
+        "OCVLVM",
+        "OCVLO",
+        "OCVLI",
+        "OCVLOS",
+        "OCVLIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 21,
+      "r2": 2,
+      "r4": 5,
+      "stem": "VAL",
+      "pos": "VERB",
+      "forms": [
+        "VALET",
+        "VALENT",
+        "VALEAT",
+        "VALERE",
+        "VALET",
+        "VALENT",
+        "VALEAT",
+        "VALERE"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF"
+      ]
+    },
+    {
+      "cell": 22,
+      "r2": 2,
+      "r4": 6,
+      "stem": "TAMEN",
+      "pos": "CONJ",
+      "forms": [
+        "TAMEN",
+        "TAMEN",
+        "TAMEN",
+        "TAMEN",
+        "TAMEN",
+        "TAMEN",
+        "TAMEN",
+        "TAMEN"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 23,
+      "r2": 2,
+      "r4": 7,
+      "stem": "HAB",
+      "pos": "VERB",
+      "forms": [
+        "HABET",
+        "HABENT",
+        "HABEAT",
+        "HABERE",
+        "HABETVR",
+        "HABENTVR",
+        "HABET",
+        "HABENT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "V3S",
+        "V3P"
+      ]
+    },
+    {
+      "cell": 24,
+      "r2": 3,
+      "r4": 0,
+      "stem": "AQV",
+      "pos": "NOUN",
+      "forms": [
+        "AQVA",
+        "AQVAE",
+        "AQVAE",
+        "AQVAM",
+        "AQVA",
+        "AQVAE",
+        "AQVAS",
+        "AQVIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 25,
+      "r2": 3,
+      "r4": 1,
+      "stem": "VIN",
+      "pos": "NOUN",
+      "forms": [
+        "VINVM",
+        "VINI",
+        "VINO",
+        "VINVM",
+        "VINO",
+        "VINA",
+        "VINA",
+        "VINIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 26,
+      "r2": 3,
+      "r4": 2,
+      "stem": "CAPIT",
+      "pos": "NOUN",
+      "forms": [
+        "CAPVT",
+        "CAPITIS",
+        "CAPITI",
+        "CAPVT",
+        "CAPITE",
+        "CAPITA",
+        "CAPITA",
+        "CAPITIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 27,
+      "r2": 3,
+      "r4": 3,
+      "stem": "ANIM",
+      "pos": "NOUN",
+      "forms": [
+        "ANIMA",
+        "ANIMAE",
+        "ANIMAE",
+        "ANIMAM",
+        "ANIMA",
+        "ANIMAE",
+        "ANIMAS",
+        "ANIMIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 28,
+      "r2": 3,
+      "r4": 4,
+      "stem": "POT",
+      "pos": "VERB",
+      "forms": [
+        "POTEST",
+        "POSSVNT",
+        "POSSIT",
+        "POSSE",
+        "POTEST",
+        "POSSVNT",
+        "POSSIT",
+        "POSSE"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF"
+      ]
+    },
+    {
+      "cell": 29,
+      "r2": 3,
+      "r4": 5,
+      "stem": "NON",
+      "pos": "ADV",
+      "forms": [
+        "NON",
+        "NON",
+        "NON",
+        "NON",
+        "NON",
+        "NON",
+        "NON",
+        "NON"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 30,
+      "r2": 3,
+      "r4": 6,
+      "stem": "MOV",
+      "pos": "VERB",
+      "forms": [
+        "MOVET",
+        "MOVENT",
+        "MOVEAT",
+        "MOVERE",
+        "MOVETVR",
+        "MOVENTVR",
+        "MOVET",
+        "MOVENT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "V3S",
+        "V3P"
+      ]
+    },
+    {
+      "cell": 31,
+      "r2": 3,
+      "r4": 7,
+      "stem": "PRO",
+      "pos": "PREP_ABL",
+      "forms": [
+        "PRO",
+        "PRO",
+        "PRO",
+        "PRO",
+        "PRO",
+        "PRO",
+        "PRO",
+        "PRO"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 32,
+      "r2": 4,
+      "r4": 0,
+      "stem": "DOLOR",
+      "pos": "NOUN",
+      "forms": [
+        "DOLOR",
+        "DOLORIS",
+        "DOLORI",
+        "DOLOREM",
+        "DOLORE",
+        "DOLORES",
+        "DOLORES",
+        "DOLORIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 33,
+      "r2": 4,
+      "r4": 1,
+      "stem": "NATVR",
+      "pos": "NOUN",
+      "forms": [
+        "NATVRA",
+        "NATVRAE",
+        "NATVRAE",
+        "NATVRAM",
+        "NATVRA",
+        "NATVRAE",
+        "NATVRAS",
+        "NATVRIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 34,
+      "r2": 4,
+      "r4": 2,
+      "stem": "MOD",
+      "pos": "NOUN",
+      "forms": [
+        "MODVS",
+        "MODI",
+        "MODO",
+        "MODVM",
+        "MODO",
+        "MODI",
+        "MODOS",
+        "MODIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 35,
+      "r2": 4,
+      "r4": 3,
+      "stem": "ET",
+      "pos": "CONJ",
+      "forms": [
+        "ET",
+        "ET",
+        "ET",
+        "ET",
+        "ET",
+        "ET",
+        "ET",
+        "ET"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 36,
+      "r2": 4,
+      "r4": 4,
+      "stem": "MELL",
+      "pos": "NOUN",
+      "forms": [
+        "MEL",
+        "MELLIS",
+        "MELLI",
+        "MEL",
+        "MELLE",
+        "MELLA",
+        "MELLA",
+        "MELLIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 37,
+      "r2": 4,
+      "r4": 5,
+      "stem": "VEL",
+      "pos": "CONJ",
+      "forms": [
+        "VEL",
+        "VEL",
+        "VEL",
+        "VEL",
+        "VEL",
+        "VEL",
+        "VEL",
+        "VEL"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 38,
+      "r2": 4,
+      "r4": 6,
+      "stem": "SAN",
+      "pos": "VERB",
+      "forms": [
+        "SANAT",
+        "SANANT",
+        "SANET",
+        "SANARE",
+        "SANATVR",
+        "SANANTVR",
+        "SANAT",
+        "SANANT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "V3S",
+        "V3P"
+      ]
+    },
+    {
+      "cell": 39,
+      "r2": 4,
+      "r4": 7,
+      "stem": "ERGO",
+      "pos": "CONJ",
+      "forms": [
+        "ERGO",
+        "ERGO",
+        "ERGO",
+        "ERGO",
+        "ERGO",
+        "ERGO",
+        "ERGO",
+        "ERGO"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 40,
+      "r2": 5,
+      "r4": 0,
+      "stem": "FAC",
+      "pos": "VERB",
+      "forms": [
+        "FACIT",
+        "FACIVNT",
+        "FACIAT",
+        "FACERE",
+        "FIT",
+        "FIVNT",
+        "FACIT",
+        "FACIVNT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "V3S",
+        "V3P"
+      ]
+    },
+    {
+      "cell": 41,
+      "r2": 5,
+      "r4": 1,
+      "stem": "FEBR",
+      "pos": "NOUN",
+      "forms": [
+        "FEBRIS",
+        "FEBRIS",
+        "FEBRI",
+        "FEBRIM",
+        "FEBRE",
+        "FEBRES",
+        "FEBRES",
+        "FEBRIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 42,
+      "r2": 5,
+      "r4": 2,
+      "stem": "AVTEM",
+      "pos": "CONJ",
+      "forms": [
+        "AVTEM",
+        "AVTEM",
+        "AVTEM",
+        "AVTEM",
+        "AVTEM",
+        "AVTEM",
+        "AVTEM",
+        "AVTEM"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 43,
+      "r2": 5,
+      "r4": 3,
+      "stem": "MORB",
+      "pos": "NOUN",
+      "forms": [
+        "MORBVS",
+        "MORBI",
+        "MORBO",
+        "MORBVM",
+        "MORBO",
+        "MORBI",
+        "MORBOS",
+        "MORBIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 44,
+      "r2": 5,
+      "r4": 4,
+      "stem": "NEC",
+      "pos": "CONJ",
+      "forms": [
+        "NEC",
+        "NEC",
+        "NEC",
+        "NEC",
+        "NEC",
+        "NEC",
+        "NEC",
+        "NEC"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 45,
+      "r2": 5,
+      "r4": 5,
+      "stem": "EST",
+      "pos": "VERB",
+      "forms": [
+        "EST",
+        "SVNT",
+        "SIT",
+        "ESSE",
+        "EST",
+        "SVNT",
+        "SINT",
+        "ERIT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "V3S"
+      ]
+    },
+    {
+      "cell": 46,
+      "r2": 5,
+      "r4": 6,
+      "stem": "FORM",
+      "pos": "NOUN",
+      "forms": [
+        "FORMA",
+        "FORMAE",
+        "FORMAE",
+        "FORMAM",
+        "FORMA",
+        "FORMAE",
+        "FORMAS",
+        "FORMIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 47,
+      "r2": 5,
+      "r4": 7,
+      "stem": "OMN",
+      "pos": "ADJ",
+      "forms": [
+        "OMNIS",
+        "OMNIS",
+        "OMNI",
+        "OMNEM",
+        "OMNI",
+        "OMNES",
+        "OMNES",
+        "OMNIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 48,
+      "r2": 6,
+      "r4": 0,
+      "stem": "SVCC",
+      "pos": "NOUN",
+      "forms": [
+        "SVCCVS",
+        "SVCCI",
+        "SVCCO",
+        "SVCCVM",
+        "SVCCO",
+        "SVCCI",
+        "SVCCOS",
+        "SVCCIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 49,
+      "r2": 6,
+      "r4": 1,
+      "stem": "SED",
+      "pos": "CONJ",
+      "forms": [
+        "SED",
+        "SED",
+        "SED",
+        "SED",
+        "SED",
+        "SED",
+        "SED",
+        "SED"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 50,
+      "r2": 6,
+      "r4": 2,
+      "stem": "AB",
+      "pos": "PREP_ABL",
+      "forms": [
+        "AB",
+        "AB",
+        "AB",
+        "AB",
+        "AB",
+        "AB",
+        "AB",
+        "AB"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 51,
+      "r2": 6,
+      "r4": 3,
+      "stem": "CONTRA",
+      "pos": "PREP_ACC",
+      "forms": [
+        "CONTRA",
+        "CONTRA",
+        "CONTRA",
+        "CONTRA",
+        "CONTRA",
+        "CONTRA",
+        "CONTRA",
+        "CONTRA"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 52,
+      "r2": 6,
+      "r4": 4,
+      "stem": "RECIP",
+      "pos": "VERB",
+      "forms": [
+        "RECIPIT",
+        "RECIPIVNT",
+        "RECIPIAT",
+        "RECIPERE",
+        "RECIPE",
+        "RECIPIVNT",
+        "RECIPE",
+        "RECIPIAT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "SUBJ_S",
+        "V3P",
+        "SUBJ_S",
+        "SUBJ_S"
+      ]
+    },
+    {
+      "cell": 53,
+      "r2": 6,
+      "r4": 5,
+      "stem": "HERB",
+      "pos": "NOUN",
+      "forms": [
+        "HERBA",
+        "HERBAE",
+        "HERBAE",
+        "HERBAM",
+        "HERBA",
+        "HERBAE",
+        "HERBAS",
+        "HERBIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 54,
+      "r2": 6,
+      "r4": 6,
+      "stem": "TEMPOR",
+      "pos": "NOUN",
+      "forms": [
+        "TEMPVS",
+        "TEMPORIS",
+        "TEMPORI",
+        "TEMPVS",
+        "TEMPORE",
+        "TEMPORA",
+        "TEMPORA",
+        "TEMPORIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 55,
+      "r2": 6,
+      "r4": 7,
+      "stem": "ART",
+      "pos": "NOUN",
+      "forms": [
+        "ARS",
+        "ARTIS",
+        "ARTI",
+        "ARTEM",
+        "ARTE",
+        "ARTES",
+        "ARTES",
+        "ARTIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 56,
+      "r2": 7,
+      "r4": 0,
+      "stem": "TERR",
+      "pos": "NOUN",
+      "forms": [
+        "TERRA",
+        "TERRAE",
+        "TERRAE",
+        "TERRAM",
+        "TERRA",
+        "TERRAE",
+        "TERRAS",
+        "TERRIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 57,
+      "r2": 7,
+      "r4": 1,
+      "stem": "VIT",
+      "pos": "NOUN",
+      "forms": [
+        "VITA",
+        "VITAE",
+        "VITAE",
+        "VITAM",
+        "VITA",
+        "VITAE",
+        "VITAS",
+        "VITIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 58,
+      "r2": 7,
+      "r4": 2,
+      "stem": "COQ",
+      "pos": "VERB",
+      "forms": [
+        "COQVIT",
+        "COQVVNT",
+        "COQVAT",
+        "COQVERE",
+        "COQVITVR",
+        "COQVVNTVR",
+        "COQVE",
+        "COQVAT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "SUBJ_S"
+      ]
+    },
+    {
+      "cell": 59,
+      "r2": 7,
+      "r4": 3,
+      "stem": "SAL",
+      "pos": "NOUN",
+      "forms": [
+        "SAL",
+        "SALIS",
+        "SALI",
+        "SALEM",
+        "SALE",
+        "SALES",
+        "SALES",
+        "SALIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 60,
+      "r2": 7,
+      "r4": 4,
+      "stem": "SOL",
+      "pos": "NOUN",
+      "forms": [
+        "SOL",
+        "SOLIS",
+        "SOLI",
+        "SOLEM",
+        "SOLE",
+        "SOLES",
+        "SOLES",
+        "SOLIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 61,
+      "r2": 7,
+      "r4": 5,
+      "stem": "AD",
+      "pos": "PREP_ACC",
+      "forms": [
+        "AD",
+        "AD",
+        "AD",
+        "AD",
+        "AD",
+        "AD",
+        "AD",
+        "AD"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 62,
+      "r2": 7,
+      "r4": 6,
+      "stem": "FRIGID",
+      "pos": "ADJ",
+      "forms": [
+        "FRIGIDA",
+        "FRIGIDAE",
+        "FRIGIDO",
+        "FRIGIDAM",
+        "FRIGIDO",
+        "FRIGIDAE",
+        "FRIGIDAS",
+        "FRIGIDIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 63,
+      "r2": 7,
+      "r4": 7,
+      "stem": "DEB",
+      "pos": "VERB",
+      "forms": [
+        "DEBET",
+        "DEBENT",
+        "DEBEAT",
+        "DEBERE",
+        "DEBET",
+        "DEBENT",
+        "DEBEAT",
+        "DEBERE"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF"
+      ]
+    },
+    {
+      "cell": 64,
+      "r2": 8,
+      "r4": 0,
+      "stem": "INTER",
+      "pos": "PREP_ACC",
+      "forms": [
+        "INTER",
+        "INTER",
+        "INTER",
+        "INTER",
+        "INTER",
+        "INTER",
+        "INTER",
+        "INTER"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 65,
+      "r2": 8,
+      "r4": 1,
+      "stem": "DAT",
+      "pos": "VERB",
+      "forms": [
+        "DAT",
+        "DANT",
+        "DET",
+        "DARE",
+        "DATVR",
+        "DANTVR",
+        "DAT",
+        "DANT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "V3S",
+        "V3P"
+      ]
+    },
+    {
+      "cell": 66,
+      "r2": 8,
+      "r4": 2,
+      "stem": "CALID",
+      "pos": "ADJ",
+      "forms": [
+        "CALIDA",
+        "CALIDAE",
+        "CALIDO",
+        "CALIDAM",
+        "CALIDO",
+        "CALIDAE",
+        "CALIDAS",
+        "CALIDIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 67,
+      "r2": 8,
+      "r4": 3,
+      "stem": "ITEM",
+      "pos": "ADV",
+      "forms": [
+        "ITEM",
+        "ITEM",
+        "ITEM",
+        "ITEM",
+        "ITEM",
+        "ITEM",
+        "ITEM",
+        "ITEM"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 68,
+      "r2": 8,
+      "r4": 4,
+      "stem": "MISC",
+      "pos": "VERB",
+      "forms": [
+        "MISCET",
+        "MISCENT",
+        "MISCEAT",
+        "MISCERE",
+        "MISCETVR",
+        "MISCENTVR",
+        "MISCE",
+        "MISCEAT"
+      ],
+      "tags": [
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "INF",
+        "V3S",
+        "V3P",
+        "SUBJ_S",
+        "SUBJ_S"
+      ]
+    },
+    {
+      "cell": 69,
+      "r2": 8,
+      "r4": 5,
+      "stem": "PER",
+      "pos": "PREP_ACC",
+      "forms": [
+        "PER",
+        "PER",
+        "PER",
+        "PER",
+        "PER",
+        "PER",
+        "PER",
+        "PER"
+      ],
+      "tags": [
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND",
+        "IND"
+      ]
+    },
+    {
+      "cell": 70,
+      "r2": 8,
+      "r4": 6,
+      "stem": "ORDIN",
+      "pos": "NOUN",
+      "forms": [
+        "ORDO",
+        "ORDINIS",
+        "ORDINI",
+        "ORDINEM",
+        "ORDINE",
+        "ORDINES",
+        "ORDINES",
+        "ORDINIBVS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    },
+    {
+      "cell": 71,
+      "r2": 8,
+      "r4": 7,
+      "stem": "DE",
+      "pos": "NOUN",
+      "forms": [
+        "DEVS",
+        "DEI",
+        "DEO",
+        "DEVM",
+        "DEO",
+        "DEI",
+        "DEOS",
+        "DEIS"
+      ],
+      "tags": [
+        "NOM_S",
+        "GEN_S",
+        "DAT_S",
+        "ACC_S",
+        "ABL_S",
+        "NOM_P",
+        "ACC_P",
+        "ABL_P"
+      ]
+    }
+  ]
+}
