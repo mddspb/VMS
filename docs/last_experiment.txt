@@ -1,43 +1,86 @@
-=== ОПТИМИЗАТОР СВЯЗНЫХ ЛАТИНСКИХ СТРОК (Скор: 0.1670) ===
-  R1: ['', 'C', 'N', 'M', 'D', 'R', 'S', 'T']
-  R2: ['E', 'I', 'C', 'O', 'R', 'S', 'V', 'T', 'A']
-  R3: s2=+7, s4=+0, mid='E'
-  R4: ['', 'D', 'T', 'I', 'X', 'S', 'A', 'N']
+  Прогон 1/6 -> Скор наборного поля 9x8: 0.5932 (r3_shift=+4)
+  Прогон 2/6 -> Скор наборного поля 9x8: 0.5894 (r3_shift=+1)
+  Прогон 3/6 -> Скор наборного поля 9x8: 0.6069 (r3_shift=+8)
+  Прогон 4/6 -> Скор наборного поля 9x8: 0.6041 (r3_shift=+3)
+  Прогон 5/6 -> Скор наборного поля 9x8: 0.5919 (r3_shift=+1)
+  Прогон 6/6 -> Скор наборного поля 9x8: 0.5995 (r3_shift=+8)
 
-=== 1. ВВЕДЕНИЕ f1r (СВЯЗНЫЕ ЦЕПОЧКИ СЛОВ) ===
-  [1,@P0 ] c r t e n s i r e d ET s n e ET r d s a
-  [2,+P0 ] s o e a i i c AD s t a t a SED v a a DE EX
-  [3,+P0 ] r r e n c AD REI s s t t r s d v r x
-  [4,+P0 ] s e EX c r t c e s s n v d a e d c r x c EX c v s
-  [5,+P0 ] s e ET s e AC EX t r a
-  [6,=Pt ] REI
-  [7,*P0 ] c SIC x c ET c EX e c e a o s
-  [8,+P0 ] r e e i r e c a s c v s o EX c c a a t DIE n i v t
-  [9,+P0 ] DE a r ET s n r a
-  [10,=Pt] DE AC c a i e i
-  [11,*P0] r o ET a AC AD v s r a ET v n r n o d
-  [12,+P0] c i i IN c SIC i s c v s r e AC t DIE n
-  [13,+P0] s x IN e e d o e s c a t n s e AC r n
-  [14,+P0] DE AC t o n c r n s i s n c i EX a i v x a e
-  [15,+P0] DE a v n v a v e d i x i x t n i DE v x
-  [16,+P0] s c x s e i e s s x c c a SED v e d s
+=== ЛУЧШЕЕ НАБОРНОЕ ПОЛЕ 9x8 = 72 СЛОГА (Скор: 0.6069, r3_shift=+8) ===
+  Розетка R2=0: ARS  VEL  TA   LET  FLOS PVS  SE   VS  
+  Розетка R2=1: O    SA   COR  DE   A    IG   PE   IN  
+  Розетка R2=2: TV   NON  SVNT LI   CA   AB   DE   TER 
+  Розетка R2=3: CI   LV   QVE  ET   RA   EST  SIC  VM  
+  Розетка R2=4: ESSE SVB  QVE  NO   LE   CO   NA   OM  
+  Розетка R2=5: ERIT CVM  MEN  QVAE QVI  ITEM BA   SOL 
+  Розетка R2=6: DIX  VIR  SIT  PER  VI   NVM  AQ   QVOD
+  Розетка R2=7: DO   AD   VA   NIS  MEN  NAT  PRO  DA  
+  Розетка R2=8: FO   SED  EX   LOR  REI  RE   TVS  HER 
 
-=== 2. ПЕРВЫЕ СТРОКИ БОТАНИКИ (f2r - f3r) ===
-  f2r  [1,@P0 ] s x r r i DE EX c o e n EX
-  f2r  [2,+P0 ] d t EX c i i ET
-  f2r  [3,+P0 ] n s s r a s e s r o ET
-  f2r  [4,+P0 ] d v e i d a s
-  f2r  [5,+P0 ] c o a s o e d DE a
-  f2r  [6,+P0 ] s e EX d a e d d REI d a e c n
-  f2r  [7,+P0 ] i IN DE e i DIE n
-  f2r  [8,+P0 ] s i v a n EX ET t c s c a t d t
-  f2r  [9,+P0 ] DE e i REI c n v e s n e ET r v n s i d r e DE AD a e
-  f2r  [10,+P0] m SED v n o d ET o EX d a e i e e n s i s SIT
-  f2r  [11,+P0] r e ET d IN a t DE s s t a t i e d
-  f2r  [12,+P0] c v x v n o AC e d r IN i s SED r s i x s i e s
-  f2r  [13,+P0] s r c t a t DIE n v x
-  f2r  [14,@Lp] r v i
-  f2r  [15,@L0] e n i s c a i
-  f2v  [1,@P0 ] e i REI e AC v n c e a v i i ET
-  f2v  [2,+P0 ] e v n s e a ET n i e a s i EX n v x DIE n
-  f2v  [3,+P0 ] c r t t a s c n i d r e DIE n
+=== 1. КОНТРОЛЬ: ВВЕДЕНИЕ f1r ===
+  [1,@P0 ] QVE ET f o QVAE m e n t a SOL DE SVB b a
+           слогами: QVE-ETFO-QVAE-MEN-TA-SOL-DE-SVB-BA
+  [2,+P0 ] PER o m DE IN SED v a ARS PRO SIT EX o REI g
+           слогами: PEROM-DE-INSED-VA-ARS-PRO-SIT-EX-O-REIG
+  [3,+P0 ] SIT ERIT IN SED ET AB ITEM FLOS c o r e d i x a q
+           слогами: SIT-ERIT-INSED-ETAB-ITEM-FLOS-CO-REDIX-AQ
+  [4,+P0 ] PER i g IN QVE IN SVNT PER SOL EX r ET a IN l e IN FLOS IN h e r
+           слогами: PERIG-INQVE-INSVNT-PERSOL-EX-RETA-INLE-INFLOS-INHER
+  [5,+P0 ] PER DE QVOD EST t a n a
+           слогами: PERDE-QVOD-EST-TA-NA
+  [6,=Pt ] ET AB
+           слогами: ETAB
+  [7,*P0 ] IN n a t n a ET IN FLOS SVNT v m SOL
+           слогами: INNAT-NA-ET-INFLOS-SVNT-VM-SOL
+  [8,+P0 ] ET a CVM IN IN IN n v m c o IN ESSE EX r ET v QVE REI
+           слогами: ETA-CVM-ININ-INNVM-CO-INESSE-EX-RETV-QVE-REI
+  [9,+P0 ] RES e QVAE SOL d i x
+           слогами: RESE-QVAE-SOL-DIX
+  [10,=Pt] RES e IN ESSE c a
+           слогами: RESE-INESSE-CA
+  [11,*P0] ET n o o IN SED n v m ET l ET QVOD o m QVAE
+           слогами: ETNO-O-INSED-NVM-ETLET-QVOD-OM-QVAE
+  [12,+P0] IN DE IN IN QVAE IN v m IN h e r SOL SVNT r ET v
+           слогами: INDE-IN-INQVAE-INVM-INHER-SOL-SVNT-RETV
+
+=== 2. СЛЕПОЙ ТЕСТ БОТАНИКИ (f2r - f3v, БЕЗ ПЕРЕОБУЧЕНИЯ) ===
+  f2r  [1,@P0 ] PRO ET n v m REI g IN ESSE FLOS
+               слогами: PRO-ETNVM-REIG-INESSE-FLOS
+  f2r  [2,+P0 ] r e r e c o l i
+               слогами: RERE-CO-LI
+  f2r  [3,+P0 ] AD ITEM ET IN p v s ET n o
+               слогами: ADITEM-ETIN-PVS-ETNO
+  f2r  [4,+P0 ] REM e n REI n
+               слогами: REMEN-REIN
+  f2r  [5,+P0 ] IN SIC PER QVE RES e
+               слогами: INSIC-PERQVE-RESE
+  f2r  [6,+P0 ] PER i g r ET a r e QVI r e VEL t e r
+               слогами: PERIG-RETA-REQVI-REVEL-TER
+  f2r  [7,+P0 ] QVE IN r e a r ET v
+               слогами: QVE-IN-REA-RETV
+  f2r  [8,+P0 ] n a t a q AD FLOS t a c o n o m IN EX r ET a
+               слогами: NAT-AQ-ADFLOS-TA-CONOM-INEX-RETA
+  f2r  [9,+P0 ] r e a QVI t e r PRO AD DE ET SED PER ET ET SVNT RES e r e VEL
+               слогами: REA-QVI-TER-PRO-ADDE-ETSED-PERET-ETSVNT-RESE-REVEL
+  f2r  [10,+P0] DE SIT SED QVAE t a c o r e FLOS o PER v m QVAE d o
+               слогами: DESIT-SED-QVAE-TA-CO-REFLOS-O-PERVM-QVAE-DO
+  f2r  [11,+P0] ET DE REI n EX r ET e r m e n EX SVNT
+               слогами: ETDE-REIN-EX-RETER-MEN-EX-SVNT
+  f2r  [12,+P0] IN t v s QVOD ERIT QVE ET IN v m SIT QVOD SIC PER DE
+               слогами: INTVS-QVOD-ERIT-QVE-ETIN-VM-SIT-QVOD-SIC-PERDE
+  f2r  [13,+P0] ERIT ET SVNT EX r ET v t v s
+               слогами: ERIT-ETSVNT-EX-RETV-TVS
+  f2r  [14,@Lp] ET r e
+               слогами: ETRE
+  f2r  [15,@L0] NON v m IN l o r
+               слогами: NON-VM-INLOR
+  f2v  [1,@P0 ] l ET QVI t v IN QVOD IN s e PER l i
+               слогами: LET-QVI-TV-INQVOD-INSE-PER-LI
+
+=== ДЛИННЫЕ СЛОВА (>=4 БУКВ), ВСПЛЫВШИЕ В БОТАНИКЕ ===
+  FLOS        : 3
+  SVNT        : 3
+  QVOD        : 3
+  QVAE        : 2
+  ERIT        : 2
+  ESSE        : 1
+  ITEM        : 1
