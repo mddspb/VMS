@@ -1,0 +1,77 @@
+=== ОПТИМАЛЬНАЯ РАЗМЕТКА 3 РАБОЧИХ КОЛЕЦ ВОЛЬВЕЛЛЫ (R1, R2, R4) ===
+Индекс латинской читаемости: 0.9511
+Всего декодировано слов рукописи: 36171
+Суммарный объем открытого латинского текста: 83487 букв (~16697 слов, коэф. сжатия ~2.31 букв/слово)
+  Диск R1 (0..7): ['', 'A', 'O', 'T', 'V', 'C', 'R', 'M']
+  Диск R2 (0..8): ['R', 'L', 'T', 'N', 'I', 'V', 'M', 'E', 'D']
+  Диск R4 (0..7): ['', 'I', 'T', 'N', 'E', 'A', 'S', 'M']
+
+=== 1. ПЕРВЫЕ 12 СТРОК РУКОПИСИ (f1r) В ДЕКОДИРОВАННОЙ ЛАТЫНИ ===
+  [1,@P0 ] NM CI I IN VI VM IM R VS
+           (ориг: fachys ykal ar ataiin shol shory cthres kor sholdy)
+  [2,+P0 ] REE I AI R LN V I I I VIT
+           (ориг: sory ckhar or kair chtaiin shar ase cthar cthar dan)
+  [3,+P0 ] D [VE] AI CIN VA IM IM VEN DE
+           (ориг: syaiir sheky or ykaiin shod cthoary cthes daraiin sy)
+  [4,+P0 ] RIT ALE ALM RIE I VIT ARN AI ART
+           (ориг: soiin oteey oteos roloty cthiar daiin okaiin or okan)
+  [5,+P0 ] RI [V] IN I IN
+           (ориг: sair chear cthaiin cphar cfhaiin)
+  [6,=Pt ] CDE
+           (ориг: ydaraishy)
+  [7,*P0 ] AD VI IE AI I IN VM
+           (ориг: odar shol cphoy oydar sh cfhoaiin shodary)
+  [8,+P0 ] CVE VA [ARE] ALI [VE] AI VE VIT V [RM]
+           (ориг: yshey shody okchoy otchol chocthy os chy dain chor kos)
+  [9,+P0 ] VIT VM II VA
+           (ориг: daiin shos cfhol shody)
+  [10,=Pt] VIT AI LA
+           (ориг: dain os teody)
+  [11,*P0] CDN [IN] AI IE CIN VE II [I]
+           (ориг: ydain cphesaiin ols cphey ytain shoshy cphodal es)
+  [12,+P0] AR RE ALT [ALI] ART [VN] DE VIT
+           (ориг: oksho kshoy otairin oteol okan shodain sckhey daiin)
+
+=== 2. ДЕВУШКИ-КЛАПАНЫ В БАССЕЙНАХ (f75r..f84v, метки L) ===
+  f75v   [18,@Ln]: ARE   <- (okshy)
+  f75v   [19,+Ln]: REI   <- (saral)
+  f75v   [20,@Ln]: VRI   <- (dokal)
+  f75v   [21,+Ln]: VEI   <- (darol)
+  f75v   [22,@Ln]: VDE   <- (daldy)
+  f75v   [23,+Ln]: VI D   <- (dal shd)
+  f75v   [24,@Ln]: VR   <- (dalkar)
+  f75v   [25,+Ln]: ORI   <- (qokal)
+  f75v   [26,@Ln]: VME   <- (dly)
+  f75v   [27,+Ln]: AI   <- (ory)
+  f75v   [28,@Ln]: ALE   <- (oty)
+  f75v   [29,+Ln]: RVE   <- (lchy)
+  f75v   [30,@Ln]: VEE   <- (dary)
+  f75v   [31,+Ln]: VI   <- (dal)
+  f75v   [32,@Ln]: VDE   <- (daldy)
+  f75v   [33,+Ln]: OLA   <- (qoted)
+  f75v   [34,@Ln]: RRI   <- (rkal)
+  f75v   [35,+Ln]: CIA   <- (ykedy)
+  f75v   [36,@Ln]: ARE   <- (olkchy)
+  f75v   [37,+Ln]: ALS   <- (otoly)
+
+=== 3. НИМФЫ ЗОДИАКА (f70v..f73v, метки Lz) ===
+  f70v2  [2,@Lz ]: ALM   <- (otalalg)
+  f70v2  [3,&Lz ]: CIM   <- (ykary)
+  f70v2  [4,&Lz ]: AL   <- (otar)
+  f70v2  [5,&Lz ]: ALE   <- (oty)
+  f70v2  [6,&Lz ]: ARE ADE   <- (oky ody)
+  f70v2  [7,&Lz ]: ALE I   <- (oty ar)
+  f70v2  [8,&Lz ]: AR   <- (okala)
+  f70v2  [9,&Lz ]: ALA   <- (otody)
+  f70v2  [10,&Lz]: ALA   <- (otald)
+  f70v2  [11,&Lz]: AL   <- (otaldar)
+  f70v2  [12,&Lz]: ARA   <- (okody)
+  f70v2  [13,&Lz]: AT   <- (opysam)
+  f70v2  [14,&Lz]: VE   <- (chy)
+  f70v2  [15,&Lz]: ALS   <- (otaly)
+  f70v2  [16,&Lz]: ALI RI   <- (otal arar)
+  f70v2  [17,&Lz]: ALS   <- (otaldy)
+  f70v2  [18,&Lz]: ARS   <- (okeoly)
+  f70v2  [19,&Lz]: ARA   <- (okydy)
+  f70v2  [20,&Lz]: [ARM]   <- (okees)
+  f70v2  [22,@Lz]: AL I   <- (otar am)
