@@ -1,35 +1,64 @@
-=== 1. ЭТАЛОННАЯ ФОНОТАКТИКА СЛОГОВ ЛАТЫНИ XV ВЕКА ===
-Уникальных слогов: 1317 | Энтропия H1=8.0078 бит | Условная H2=5.2096 бит | Направленность: 5208/6151 (84.7%)
-Топ-15 слогов латыни: ET(11454), IN(6910), DE(5488), QU(5404), NT(5249), MI(5135), DI(4852), US(4766), RE(4595), IS(4256), TI(4171), LI(4144), UM(4027), TE(3984), TA(3977)
+=== 1. СИНТАКСИС НАЧАЛА И КОНЦА АБЗАЦЕВ (всего абзацев: 740, рецептов S/P: 336) ===
+  1-е слово абзаца (INITIATOR / Recipe?): 1.5.1.7(keedy):35, 1.5.3.7(pchor):23, 1.5.2.7(pchedar):23, 1.5.2.4(pchedy):22, 1.3.2.1(tchedy):19, 8.5.3.1(tol):15, 1.1.1.1(kchor):14, 1.3.1.4(tchor):14
+  2-е слово абзаца                      : 1.8.2.2(ar):18, 2.1.1.5(ol):12, 1.1.1.7(chedy):12, 1.9.3.2(she):11, 5.4.2.6(dar):11, 1.1.1.3(chol):10, 1.8.1.7(chor):10, 1.9.2.2(cheo):10
+  3-е слово абзаца                      : 1.6.3.1(chor):11, 1.1.1.6(chey):10, 1.6.1.6(chedy):8, 3.4.1.4(qokeedy):8, 2.1.1.5(ol):7, 1.6.1.5(shey):7, 1.1.1.2(chor):7, 1.6.1.1(sho):7
+  Финальное слово абзаца (TERMINATOR)   : 5.4.2.8(daiin):13, 1.7.1.7(ar):11, 5.2.2.2(daiin):10, 5.3.2.5(daiin):9, 1.8.2.4(chedy):8, 5.1.1.7(daiin):7, 2.7.1.7(opchedy):7, 1.6.3.5(chey):7
 
-=== 2. СРАВНЕНИЕ ЭНТРОПИИ И ФОНОТАКТИКИ ПО УРОВНЯМ СВЕРТКИ ВОЛЬВЕЛЛЫ ===
-  L1_FULL_1728 (R1.R2.R3.R4)    | Уник=1411 | H1=9.1068 (эталон 8.0078) | H2=5.0369 (эталон 5.2096) | Асимметрия=555/563 (98.6%)
-  L2_NODE_216 (node_id 0..215)  | Уник= 216 | H1=7.3270 (эталон 8.0078) | H2=6.1579 (эталон 5.2096) | Асимметрия=665/1181 (56.3%)
-  L3_SLOT_72 (R2xR4 9x8)        | Уник=  72 | H1=5.9981 (эталон 8.0078) | H2=5.7159 (эталон 5.2096) | Асимметрия=590/2452 (24.1%)
-  L4_ALPHA_24 (R3xR4 3x8)       | Уник=  24 | H1=4.5609 (эталон 8.0078) | H2=4.5247 (эталон 5.2096) | Асимметрия=0/576 (0.0%)
+=== 2. УСТОЙЧИВЫЕ ФРАЗОВЫЕ ФОРМУЛЫ (ТРИГРАММЫ И 4-ГРАММЫ АДРЕСОВ) ===
+  Топ-12 триграмм (устойчивые 3-словные конструкции):
+    [ 5x] 2.6.3.4(ol) -> 1.8.1.1(chedy) -> 3.5.3.2(qokeedy)
+    [ 4x] 1.8.2.7(sho) -> 2.1.1.5(ol) -> 1.5.3.4(aiin)
+    [ 4x] 3.7.2.1(qokal) -> 1.6.1.6(chedy) -> 3.4.2.7(qokedy)
+    [ 3x] 1.8.2.8(cheol) -> 2.1.1.5(ol) -> 1.6.3.5(chey)
+    [ 3x] 1.8.1.1(chedy) -> 3.5.2.6(qokal) -> 1.9.2.7(chedy)
+    [ 3x] 1.6.1.4(ar) -> 2.9.1.2(ol) -> 1.1.1.6(chey)
+    [ 3x] 1.9.1.4(chedy) -> 3.6.3.3(qokain) -> 1.6.1.6(chedy)
+    [ 3x] 1.1.1.7(chedy) -> 3.7.3.7(qol) -> 1.8.1.1(chedy)
+    [ 3x] 2.7.3.7(ol) -> 1.8.1.2(aiin) -> 1.1.1.6(chey)
+    [ 3x] 2.9.1.2(ol) -> 1.1.1.7(chedy) -> 3.3.2.3(qokeey)
+    [ 3x] 1.6.3.6(chedy) -> 3.4.2.7(qokedy) -> 1.8.2.4(chedy)
+    [ 3x] 1.6.3.7(aiin) -> 1.8.2.8(cheol) -> 2.1.1.5(ol)
 
-=== 3. ПРОЕКЦИЯ 216 УЗЛОВ ВОЛЬВЕЛЛЫ НА ТОП-216 СЛОГОВ ЛАТЫНИ (f1r.1 - f1r.6) ===
-  f1r.1,@P0 : NES-FU-TI-UIT-PA-ST-IN-AT-NON          -> NESFUTIUITPASTINATNON    | слова>=4б: IUIT
-  f1r.2,+P0 : PH-RUM-QU-SA-QUE-LO-TI-NUS-UES-RE      -> PHRUMQUSAQUELOTINUSUESRE | слова>=4б: 
-  f1r.3,+P0 : GI-TUS-ET-RIT-UM-ID-AM-RR-FA           -> GITUSETRITUMIDAMRRFA     | слова>=4б: RITUM, RITU
-  f1r.4,+P0 : NE-FI-DE-PER-RU-RE-LA-LI-NON           -> NEFIDEPERRURELALINON     | слова>=4б: LINO, FIDE
-  f1r.5,+P0 : IN-QUI-NS-TRI-CA                       -> INQUINSTRICA             | слова>=4б: QUIN
-  f1r.6,=Pt : NI                                     -> NI                       | слова>=4б: 
+  Топ-8 4-грамм (целые формульные звенья):
+    [ 2x] 1.5.3.4(aiin) -> 1.7.2.5(cheol) -> 5.3.2.5(daiin) -> 5.4.2.6(dar)
+    [ 2x] 6.2.3.3(ytar) -> 1.7.1.7(ar) -> 1.8.2.2(ar) -> 6.2.1.8(yty)
+    [ 2x] 7.2.3.3(lol) -> 7.4.2.8(saiin) -> 1.8.2.8(cheol) -> 3.6.3.5(qokeedy)
+    [ 2x] 7.4.2.8(saiin) -> 1.8.2.8(cheol) -> 3.6.3.5(qokeedy) -> 3.5.1.7(qokeedy)
+    [ 2x] 1.6.3.7(aiin) -> 1.8.2.8(cheol) -> 2.1.1.5(ol) -> 1.6.1.1(sho)
+    [ 2x] 1.6.1.6(chedy) -> 3.4.2.7(qokedy) -> 3.6.1.8(qokain) -> 2.7.2.2(otedy)
+    [ 2x] 5.2.1.8(dar) -> 1.9.1.3(chey) -> 5.4.2.8(daiin) -> 1.5.3.4(aiin)
+    [ 2x] 2.6.3.4(ol) -> 1.6.3.7(aiin) -> 2.9.1.2(ol) -> 2.1.1.5(ol)
 
-=== 4. ПРОЕКЦИЯ НА ПОДПИСИ КУПАЛЬЩИЦ (Ln) И ЗОДИАКА (Lz) ===
-  [Ln] f75v.18,@Ln (okshy       ) -> MI
-  [Ln] f75v.19,+Ln (saral       ) -> AN
-  [Ln] f75v.20,@Ln (dokal       ) -> FE
-  [Ln] f75v.21,+Ln (darol       ) -> NIS
-  [Ln] f75v.22,@Ln (daldy       ) -> ES
-  [Ln] f75v.23,+Ln (dal shd     ) -> DEGA
-  [Ln] f75v.24,@Ln (dalkar      ) -> MUS
-  [Ln] f75v.25,+Ln (qokal       ) -> UM
-  [Lz] f70v2.2,@Lz  (otalalg     ) -> DE
-  [Lz] f70v2.3,&Lz  (ykary       ) -> UN
-  [Lz] f70v2.4,&Lz  (otar        ) -> NUS
-  [Lz] f70v2.5,&Lz  (oty         ) -> DO
-  [Lz] f70v2.6,&Lz  (oky ody     ) -> CIRIT
-  [Lz] f70v2.7,&Lz  (oty ar      ) -> CUMSE
-  [Lz] f70v2.8,&Lz  (okala       ) -> LII
-  [Lz] f70v2.9,&Lz  (otody       ) -> DU
+=== 3. ПРОДУКТИВНЫЕ СИНТАКСИЧЕСКИЕ РАМКИ [ЛЕВЫЙ _ ПРАВЫЙ] (ПАРАДИГМЫ СЛОВ ОДНОГО КЛАССА) ===
+  Рамка [5.1.1.5(dar) ___ 5.3.2.3(dar)] (уник=13, всего=14): 5.3.2.3(dar):2, 1.7.1.4(sho):1, 1.7.1.8(chey):1, 3.5.1.3(qokal):1, 1.2.1.4(kar):1, 7.6.3.2(lcheol):1
+  Рамка [2.6.3.4(ol) ___ 2.9.1.2(ol)] (уник=12, всего=17): 1.6.3.7(aiin):3, 5.2.2.2(daiin):3, 5.1.2.8(dam):2, 1.7.3.8(chey):1, 1.7.2.4(sho):1, 1.3.1.1(keedy):1
+  Рамка [5.3.2.3(dar) ___ 5.1.1.5(dar)] (уник=12, всего=12): 1.1.1.6(chey):1, 5.3.3.6(dam):1, 1.1.1.2(chor):1, 2.1.1.5(ol):1, 1.6.1.6(chedy):1, 6.5.3.4(ykaiin):1
+  Рамка [1.7.3.8(chey) ___ 2.1.1.5(ol)] (уник=12, всего=12): 3.6.2.2(qokeedy):1, 7.5.1.1(lor):1, 5.3.2.3(dar):1, 1.8.2.7(sho):1, 1.3.3.6(pchedy):1, 1.8.2.3(chey):1
+  Рамка [1.6.3.7(aiin) ___ 2.1.1.5(ol)] (уник=11, всего=14): 1.8.2.8(cheol):3, 2.9.1.2(ol):2, 2.4.2.7(okeedy):1, 1.4.3.7(cthor):1, 5.3.2.5(daiin):1, 1.7.1.3(cphol):1
+  Рамка [2.1.1.5(ol) ___ 1.7.3.8(chey)] (уник=11, всего=13): 1.6.3.2(chol):2, 1.5.3.4(aiin):2, 7.3.2.3(sol):1, 1.6.3.5(chey):1, 1.6.3.6(chedy):1, 1.5.1.8(as):1
+  Рамка [1.9.2.6(shey) ___ 5.2.1.8(dar)] (уник=11, всего=12): 3.3.3.4(qokeody):2, 1.1.1.5(chckhy):1, 1.1.1.2(chor):1, 1.2.1.5(cthy):1, 1.6.2.4(chedaiin):1, 1.1.2.7(koltoldy):1
+  Рамка [1.6.1.6(chedy) ___ 5.3.2.3(dar)] (уник=11, всего=12): 1.9.1.4(chedy):2, 5.1.1.5(dar):1, 5.2.2.5(deedy):1, 5.1.1.7(daiin):1, 2.3.2.3(okeey):1, 1.2.1.8(chckhy):1
+  Рамка [1.9.1.3(chey) ___ 1.6.3.5(chey)] (уник=11, всего=11): 8.7.3.7(tar):1, 3.2.2.3(qoaiin):1, 6.5.2.1(ykeey):1, 2.7.1.2(oteody):1, 1.9.3.5(chdy):1, 2.5.2.8(okaiin):1
+  Рамка [1.8.2.3(chey) ___ 5.1.1.5(dar)] (уник=11, всего=11): 1.9.2.7(chedy):1, 1.5.3.7(pchor):1, 1.5.1.3(chcthy):1, 8.7.3.7(tar):1, 7.6.2.2(loly):1, 3.6.3.5(qokeedy):1
+  Рамка [1.6.3.6(chedy) ___ 1.8.2.4(chedy)] (уник=10, всего=13): 3.4.2.7(qokedy):3, 3.5.2.2(qotar):2, 5.2.2.2(daiin):1, 1.2.1.5(cthy):1, 4.5.2.8(qekaiin):1, 3.4.2.6(qokeey):1
+  Рамка [5.4.2.8(daiin) ___ 5.2.2.2(daiin)] (уник=10, всего=11): 1.6.1.5(shey):2, 2.3.3.8(okal):1, 1.6.3.4(air):1, 1.3.3.1(tcheody):1, 3.4.3.7(qotor):1, 1.1.3.6(keedy):1
+
+=== 4. РАЗБОР ПЕРВЫХ 6 РЕЦЕПТОВ ИЗ РАЗДЕЛА [S] (f103r) ПО СИНТАКСИЧЕСКИМ РОЛЯМ ===
+
+  [f58r.1,@P0] (135 слов):
+    kor[1.1.3.1:NOUN] cholfy[1.7.2.8:NOUN] shofchy[1.8.2.3:LINK] otoralchy[2.7.1.1:NOUN] chofchol[1.6.2.2:NOUN] sholy[1.7.2.2:NOUN] otaly[2.5.3.8:NOUN] dal[5.4.2.6:LINK] dshodal[5.1.2.6:NOUN] or[2.7.3.7:LINK] ckhy[1.4.1.3:NOUN] olchear[2.2.1.5:NOUN] char[1.6.3.1:NOUN] tal[8.5.3.1:INIT] ytal[6.3.3.6:NOUN] ytar[6.5.1.1:NOUN] olchokal[2.7.1.5:NOUN] ykechod[6.2.1.5:NOUN] ...
+
+  [f58r.16,+P0] (92 слов):
+    typchey[1.3.1.8:NOUN] ar[1.7.1.7:TERM] air[1.9.1.2:NOUN] ytashy[6.1.3.4:NOUN] qotyshey[3.6.1.6:NOUN] pchdy[1.6.1.4:LINK] dshaly[5.5.1.4:NOUN] pydaly[1.3.3.7:NOUN] choky[1.7.1.8:NOUN] opy[2.7.1.6:NOUN] ysholshy[6.2.3.4:NOUN] qotoly[3.5.3.8:NOUN] daiin[5.3.2.5:TERM] ykal[6.5.1.1:NOUN] dalchdy[5.2.2.2:TERM] qoky[3.4.2.6:NOUN] dal[5.3.2.3:TERM] ytchody[6.6.1.6:NOUN] ...
+
+  [f58r.26,+P0] (139 слов):
+    kshar[1.1.1.1:INIT] shoky[1.7.2.8:NOUN] opcheear[2.6.3.2:NOUN] ofadain[2.8.3.8:NOUN] opsheolaiin[2.4.2.7:NOUN] opydaiin[2.6.1.2:NOUN] podaiir[8.1.1.4:NOUN] yteor[6.3.1.3:NOUN] oty[2.6.1.6:NOUN] chaltar[1.9.3.2:NOUN] ar[1.5.1.1:NOUN] sheeetchy[1.7.2.8:NOUN] tal[8.6.3.4:INIT] al[1.8.2.2:LINK] chear[1.6.2.1:NOUN] chear[1.8.2.7:NOUN] chor[1.8.3.7:NOUN] ar[1.8.2.2:LINK] ...
+
+  [f58v.1,@P0] (212 слов):
+    tol[8.5.3.1:INIT] shokchy[1.8.2.3:LINK] opaiin[2.8.1.8:NOUN] opaiin[2.6.1.2:NOUN] chofaly[1.7.2.2:NOUN] ypar[6.2.2.6:NOUN] ypal[6.3.3.2:NOUN] opal[2.4.3.5:NOUN] opaldaiin[2.5.2.2:NOUN] dair[5.3.2.3:TERM] or[2.1.1.5:LINK] aiin[1.5.3.4:NOUN] tair[8.5.3.1:INIT] qotalody[3.7.3.5:NOUN] aiin[1.5.3.4:NOUN] okeody[2.3.2.4:NOUN] qotair[3.7.1.5:NOUN] ar[1.8.2.2:LINK] ...
+
+  [f58v.23,*P0] (58 слов):
+    pchshy[1.6.1.3:NOUN] sheoltey[1.9.3.6:NOUN] shopalchedy[1.6.1.6:LINK] sheolkeal[1.7.2.5:NOUN] qokar[3.5.2.5:NOUN] aldaiin[7.1.1.7:NOUN] qokalar[3.3.2.7:NOUN] dal[5.2.1.8:LINK] qokal[3.6.1.6:NOUN] daiin[5.4.2.8:TERM] qokal[3.3.3.8:NOUN] cham[1.7.2.4:NOUN] qokalcheal[3.5.3.6:NOUN] okor[2.6.1.5:NOUN] air[1.5.3.1:NOUN] ain[1.6.3.7:NOUN] ar[1.7.1.7:TERM] als[7.6.3.4:NOUN] ...
+
+  [f58v.29,+P0] (43 слов):
+    polal[8.8.1.5:NOUN] keeo[1.4.3.2:NOUN] leeckhey[7.3.1.7:NOUN] dalar[5.4.1.8:NOUN] ykeeody[6.4.1.3:NOUN] choar[1.9.2.2:NOUN] ckhar[1.1.1.1:INIT] yfair[6.2.2.3:NOUN] alam[7.5.1.1:NOUN] daiin[5.4.2.8:TERM] sheoy[1.6.1.5:TERM] ykey[6.3.1.3:NOUN] sheky[1.8.3.3:NOUN] qokal[3.6.3.1:NOUN] qokeey[3.4.1.3:NOUN] okain[2.4.1.2:NOUN] okar[2.5.1.2:NOUN] ol[2.1.1.5:LINK] ...
