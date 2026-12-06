@@ -29,13 +29,7 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python build_semantic_atlas.py voynich_corpus.txt | tee docs/last_experiment.txt
-          # python analyze_address_grammar.py voynich_corpus.txt | tee docs/last_experiment.txt
-          # python solve_keybook_mapping.py  | tee docs/last_experiment.txt
-          # python match_canonical_keybook.py
-          # python verify_canticum_grid.py | tee docs/last_experiment.txt
-          # python test_book_cipher_invariants.py voynich_corpus.txt | tee docs/last_experiment.txt
-          # python decode_full_manuscript.py voynich_corpus.txt | tee docs/last_experiment.txt
+          python test_8books_bible_index.py | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
