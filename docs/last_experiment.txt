@@ -1,22 +1,38 @@
 === ИСТИННЫЙ ПОТОК RosetteVolvelleCodec (1-BASED) ===
 Токенов: 36525 | Уникальных 1-based адресов: 1408 | H1=9.1089 | Направленность биграмм: 563/571 (98.6%)
 
---- Song of Solomon (1-based сетка: 923 ячеек | Биграммы: 2.44%) ---
-  f1r.1: [1.7.3.1] QUI CEDRINA [1.7.2.2] OSCULO [1.6.1.8] IN CYPRI CYPRESSINA
-  @Cc  : CELLAM ET ILLI [6.5.2.1] ANIMA PROPERA IN [1.9.2.6] [1.6.2.1] CAUERNA
-  @Ln  : okshy->ME, saral->[7.8.1.2], dokal->[5.8.3.7], darol->INUENERITIS, daldy->MARMORE, dal->EIUS, shd->[1.9.3.1]
+==================== Baruch (слов: 3673, уник: 1376) ====================
+  [A_CONTINUOUS_1728  ] Заполнено: 1728/1728 | Биграммы:  9.81%
+  [B_CHAPTER_WRAP_1728] Заполнено: 1675/1728 | Биграммы:  7.24%
+    f1r.1: BABYLONIS ITAQUE INUENTI IOSI C IN LIBRUM COLLEGERUNT EO
+    f1r.2: PEDIBUS IN QU AD SUNT OMNEM INUENTI CONSPECTU BARUCH UEXATIONIS
+    @Cc  : PRINCIPES HONORIS EST A AD OMNIUM NON PRO IERUSALEM OBAUDIENDO [5.9.2.7] ERGO
+    @Ln  : okshy->OMNEM, saral->INEST, dokal->[5.8.3.7], darol->IERUSALEM, daldy->RUPES, dal->DEI, shd->REGIS, dalkar->IPSO, qokal->A
+  [C_UNIQUE_LEXICON   ] Заполнено: 1728/1728 | Биграммы:  0.12%
 
---- Ecclesiastes (1-based сетка: 1248 ячеек | Биграммы: 6.60%) ---
-  f1r.1: [1.7.3.1] ET CORDE [1.7.2.2] FILII MAGNUS DIFFICILES PROPOSUI ECCE
-  @Cc  : DIFICAUI UOTUM SIMILITER [6.5.2.1] FLECTITUR NON STULTUS [1.9.2.6] DEDIQUE IN
-  @Ln  : okshy->PLANTAUI, saral->ET, dokal->[5.8.3.7], darol->IMPERAT, daldy->QUOMODO, dal->PARUM, shd->[1.9.3.1]
+==================== Ecclesiastes (слов: 3872, уник: 1497) ====================
+  [A_CONTINUOUS_1728  ] Заполнено: 1728/1728 | Биграммы:  5.75%
+  [B_CHAPTER_WRAP_1728] Заполнено: 1709/1728 | Биграммы:  6.63%
+    f1r.1: SUNT DEDIT NEC SUNT FILII ECCE IN UISU DICERE
+    f1r.2: ET REUERTUNTUR ET IN UALET SUB NEC NON ET TUUM
+    @Cc  : DECIPERIS SOMNIA ET MALI LOCUM CUNCTI ME ECCE HOC IN DIUITI UELOX
+    @Ln  : okshy->MEO, saral->SAPIENTIA, dokal->SATURITAS, darol->QUAM, daldy->IUDICIA, dal->IRATUS, shd->ET, dalkar->UBI, qokal->BIBIT
+  [C_UNIQUE_LEXICON   ] Заполнено: 1728/1728 | Биграммы:  0.66%
 
---- Baruch (1-based сетка: 1103 ячеек | Биграммы: 16.74%) ---
-  f1r.1: ET PLURIMIS PRINCIPIBUS ADH C NOSTRIS UASA PRO SACERDOTIBUS
-  @Cc  : SUB IN TUA HABET QUOD IREMUS ORATIONES [1.9.2.6] PECCAUIMUS NOSTRAS
-  @Ln  : okshy->QUI, saral->[7.8.1.2], dokal->[5.8.3.7], darol->OMNE, daldy->[5.5.3.4], dal->[5.4.2.6], shd->[1.9.3.1]
+==================== Tobit (слов: 5150, уник: 1862) ====================
+  [A_CONTINUOUS_1728  ] Заполнено: 1728/1728 | Биграммы:  4.62%
+  [B_CHAPTER_WRAP_1728] Заполнено: 1728/1728 | Биграммы:  8.24%
+    f1r.1: CUM TIGRIS SIMILIA DOCUIT TRIBU PUERULUS OMNIBUS DEUM DEI
+    f1r.2: ET HIC OCCULTABAT IRENT SECUNDUM C SIMILIA IBI ITA DIXIT
+    @Cc  : TIMENTES EI ITERUM SUFFICERENT HABERE ET PROXIMI GRATIAM OBSERUABAT EIUS SEDEO PRIUS
+    @Ln  : okshy->NOBISCUM, saral->PIT, dokal->ET, darol->PERGE, daldy->ISRA, dal->IUUENEM, shd->SALMANASAR, dalkar->H, qokal->MOX
+  [C_UNIQUE_LEXICON   ] Заполнено: 1728/1728 | Биграммы:  0.54%
 
---- Tobit (1-based сетка: 1504 ячеек | Биграммы: 6.02%) ---
-  f1r.1: DENIQUE ECCE IN ALEBAT TRIBU ET ET QUONIAM MEDORUM
-  @Cc  : AD FIDELEM QUA TUNC AD A PERMANSIT [1.9.2.6] ET AGENS
-  @Ln  : okshy->UT, saral->[7.8.1.2], dokal->MISISTI, darol->ITINERA, daldy->ANGELUS, dal->DIXIT, shd->[1.9.3.1]
+==================== Lamentations (слов: 2306, уник: 1059) ====================
+  [A_CONTINUOUS_1728  ] Заполнено: 1728/1728 | Биграммы:  5.65%
+  [B_CHAPTER_WRAP_1728] Заполнено: 1725/1728 | Биграммы:  6.02%
+    f1r.1: A DEI EST PR SOLA OMNIS INUENIT CAPITE SION
+    f1r.2: TE DESTRUCT TABERNACULUM EO A TRIBULANTIS EST HOSTES SPREUERUNT ET
+    @Cc  : FURORIS NOSTRAM IN DOMINO SUNT GYRO INIMICUS EIUS DECOR PR REPULISTI TIBI
+    @Ln  : okshy->DOMINUS, saral->TERR, dokal->DIERUM, darol->INIQUITATES, daldy->ABUSI, dal->DESERTO, shd->EIUS, dalkar->SION, qokal->BONORUM
+  [C_UNIQUE_LEXICON   ] Заполнено: 1728/1728 | Биграммы:  0.44%
