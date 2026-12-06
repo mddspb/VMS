@@ -29,7 +29,7 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python calibrate_octateuch_axes.py | tee docs/last_experiment.txt
+          python full_calibrate_octateuch.py | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
