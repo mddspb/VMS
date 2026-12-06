@@ -1,26 +1,88 @@
-=== 1. РЕЙТИНГ ВСЕХ КНИГ ВУЛЬГАТЫ (ТОП-10 ПО СТРУКТУРНОМУ СХОДСТВУ) ===
-  Tobit                     | Сходство: 86.31% | Слов:  5150 (уник. 1862) | H1=9.4271
-  Lamentations              | Сходство: 85.97% | Слов:  2306 (уник. 1059) | H1=8.9382
-  Ecclesiastes              | Сходство: 85.44% | Слов:  3872 (уник. 1497) | H1=9.109
-  Song of Solomon           | Сходство: 85.25% | Слов:  1814 (уник.  831) | H1=8.7815
-  Judith                    | Сходство: 85.21% | Слов:  6804 (уник. 2336) | H1=9.4901
-  Esther                    | Сходство: 85.17% | Слов:  6191 (уник. 2246) | H1=9.5747
-  Baruch                    | Сходство: 84.23% | Слов:  3673 (уник. 1376) | H1=8.9587
-  Hebrews                   | Сходство: 84.22% | Слов:  4664 (уник. 1856) | H1=9.5042
-  Leviticus                 | Сходство: 83.46% | Слов: 14011 (уник. 3232) | H1=9.6379
-  Ruth                      | Сходство: 83.39% | Слов:  1835 (уник.  824) | H1=8.7414
+=================================================================
+КНИГА-КЛЮЧ: Tobit | Прямое попадание в латинские биграммы книги: 5.05%
 
-=== 2. ПРЯМАЯ КООРДИНАТНАЯ ПРОЕКЦИЯ 'Song of Solomon' (8 ГЛАВ -> R1=0..7) ===
-Заполнено ячеек сетки из Песни Песней: 923 из 1728
+[1. ВСТУПЛЕНИЕ f1r.1 - f1r.6]
+  f1r.1,@P0   : ARGENTI UIRO ET SEPELIEBAT OMNIBUS OMNEM TOBI GENTES SARA
+  f1r.2,+P0   : INSULTABANT QUIDEM DEUM FILIO CONFITEMINI EOS TUAM ANCILLIS CONUIUIUM DE
+  f1r.3,+P0   : ATQUE DOMINE DEUM MIRABILIA IN AUDI OMNI ATTRAXIT REUERSUS
+  f1r.4,+P0   : NEQUE CUMQUE ESTO ANTE ANCILLIS CUM DUM ME ABSTINERE
+  f1r.5,+P0   : SUAM SI UERBA CERTE UIT
+  f1r.6,=Pt   : MIRABILIA
 
-Содержимое зоны 1.3.* (Глава 2, стихи 10-12) в Песни Песней:
-  1.3.0.0..7 -> EN DILECTUS MEUS LOQUITUR MIHI SURGE PROPERA AMICA
-  1.3.1.0..7 -> IAM ENIM HIEMS TRANSIIT IMBER ABIIT ET RECESSIT
-  1.3.2.0..7 -> FLORES APPARUERUNT IN TERRA NOSTRA TEMPUS PUTATIONIS ADUENIT
+[2. КРУГОВЫЕ ТЕКСТЫ ЗОДИАКА @Cc (f70v - f73v)]
+  f70v2.1,@Cc   : MONIUM QUAM TOBIAS DENIQUE RAGES RAPHA QUID EST PER INCOLUMES DIRIGAT IPSA ALIQUID UT
+  f70v2.21,@Cc  : DIXIT PER DIEBUS TUAM SE LI MIHI BENEDICITE DIXIT NON DE HABEO UIRI ITA
+  f70v2.32,@Cc  : DOMINUM BEBAT ISTI DIXIT BENEDIXERUNT ES TUAM IPSE DOMINUS CUSTODIUIT TUAM QUIA SEPTEM AD
+  f70v1.1,@Cc   : POTERIS NOSTRUM PRO POST GENUS LI TULERUNT MIHI IN NON TUIS EST DIXIT TUA
+  f70v1.12,@Cc  : EI ESSET UNO FILIUS IRE DOMINUS INGRESSUS PATRI TUNC OMNEM TOBIAS OMNIBUS OBSECRO NON
 
-=== 3. ПРОБНАЯ ПОДСТАНОВКА НА ВСТУПЛЕНИЕ ВОЙНИЧА (f1r.1 - f1r.5) ===
-  [f1r.1,@P0] [0.6.2.0] QUI CEDRINA [0.6.1.1] OSCULO [0.5.0.7] IN DONEC CYPRI CYPRESSINA
-  [f1r.2,+P0] [6.5.1.6] FORMOSA [1.8.0.1] ECCE TRAHE COLLUM [0.7.0.6] [0.7.1.1] INDICA UBERA SI
-  [f1r.3,+P0] [0.8.2.0] [0.6.1.7] [1.8.0.1] [5.4.2.3] NOSTRA GEN IN [4.6.0.0] [0.8.2.4]
-  [f1r.4,+P0] ET GROSSOS CAPITE [6.5.0.7] INDICA UT UINE LILIUM MEO
-  [f1r.5,+P0] IN [2.4.2.0] [0.7.1.6] AMICA PULCHR UINEIS
+[3. ПОДПИСИ ДЕВУШЕК В БАССЕЙНАХ @Ln (f75r - f84v)]
+  f75v.18,@Ln(okshy)=NUMQUAM | f75v.19,+Ln(saral)=MINISTRARET | f75v.20,@Ln(dokal)=MUTANT | f75v.21,+Ln(darol)=DATURUS | f75v.22,@Ln(daldy)=PARARI | f75v.23,+Ln(dal.shd)=DIXIT IGITUR | f75v.24,@Ln(dalkar)=ALIIS | f75v.25,+Ln(qokal)=AIT
+  f75v.26,@Ln(dly)=TUUS | f75v.27,+Ln(ory)=C | f75v.28,@Ln(oty)=CUMQUE | f75v.29,+Ln(lchy)=GABELO | f75v.30,@Ln(dary)=OCCISIS | f75v.31,+Ln(dal)=DIXIT | f75v.32,@Ln(daldy)=PARARI | f75v.33,+Ln(qoted)=TUNC
+
+=================================================================
+КНИГА-КЛЮЧ: Lamentations | Прямое попадание в латинские биграммы книги: 3.60%
+
+[1. ВСТУПЛЕНИЕ f1r.1 - f1r.6]
+  f1r.1,@P0   : FACIEM UIAM ET HOSTILI MANU QUONIAM CONSOLETUR SOLA TUAM
+  f1r.2,+P0   : MURMURAUIT DESOLATAM SION DEFECERUNT ARCUM SUAM SI MIHI PEPERCIT QUIA
+  f1r.3,+P0   : OMNIS MEAM SION PLORAUIT IN CALCAUIT OCULUS UIRGINES SUIS
+  f1r.4,+P0   : DIE FILI ES CALIGINE MIHI EST MULTITUDINEM MEI SENEX
+  f1r.5,+P0   : UT FACTI UIRGINI SURGERE SUAS
+  f1r.6,=Pt   : PLORAUIT
+
+[2. КРУГОВЫЕ ТЕКСТЫ ЗОДИАКА @Cc (f70v - f73v)]
+  f70v2.1,@Cc   : ANTE INTER EST IUDAS FACTUS TIBI AFFLICTIONEM IN EOS FORIS REDITAS CUI ATTENDITE ET
+  f70v2.21,@Cc  : SUNT EOS ISRA SI SICUT C CAPITE GYRO SUNT AD QUIA URBE SACERDOTEM DOMINI
+  f70v2.32,@Cc  : C EXCLUSIT AQUAM SUNT UISIONEM TUI SI MEO GENTES SOLEMNEM SI SUPER FINIS EIUS
+  f70v1.1,@Cc   : TERNUM UIDISTI OMNIA COR MANUUM C RECORDATUS CAPITE IN AD SED IN SUNT PROPTER
+  f70v1.12,@Cc  : NON IGNEM BONUM TERRA GENTIBUS GENTES IDCIRCO NOSTRIS DIE DEFECERUNT EST MANU FUROREM AD
+
+[3. ПОДПИСИ ДЕВУШЕК В БАССЕЙНАХ @Ln (f75r - f84v)]
+  f75v.18,@Ln(okshy)=DEFECERUNT | f75v.19,+Ln(saral)=FRUCTUM | f75v.20,@Ln(dokal)=INIQUE | f75v.21,+Ln(darol)=CORDA | f75v.22,@Ln(daldy)=REPULIT | f75v.23,+Ln(dal.shd)=SUNT UOCEM | f75v.24,@Ln(dalkar)=FILIABUS | f75v.25,+Ln(qokal)=NOS
+  f75v.26,@Ln(dly)=UIRGO | f75v.27,+Ln(ory)=DOMINUS | f75v.28,@Ln(oty)=FILI | f75v.29,+Ln(lchy)=LIS | f75v.30,@Ln(dary)=CONCLUSIT | f75v.31,+Ln(dal)=SUNT | f75v.32,@Ln(daldy)=REPULIT | f75v.33,+Ln(qoted)=C
+
+=================================================================
+КНИГА-КЛЮЧ: Ecclesiastes | Прямое попадание в латинские биграммы книги: 5.98%
+
+[1. ВСТУПЛЕНИЕ f1r.1 - f1r.6]
+  f1r.1,@P0   : DELICIIS NONNE ET REDDERE ILLIUS FUTURA STULTUS MANU ECCE
+  f1r.2,+P0   : PUGILLUS ILLA SUNT SUPER IPSE ESSE NIHIL POSTEA OMNIUM UANITAS
+  f1r.3,+P0   : ERROREM TUUM SUNT DONUM IN IUSTI QUASI CENTIES MALA
+  f1r.4,+P0   : SUPER ME MAGIS INTRANT POSTEA EST UNUS ENIM MEIS
+  f1r.5,+P0   : EIUS QUIS INTELLIGEREM FACIE DEO
+  f1r.6,=Pt   : DONUM
+
+[2. КРУГОВЫЕ ТЕКСТЫ ЗОДИАКА @Cc (f70v - f73v)]
+  f70v2.1,@Cc   : CONTRA CUM QU HOMINEM TERRA SUM UANITATUM UT POST PAUPER CORRIGERE EX ANNIS QUOD
+  f70v2.21,@Cc  : SUB POST MEA NIHIL CUNCTA COR UNUM TITIA SUB SOLE UANITAS MANE OCCUPATIONEM BONUM
+  f70v2.32,@Cc  : SUPER NASCENDI AQUILONEM SUB ABSTRAHERE TUA NIHIL CORDE STULTI CESSAUI NIHIL SED EIS NON
+  f70v1.1,@Cc   : INFINITIS LABORES MEUM ESSET UTRIUSQUE COR FLUANT UNUM IN SOLE CECIDERIT UT SUB SICUT
+  f70v1.12,@Cc  : TEMPUS TERRAM MAGNUS EO UANITATIS STULTI ADDUCET COMEDAT COR SUPER QU ILLIUS ANIMI SOLE
+
+[3. ПОДПИСИ ДЕВУШЕК В БАССЕЙНАХ @Ln (f75r - f84v)]
+  f75v.18,@Ln(okshy)=COR | f75v.19,+Ln(saral)=UIDENTEM | f75v.20,@Ln(dokal)=RECOGITAT | f75v.21,+Ln(darol)=CESSAT | f75v.22,@Ln(daldy)=PESSIMAM | f75v.23,+Ln(dal.shd)=SUB POTERIT | f75v.24,@Ln(dalkar)=AMBULANT | f75v.25,+Ln(qokal)=SUPER
+  f75v.26,@Ln(dly)=GREGES | f75v.27,+Ln(ory)=HOC | f75v.28,@Ln(oty)=ME | f75v.29,+Ln(lchy)=CUNCTI | f75v.30,@Ln(dary)=PLANTANDI | f75v.31,+Ln(dal)=SUB | f75v.32,@Ln(daldy)=PESSIMAM | f75v.33,+Ln(qoted)=SUPER
+
+=================================================================
+КНИГА-КЛЮЧ: Song of Solomon | Прямое попадание в латинские биграммы книги: 5.95%
+
+[1. ВСТУПЛЕНИЕ f1r.1 - f1r.6]
+  f1r.1,@P0   : TUAM SEXAGINTA ET DESIDERAUERAM MATRIS SI HINNULOQUE SODALIUM UENI
+  f1r.2,+P0   : NOUA CAPILLI MEUS ILLUM CONCLUSUS QUI SPONSA OSCULETUR EA TE
+  f1r.3,+P0   : MEIS ANIMA MEUS H IN SURGAM GREGES CUBES PULCHR
+  f1r.4,+P0   : DILECTO TU LILIUM SION OSCULETUR ME CERUORUM DILECTUS PLENISSIMA
+  f1r.5,+P0   : SUNT L CIRCUIBO PARUULAS AROMATUM
+  f1r.6,=Pt   : H
+
+[2. КРУГОВЫЕ ТЕКСТЫ ЗОДИАКА @Cc (f70v - f73v)]
+  f70v2.1,@Cc   : ISTA AD IN UERMICULATAS O FACIATIS MONTIBUS ET NOSTRA TIBUS APPARUERUNT ADIURO AUDITA ME
+  f70v2.21,@Cc  : SICUT NOSTRA SALOMONIS SPONSA GEN CAPRE EUM HORTUS SICUT QU TE PIGMENTARII MACULA MEI
+  f70v2.32,@Cc  : ES EIS PUNICA SICUT PARADISUS COLUMBA SPONSA ECCE EN PRIMAM SPONSA NON QUASI ET
+  f70v1.1,@Cc   : TERRIBILIS SED MILLE SIC NOLITE CAPRE CORONAUIT EUM IN QU FILIAS ET SICUT DONEC
+  f70v1.12,@Cc  : MEA UINUM IDEO FRUCTUS QUALIS EN GALAAD DEXTERA MEO ILLUM IN MATRIS CEDAR QU
+
+[3. ПОДПИСИ ДЕВУШЕК В БАССЕЙНАХ @Ln (f75r - f84v)]
+  f75v.18,@Ln(okshy)=PER | f75v.19,+Ln(saral)=AURUM | f75v.20,@Ln(dokal)=NEMO | f75v.21,+Ln(darol)=FORIS | f75v.22,@Ln(daldy)=CORONABERIS | f75v.23,+Ln(dal.shd)=SICUT ATQUE | f75v.24,@Ln(dalkar)=MULT | f75v.25,+Ln(qokal)=DILECTE
+  f75v.26,@Ln(dly)=CARISSIMI | f75v.27,+Ln(ory)=EIUS | f75v.28,@Ln(oty)=TU | f75v.29,+Ln(lchy)=UBERUM | f75v.30,@Ln(dary)=OCCULTIS | f75v.31,+Ln(dal)=SICUT | f75v.32,@Ln(daldy)=CORONABERIS | f75v.33,+Ln(qoted)=ES
+
