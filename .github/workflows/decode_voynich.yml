@@ -29,7 +29,7 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python test_syllabic_alberti_hypothesis.py | tee docs/last_experiment.txt
+          python cryptanalyze_nomenclator_recipes.py | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
