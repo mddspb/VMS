@@ -29,7 +29,7 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python test_gallows_rotor_1based.py voynich_corpus.txt | tee docs/last_experiment.txt
+          python check_keybooks_with_codec voynich_corpus.txt | tee docs/last_experiment.txt
           # python analyze_address_grammar.py voynich_corpus.txt | tee docs/last_experiment.txt
           # python solve_keybook_mapping.py  | tee docs/last_experiment.txt
           # python match_canonical_keybook.py
