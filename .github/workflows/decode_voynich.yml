@@ -45,10 +45,6 @@ jobs:
             docs/voynich_full_latin.txt
             docs/voynich_interlinear.tsv
             docs/voynich_sections_summary.md
-            docs/address_syntax_graph.json
-            docs/keybook_4way_examination.txt
-            docs/semantic_atlas.json
-            docs/semantic_atlas_report.txt
 
 
       - name: Commit generated JSON tables for GitHub Pages
@@ -56,6 +52,6 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git pull
-          git add docs/voynich_full_latin.txt docs/voynich_interlinear.tsv docs/voynich_sections_summary.md docs/last_experiment.txt  docs/calibrated_grid_72.json docs/address_syntax_graph.json docs/keybook_4way_examination.txt docs/semantic_atlas.json docs/semantic_atlas_report.txt
+          git add docs/voynich_full_latin.txt 
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
           git push
