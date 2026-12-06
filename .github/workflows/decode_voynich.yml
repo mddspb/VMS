@@ -24,10 +24,13 @@ jobs:
         run: |
           curl -fL "https://www.voynich.nu/data/ZL3b-n.txt" -o voynich_corpus.txt
           head -n 23 voynich_corpus.txt
+          curl -fL "https://raw.githubusercontent.com/scrollmapper/bible_databases/refs/heads/master/formats/csv/VulgClementine.csv" -o payload/VulgClementine.csv
+          head -n 23 payload/VulgClementine.csv
 
       - name: Run Voynich Oracle Decoder
         run: |
           python analyze_address_grammar.py voynich_corpus.txt | tee docs/last_experiment.txt
+          python match_canonical_keybook.py
           # python test_book_cipher_invariants.py voynich_corpus.txt | tee docs/last_experiment.txt
           # python decode_full_manuscript.py voynich_corpus.txt | tee docs/last_experiment.txt
 
