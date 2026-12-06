@@ -1,64 +1,60 @@
-=== 1. СИНТАКСИС НАЧАЛА И КОНЦА АБЗАЦЕВ (всего абзацев: 740, рецептов S/P: 336) ===
-  1-е слово абзаца (INITIATOR / Recipe?): 1.5.1.7(keedy):35, 1.5.3.7(pchor):23, 1.5.2.7(pchedar):23, 1.5.2.4(pchedy):22, 1.3.2.1(tchedy):19, 8.5.3.1(tol):15, 1.1.1.1(kchor):14, 1.3.1.4(tchor):14
-  2-е слово абзаца                      : 1.8.2.2(ar):18, 2.1.1.5(ol):12, 1.1.1.7(chedy):12, 1.9.3.2(she):11, 5.4.2.6(dar):11, 1.1.1.3(chol):10, 1.8.1.7(chor):10, 1.9.2.2(cheo):10
-  3-е слово абзаца                      : 1.6.3.1(chor):11, 1.1.1.6(chey):10, 1.6.1.6(chedy):8, 3.4.1.4(qokeedy):8, 2.1.1.5(ol):7, 1.6.1.5(shey):7, 1.1.1.2(chor):7, 1.6.1.1(sho):7
-  Финальное слово абзаца (TERMINATOR)   : 5.4.2.8(daiin):13, 1.7.1.7(ar):11, 5.2.2.2(daiin):10, 5.3.2.5(daiin):9, 1.8.2.4(chedy):8, 5.1.1.7(daiin):7, 2.7.1.7(opchedy):7, 1.6.3.5(chey):7
+=== ТЕТРАДЬ ЗВЁЗДНЫХ РЕЦЕПТОВ (f103r - f116r): НАЙДЕНО 285 РЕЦЕПТОВ ===
 
-=== 2. УСТОЙЧИВЫЕ ФРАЗОВЫЕ ФОРМУЛЫ (ТРИГРАММЫ И 4-ГРАММЫ АДРЕСОВ) ===
-  Топ-12 триграмм (устойчивые 3-словные конструкции):
-    [ 5x] 2.6.3.4(ol) -> 1.8.1.1(chedy) -> 3.5.3.2(qokeedy)
-    [ 4x] 1.8.2.7(sho) -> 2.1.1.5(ol) -> 1.5.3.4(aiin)
-    [ 4x] 3.7.2.1(qokal) -> 1.6.1.6(chedy) -> 3.4.2.7(qokedy)
-    [ 3x] 1.8.2.8(cheol) -> 2.1.1.5(ol) -> 1.6.3.5(chey)
-    [ 3x] 1.8.1.1(chedy) -> 3.5.2.6(qokal) -> 1.9.2.7(chedy)
-    [ 3x] 1.6.1.4(ar) -> 2.9.1.2(ol) -> 1.1.1.6(chey)
-    [ 3x] 1.9.1.4(chedy) -> 3.6.3.3(qokain) -> 1.6.1.6(chedy)
-    [ 3x] 1.1.1.7(chedy) -> 3.7.3.7(qol) -> 1.8.1.1(chedy)
-    [ 3x] 2.7.3.7(ol) -> 1.8.1.2(aiin) -> 1.1.1.6(chey)
-    [ 3x] 2.9.1.2(ol) -> 1.1.1.7(chedy) -> 3.3.2.3(qokeey)
-    [ 3x] 1.6.3.6(chedy) -> 3.4.2.7(qokedy) -> 1.8.2.4(chedy)
-    [ 3x] 1.6.3.7(aiin) -> 1.8.2.8(cheol) -> 2.1.1.5(ol)
+--- 1. УСТОЙЧИВЫЕ НАЧАЛЬНЫЕ БИГРАММЫ РЕЦЕПТОВ (Формулы типа 'Recipe X' / 'Contra Y') ---
+  [ 3x] 1.5.1.7(keedy) -> 1.8.2.2(ar)
+  [ 2x] 8.5.3.1(tol) -> 1.8.2.8(cheol)
+  [ 2x] 1.5.3.7(pchor) -> 1.1.1.7(chedy)
+  [ 2x] 1.3.3.4(cthor) -> 1.8.1.7(chor)
+  [ 2x] 1.3.2.1(tchedy) -> 3.6.2.1(qokeey)
+  [ 2x] 1.5.3.7(pchor) -> 1.9.1.7(edy)
+  [ 2x] 1.5.3.7(pchor) -> 1.8.2.2(ar)
+  [ 2x] 8.8.1.4(polar) -> 1.9.2.7(chedy)
+  [ 1x] 1.5.2.8(pcheol) -> 1.3.2.6(chdy)
+  [ 1x] 8.7.1.5(folchol) -> 2.6.1.5(otaiin)
 
-  Топ-8 4-грамм (целые формульные звенья):
-    [ 2x] 1.5.3.4(aiin) -> 1.7.2.5(cheol) -> 5.3.2.5(daiin) -> 5.4.2.6(dar)
-    [ 2x] 6.2.3.3(ytar) -> 1.7.1.7(ar) -> 1.8.2.2(ar) -> 6.2.1.8(yty)
-    [ 2x] 7.2.3.3(lol) -> 7.4.2.8(saiin) -> 1.8.2.8(cheol) -> 3.6.3.5(qokeedy)
-    [ 2x] 7.4.2.8(saiin) -> 1.8.2.8(cheol) -> 3.6.3.5(qokeedy) -> 3.5.1.7(qokeedy)
-    [ 2x] 1.6.3.7(aiin) -> 1.8.2.8(cheol) -> 2.1.1.5(ol) -> 1.6.1.1(sho)
-    [ 2x] 1.6.1.6(chedy) -> 3.4.2.7(qokedy) -> 3.6.1.8(qokain) -> 2.7.2.2(otedy)
-    [ 2x] 5.2.1.8(dar) -> 1.9.1.3(chey) -> 5.4.2.8(daiin) -> 1.5.3.4(aiin)
-    [ 2x] 2.6.3.4(ol) -> 1.6.3.7(aiin) -> 2.9.1.2(ol) -> 2.1.1.5(ol)
+--- 2. УСТОЙЧИВЫЕ ФИНАЛЬНЫЕ БИГРАММЫ РЕЦЕПТОВ (Формулы типа 'et sanabitur' / 'probatum est') ---
+  [ 2x] 1.7.1.7(ar) -> 1.1.1.3(chol)
+  [ 2x] 3.3.2.4(qokedy) -> 1.7.2.4(sho)
+  [ 2x] 1.6.2.8(chos) -> 1.6.3.7(aiin)
+  [ 1x] 7.2.3.7(lkaiin) -> 1.7.3.2(cheoly)
+  [ 1x] 2.6.3.4(ol) -> 1.8.1.1(chedy)
+  [ 1x] 1.5.3.4(aiin) -> 2.5.1.4(otedy)
+  [ 1x] 3.4.2.3(qokal) -> 1.2.3.7(kaiin)
+  [ 1x] 2.1.1.5(ol) -> 1.5.3.4(aiin)
+  [ 1x] 1.7.2.1(chedy) -> 2.8.2.2(olol)
+  [ 1x] 1.3.2.3(chckhy) -> 1.9.2.3(chol)
 
-=== 3. ПРОДУКТИВНЫЕ СИНТАКСИЧЕСКИЕ РАМКИ [ЛЕВЫЙ _ ПРАВЫЙ] (ПАРАДИГМЫ СЛОВ ОДНОГО КЛАССА) ===
-  Рамка [5.1.1.5(dar) ___ 5.3.2.3(dar)] (уник=13, всего=14): 5.3.2.3(dar):2, 1.7.1.4(sho):1, 1.7.1.8(chey):1, 3.5.1.3(qokal):1, 1.2.1.4(kar):1, 7.6.3.2(lcheol):1
-  Рамка [2.6.3.4(ol) ___ 2.9.1.2(ol)] (уник=12, всего=17): 1.6.3.7(aiin):3, 5.2.2.2(daiin):3, 5.1.2.8(dam):2, 1.7.3.8(chey):1, 1.7.2.4(sho):1, 1.3.1.1(keedy):1
-  Рамка [5.3.2.3(dar) ___ 5.1.1.5(dar)] (уник=12, всего=12): 1.1.1.6(chey):1, 5.3.3.6(dam):1, 1.1.1.2(chor):1, 2.1.1.5(ol):1, 1.6.1.6(chedy):1, 6.5.3.4(ykaiin):1
-  Рамка [1.7.3.8(chey) ___ 2.1.1.5(ol)] (уник=12, всего=12): 3.6.2.2(qokeedy):1, 7.5.1.1(lor):1, 5.3.2.3(dar):1, 1.8.2.7(sho):1, 1.3.3.6(pchedy):1, 1.8.2.3(chey):1
-  Рамка [1.6.3.7(aiin) ___ 2.1.1.5(ol)] (уник=11, всего=14): 1.8.2.8(cheol):3, 2.9.1.2(ol):2, 2.4.2.7(okeedy):1, 1.4.3.7(cthor):1, 5.3.2.5(daiin):1, 1.7.1.3(cphol):1
-  Рамка [2.1.1.5(ol) ___ 1.7.3.8(chey)] (уник=11, всего=13): 1.6.3.2(chol):2, 1.5.3.4(aiin):2, 7.3.2.3(sol):1, 1.6.3.5(chey):1, 1.6.3.6(chedy):1, 1.5.1.8(as):1
-  Рамка [1.9.2.6(shey) ___ 5.2.1.8(dar)] (уник=11, всего=12): 3.3.3.4(qokeody):2, 1.1.1.5(chckhy):1, 1.1.1.2(chor):1, 1.2.1.5(cthy):1, 1.6.2.4(chedaiin):1, 1.1.2.7(koltoldy):1
-  Рамка [1.6.1.6(chedy) ___ 5.3.2.3(dar)] (уник=11, всего=12): 1.9.1.4(chedy):2, 5.1.1.5(dar):1, 5.2.2.5(deedy):1, 5.1.1.7(daiin):1, 2.3.2.3(okeey):1, 1.2.1.8(chckhy):1
-  Рамка [1.9.1.3(chey) ___ 1.6.3.5(chey)] (уник=11, всего=11): 8.7.3.7(tar):1, 3.2.2.3(qoaiin):1, 6.5.2.1(ykeey):1, 2.7.1.2(oteody):1, 1.9.3.5(chdy):1, 2.5.2.8(okaiin):1
-  Рамка [1.8.2.3(chey) ___ 5.1.1.5(dar)] (уник=11, всего=11): 1.9.2.7(chedy):1, 1.5.3.7(pchor):1, 1.5.1.3(chcthy):1, 8.7.3.7(tar):1, 7.6.2.2(loly):1, 3.6.3.5(qokeedy):1
-  Рамка [1.6.3.6(chedy) ___ 1.8.2.4(chedy)] (уник=10, всего=13): 3.4.2.7(qokedy):3, 3.5.2.2(qotar):2, 5.2.2.2(daiin):1, 1.2.1.5(cthy):1, 4.5.2.8(qekaiin):1, 3.4.2.6(qokeey):1
-  Рамка [5.4.2.8(daiin) ___ 5.2.2.2(daiin)] (уник=10, всего=11): 1.6.1.5(shey):2, 2.3.3.8(okal):1, 1.6.3.4(air):1, 1.3.3.1(tcheody):1, 3.4.3.7(qotor):1, 1.1.3.6(keedy):1
+--- 3. ДЛИННЫЕ ПОВТОРЯЮЩИЕСЯ ЦЕПОЧКИ ВНУТРИ РЕЦЕПТОВ (4-граммы и 5-граммы) ---
+  [4-грамма, 2x] 1.9.2.7(chedy) -> 1.6.1.6(chedy) -> 3.4.2.5(qokaiin) -> 1.7.1.7(ar)
 
-=== 4. РАЗБОР ПЕРВЫХ 6 РЕЦЕПТОВ ИЗ РАЗДЕЛА [S] (f103r) ПО СИНТАКСИЧЕСКИМ РОЛЯМ ===
+--- 4. ПАРЫ ПАРАЛЛЕЛЬНЫХ РЕЦЕПТОВ (МАКСИМУМ ОБЩИХ АДРЕСОВ) ---
 
-  [f58r.1,@P0] (135 слов):
-    kor[1.1.3.1:NOUN] cholfy[1.7.2.8:NOUN] shofchy[1.8.2.3:LINK] otoralchy[2.7.1.1:NOUN] chofchol[1.6.2.2:NOUN] sholy[1.7.2.2:NOUN] otaly[2.5.3.8:NOUN] dal[5.4.2.6:LINK] dshodal[5.1.2.6:NOUN] or[2.7.3.7:LINK] ckhy[1.4.1.3:NOUN] olchear[2.2.1.5:NOUN] char[1.6.3.1:NOUN] tal[8.5.3.1:INIT] ytal[6.3.3.6:NOUN] ytar[6.5.1.1:NOUN] olchokal[2.7.1.5:NOUN] ykechod[6.2.1.5:NOUN] ...
+  Сходство 30.5% (99 общих узлов): f111r.6,+P0 (353 сл.) <-> f111v.1,@P0 (281 сл.)
+    Общие адреса: 1.1.1.2(chor), 1.1.1.3(chol), 1.1.1.4(kaiin), 1.1.1.5(chckhy), 1.1.1.6(chey), 1.1.1.7(chedy), 1.2.2.1(kedy), 1.2.3.5(chcthy), 1.2.3.8(chckhy), 1.3.2.3(chckhy), 1.5.1.1(ar), 1.5.1.5(kaiin), 1.5.1.6(chckhy), 1.5.2.6(cthy), 1.5.3.4(aiin), 1.6.1.1(sho), 1.6.1.2(chol), 1.6.1.4(ar), 1.6.1.6(chedy), 1.6.2.1(cheor), 1.6.2.2(cheol), 1.6.2.4(chedaiin), 1.6.3.2(chol), 1.6.3.5(chey), 1.6.3.6(chedy), 1.6.3.7(aiin), 1.7.1.4(sho), 1.7.1.7(ar), 1.7.1.8(chey), 1.7.2.1(chedy), 1.7.2.6(chokain), 1.7.2.7(eey), 1.8.1.1(chedy), 1.8.1.2(aiin), 1.8.1.7(chor), 1.8.2.2(ar), 1.8.2.3(chey), 1.8.2.4(chedy), 1.8.2.7(sho), 1.8.3.7(chor), 1.9.1.2(air), 1.9.1.3(chey), 1.9.1.4(chedy), 1.9.1.5(aiin), 1.9.2.6(shey), 1.9.2.7(chedy), 1.9.3.2(she), 1.9.3.3(cheol), 1.9.3.6(checkhy), 2.2.3.8(okeey), 2.3.2.2(okaiin), 2.3.3.4(otar), 2.3.3.7(otaiin), 2.4.1.3(okeey), 2.4.3.2(okeor), 2.5.1.2(otaiin), 2.5.1.6(okeey), 2.5.2.7(otedy), 2.6.1.6(okal), 2.6.1.8(okaiin), 2.6.2.8(otaiin), 2.6.3.1(oteey), 2.7.2.1(oteey), 2.7.2.2(otedy), 2.7.3.7(ol), 2.9.1.2(ol), 3.3.2.3(qokeey), 3.4.1.2(qokain), 3.4.1.3(qokeey), 3.4.2.2(qokar), 3.4.2.6(qokeey), 3.4.3.6(qokechy), 3.5.1.3(qokal), 3.5.1.6(qokeey), 3.5.2.5(qokar), 3.5.3.5(qokcho), 3.5.3.6(qokeol), 3.6.1.5(qokar), 3.6.2.1(qokeey), 3.6.2.2(qokeedy), 3.7.2.1(qokal), 3.7.2.5(qokeedy), 3.8.2.3(qotaiin), 4.9.2.5(qo), 5.3.2.5(daiin), 5.4.2.8(daiin), 7.1.3.6(lkedy), 7.2.2.8(lkeeey), 7.2.3.3(lol), 7.2.3.7(lkaiin), 7.3.3.6(lor), 7.4.2.8(saiin), 7.5.3.3(saiin), 7.6.1.6(lchedy), 7.6.2.1(alody), 7.8.2.7(lkeey), 7.9.1.2(lkeey), 7.9.3.2(lkeey), 8.5.3.1(tol)
+    Рецепт 1: dain [1.8.1.1]shedy qoky [1.9.2.7]chedy qok [1.7.2.1]shed olchedy qokeedy teedy chdy keedy qotchedy dary [1.8.2.4]sshedy qokeey [1.6.3.5]checthey
+    Рецепт 2: [1.1.1.5]koshey [3.5.1.3]qokal chckheal opcheodair alkain [1.7.2.6]sheokain cheok [2.6.1.6]okeal [1.6.1.6]shedy ralchy [1.9.3.6]sheekeey [1.6.2.2]cheol [1.2.2.1]keedy [3.6.1.5]qokair [1.1.1.6]shecthy qokeol
 
-  [f58r.16,+P0] (92 слов):
-    typchey[1.3.1.8:NOUN] ar[1.7.1.7:TERM] air[1.9.1.2:NOUN] ytashy[6.1.3.4:NOUN] qotyshey[3.6.1.6:NOUN] pchdy[1.6.1.4:LINK] dshaly[5.5.1.4:NOUN] pydaly[1.3.3.7:NOUN] choky[1.7.1.8:NOUN] opy[2.7.1.6:NOUN] ysholshy[6.2.3.4:NOUN] qotoly[3.5.3.8:NOUN] daiin[5.3.2.5:TERM] ykal[6.5.1.1:NOUN] dalchdy[5.2.2.2:TERM] qoky[3.4.2.6:NOUN] dal[5.3.2.3:TERM] ytchody[6.6.1.6:NOUN] ...
+  Сходство 28.5% (86 общих узлов): f108v.30,+P0 (258 сл.) <-> f111r.6,+P0 (353 сл.)
+    Общие адреса: 1.1.1.3(chol), 1.1.1.5(chckhy), 1.1.1.6(chey), 1.1.1.7(chedy), 1.2.3.8(chckhy), 1.3.1.7(kar), 1.5.1.7(keedy), 1.5.2.6(cthy), 1.5.3.4(aiin), 1.6.1.4(ar), 1.6.1.6(chedy), 1.6.2.4(chedaiin), 1.6.3.5(chey), 1.6.3.6(chedy), 1.6.3.7(aiin), 1.7.1.7(ar), 1.7.1.8(chey), 1.7.2.1(chedy), 1.7.2.8(cheky), 1.7.3.8(chey), 1.8.1.1(chedy), 1.8.1.7(chor), 1.8.2.3(chey), 1.8.2.4(chedy), 1.8.2.7(sho), 1.8.3.2(chodaiin), 1.8.3.3(cheky), 1.8.3.7(chor), 1.9.1.2(air), 1.9.1.3(chey), 1.9.1.4(chedy), 1.9.2.6(shey), 1.9.2.7(chedy), 1.9.3.2(she), 1.9.3.3(cheol), 1.9.3.6(checkhy), 1.9.3.7(chody), 2.2.3.8(okeey), 2.3.1.8(oty), 2.3.3.7(otaiin), 2.4.1.1(otedy), 2.4.1.3(okeey), 2.4.1.4(okeedy), 2.4.2.4(oteedy), 2.4.2.6(oteos), 2.5.1.6(okeey), 2.5.3.5(okam), 2.5.3.6(okeol), 2.6.2.1(oky), 2.6.2.2(okedy), 2.9.1.2(ol), 3.3.2.3(qokeey), 3.3.2.4(qokedy), 3.4.1.3(qokeey), 3.4.1.4(qokeedy), 3.4.2.4(qoteedy), 3.4.2.6(qokeey), 3.4.2.7(qokedy), 3.4.3.2(qokam), 3.4.3.6(qokechy), 3.5.1.6(qokeey), 3.5.2.5(qokar), 3.5.3.1(qokeey), 3.5.3.2(qokeedy), 3.6.1.5(qokar), 3.6.1.7(qoteedy), 3.6.2.1(qokeey), 3.6.2.2(qokeedy), 3.6.3.4(qokeey), 3.6.3.5(qokeedy), 3.7.1.8(qokar), 3.7.2.4(qokeey), 3.7.2.5(qokeedy), 3.8.2.5(qotedy), 5.1.1.5(dar), 5.1.1.7(daiin), 5.2.2.2(daiin), 5.3.2.5(daiin), 7.2.3.3(lol), 7.3.3.6(lor), 7.4.2.8(saiin), 7.5.1.2(lchey), 7.5.3.3(saiin), 7.6.3.6(saiin), 7.8.1.1(lchedy), 7.8.2.7(lkeey)
+    Рецепт 1: polshedaiin qokeoy keol chokeol qotedy [3.8.2.5]qoteedy [5.1.1.5]dar raiin [1.9.1.4]shedy qotain [2.4.1.1]oteedy [2.9.1.2]ol [1.9.3.3]cheol [1.6.3.6]shed [3.4.2.7]qokedy qokedain
+    Рецепт 2: [5.1.1.7]dain [1.8.1.1]shedy [3.5.3.1]qoky [1.9.2.7]chedy qok [1.7.2.1]shed olchedy [3.6.3.5]qokeedy teedy chdy keedy [3.8.2.5]qotchedy dary [1.8.2.4]sshedy [3.6.3.4]qokeey [1.6.3.5]checthey
 
-  [f58r.26,+P0] (139 слов):
-    kshar[1.1.1.1:INIT] shoky[1.7.2.8:NOUN] opcheear[2.6.3.2:NOUN] ofadain[2.8.3.8:NOUN] opsheolaiin[2.4.2.7:NOUN] opydaiin[2.6.1.2:NOUN] podaiir[8.1.1.4:NOUN] yteor[6.3.1.3:NOUN] oty[2.6.1.6:NOUN] chaltar[1.9.3.2:NOUN] ar[1.5.1.1:NOUN] sheeetchy[1.7.2.8:NOUN] tal[8.6.3.4:INIT] al[1.8.2.2:LINK] chear[1.6.2.1:NOUN] chear[1.8.2.7:NOUN] chor[1.8.3.7:NOUN] ar[1.8.2.2:LINK] ...
+  Сходство 27.5% (67 общих узлов): f111v.1,@P0 (281 сл.) <-> f116r.18,+P0 (151 сл.)
+    Общие адреса: 1.1.1.2(chor), 1.1.1.3(chol), 1.1.1.6(chey), 1.1.1.7(chedy), 1.2.3.8(chckhy), 1.3.2.3(chckhy), 1.4.1.1(tchedy), 1.5.1.3(chcthy), 1.5.1.6(chckhy), 1.5.3.4(aiin), 1.6.1.2(chol), 1.6.1.4(ar), 1.6.1.5(shey), 1.6.3.2(chol), 1.6.3.5(chey), 1.6.3.6(chedy), 1.7.1.7(ar), 1.7.2.1(chedy), 1.7.2.3(cheos), 1.7.3.5(chol), 1.7.3.7(air), 1.8.1.1(chedy), 1.8.1.2(aiin), 1.8.2.2(ar), 1.8.2.3(chey), 1.8.2.4(chedy), 1.8.2.6(ches), 1.9.1.2(air), 1.9.1.3(chey), 1.9.2.6(shey), 1.9.2.7(chedy), 1.9.3.3(cheol), 1.9.3.6(checkhy), 2.2.3.7(okaiin), 2.3.1.7(okar), 2.3.3.4(otar), 2.5.1.2(otaiin), 2.5.1.4(otedy), 2.6.1.2(otar), 2.6.1.6(okal), 2.6.1.7(otedy), 2.6.3.4(ol), 2.7.2.1(oteey), 2.7.2.2(otedy), 2.7.3.7(ol), 2.9.1.2(ol), 3.3.2.2(qokain), 3.3.2.3(qokeey), 3.4.1.2(qokain), 3.4.2.2(qokar), 3.4.2.5(qokaiin), 3.4.2.6(qokeey), 3.5.2.8(qokain), 3.6.2.2(qokeedy), 3.6.3.3(qokain), 3.7.2.5(qokeedy), 3.9.1.2(qol), 5.3.2.5(daiin), 5.4.2.8(daiin), 7.4.2.7(lchey), 7.4.2.8(saiin), 7.5.1.1(lor), 7.5.1.3(lchedy), 7.6.1.4(aral), 7.6.1.6(lchedy), 7.9.1.2(lkeey), 7.9.3.1(lkain)
+    Рецепт 1: koshey qokal chckheal opcheodair alkain sheokain [1.8.2.6]cheok [2.6.1.6]okeal shedy ralchy [1.9.3.6]sheekeey cheol keedy qokair [1.1.1.6]shecthy qokeol
+    Рецепт 2: pcharalor qokey [1.5.3.4]ain [2.5.1.4]otedy opain [7.6.1.4]lor oiin [2.5.1.2]otain [2.6.1.2]otar oteeedy ches [1.6.1.4]ar porchey [1.1.1.7]sheedy [3.4.2.2]qotain chetar
 
-  [f58v.1,@P0] (212 слов):
-    tol[8.5.3.1:INIT] shokchy[1.8.2.3:LINK] opaiin[2.8.1.8:NOUN] opaiin[2.6.1.2:NOUN] chofaly[1.7.2.2:NOUN] ypar[6.2.2.6:NOUN] ypal[6.3.3.2:NOUN] opal[2.4.3.5:NOUN] opaldaiin[2.5.2.2:NOUN] dair[5.3.2.3:TERM] or[2.1.1.5:LINK] aiin[1.5.3.4:NOUN] tair[8.5.3.1:INIT] qotalody[3.7.3.5:NOUN] aiin[1.5.3.4:NOUN] okeody[2.3.2.4:NOUN] qotair[3.7.1.5:NOUN] ar[1.8.2.2:LINK] ...
+  Сходство 26.1% (72 общих узлов): f108v.30,+P0 (258 сл.) <-> f111v.1,@P0 (281 сл.)
+    Общие адреса: 1.1.1.3(chol), 1.1.1.5(chckhy), 1.1.1.6(chey), 1.1.1.7(chedy), 1.1.3.2(kol), 1.2.3.8(chckhy), 1.5.2.6(cthy), 1.5.3.4(aiin), 1.6.1.4(ar), 1.6.1.5(shey), 1.6.1.6(chedy), 1.6.2.4(chedaiin), 1.6.3.5(chey), 1.6.3.6(chedy), 1.6.3.7(aiin), 1.7.1.7(ar), 1.7.1.8(chey), 1.7.2.1(chedy), 1.7.2.5(cheol), 1.7.3.5(chol), 1.8.1.1(chedy), 1.8.1.7(chor), 1.8.2.3(chey), 1.8.2.4(chedy), 1.8.2.7(sho), 1.8.3.7(chor), 1.9.1.2(air), 1.9.1.3(chey), 1.9.1.4(chedy), 1.9.2.6(shey), 1.9.2.7(chedy), 1.9.3.2(she), 1.9.3.3(cheol), 1.9.3.6(checkhy), 2.2.2.1(okedy), 2.2.3.4(okar), 2.2.3.8(okeey), 2.3.1.1(okeedy), 2.3.3.7(otaiin), 2.4.1.3(okeey), 2.5.1.4(otedy), 2.5.1.6(okeey), 2.9.1.2(ol), 3.3.2.3(qokeey), 3.3.3.8(qokal), 3.4.1.3(qokeey), 3.4.2.6(qokeey), 3.4.3.6(qokechy), 3.5.1.2(qokar), 3.5.1.5(qokain), 3.5.1.6(qokeey), 3.5.1.7(qokeedy), 3.5.2.5(qokar), 3.6.1.5(qokar), 3.6.2.1(qokeey), 3.6.2.2(qokeedy), 3.6.3.3(qokain), 3.6.3.8(qokam), 3.7.1.4(qokeeey), 3.7.2.5(qokeedy), 5.3.2.5(daiin), 7.2.3.3(lol), 7.3.3.6(lor), 7.4.2.7(lchey), 7.4.2.8(saiin), 7.5.1.3(lchedy), 7.5.3.3(saiin), 7.6.1.4(aral), 7.7.3.6(lkain), 7.8.2.7(lkeey), 7.9.3.1(lkain), 8.7.3.7(tar)
+    Рецепт 1: polshedaiin [3.7.1.4]qokeoy keol [1.7.2.5]chokeol qotedy qoteedy dar raiin [1.9.1.4]shedy qotain oteedy [2.9.1.2]ol [1.9.3.3]cheol [1.6.3.6]shed qokedy qokedain
+    Рецепт 2: [1.1.1.5]koshey qokal chckheal opcheodair [7.7.3.6]alkain sheokain cheok okeal [1.6.1.6]shedy ralchy [1.9.3.6]sheekeey cheol keedy [3.6.1.5]qokair [1.1.1.6]shecthy [3.3.3.8]qokeol
 
-  [f58v.23,*P0] (58 слов):
-    pchshy[1.6.1.3:NOUN] sheoltey[1.9.3.6:NOUN] shopalchedy[1.6.1.6:LINK] sheolkeal[1.7.2.5:NOUN] qokar[3.5.2.5:NOUN] aldaiin[7.1.1.7:NOUN] qokalar[3.3.2.7:NOUN] dal[5.2.1.8:LINK] qokal[3.6.1.6:NOUN] daiin[5.4.2.8:TERM] qokal[3.3.3.8:NOUN] cham[1.7.2.4:NOUN] qokalcheal[3.5.3.6:NOUN] okor[2.6.1.5:NOUN] air[1.5.3.1:NOUN] ain[1.6.3.7:NOUN] ar[1.7.1.7:TERM] als[7.6.3.4:NOUN] ...
+  Сходство 24.5% (69 общих узлов): f111r.6,+P0 (353 сл.) <-> f116r.18,+P0 (151 сл.)
+    Общие адреса: 1.1.1.2(chor), 1.1.1.3(chol), 1.1.1.6(chey), 1.1.1.7(chedy), 1.1.3.5(chckhy), 1.2.3.8(chckhy), 1.3.2.3(chckhy), 1.3.2.4(keedy), 1.3.3.8(chcthy), 1.5.1.6(chckhy), 1.5.1.7(keedy), 1.5.3.4(aiin), 1.6.1.2(chol), 1.6.1.4(ar), 1.6.2.5(cheky), 1.6.3.2(chol), 1.6.3.5(chey), 1.6.3.6(chedy), 1.7.1.7(ar), 1.7.2.1(chedy), 1.7.2.8(cheky), 1.7.3.4(chor), 1.8.1.1(chedy), 1.8.1.2(aiin), 1.8.2.2(ar), 1.8.2.3(chey), 1.8.2.4(chedy), 1.8.3.8(chol), 1.9.1.2(air), 1.9.1.3(chey), 1.9.2.6(shey), 1.9.2.7(chedy), 1.9.3.3(cheol), 1.9.3.6(checkhy), 2.1.1.7(oiin), 2.1.1.8(olaiin), 2.3.2.1(otedy), 2.3.3.4(otar), 2.3.3.5(otal), 2.4.1.4(okeedy), 2.4.2.6(oteos), 2.5.1.2(otaiin), 2.6.1.6(okal), 2.6.3.6(oiin), 2.7.1.2(oteody), 2.7.1.5(otar), 2.7.2.1(oteey), 2.7.2.2(otedy), 2.7.3.7(ol), 2.9.1.2(ol), 3.3.2.3(qokeey), 3.4.1.2(qokain), 3.4.2.2(qokar), 3.4.2.4(qoteedy), 3.4.2.6(qokeey), 3.6.2.2(qokeedy), 3.6.3.4(qokeey), 3.7.2.5(qokeedy), 5.3.2.3(dar), 5.3.2.5(daiin), 5.4.2.6(dar), 5.4.2.8(daiin), 7.3.2.3(sol), 7.3.3.7(lchey), 7.4.2.8(saiin), 7.5.3.4(raiin), 7.6.1.6(lchedy), 7.6.3.7(raiin), 7.9.1.2(lkeey)
+    Рецепт 1: dain [1.8.1.1]shedy qoky [1.9.2.7]chedy qok [1.7.2.1]shed [2.1.1.7]olchedy qokeedy teedy chdy [1.3.2.4]keedy qotchedy dary [1.8.2.4]sshedy [3.6.3.4]qokeey [1.6.3.5]checthey
+    Рецепт 2: [1.5.1.7]pcharalor [3.6.3.4]qokey [1.5.3.4]ain otedy [2.7.1.5]opain lor [2.6.3.6]oiin [2.5.1.2]otain otar [2.7.1.2]oteeedy ches [1.6.1.4]ar porchey [1.1.1.7]sheedy [3.4.2.2]qotain [1.7.3.4]chetar
 
-  [f58v.29,+P0] (43 слов):
-    polal[8.8.1.5:NOUN] keeo[1.4.3.2:NOUN] leeckhey[7.3.1.7:NOUN] dalar[5.4.1.8:NOUN] ykeeody[6.4.1.3:NOUN] choar[1.9.2.2:NOUN] ckhar[1.1.1.1:INIT] yfair[6.2.2.3:NOUN] alam[7.5.1.1:NOUN] daiin[5.4.2.8:TERM] sheoy[1.6.1.5:TERM] ykey[6.3.1.3:NOUN] sheky[1.8.3.3:NOUN] qokal[3.6.3.1:NOUN] qokeey[3.4.1.3:NOUN] okain[2.4.1.2:NOUN] okar[2.5.1.2:NOUN] ol[2.1.1.5:LINK] ...
+  Сходство 21.3% (53 общих узлов): f111v.1,@P0 (281 сл.) <-> f116r.31,+P0 (156 сл.)
+    Общие адреса: 1.1.1.1(kchor), 1.1.1.5(chckhy), 1.1.1.6(chey), 1.1.3.2(kol), 1.2.1.8(chckhy), 1.2.3.8(chckhy), 1.5.1.1(ar), 1.5.1.6(chckhy), 1.6.1.1(sho), 1.6.1.2(chol), 1.6.1.4(ar), 1.6.1.5(shey), 1.6.3.5(chey), 1.6.3.7(aiin), 1.7.1.4(sho), 1.7.1.7(ar), 1.7.1.8(chey), 1.7.2.1(chedy), 1.7.2.3(cheos), 1.7.2.4(sho), 1.7.2.6(chokain), 1.8.2.2(ar), 1.8.2.3(chey), 1.8.2.4(chedy), 1.9.1.2(air), 1.9.1.3(chey), 1.9.1.4(chedy), 1.9.1.5(aiin), 1.9.2.6(shey), 1.9.2.7(chedy), 2.2.2.1(okedy), 2.2.3.8(okeey), 2.3.1.7(okar), 2.5.2.8(okaiin), 2.6.3.1(oteey), 2.6.3.4(ol), 2.7.3.7(ol), 3.3.2.2(qokain), 3.3.2.3(qokeey), 3.4.2.5(qokaiin), 3.4.2.6(qokeey), 3.5.1.2(qokar), 3.5.1.5(qokain), 3.5.2.5(qokar), 3.5.2.8(qokain), 3.6.2.1(qokeey), 3.6.3.3(qokain), 5.3.2.5(daiin), 7.2.1.8(lkeey), 7.3.3.6(lor), 7.4.2.7(lchey), 7.4.2.8(saiin), 7.9.3.1(lkain)
+    Рецепт 1: [1.1.1.5]koshey qokal chckheal opcheodair alkain [1.7.2.6]sheokain cheok okeal shedy ralchy sheekeey cheol keedy qokair [1.1.1.6]shecthy qokeol
+    Рецепт 2: pchallarar [1.8.2.2]al [1.1.3.2]ckhal rain alolfchy rpchey shfy [1.7.2.3]ches [1.7.1.7]ar [2.7.3.7]opchekan dlr olkeey rain [1.1.1.6]shey qor [1.6.3.7]aiin
