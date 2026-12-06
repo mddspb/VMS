@@ -1,0 +1,22 @@
+=== ИСТИННЫЙ ПОТОК RosetteVolvelleCodec (1-BASED) ===
+Токенов: 36525 | Уникальных 1-based адресов: 1408 | H1=9.1089 | Направленность биграмм: 563/571 (98.6%)
+
+--- Song of Solomon (1-based сетка: 923 ячеек | Биграммы: 2.44%) ---
+  f1r.1: [1.7.3.1] QUI CEDRINA [1.7.2.2] OSCULO [1.6.1.8] IN CYPRI CYPRESSINA
+  @Cc  : CELLAM ET ILLI [6.5.2.1] ANIMA PROPERA IN [1.9.2.6] [1.6.2.1] CAUERNA
+  @Ln  : okshy->ME, saral->[7.8.1.2], dokal->[5.8.3.7], darol->INUENERITIS, daldy->MARMORE, dal->EIUS, shd->[1.9.3.1]
+
+--- Ecclesiastes (1-based сетка: 1248 ячеек | Биграммы: 6.60%) ---
+  f1r.1: [1.7.3.1] ET CORDE [1.7.2.2] FILII MAGNUS DIFFICILES PROPOSUI ECCE
+  @Cc  : DIFICAUI UOTUM SIMILITER [6.5.2.1] FLECTITUR NON STULTUS [1.9.2.6] DEDIQUE IN
+  @Ln  : okshy->PLANTAUI, saral->ET, dokal->[5.8.3.7], darol->IMPERAT, daldy->QUOMODO, dal->PARUM, shd->[1.9.3.1]
+
+--- Baruch (1-based сетка: 1103 ячеек | Биграммы: 16.74%) ---
+  f1r.1: ET PLURIMIS PRINCIPIBUS ADH C NOSTRIS UASA PRO SACERDOTIBUS
+  @Cc  : SUB IN TUA HABET QUOD IREMUS ORATIONES [1.9.2.6] PECCAUIMUS NOSTRAS
+  @Ln  : okshy->QUI, saral->[7.8.1.2], dokal->[5.8.3.7], darol->OMNE, daldy->[5.5.3.4], dal->[5.4.2.6], shd->[1.9.3.1]
+
+--- Tobit (1-based сетка: 1504 ячеек | Биграммы: 6.02%) ---
+  f1r.1: DENIQUE ECCE IN ALEBAT TRIBU ET ET QUONIAM MEDORUM
+  @Cc  : AD FIDELEM QUA TUNC AD A PERMANSIT [1.9.2.6] ET AGENS
+  @Ln  : okshy->UT, saral->[7.8.1.2], dokal->MISISTI, darol->ITINERA, daldy->ANGELUS, dal->DIXIT, shd->[1.9.3.1]
