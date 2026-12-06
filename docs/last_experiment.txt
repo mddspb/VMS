@@ -1,38 +1,73 @@
-=== ИСТИННЫЙ ПОТОК RosetteVolvelleCodec (1-BASED) ===
-Токенов: 36525 | Уникальных 1-based адресов: 1408 | H1=9.1089 | Направленность биграмм: 563/571 (98.6%)
+=== 1. РАСПРЕДЕЛЕНИЕ КОРПУСА ПО РАЗДЕЛАМ РУКОПИСИ ===
+  [S] STARS_RECIPES (Звёздные рецепты):  11345 токенов (31.1%)
+  [H] HERBAL (Травник)                :  10554 токенов (28.9%)
+  [B] BALNEO (Купальни)               :   6188 токенов (16.9%)
+  [P] PHARMA (Фармацевтика/Сосуды)    :   2485 токенов ( 6.8%)
+  [T] TEXT_ONLY (Сплошной текст)      :   2270 токенов ( 6.2%)
+  [C] COSMO (Космология)              :   1561 токенов ( 4.3%)
+  [Z] ZODIAC (Зодиак)                 :   1284 токенов ( 3.5%)
+  [A] ASTRO (Астрономия)              :    838 токенов ( 2.3%)
 
-==================== Baruch (слов: 3673, уник: 1376) ====================
-  [A_CONTINUOUS_1728  ] Заполнено: 1728/1728 | Биграммы:  9.81%
-  [B_CHAPTER_WRAP_1728] Заполнено: 1675/1728 | Биграммы:  7.24%
-    f1r.1: BABYLONIS ITAQUE INUENTI IOSI C IN LIBRUM COLLEGERUNT EO
-    f1r.2: PEDIBUS IN QU AD SUNT OMNEM INUENTI CONSPECTU BARUCH UEXATIONIS
-    @Cc  : PRINCIPES HONORIS EST A AD OMNIUM NON PRO IERUSALEM OBAUDIENDO [5.9.2.7] ERGO
-    @Ln  : okshy->OMNEM, saral->INEST, dokal->[5.8.3.7], darol->IERUSALEM, daldy->RUPES, dal->DEI, shd->REGIS, dalkar->IPSO, qokal->A
-  [C_UNIQUE_LEXICON   ] Заполнено: 1728/1728 | Биграммы:  0.12%
+=== 2. СКВОЗНОЙ ГРАММАТИЧЕСКИЙ КАРКАС (UNIVERSAL_GRAMMAR, ТОП-15) ===
+  5.3.2.3  (n=315) | start=0.08 end=0.24 | [H:35% B:21% S:11% P:8%] | формы: dar, dy, dal
+  2.1.1.5  (n=308) | start=0.08 end=0.12 | [B:29% H:26% S:18% P:9%] | формы: ol, or, oly
+  5.3.2.5  (n=306) | start=0.17 end=0.16 | [H:49% S:19% P:11% B:11%] | формы: daiin, dain, daiiin
+  5.2.1.8  (n=298) | start=0.11 end=0.24 | [H:36% B:18% S:12% P:12%] | формы: dar, dy, dal
+  5.1.1.5  (n=290) | start=0.13 end=0.20 | [H:40% B:17% S:14% P:9%] | формы: dar, dal, dy
+  2.7.3.7  (n=284) | start=0.09 end=0.12 | [B:29% S:24% H:20% P:9%] | формы: ol, or, oly
+  5.4.2.6  (n=283) | start=0.16 end=0.19 | [H:35% S:16% B:15% P:9%] | формы: dar, dal, dy
+  5.2.2.2  (n=281) | start=0.27 end=0.16 | [H:47% S:17% B:13% P:11%] | формы: daiin, dain, dchedy
+  2.6.3.4  (n=270) | start=0.07 end=0.12 | [B:30% S:20% H:20% T:11%] | формы: ol, or, oly
+  1.7.1.7  (n=268) | start=0.01 end=0.19 | [S:39% H:24% T:9% C:9%] | формы: ar, al, am
+  5.1.1.7  (n=228) | start=0.21 end=0.19 | [H:48% S:16% B:13% P:11%] | формы: daiin, dain, daiiin
+  1.5.1.1  (n=214) | start=0.03 end=0.18 | [S:38% H:24% T:8% Z:8%] | формы: ar, al, am
+  1.8.2.3  (n=204) | start=0.06 end=0.03 | [H:33% S:26% B:15% P:10%] | формы: chey, shey, cheey
+  1.7.1.8  (n=201) | start=0.08 end=0.07 | [H:36% S:28% B:12% P:9%] | формы: chey, shey, chy
+  1.7.2.1  (n=196) | start=0.04 end=0.10 | [S:37% B:28% H:18% T:9%] | формы: chedy, shedy, chody
 
-==================== Ecclesiastes (слов: 3872, уник: 1497) ====================
-  [A_CONTINUOUS_1728  ] Заполнено: 1728/1728 | Биграммы:  5.75%
-  [B_CHAPTER_WRAP_1728] Заполнено: 1709/1728 | Биграммы:  6.63%
-    f1r.1: SUNT DEDIT NEC SUNT FILII ECCE IN UISU DICERE
-    f1r.2: ET REUERTUNTUR ET IN UALET SUB NEC NON ET TUUM
-    @Cc  : DECIPERIS SOMNIA ET MALI LOCUM CUNCTI ME ECCE HOC IN DIUITI UELOX
-    @Ln  : okshy->MEO, saral->SAPIENTIA, dokal->SATURITAS, darol->QUAM, daldy->IUDICIA, dal->IRATUS, shd->ET, dalkar->UBI, qokal->BIBIT
-  [C_UNIQUE_LEXICON   ] Заполнено: 1728/1728 | Биграммы:  0.66%
+=== 3. ЯКОРНЫЕ ТЕРМИНЫ ПО РАЗДЕЛАМ (ЖЕСТКАЯ СПЕЦИАЛИЗАЦИЯ >= 55%) ===
 
-==================== Tobit (слов: 5150, уник: 1862) ====================
-  [A_CONTINUOUS_1728  ] Заполнено: 1728/1728 | Биграммы:  4.62%
-  [B_CHAPTER_WRAP_1728] Заполнено: 1728/1728 | Биграммы:  8.24%
-    f1r.1: CUM TIGRIS SIMILIA DOCUIT TRIBU PUERULUS OMNIBUS DEUM DEI
-    f1r.2: ET HIC OCCULTABAT IRENT SECUNDUM C SIMILIA IBI ITA DIXIT
-    @Cc  : TIMENTES EI ITERUM SUFFICERENT HABERE ET PROXIMI GRATIAM OBSERUABAT EIUS SEDEO PRIUS
-    @Ln  : okshy->NOBISCUM, saral->PIT, dokal->ET, darol->PERGE, daldy->ISRA, dal->IUUENEM, shd->SALMANASAR, dalkar->H, qokal->MOX
-  [C_UNIQUE_LEXICON   ] Заполнено: 1728/1728 | Биграммы:  0.54%
+  --- Раздел [H] HERBAL (Травник) (якорей: 27) ---
+    1.8.1.8  (n= 93, доля= 58.1%, PMI=+1.01, в подписях= 0) | формы: chol, shol, chal
+    1.3.1.8  (n= 72, доля= 59.7%, PMI=+1.05, в подписях= 0) | формы: cthy, cthey, chcthy
+    1.4.2.3  (n= 66, доля= 56.1%, PMI=+0.96, в подписях= 0) | формы: cthy, chcthy, kal
+    1.3.3.4  (n= 60, доля= 56.7%, PMI=+0.97, в подписях= 0) | формы: cthor, tchor, keody
+    1.2.1.5  (n= 60, доля= 55.0%, PMI=+0.93, в подписях= 0) | формы: cthy, kol, tchey
+    1.3.1.7  (n= 52, доля= 63.5%, PMI=+1.14, в подписях= 0) | формы: kar, ckhor, kchor
+    1.5.2.6  (n= 50, доля= 60.0%, PMI=+1.05, в подписях= 0) | формы: cthy, tchey, cthey
+    1.1.3.1  (n= 49, доля= 57.1%, PMI=+0.98, в подписях= 0) | формы: kar, kor, kchor
 
-==================== Lamentations (слов: 2306, уник: 1059) ====================
-  [A_CONTINUOUS_1728  ] Заполнено: 1728/1728 | Биграммы:  5.65%
-  [B_CHAPTER_WRAP_1728] Заполнено: 1725/1728 | Биграммы:  6.02%
-    f1r.1: A DEI EST PR SOLA OMNIS INUENIT CAPITE SION
-    f1r.2: TE DESTRUCT TABERNACULUM EO A TRIBULANTIS EST HOSTES SPREUERUNT ET
-    @Cc  : FURORIS NOSTRAM IN DOMINO SUNT GYRO INIMICUS EIUS DECOR PR REPULISTI TIBI
-    @Ln  : okshy->DOMINUS, saral->TERR, dokal->DIERUM, darol->INIQUITATES, daldy->ABUSI, dal->DESERTO, shd->EIUS, dalkar->SION, qokal->BONORUM
-  [C_UNIQUE_LEXICON   ] Заполнено: 1728/1728 | Биграммы:  0.44%
+  --- Раздел [Z] ZODIAC (Зодиак) (якорей: 0) ---
+
+  --- Раздел [A] ASTRO (Астрономия) (якорей: 0) ---
+
+  --- Раздел [C] COSMO (Космология) (якорей: 0) ---
+
+  --- Раздел [B] BALNEO (Купальни) (якорей: 4) ---
+    3.2.1.8  (n= 55, доля= 61.8%, PMI=+1.87, в подписях= 1) | формы: qol, qor, qoy
+    3.7.3.7  (n= 46, доля= 65.2%, PMI=+1.94, в подписях= 0) | формы: qol, qor, qoair
+    3.9.1.2  (n= 42, доля= 59.5%, PMI=+1.81, в подписях= 0) | формы: qol, qor, qoy
+    7.7.2.1  (n= 27, доля= 55.6%, PMI=+1.71, в подписях= 1) | формы: lchedy, lshedy, rchedy
+
+  --- Раздел [P] PHARMA (Фармацевтика/Сосуды) (якорей: 0) ---
+
+  --- Раздел [S] STARS_RECIPES (Звёздные рецепты) (якорей: 20) ---
+    7.5.3.4  (n= 45, доля= 60.0%, PMI=+0.95, в подписях= 2) | формы: raiin, rain, laiin
+    7.4.3.1  (n= 41, доля= 63.4%, PMI=+1.03, в подписях= 0) | формы: raiin, rain, laiin
+    7.3.2.6  (n= 30, доля= 63.3%, PMI=+1.03, в подписях= 0) | формы: raiin, rain, arain
+    7.1.3.4  (n= 24, доля= 62.5%, PMI=+1.01, в подписях= 0) | формы: lkaiin, lkain, aldar
+    7.8.2.7  (n= 23, доля= 78.3%, PMI=+1.33, в подписях= 0) | формы: lkeey, lkey, lky
+    7.3.1.1  (n= 23, доля= 73.9%, PMI=+1.25, в подписях= 0) | формы: lkeedy, lkedy, aloly
+    7.9.3.3  (n= 21, доля= 76.2%, PMI=+1.29, в подписях= 0) | формы: lkeedy, lkedy, lkchedy
+    3.8.2.3  (n= 21, доля= 66.7%, PMI=+1.10, в подписях= 0) | формы: qotaiin, qotain, qotoiin
+
+=== 4. СЕМАНТИЧЕСКАЯ РАЗМЕТКА ВСТУПЛЕНИЯ f1r.1 - f1r.6 ===
+  f1r.1,@P0   : fachys[1.7.3.1:UNIVERSAL_GRAMMAR] ykal[6.1.2.8:MIXED_A] ar[1.6.1.4:MIXED_C] ataiin[1.7.2.2:MIXED_Z] shol[1.1.1.3:UNIVERSAL_GRAMMAR] shory[1.6.1.8:MIXED_Z] cthres[1.3.2.3:MIXED_A] kor[1.5.1.2:MIXED_H] sholdy[1.6.1.7:MIXED_T]
+  f1r.2,+P0   : sory[7.8.1.5:MIXED_C] ckhar[1.4.2.2:MIXED_A] or[2.6.3.4:UNIVERSAL_GRAMMAR] kair[1.3.3.7:MIXED_T] chtaiin[1.6.1.5:MIXED_A] shar[1.6.1.1:MIXED_H] ase[1.6.1.4:MIXED_C] cthar[1.4.3.7:ANCHOR_H] cthar[1.2.3.1:ANCHOR_H] dan[5.1.1.7:UNIVERSAL_GRAMMAR]
+  f1r.3,+P0   : syaiir[1.1.3.4:MIXED_H] sheky[1.8.3.3:MIXED_Z] or[2.1.1.5:UNIVERSAL_GRAMMAR] ykaiin[6.2.2.3:MIXED_T] shod[1.7.2.1:UNIVERSAL_GRAMMAR] cthoary[1.4.3.6:MIXED_P] cthes[1.6.2.1:MIXED_P] daraiin[5.3.2.8:MIXED_T] sy[1.1.3.8:MIXED_T]
+  f1r.4,+P0   : soiin[7.6.3.6:UNIVERSAL_GRAMMAR] oteey[2.3.3.8:UNIVERSAL_GRAMMAR] oteos[2.4.2.6:UNIVERSAL_GRAMMAR] roloty[7.5.1.5:MIXED_A] cthiar[1.6.1.2:MIXED_H] daiin[5.1.1.7:UNIVERSAL_GRAMMAR] okaiin[2.4.1.2:MIXED_B] or[2.9.1.2:MIXED_C] okan[2.6.1.7:MIXED_B]
+  f1r.5,+P0   : sair[7.3.2.3:MIXED_B] chear[1.8.2.7:MIXED_Z] cthaiin[1.5.2.5:MIXED_P] cphar[1.3.3.1:MIXED_C] cfhaiin[1.5.1.7:MIXED_S]
+  f1r.6,=Pt   : ydaraishy[6.8.2.2:MIXED_T]
+
+=== 5. СЕМАНТИЧЕСКАЯ РАЗМЕТКА ПОДПИСЕЙ КУПАЛЬЩИЦ (@Ln) И НИМФ ЗОДИАКА (@Lz) ===
+  Купальщицы (Balneo @Ln):
