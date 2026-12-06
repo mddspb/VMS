@@ -1,2 +1,0 @@
-Сигнатура RosetteVolvelleCodec.reset_full: (stopper_idx: int = 0, to_center: bool = True)
-Атрибуты экземпляра кодека: ['use_rosette_graph', 'ROSETTE_ADJACENCY', 'RING_2_BUS', 'RING_3_ZONE', 'RING_4_INDEX', 'RING_1_ENTRY', 'CONTROL_SINGLES', 'SHORT_GALLOWS', 'GALLOWS_SELECTORS', 'COMPOUND_GALLOWS', 'STOPPERS', 'STOPPER_PERIOD', '_step_counter', '_stopper_index', '_current_rosette', '_last_word', '_repeat_streak', 'REV_R1', 'REV_R2', 'REV_R3', 'REV_R4', 'HOMOPHONES_R1', 'HOMOPHONES_R2', 'HOMOPHONES_R3', 'HOMOPHONES_R4']
