@@ -29,16 +29,14 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python test_8books_bible_index.py | tee docs/last_experiment.txt
+          python calibrate_octateuch_axes.py | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
         with:
           name: voynich-oracle-output
           path: |
-            docs/voynich_full_latin.txt
-            docs/voynich_interlinear.tsv
-            docs/voynich_sections_summary.md
+            docs/last_experiment.txt
 
 
       - name: Commit generated JSON tables for GitHub Pages
@@ -46,6 +44,6 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git pull
-          git add docs/voynich_full_latin.txt 
+          git add docs/*.txt docs/*.json
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
           git push
