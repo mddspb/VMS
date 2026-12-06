@@ -27,7 +27,6 @@ def main():
     addr_cnt, addr_pos, out_nb, samples = run_true_codec_stream(Path("voynich_corpus.txt"))
     csv_path = Path("payload/VulgClementine.csv") if Path("payload/VulgClementine.csv").exists() else Path("payload/Vulgate.csv")
 
-    # Загружаем всю Вульгату в трёхсоставный индекс: [Book][Chapter][Verse] -> [words]
     bible = defaultdict(lambda: defaultdict(dict))
     all_vulgate_words = []
     with csv_path.open("r", encoding="utf-8", errors="ignore") as f:
@@ -43,7 +42,6 @@ def main():
 
     real_bigrams = set(zip(all_vulgate_words, all_vulgate_words[1:]))
 
-    # Сопоставляем имена книг с точными ключами в CSV
     def resolve_book(name: str) -> str:
         for k in bible:
             if name.lower() == k.lower() or name.lower() in k.lower():
@@ -55,8 +53,8 @@ def main():
         resolved = [resolve_book(b) for b in book_list]
         grid = {}
         for r1, bname in enumerate(resolved, start=1):
-            for r2 in range(1, 10):       # Главы 1..9
-                for r3 in range(1, 4):    # Стихи 1..3
+            for r2 in range(1, 10):
+                for r3 in range(1, 4):
                     words = bible[bname].get(r2, {}).get(r3, [])
                     for r4, w in enumerate(words[:8], start=1):
                         grid[f"{r1}.{r2}.{r3}.{r4}"] = w
@@ -72,7 +70,7 @@ def main():
         coh = (valid_bg / max(1, tot_bg)) * 100.0
 
         print(f"\n--- {set_name} | Заполнено: {len(grid)}/1728 | Биграммы Вульгаты: {coh:.2f}% ---")
-        for loc, seq in samples["INTRO_F1R"][:4]:
+        for _, loc, seq in samples["INTRO_F1R"][:6]:
             print(f"  f1r.{loc:6s}: " + " ".join(grid.get(a, f"[{a}]") for _, a in seq))
         if samples["ZODIAC_CIRCLE"]:
             print("  @Cc (Зодиак): " + " ".join(grid.get(a, f"[{a}]") for _, a in samples["ZODIAC_CIRCLE"][0][2][:12]))
