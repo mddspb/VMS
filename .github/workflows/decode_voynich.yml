@@ -29,9 +29,10 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python analyze_address_grammar.py voynich_corpus.txt | tee docs/last_experiment.txt
+          # python analyze_address_grammar.py voynich_corpus.txt | tee docs/last_experiment.txt
+          python solve_keybook_mapping.py  | tee docs/last_experiment.txt
           # python match_canonical_keybook.py
-          python verify_canticum_grid.py | tee docs/last_experiment.txt
+          # python verify_canticum_grid.py | tee docs/last_experiment.txt
           # python test_book_cipher_invariants.py voynich_corpus.txt | tee docs/last_experiment.txt
           # python decode_full_manuscript.py voynich_corpus.txt | tee docs/last_experiment.txt
 
@@ -44,7 +45,7 @@ jobs:
             docs/voynich_interlinear.tsv
             docs/voynich_sections_summary.md
             docs/address_syntax_graph.json
-            docs/keybook_match_report.txt
+            docs/keybook_4way_examination.txt
 
 
       - name: Commit generated JSON tables for GitHub Pages
@@ -52,6 +53,6 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git pull
-          git add docs/voynich_full_latin.txt docs/voynich_interlinear.tsv docs/voynich_sections_summary.md docs/last_experiment.txt  docs/calibrated_grid_72.json docs/address_syntax_graph.json docs/keybook_match_report.txt
+          git add docs/voynich_full_latin.txt docs/voynich_interlinear.tsv docs/voynich_sections_summary.md docs/last_experiment.txt  docs/calibrated_grid_72.json docs/address_syntax_graph.json docs/keybook_4way_examination.txt
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
           git push
