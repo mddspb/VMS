@@ -27,7 +27,8 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python decode_full_manuscript.py voynich_corpus.txt | tee docs/last_experiment.txt
+          python test_book_cipher_invariants.py voynich_corpus.txt | tee docs/last_experiment.txt
+          # python decode_full_manuscript.py voynich_corpus.txt | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
