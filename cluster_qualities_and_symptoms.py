@@ -1,6 +1,7 @@
 import json
 from collections import Counter, defaultdict
 from pathlib import Path
+import re
 
 def main():
     out_dir = Path("docs") if Path("docs").exists() else Path(".")
@@ -23,7 +24,8 @@ def main():
         for line in f:
             rec = json.loads(line)
             fol = rec["folio"]
-            fnum = int(fol[1:].rstrip("rv0123456789"))
+            m_f = re.match(r"^f(\d+)", fol)
+            fnum = int(m_f.group(1)) if m_f else 0
             sec = (
                 "herbal" if 1 <= fnum <= 66 else
                 "zodiac" if 67 <= fnum <= 73 else
