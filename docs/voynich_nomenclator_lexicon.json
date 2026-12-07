@@ -12095,7 +12095,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f67r2.2,&L0:ykecho, f67r2.12,&L0:ykees)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f67r2.2,&L0:ykecho, f67r2.12,&L0:ykees) | Мелотезия: Scorpio (Пах / Мочевой пузырь); Aquarius (Голени / Кровь)",
     "total_occurrences": 65,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -12160,7 +12160,11 @@
       "2.4.1.3": 3,
       "1.7.2.4": 3,
       "1.2.3.8": 3
-    }
+    },
+    "melothesia_signs": [
+      "Scorpio (Пах / Мочевой пузырь)",
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "1.4.2.6": {
     "address": "1.4.2.6",
@@ -12652,7 +12656,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f67r2.61,&Ls:ytokar, f69r.10,&L0:ytal)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f67r2.61,&Ls:ytokar, f69r.10,&L0:ytal) | Мелотезия: Virgo (Живот / Кишечник); Libra (Поясница / Почки)",
     "total_occurrences": 63,
     "paragraph_starts": 1,
     "paragraph_ends": 0,
@@ -12720,7 +12724,11 @@
       "1.8.3.8": 4,
       "1.7.1.7": 4,
       "5.3.2.5": 3
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)",
+      "Libra (Поясница / Почки)"
+    ]
   },
   "1.3.2.4": {
     "address": "1.3.2.4",
@@ -14905,7 +14913,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f69r.13,&L0:ytey, f69r.14,&L0:yteey)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f69r.13,&L0:ytey, f69r.14,&L0:yteey) | Мелотезия: Capricorn (Колени / Суставы)",
     "total_occurrences": 55,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -14968,7 +14976,10 @@
       "1.4.3.7": 2,
       "5.3.2.5": 2,
       "1.8.2.4": 2
-    }
+    },
+    "melothesia_signs": [
+      "Capricorn (Колени / Суставы)"
+    ]
   },
   "1.5.1.5": {
     "address": "1.5.1.5",
@@ -19664,7 +19675,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f69v.2,@Cc:ykar, f71r.1,@Cc:yko)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f69v.2,@Cc:ykar, f71r.1,@Cc:yko) | Мелотезия: Taurus (Шея / Горло)",
     "total_occurrences": 37,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -19726,7 +19737,10 @@
       "2.6.3.4": 3,
       "1.6.1.1": 2,
       "5.6.2.1": 1
-    }
+    },
+    "melothesia_signs": [
+      "Taurus (Шея / Горло)"
+    ]
   },
   "1.1.3.2": {
     "address": "1.1.3.2",
@@ -20904,7 +20918,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f68v1.2,@Cc:ykeey, f69v.2,@Cc:ykey)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f68v1.2,@Cc:ykeey, f69v.2,@Cc:ykey) | Мелотезия: Cancer (Грудь / Желудок); Libra (Поясница / Почки)",
     "total_occurrences": 34,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -20967,7 +20981,11 @@
       "5.4.2.6": 3,
       "1.1.1.6": 2,
       "1.9.2.7": 2
-    }
+    },
+    "melothesia_signs": [
+      "Cancer (Грудь / Желудок)",
+      "Libra (Поясница / Почки)"
+    ]
   },
   "6.5.2.1": {
     "address": "6.5.2.1",
@@ -22232,7 +22250,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f72v1.21,&Lz:ykeedy, f73r.9,&Lz:ykeedy)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f72v1.21,&Lz:ykeedy, f73r.9,&Lz:ykeedy) | Мелотезия: Sagittarius (Бёдра / Печень); Capricorn (Колени / Суставы)",
     "total_occurrences": 31,
     "paragraph_starts": 1,
     "paragraph_ends": 1,
@@ -22290,7 +22308,11 @@
       "2.3.3.8": 2,
       "3.5.1.7": 2,
       "5.3.1.5": 1
-    }
+    },
+    "melothesia_signs": [
+      "Sagittarius (Бёдра / Печень)",
+      "Capricorn (Колени / Суставы)"
+    ]
   },
   "7.4.2.7": {
     "address": "7.4.2.7",
@@ -23430,7 +23452,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f72v2.30,&Lz:yteedy)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f72v2.30,&Lz:yteedy) | Мелотезия: Scorpio (Пах / Мочевой пузырь)",
     "total_occurrences": 29,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -23488,7 +23510,10 @@
       "1.9.1.4": 3,
       "3.6.2.2": 3,
       "5.3.2.5": 2
-    }
+    },
+    "melothesia_signs": [
+      "Scorpio (Пах / Мочевой пузырь)"
+    ]
   },
   "7.6.1.5": {
     "address": "7.6.1.5",
@@ -24247,7 +24272,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f67r2.7,&L0:ykchy, f69v.2,@Cc:ychey)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f67r2.7,&L0:ykchy, f69v.2,@Cc:ychey) | Мелотезия: Virgo (Живот / Кишечник)",
     "total_occurrences": 28,
     "paragraph_starts": 1,
     "paragraph_ends": 0,
@@ -24309,7 +24334,10 @@
       "6.4.2.7": 3,
       "5.2.1.8": 2,
       "3.8.3.2": 2
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)"
+    ]
   },
   "6.3.2.6": {
     "address": "6.3.2.6",
@@ -24826,7 +24854,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f68v2.6,@Cc:yteody, f68v1.2,@Cc:ykeod)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f68v2.6,@Cc:yteody, f68v1.2,@Cc:ykeod) | Мелотезия: Pisces (Стопы / Флегма); Aquarius (Голени / Кровь)",
     "total_occurrences": 27,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -24889,7 +24917,11 @@
       "1.1.1.6": 2,
       "8.6.3.6": 1,
       "6.8.2.7": 1
-    }
+    },
+    "melothesia_signs": [
+      "Pisces (Стопы / Флегма)",
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "6.5.3.4": {
     "address": "6.5.3.4",
@@ -27283,7 +27315,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f69v.3,@Cc:ytyd, f73v.5,@Cc:yteedy)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f69v.3,@Cc:ytyd, f73v.5,@Cc:yteedy) | Мелотезия: Aquarius (Голени / Кровь)",
     "total_occurrences": 23,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -27346,7 +27378,10 @@
       "2.2.3.4": 2,
       "1.5.1.1": 2,
       "2.3.1.1": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "7.3.1.1": {
     "address": "7.3.1.1",
@@ -29106,7 +29141,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f67r1.6,+Cc:ychsy, f67r2.1,@L0:ykshy)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f67r1.6,+Cc:ychsy, f67r2.1,@L0:ykshy) | Мелотезия: Sagittarius (Бёдра / Печень)",
     "total_occurrences": 20,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -29172,7 +29207,10 @@
       "5.2.2.2": 1,
       "1.7.1.8": 1,
       "3.5.3.8": 1
-    }
+    },
+    "melothesia_signs": [
+      "Sagittarius (Бёдра / Печень)"
+    ]
   },
   "7.1.1.6": {
     "address": "7.1.1.6",
@@ -30272,7 +30310,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "ASTRO / TEMPUS",
-    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f67r2.5,&L0:ykeody, f69v.2,@Cc:ykady)",
+    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f67r2.5,&L0:ykeody, f69v.2,@Cc:ykady) | Мелотезия: Aquarius (Голени / Кровь)",
     "total_occurrences": 19,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -30336,14 +30374,17 @@
       "1.7.2.8": 2,
       "3.5.1.2": 2,
       "3.4.2.3": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "6.4.2.6": {
     "address": "6.4.2.6",
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f68v3.5,@Cc:yty, f72r1.10,&Lz:ys)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f68v3.5,@Cc:yty, f72r1.10,&Lz:ys) | Мелотезия: Cancer (Грудь / Желудок); Libra (Поясница / Почки)",
     "total_occurrences": 19,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -30405,7 +30446,11 @@
       "5.4.2.6": 2,
       "1.9.2.7": 2,
       "5.3.2.3": 1
-    }
+    },
+    "melothesia_signs": [
+      "Cancer (Грудь / Желудок)",
+      "Libra (Поясница / Почки)"
+    ]
   },
   "6.5.1.6": {
     "address": "6.5.1.6",
@@ -31427,7 +31472,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f70v2.21,@Cc:ykair)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f70v2.21,@Cc:ykair) | Мелотезия: Aries (Голова / Глаза / Лихорадка)",
     "total_occurrences": 17,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -31486,7 +31531,10 @@
       "5.1.1.5": 2,
       "5.1.1.7": 1,
       "1.6.1.6": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aries (Голова / Глаза / Лихорадка)"
+    ]
   },
   "7.5.1.6": {
     "address": "7.5.1.6",
@@ -32832,7 +32880,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72r3.14,@Cc:ykeolol)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72r3.14,@Cc:ykeolol) | Мелотезия: Virgo (Живот / Кишечник)",
     "total_occurrences": 16,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -32889,7 +32937,10 @@
       "5.6.1.3": 1,
       "4.1.2.8": 1,
       "1.9.1.3": 1
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)"
+    ]
   },
   "7.7.2.7": {
     "address": "7.7.2.7",
@@ -39990,7 +40041,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f67r1.5,@Cc:ykaros, f70v2.3,&Lz:ykary)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f67r1.5,@Cc:ykaros, f70v2.3,&Lz:ykary) | Мелотезия: Pisces (Стопы / Флегма); Aries (Голова / Глаза / Лихорадка); Capricorn (Колени / Суставы)",
     "total_occurrences": 11,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -40047,7 +40098,12 @@
       "1.7.3.5": 1,
       "1.7.1.8": 1,
       "4.1.1.5": 1
-    }
+    },
+    "melothesia_signs": [
+      "Pisces (Стопы / Флегма)",
+      "Aries (Голова / Глаза / Лихорадка)",
+      "Capricorn (Колени / Суставы)"
+    ]
   },
   "6.2.3.5": {
     "address": "6.2.3.5",
@@ -41953,7 +42009,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72r1.1,@Cc:ydal)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72r1.1,@Cc:ydal) | Мелотезия: Cancer (Грудь / Желудок)",
     "total_occurrences": 10,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -42007,7 +42063,10 @@
       "1.2.1.5": 1,
       "1.1.2.1": 1,
       "2.2.1.7": 1
-    }
+    },
+    "melothesia_signs": [
+      "Cancer (Грудь / Желудок)"
+    ]
   },
   "7.1.1.8": {
     "address": "7.1.1.8",
@@ -43464,7 +43523,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "ASTRO / TEMPUS",
-    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f72r3.14,@Cc:ykeeoly, f72v1.29,&Lz:ypaim)",
+    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f72r3.14,@Cc:ykeeoly, f72v1.29,&Lz:ypaim) | Мелотезия: Virgo (Живот / Кишечник); Sagittarius (Бёдра / Печень); Aquarius (Голени / Кровь)",
     "total_occurrences": 9,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -43518,14 +43577,19 @@
       "1.4.3.7": 1,
       "1.2.3.4": 1,
       "3.5.1.3": 1
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)",
+      "Sagittarius (Бёдра / Печень)",
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "6.3.1.1": {
     "address": "6.3.1.1",
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f67r2.9,&L0:ykaly, f72v1.17,&Lz:ytaly)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f67r2.9,&L0:ykaly, f72v1.17,&Lz:ytaly) | Мелотезия: Sagittarius (Бёдра / Печень)",
     "total_occurrences": 9,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -43583,14 +43647,17 @@
       "1.7.3.5": 1,
       "5.2.2.5": 1,
       "5.3.2.5": 1
-    }
+    },
+    "melothesia_signs": [
+      "Sagittarius (Бёдра / Печень)"
+    ]
   },
   "6.3.1.2": {
     "address": "6.3.1.2",
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f68v3.5,@Cc:ykos, f70v2.21,@Cc:ykeeos)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f68v3.5,@Cc:ykos, f70v2.21,@Cc:ykeeos) | Мелотезия: Aries (Голова / Глаза / Лихорадка)",
     "total_occurrences": 9,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -43646,7 +43713,10 @@
       "1.9.1.3": 2,
       "1.9.1.1": 1,
       "5.4.2.8": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aries (Голова / Глаза / Лихорадка)"
+    ]
   },
   "6.3.2.1": {
     "address": "6.3.2.1",
@@ -48181,7 +48251,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / HUMOR",
-    "description": "Гуморальное качество растения (горячий / холодный / сухой / влажный) (Зодиак: f67r2.37,+L0:ytoaiin, f72v1.1,@Cc:ytolaiin)",
+    "description": "Гуморальное качество растения (горячий / холодный / сухой / влажный) (Зодиак: f67r2.37,+L0:ytoaiin, f72v1.1,@Cc:ytolaiin) | Мелотезия: Sagittarius (Бёдра / Печень)",
     "total_occurrences": 7,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -48238,14 +48308,17 @@
       "2.9.1.2": 1,
       "3.5.2.6": 1,
       "2.6.1.6": 1
-    }
+    },
+    "melothesia_signs": [
+      "Sagittarius (Бёдра / Печень)"
+    ]
   },
   "6.4.1.4": {
     "address": "6.4.1.4",
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72r3.14,@Cc:ykoly, f73v.15,&Lz:yfaiin)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72r3.14,@Cc:ykoly, f73v.15,&Lz:yfaiin) | Мелотезия: Virgo (Живот / Кишечник); Aquarius (Голени / Кровь)",
     "total_occurrences": 7,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -48296,7 +48369,11 @@
       "5.3.3.6": 1,
       "2.7.1.8": 1,
       "1.9.2.5": 1
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)",
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "6.5.1.5": {
     "address": "6.5.1.5",
@@ -50364,7 +50441,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f70v2.31,&Lz:ykolaiin, f72r3.21,&Lz:ykaraiin)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f70v2.31,&Lz:ykolaiin, f72r3.21,&Lz:ykaraiin) | Мелотезия: Aries (Голова / Глаза / Лихорадка); Virgo (Живот / Кишечник)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -50415,7 +50492,11 @@
       "1.6.3.5": 1,
       "7.4.1.1": 1,
       "2.4.1.2": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aries (Голова / Глаза / Лихорадка)",
+      "Virgo (Живот / Кишечник)"
+    ]
   },
   "6.1.3.4": {
     "address": "6.1.3.4",
@@ -50599,7 +50680,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "ASTRO / TEMPUS",
-    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f69v.2,@Cc:yetey, f72r3.14,@Cc:yoeteey)",
+    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f69v.2,@Cc:yetey, f72r3.14,@Cc:yoeteey) | Мелотезия: Virgo (Живот / Кишечник)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -50653,7 +50734,10 @@
       "2.4.1.6": 1,
       "1.9.3.2": 1,
       "7.5.3.1": 1
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)"
+    ]
   },
   "6.4.2.4": {
     "address": "6.4.2.4",
@@ -50714,7 +50798,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f72v1.33,@Cc:ykeols)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f72v1.33,@Cc:ykeols) | Мелотезия: Sagittarius (Бёдра / Печень)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -50762,7 +50846,10 @@
       "1.6.1.1": 1,
       "1.6.3.6": 1,
       "1.4.3.6": 1
-    }
+    },
+    "melothesia_signs": [
+      "Sagittarius (Бёдра / Печень)"
+    ]
   },
   "6.5.2.6": {
     "address": "6.5.2.6",
@@ -50825,7 +50912,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72v3.20,@Cc:yoleeedy)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72v3.20,@Cc:yoleeedy) | Мелотезия: Libra (Поясница / Почки)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -50871,7 +50958,10 @@
       "2.3.2.3": 1,
       "2.6.1.4": 1,
       "1.7.3.8": 1
-    }
+    },
+    "melothesia_signs": [
+      "Libra (Поясница / Почки)"
+    ]
   },
   "6.8.2.6": {
     "address": "6.8.2.6",
@@ -53599,7 +53689,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "ASTRO / TEMPUS",
-    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f69r.12,&L0:yt, f72r3.8,&Lz:ypaiin)",
+    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f69r.12,&L0:yt, f72r3.8,&Lz:ypaiin) | Мелотезия: Virgo (Живот / Кишечник); Aquarius (Голени / Кровь)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -53643,7 +53733,11 @@
       "1.2.1.4": 1,
       "2.6.2.4": 1,
       "7.6.2.2": 1
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)",
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "6.2.3.7": {
     "address": "6.2.3.7",
@@ -53755,7 +53849,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "ASTRO / TEMPUS",
-    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f68v3.5,@Cc:ykoees, f68v1.1,@Cc:yeeg)",
+    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f68v3.5,@Cc:ykoees, f68v1.1,@Cc:yeeg) | Мелотезия: Scorpio (Пах / Мочевой пузырь)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -53802,7 +53896,10 @@
       "2.8.2.8": 1,
       "6.4.2.6": 1,
       "1.8.2.5": 1
-    }
+    },
+    "melothesia_signs": [
+      "Scorpio (Пах / Мочевой пузырь)"
+    ]
   },
   "6.4.1.7": {
     "address": "6.4.1.7",
@@ -53859,7 +53956,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f73v.5,@Cc:ykeesaly)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f73v.5,@Cc:ykeesaly) | Мелотезия: Aquarius (Голени / Кровь)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -53902,14 +53999,17 @@
       "1.2.2.2": 1,
       "3.6.3.5": 1,
       "1.4.2.5": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "6.6.1.2": {
     "address": "6.6.1.2",
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72v1.22,@Cc:yaly)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72v1.22,@Cc:yaly) | Мелотезия: Sagittarius (Бёдра / Печень)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -53954,7 +54054,10 @@
       "2.2.1.7": 1,
       "2.8.2.1": 1,
       "3.3.2.3": 1
-    }
+    },
+    "melothesia_signs": [
+      "Sagittarius (Бёдра / Печень)"
+    ]
   },
   "6.7.2.6": {
     "address": "6.7.2.6",
@@ -56914,7 +57017,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "ASTRO / TEMPUS",
-    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f67r1.6,+Cc:ykeos, f70r1.3,+Cc:ytory)",
+    "description": "Астромедицинский маркер / время сбора или фаза Зодиака (Зодиак: f67r1.6,+Cc:ykeos, f70r1.3,+Cc:ytory) | Мелотезия: Aries (Голова / Глаза / Лихорадка)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -56957,14 +57060,17 @@
       "1.9.2.6": 1,
       "2.5.3.6": 1,
       "7.6.3.7": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aries (Голова / Глаза / Лихорадка)"
+    ]
   },
   "6.4.3.2": {
     "address": "6.4.3.2",
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "SYMPT / MORBUS",
-    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f73v.5,@Cc:ykaipy)",
+    "description": "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad) (Зодиак: f73v.5,@Cc:ykaipy) | Мелотезия: Aquarius (Голени / Кровь)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -57009,7 +57115,10 @@
       "1.9.2.6": 1,
       "2.4.2.7": 1,
       "5.3.3.6": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "6.4.3.7": {
     "address": "6.4.3.7",
@@ -57445,7 +57554,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / HUMOR",
-    "description": "Гуморальное качество растения (горячий / холодный / сухой / влажный) (Зодиак: f72v1.1,@Cc:ydaiin)",
+    "description": "Гуморальное качество растения (горячий / холодный / сухой / влажный) (Зодиак: f72v1.1,@Cc:ydaiin) | Мелотезия: Sagittarius (Бёдра / Печень)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -57482,7 +57591,10 @@
       "6.5.3.1": 1,
       "1.4.2.6": 1,
       "1.9.2.2": 1
-    }
+    },
+    "melothesia_signs": [
+      "Sagittarius (Бёдра / Печень)"
+    ]
   },
   "6.9.1.8": {
     "address": "6.9.1.8",
@@ -60731,7 +60843,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL / MODIF",
-    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72r3.28,&Lz:yfary)",
+    "description": "Фармацевтическое свойство или модификатор состояния сырья (Зодиак: f72r3.28,&Lz:yfary) | Мелотезия: Virgo (Живот / Кишечник)",
     "total_occurrences": 3,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -60767,7 +60879,10 @@
     },
     "right_neighbors": {
       "1.3.2.3": 1
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)"
+    ]
   },
   "6.4.2.1": {
     "address": "6.4.2.1",
@@ -65870,7 +65985,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL/ASTRO",
-    "description": "Свойство/астро-метка (Зодиак: f72r3.13,&Lz:ykolairol)",
+    "description": "Свойство/астро-метка (Зодиак: f72r3.13,&Lz:ykolairol) | Мелотезия: Virgo (Живот / Кишечник)",
     "total_occurrences": 2,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -65897,14 +66012,17 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.6.1.1": 1
-    }
+    },
+    "melothesia_signs": [
+      "Virgo (Живот / Кишечник)"
+    ]
   },
   "6.2.1.2": {
     "address": "6.2.1.2",
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL/ASTRO",
-    "description": "Свойство/астро-метка (Зодиак: f73r.5,@Cc:ypolcheey)",
+    "description": "Свойство/астро-метка (Зодиак: f73r.5,@Cc:ypolcheey) | Мелотезия: Capricorn (Колени / Суставы)",
     "total_occurrences": 2,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -65932,7 +66050,10 @@
     "right_neighbors": {
       "7.7.2.5": 1,
       "1.7.2.8": 1
-    }
+    },
+    "melothesia_signs": [
+      "Capricorn (Колени / Суставы)"
+    ]
   },
   "6.2.1.6": {
     "address": "6.2.1.6",
@@ -65977,7 +66098,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL/ASTRO",
-    "description": "Свойство/астро-метка (Зодиак: f73v.32,&Lz:ypal)",
+    "description": "Свойство/астро-метка (Зодиак: f73v.32,&Lz:ypal) | Мелотезия: Aquarius (Голени / Кровь)",
     "total_occurrences": 2,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -66008,7 +66129,10 @@
     },
     "right_neighbors": {
       "8.7.1.8": 1
-    }
+    },
+    "melothesia_signs": [
+      "Aquarius (Голени / Кровь)"
+    ]
   },
   "6.2.3.2": {
     "address": "6.2.3.2",
@@ -66845,7 +66969,7 @@
     "r1": 6,
     "confidence": "ANCHORED",
     "gloss_tag": "QUAL/ASTRO",
-    "description": "Свойство/астро-метка (Зодиак: f72v1.33,@Cc:yotoam)",
+    "description": "Свойство/астро-метка (Зодиак: f72v1.33,@Cc:yotoam) | Мелотезия: Sagittarius (Бёдра / Печень)",
     "total_occurrences": 2,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -66877,7 +67001,10 @@
     "right_neighbors": {
       "1.1.1.5": 1,
       "2.7.2.1": 1
-    }
+    },
+    "melothesia_signs": [
+      "Sagittarius (Бёдра / Печень)"
+    ]
   },
   "6.9.3.8": {
     "address": "6.9.3.8",
