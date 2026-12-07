@@ -1,65 +1,172 @@
-Обновлены файлы: docs/NOMENCLATOR_LEXICON.md, docs/voynich_decoded_corpus.txt, docs/voynich_decoded_corpus.jsonl
 
-================ КОНТРОЛЬНОЕ ЧТЕНИЕ [f103r] (С ОБОГАЩЁННЫМ СЛОВАРЁМ) ================
+================ СЛЕПОЙ ТЕСТ [f78r — БАЛЬНЕОЛОГИЯ (Купальни / Гидротерапия)] ================
 
-Строка 1,@P0 [НАЧАЛО РЕЦЕПТА]:
-  pchedal [1.5.2.8 | INIT / PRIMUM]  ->  shdy [1.3.2.6 | VERB / FAC-EST]  ->  ytechypchy [6.2.1.4 | SYMPT / MORBUS]  ->  otey [2.5.1.3 | FORM/PREP]  ->  lshey [7.6.1.5 | HERBA[f14r, f43v] ~ Black Salsify, Viper’s Grass]  ->  qoteey [3.7.3.4 | VERB / PRAEPARA]  ->  qotal [3.4.3.8 | VERB / APPLICA-DA]  ->  shedy [1.7.2.1 | TERM]  ->  yshdal [6.8.2.7 | QUAL / HUMOR]  ->  dain [5.4.2.8 | TERM / SANABITUR]  ->  okal [2.2.3.5 | VAS/FORM]  ->  daldy [5.5.3.4 | GOAL/CLAUSE]
+Строка 1,@Lt:
+  okchdldlo [2.2.3.4 | VAS/FORM (Банка: okar)]
 
-Строка 2,+P0:
-  dain [5.4.2.8 | TERM / SANABITUR]  ->  shek [1.6.2.8 | VERB / MISCE-ADDE]  ->  chdy [1.1.3.8 | VERB / FAC-EST]  ->  daloky [5.5.1.7 | GOAL/CLAUSE]  ->  opchedy [2.7.3.2 | FORM/PREP]  ->  peshol [1.3.2.2 | VERB / FAC-EST]  ->  chep [1.7.3.3 | VERB / FAC-EST]  ->  ar [1.7.1.7 | CONJ / ET]  ->  otchy [2.7.2.1 | VAS/FORM]  ->  sal [7.3.2.3 | SIMPLICIA ~ Comfrey]  ->  lkeey [7.9.3.2 | HERBA [f51r] ~ European Searocket]  ->  sar [7.5.3.1 | SIMPLICIA ~ Fern, Fiddle Head, Lady Fern]  ->  ain [1.9.1.5 | VERB / MISCE-ADDE]  ->  ok [2.2.3.4 | VAS/FORM]  ->  chedy [1.7.2.1 | TERM]
+Строка 2,@Lt:
+  okchdy [2.3.1.1 | FORM/PREP]
 
-Строка 3,+P0:
-  yshdain [6.9.3.4 | QUAL / HUMOR]  ->  sheek [1.6.2.8 | VERB / MISCE-ADDE]  ->  cheoty [1.7.1.8 | VERB / COQUE-INFUNDE]  ->  eeokal [1.7.1.8 | VERB / COQUE-INFUNDE]  ->  chedy [1.1.1.7 | VERB / TERE-CONTERE]  ->  chckhy [1.1.1.5 | INIT]  ->  or [2.7.3.7 | PREP / DE-EX]  ->  orol [2.8.2.2 | VAS/FORM]  ->  okaiin [2.6.1.8 | FORM/PREP]  ->  eeal [1.5.2.2 | INIT]  ->  ot [2.4.3.7 | VAS/FORM]  ->  kar [1.3.3.7 | VERB / FAC-EST]  ->  otar [2.7.1.5 | FORM/PREP]  ->  chal [1.6.1.2 | INIT]
-
-Строка 4,+P0 [КОНЕЦ <$>]:
-  ychedy [6.4.2.8 | QUAL / MODIF]  ->  qokedy [3.5.3.2 | VERB / TERE-CONTERE]  ->  okedy [2.6.2.2 | VAS/FORM]  ->  qokeey [3.4.1.3 | VERB / PRAEPARA]  ->  okey [2.4.1.3 | VAS/FORM]  ->  chdar [1.2.1.7 | VERB / FAC-EST]  ->  ol [2.1.1.5 | PREP / IN-CUM]  ->  loty [7.2.3.7 | HERBA[f7r, f35r, f42r] ~ Starflower]  ->  chedaraly [1.7.3.2 | VERB / FAC-EST]
-
-Строка 5,+P0 [НАЧАЛО РЕЦЕПТА]:
-  pocharal [8.7.1.5 | RUBRICA / DOSE]  ->  okedar [2.6.1.5 | VAS/FORM]  ->  shedy [1.6.1.6 | VERB / COQUE-INFUNDE]  ->  oteey [2.4.2.3 | VAS/FORM]  ->  qokey [3.6.2.1 | VERB / COQUE-INFUNDE]  ->  lkar [7.2.3.4 | HERBA[f48r, f66r] ~ Henbane]  ->  sheeky [1.6.3.5 | TERM]  ->  okalor [2.3.2.7 | FORM/PREP]  ->  shedy [1.8.2.4 | TERM]  ->  yt [6.2.1.1 | QUAL / HUMOR]  ->  rkar [7.8.2.3 | HERBA[f58r]]  ->  ota [2.4.1.7 | VAS/FORM]  ->  okdy [2.5.1.7 | FORM/PREP]
-
-Строка 6,+P0:
-  ocheey [2.7.1.8 | FORM/PREP]  ->  dain [5.2.2.2 | TERM / PROBATUM]  ->  shek [1.8.3.6 | VERB / COQUE-INFUNDE]  ->  okeedy [2.5.3.2 | FORM/PREP]  ->  okey [2.2.3.8 | VAS / AQUA]  ->  shedy [1.7.2.1 | TERM]  ->  qokealdy [3.6.2.3 | VERB / PRAEPARA]  ->  shcthy [1.6.1.6 | VERB / COQUE-INFUNDE]  ->  qotedy [3.5.1.4 | VERB / PRAEPARA]  ->  qoto [3.5.2.2 | VERB / PRAEPARA]  ->  ota [2.5.2.2 | FORM/PREP]  ->  san [7.6.3.6 | SIMPLICIA ~ Cloves]  ->  am [1.5.1.1 | VERB / COQUE-INFUNDE]
-
-Строка 7,+P0 [КОНЕЦ <$>]:
-  saiin [7.4.2.8 | SIMPLICIA ~ Healall]  ->  chey [1.9.1.3 | VERB / COQUE-INFUNDE]  ->  shs [1.1.2.1 | VERB / FAC-EST]  ->  olshedy [2.8.1.1 | FORM/PREP]  ->  qokeey [3.4.2.6 | VERB / COQUE-INFUNDE]  ->  okeeody [2.4.2.7 | VAS / UNGUENTUM]  ->  qoedy [3.2.2.5 | VERB_PREP]  ->  ol [2.6.3.4 | PREP / SUB-SUPER]  ->  shedy [1.8.1.1 | TERM]
-
-Строка 8,+P0 [НАЧАЛО РЕЦЕПТА]:
-  daroal [5.3.3.6 | GOAL/CLAUSE]  ->  okey [2.3.2.3 | FORM/PREP]  ->  chedy [1.8.2.4 | TERM]  ->  okey [2.5.3.1 | FORM/PREP]  ->  rain [7.3.2.6 | HERBA[f8v, f50r] ~ Comfrey]  ->  okechy [2.3.3.3 | FORM/PREP]  ->  qoisal [3.1.1.6 | VERB_PREP]  ->  qotar [3.8.1.8 | VERB / MISCE-ADDE]  ->  adchey [1.5.1.5 | VERB / FAC-EST]  ->  ofeeo [2.6.1.7 | FORM/PREP]  ->  lt [7.2.1.1 | SIMPLICIA]  ->  dy [5.4.2.6 | CONJ / UT-QUOD]  ->  olkechdy [2.2.3.1 | VAS/FORM]  ->  lo [7.3.3.6 | HERBA [f1v,f6v] ~ Deadly Nightshade, Belladonna]
-
-Строка 9,+P0:
-  oteeos [2.4.2.6 | VAS/FORM]  ->  ar [1.7.1.7 | CONJ / ET]  ->  cheal [1.9.3.3 | VERB / FAC-EST]  ->  okeey [2.2.1.8 | VAS/FORM]  ->  shey [1.7.1.8 | VERB / COQUE-INFUNDE]  ->  lkaiin [7.1.1.4 | HERBA[f22v, f24v, f54r, f66r] ~ Tulips]  ->  shey [1.9.2.6 | VERB / TERE-CONTERE]  ->  lkeor [7.8.2.3 | HERBA[f58r]]  ->  otaiin [2.5.1.2 | VAS/FORM]  ->  shedy [1.8.2.4 | TERM]  ->  otey [2.6.3.1 | VAS/FORM]  ->  dy [5.1.1.5 | PREP / CONTRA-AD]  ->  okeedaram [2.3.2.7 | FORM/PREP]
-
-Строка 10,+P0:
-  daiin [5.3.2.5 | TERM / VALET]  ->  ol [2.1.1.5 | PREP / IN-CUM]  ->  oain [2.6.3.7 | FORM/PREP]  ->  okeol [2.3.2.8 | FORM/PREP]  ->  chol [1.8.1.8 | VERB / APPLICA-DA]  ->  okam [2.5.3.5 | FORM/PREP]  ->  chety [1.6.3.5 | TERM]  ->  shedy [1.8.1.1 | TERM]  ->  otaiin [2.5.2.5 | FORM/PREP]  ->  shedy [1.9.2.7 | VERB / FAC-EST]  ->  teolshy [1.2.3.5 | VERB / COQUE-INFUNDE]  ->  oteedy [2.5.1.4 | VAS/FORM]  ->  sor [7.5.3.1 | SIMPLICIA ~ Fern, Fiddle Head, Lady Fern]  ->  ain [1.9.1.5 | VERB / MISCE-ADDE]
-
-Строка 11,+P0:
-  dar [5.1.1.5 | PREP / CONTRA-AD]  ->  oteey [2.5.1.3 | FORM/PREP]  ->  otain [2.6.1.5 | VAS/FORM]  ->  lolshedy [7.6.2.1 | HERBA[f34r, f48v] ~ Canadian Thistle]  ->  okain [2.2.3.7 | VAS/FORM]  ->  chey [1.7.1.8 | VERB / COQUE-INFUNDE]  ->  qorain [3.1.1.8 | VERB / COQUE-INFUNDE]  ->  shey [1.1.1.6 | TERM]  ->  otoy [2.3.2.8 | FORM/PREP]  ->  qokeol [3.4.3.3 | VERB / MISCE-ADDE]  ->  key [1.4.1.3 | VERB / TERE-CONTERE]  ->  dayky [5.4.3.2 | GOAL/CLAUSE]
-
-Строка 12,+P0 [КОНЕЦ <$>]:
-  oain [2.8.1.2 | FORM/PREP]  ->  shey [1.9.1.3 | VERB / COQUE-INFUNDE]  ->  shckhy [1.4.2.6 | VERB / TERE-CONTERE]  ->  oteey [2.3.3.8 | FORM/PREP]  ->  qokeol [3.4.3.3 | VERB / MISCE-ADDE]  ->  keedy [1.4.1.4 | VERB / COQUE-INFUNDE]  ->  shar [1.9.2.2 | VERB / FAC-EST]  ->  aiin [1.5.3.4 | VERB / MISCE-ADDE]  ->  otedy [2.5.1.4 | VAS/FORM]
-
-================ КОНТРОЛЬНОЕ ЧТЕНИЕ [f111v] (С ОБОГАЩЁННЫМ СЛОВАРЁМ) ================
-
-Строка 1,@P0 [НАЧАЛО РЕЦЕПТА]:
-  koshey [1.1.1.5 | INIT]  ->  qokal [3.5.1.3 | VERB / APPLICA-DA]  ->  chckheal [1.3.2.8 | VERB / FAC-EST]  ->  opcheodair [2.7.3.5 | FORM/PREP]  ->  alkain [7.7.3.6 | SIMPLICIA]  ->  sheokain [1.7.2.6 | VERB / FAC-EST]  ->  cheok [1.8.2.6 | VERB / FAC-EST]  ->  okeal [2.6.1.6 | FORM/PREP]  ->  shedy [1.6.1.6 | VERB / COQUE-INFUNDE]  ->  ralchy [7.4.1.2 | SIMPLICIA]
-
-Строка 2,+P0:
-  sheekeey [1.9.3.6 | VERB / COQUE-INFUNDE]  ->  cheol [1.6.2.2 | VERB / FAC-EST]  ->  keedy [1.2.2.1 | VERB / FAC-EST]  ->  qokair [3.6.1.5 | VERB / COQUE-INFUNDE]  ->  shecthy [1.1.1.6 | TERM]  ->  qokeol [3.3.3.8 | VERB / PRAEPARA]  ->  okechedy [2.3.3.4 | FORM/PREP]  ->  qokedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  qopchedy [3.8.3.5 | VERB_PREP]  ->  qokedam [3.3.3.7 | VERB / PRAEPARA]  ->  chy [1.7.1.8 | VERB / COQUE-INFUNDE]
-
-Строка 3,+P0:
-  dain [5.4.2.8 | TERM / SANABITUR]  ->  chedy [1.6.3.6 | VERB / FAC-EST]  ->  shedal [1.7.2.5 | VERB / COQUE-INFUNDE]  ->  otedy [2.5.2.7 | FORM/PREP]  ->  oteey [2.7.2.1 | VAS/FORM]  ->  chedy [1.6.1.6 | VERB / COQUE-INFUNDE]  ->  qokeey [3.4.2.6 | VERB / COQUE-INFUNDE]  ->  dain [5.3.2.5 | TERM / VALET]  ->  chcthar [1.6.1.2 | INIT]  ->  otar [2.3.3.4 | FORM/PREP]  ->  qotain [3.6.1.5 | VERB / COQUE-INFUNDE]  ->  otaim [2.6.1.2 | FORM/PREP]
+Строка 3,@P0 [НАЧАЛО АБЗАЦА]:
+  tshedor [1.3.2.4 | INIT]  ->  shedy [1.8.2.4 | TERM]  ->  qopchedy [3.9.2.5 | VERB / PRAEPARA]  ->  qokedy [3.3.2.4 | VERB / COQUE-INFUNDE]  ->  dy [5.2.1.8 | GOAL/CLAUSE (Банка: dag)]  ->  qokol [3.6.1.6 | VERB / COQUE-INFUNDE]  ->  oky [2.6.2.1 | VAS/FORM (Банка: orald)]
 
 Строка 4,+P0:
-  daiin [5.4.2.8 | TERM / SANABITUR]  ->  chey [1.6.3.5 | TERM]  ->  chokedair [1.7.1.4 | VERB / COQUE-INFUNDE]  ->  air [1.7.3.7 | VERB / FAC-EST]  ->  alo [7.6.1.4 | HERBA [f31r,f42v,f50r] ~ Fleabane, Blue Fleabane]  ->  lshedy [7.4.2.8 | SIMPLICIA ~ Healall]  ->  qotedy [3.5.2.7 | VERB / PRAEPARA]  ->  qokedar [3.5.3.5 | VERB / PRAEPARA]  ->  oteedy [2.7.2.2 | FORM/PREP]  ->  okedy [2.3.1.1 | FORM/PREP]  ->  chedy [1.7.2.1 | TERM]  ->  lkam [7.1.2.1 | HERBA[f41r] ~ Wild Marjoram]
+  qokeedy [3.5.1.7 | VERB / TERE-CONTERE]  ->  qokedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  shedy [1.9.2.7 | VERB / FAC-EST]  ->  tchedy [1.2.1.6 | VERB / FAC-EST]  ->  otar [2.4.3.7 | VAS/FORM (Банка: otor)]  ->  olkedy [2.5.1.7 | FORM/PREP]  ->  dam [5.3.3.6 | GOAL/CLAUSE]
 
 Строка 5,+P0:
-  qokeed [3.7.2.5 | VERB / TERE-CONTERE]  ->  aiin [1.5.3.4 | VERB / MISCE-ADDE]  ->  otedy [2.5.1.4 | VAS/FORM]  ->  qokedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  chedy [1.9.2.7 | VERB / FAC-EST]  ->  qokeey [3.3.2.3 | VERB / PRAEPARA]  ->  qokeedy [3.5.1.7 | VERB / TERE-CONTERE]  ->  qokeol [3.5.3.6 | VERB / PRAEPARA]  ->  shedy [1.9.2.7 | VERB / FAC-EST]  ->  qotedal [3.4.3.8 | VERB / APPLICA-DA]  ->  lol [7.3.3.6 | HERBA [f1v,f6v] ~ Deadly Nightshade, Belladonna]
+  qckhedy [4.5.1.7 | PRED/ACT]  ->  cheky [1.7.3.8 | TERM]  ->  dol [5.3.2.3 | PREP / CUM-IN (Банка: dy)]  ->  chedy [1.1.1.7 | VERB / TERE-CONTERE]  ->  qokedy [3.3.2.4 | VERB / COQUE-INFUNDE]  ->  qokain [3.5.1.5 | VERB / COQUE-INFUNDE]  ->  olkedy [2.5.1.7 | FORM/PREP]
 
 Строка 6,+P0:
-  okeeo [2.2.1.4 | VAS/FORM]  ->  okchor [2.3.3.7 | FORM/PREP]  ->  oteedy [2.6.1.7 | FORM/PREP]  ->  cheal [1.1.1.3 | VERB / TERE-CONTERE]  ->  qokeey [3.3.2.3 | VERB / PRAEPARA]  ->  lkeey [7.9.3.2 | HERBA [f51r] ~ European Searocket]  ->  chol [1.8.1.8 | VERB / APPLICA-DA]  ->  kaiin [1.4.2.5 | VERB / FAC-EST]  ->  oteedaiin [2.3.2.7 | FORM/PREP]  ->  as [1.6.2.3 | VERB / APPLICA-DA]  ->  alkeedym [7.1.3.6 | HERBA[f31v] ~ Valerian]
+  yteedy [6.3.2.8 | SYMPT / MORBUS (Зод: Scorpio)]  ->  qotal [3.7.1.6 | VERB / APPLICA-DA]  ->  dol [5.4.2.6 | CONJ / UT-QUOD (Банка: dar)]  ->  shedy [1.6.3.6 | VERB / FAC-EST]  ->  qokedar [3.5.1.2 | VERB / MISCE-ADDE]  ->  chcthey [1.5.1.3 | VERB / COQUE-INFUNDE (Банка: chtchy)]  ->  otor [2.7.1.5 | FORM/PREP]  ->  dor [5.1.1.5 | PREP / CONTRA-AD (Банка: daiiinc)]  ->  or [2.7.3.7 | PREP / DE-EX]
 
 Строка 7,+P0:
-  qokeechey [3.7.1.4 | VERB / MISCE-ADDE]  ->  qokaiin [3.4.1.2 | VERB / COQUE-INFUNDE]  ->  oteaiin [2.4.3.2 | FORM/PREP]  ->  fcheeo [1.6.2.7 | VERB / FAC-EST]  ->  kain [1.4.2.5 | VERB / FAC-EST]  ->  okeey [2.2.3.8 | VAS / AQUA]  ->  lcheedy [7.5.1.3 | HERBA [f45r] ~ Orach, Saltbush]  ->  otal [2.5.2.3 | FORM/PREP]  ->  kain [1.5.1.5 | VERB / FAC-EST]  ->  chedain [1.6.3.4 | VERB / FAC-EST]  ->  al [1.6.1.4 | INIT]
+  qokal [3.6.1.6 | VERB / COQUE-INFUNDE]  ->  otedy [2.7.2.2 | FORM/PREP]  ->  qokedy [3.4.1.4 | VERB / TERE-CONTERE]  ->  qokedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  dal [5.3.2.3 | PREP / CUM-IN (Банка: dy)]  ->  qokedy [3.7.2.5 | VERB / TERE-CONTERE]  ->  qokedy [3.5.1.7 | VERB / TERE-CONTERE]  ->  am [1.6.1.4 | INIT]
 
 Строка 8,+P0:
-  sho [1.8.2.7 | VERB / TERE-CONTERE]  ->  otchey [2.6.3.1 | VAS/FORM]  ->  cheol [1.6.3.2 | VERB / FAC-EST]  ->  kechy [1.2.3.8 | VERB / APPLICA-DA]  ->  chcthey [1.5.1.3 | VERB / COQUE-INFUNDE]  ->  okain [2.6.1.8 | FORM/PREP]  ->  ol [2.6.3.4 | PREP / SUB-SUPER]  ->  keey [1.2.1.8 | VERB / COQUE-INFUNDE]  ->  qokain [3.6.1.8 | VERB / COQUE-INFUNDE]  ->  checkhy [1.1.1.6 | TERM]  ->  chedar [1.6.2.1 | VERB / FAC-EST]  ->  am [1.6.1.4 | INIT]
+  dshedy [5.4.2.8 | TERM / SANABITUR]  ->  qokedy [3.6.3.5 | VERB / TERE-CONTERE]  ->  okar [2.2.3.4 | VAS/FORM (Банка: okar)]  ->  qokedy [3.5.1.7 | VERB / TERE-CONTERE]  ->  shedy [1.8.2.4 | TERM]  ->  ykedy [6.5.3.6 | SYMPT / MORBUS (Зод: Aquarius; Банка: yorain)]  ->  shedy [1.6.3.6 | VERB / FAC-EST]  ->  qoky [3.4.2.6 | VERB / COQUE-INFUNDE]
+
+Строка 9,+P0:
+  schedy [1.9.2.7 | VERB / FAC-EST]  ->  keedy [1.1.1.6 | TERM]  ->  qokedy [3.5.1.7 | VERB / TERE-CONTERE]  ->  chckhd [1.4.1.4 | VERB / COQUE-INFUNDE]  ->  qokain [3.7.2.3 | VERB / PRAEPARA]  ->  chedy [1.6.1.6 | VERB / COQUE-INFUNDE (Банка: cheody)]  ->  qotedy [3.5.2.7 | VERB / PRAEPARA]  ->  dy [5.3.2.3 | PREP / CUM-IN (Банка: dy)]
+
+Строка 10,+P0:
+  dshedy [5.2.2.2 | TERM / PROBATUM (Банка: dan)]  ->  deedy [5.2.2.5 | GOAL/CLAUSE]  ->  qokeedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  otedy [2.7.2.2 | FORM/PREP]  ->  otal [2.3.3.5 | FORM/PREP]  ->  tedy [1.4.1.1 | INIT]  ->  otey [2.6.1.6 | FORM/PREP]  ->  oloiin [2.1.1.8 | VAS/FORM (Банка: olaiin)]
+
+Строка 11,+P0:
+  qoky [3.4.1.3 | VERB / PRAEPARA]  ->  okeedy [2.4.1.4 | FORM/PREP]  ->  sheety [1.9.1.3 | VERB / COQUE-INFUNDE]  ->  qoteedy [3.7.3.5 | VERB / PRAEPARA]  ->  otey [2.3.3.8 | FORM/PREP]  ->  shckhedy [1.3.1.1 | VERB / MISCE-ADDE]  ->  sokol [7.1.3.2 | SIMPLICIA]  ->  or [2.1.1.5 | PREP / IN-CUM]
+
+Строка 12,+P0:
+  dor [5.1.1.5 | PREP / CONTRA-AD (Банка: daiiinc)]  ->  shekedy [1.7.3.1 | VERB / FAC-EST]  ->  qokol [3.5.2.6 | VERB / COQUE-INFUNDE]  ->  kechdy [1.4.3.7 | VERB / COQUE-INFUNDE]  ->  otedy [2.4.1.1 | VAS / PULVIS (Банка: osary)]  ->  ol [2.7.3.7 | PREP / DE-EX]  ->  tedy [1.5.1.4 | VERB / TERE-CONTERE]  ->  chckhedy [1.5.1.7 | INIT / RECIPE]
+
+Строка 13,+P0:
+  qokedy [3.5.1.7 | VERB / TERE-CONTERE]  ->  ol [2.9.1.2 | PREP / AD-PER (Банка: os)]  ->  kedy [1.5.1.7 | INIT / RECIPE]  ->  qokain [3.4.1.2 | VERB / COQUE-INFUNDE]  ->  okedy [2.4.1.4 | FORM/PREP]  ->  kedy [1.4.1.4 | VERB / COQUE-INFUNDE]  ->  tol [8.7.3.7 | RUBRICA/DOSE]  ->  dy [5.1.1.5 | PREP / CONTRA-AD (Банка: daiiinc)]  ->  qoteedy [3.6.1.7 | VERB / COQUE-INFUNDE]  ->  dy [5.3.2.3 | PREP / CUM-IN (Банка: dy)]
+
+Строка 14,+P0:
+  sor [7.3.2.3 | SIMPLICIA (Бот: Comfrey; Банка: saiino)]  ->  checkhy [1.7.2.8 | VERB / COQUE-INFUNDE]  ->  or [2.9.1.2 | PREP / AD-PER (Банка: os)]  ->  chckhdy [1.5.1.7 | INIT / RECIPE]  ->  dol [5.1.1.5 | PREP / CONTRA-AD (Банка: daiiinc)]  ->  kedy [1.3.1.1 | VERB / MISCE-ADDE]  ->  qokededy [3.6.1.2 | VERB / TERE-CONTERE]  ->  qokan [3.7.2.2 | VERB / TERE-CONTERE]  ->  ol [2.6.3.4 | PREP / SUB-SUPER]
+
+Строка 15,+P0:
+  dchckhedy [5.6.2.2 | GOAL/CLAUSE]  ->  qokchdy [3.5.1.7 | VERB / TERE-CONTERE]  ->  qokedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  okedy [2.6.2.2 | VAS/FORM (Банка: opchor)]  ->  dal [5.1.1.5 | PREP / CONTRA-AD (Банка: daiiinc)]  ->  or [2.7.3.7 | PREP / DE-EX]  ->  okeed [2.5.1.7 | FORM/PREP]  ->  olkain [2.6.1.8 | FORM/PREP]
+
+Строка 16,+P0:
+  qokol [3.3.3.8 | VERB / PRAEPARA]  ->  oted [2.5.1.4 | VAS/FORM (Банка: otdordy)]  ->  okain [2.5.1.5 | VAS/FORM (Банка: otoldy)]  ->  ched [1.9.2.7 | VERB / FAC-EST]  ->  ar [1.5.1.1 | VERB / COQUE-INFUNDE]  ->  alory [7.4.1.5 | HERBA[f40r, f48v] (Бот: Stork’s Bill, Filaree)]
+
+Строка 17,+P0:
+  soiin [7.6.3.6 | SIMPLICIA (Бот: Cloves)]  ->  kar [1.1.3.1 | INIT]  ->  kedy [1.3.1.1 | VERB / MISCE-ADDE]  ->  pche [1.5.3.7 | INIT / ITEM]  ->  tchdoltdy [1.2.3.6 | VERB / FAC-EST]
+
+Строка 18,+P0:
+  chedy [1.8.2.4 | TERM]  ->  qokain [3.6.3.3 | VERB / TERE-CONTERE]  ->  dar [5.1.1.5 | PREP / CONTRA-AD (Банка: daiiinc)]  ->  ar [1.6.1.4 | INIT]  ->  okain [2.5.1.5 | VAS/FORM (Банка: otoldy)]
+
+Строка 19,+P0:
+  ches [1.6.1.8 | TERM]  ->  aiin [1.6.3.7 | TERM]  ->  okeedy [2.5.1.7 | FORM/PREP]  ->  qokain [3.7.2.3 | VERB / PRAEPARA]  ->  chl [1.6.1.2 | INIT]
+
+Строка 20,+P0:
+  sol [7.4.2.6 | SIMPLICIA (Бот: Wild Marjoram)]  ->  shedy [1.9.1.4 | TERM]  ->  dalshdy [5.5.3.3 | GOAL/CLAUSE]  ->  qokychdy [3.3.2.4 | VERB / COQUE-INFUNDE]
+
+Строка 21,+P0:
+  lchedy [7.6.1.6 | HERBA[f66r]]  ->  qokain [3.6.3.3 | VERB / TERE-CONTERE]  ->  cheeky [1.6.3.5 | TERM]  ->  lokedy [7.4.1.3 | HERBA[f8r, f40v] (Бот: Green Pea)]
+
+Строка 22,+P0:
+  yched [6.6.3.6 | SYMPT / MORBUS]  ->  qokain [3.3.2.2 | VERB / PRAEPARA]  ->  daiin [5.2.2.2 | TERM / PROBATUM (Банка: dan)]  ->  chckhdy [1.4.1.4 | VERB / COQUE-INFUNDE]  ->  lr [7.6.3.4 | SIMPLICIA (Бот: Valerian)]
+
+Строка 23,+P0:
+  sain [7.3.2.5 | SIMPLICIA (Бот: Curly Dock)]  ->  sheor [1.7.2.4 | VERB / COQUE-INFUNDE]  ->  olkchdy [2.4.2.7 | VAS / UNGUENTUM (Банка: otoram)]  ->  roiin [7.6.3.7 | HERBA[f33r, f39v, f46r, f58r] (Бот: Bladder Campion)]  ->  okeedy [2.3.1.1 | FORM/PREP]
+
+Строка 24,+P0:
+  qokeedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  kedy [1.5.1.7 | INIT / RECIPE]  ->  qokeey [3.4.1.3 | VERB / PRAEPARA]  ->  qokedy [3.5.1.7 | VERB / TERE-CONTERE]  ->  olol [2.8.2.2 | VAS/FORM (Банка: orol)]
+
+Строка 25,+P0:
+  sokeedy [7.2.2.1 | SIMPLICIA]  ->  keol [1.1.2.2 | VERB / FAC-EST]  ->  lorain [7.4.1.1 | HERBA[f8v, f33v, f66r] (Бот: Comfrey)]  ->  olkeey [2.5.1.6 | FORM/PREP]  ->  raiin [7.6.3.7 | HERBA[f33r, f39v, f46r, f58r] (Бот: Bladder Campion)]
+
+Строка 26,+P0:
+  sol [7.3.2.3 | SIMPLICIA (Бот: Comfrey; Банка: saiino)]  ->  shey [1.7.3.8 | TERM]  ->  kary [1.3.3.6 | VERB / FAC-EST]  ->  or [2.1.1.5 | PREP / IN-CUM]  ->  shedy [1.6.3.6 | VERB / FAC-EST]  ->  qeedar [4.9.3.5 | PRED/ACT]  ->  ain [1.8.1.2 | VERB / MISCE-ADDE (Банка: ain)]  ->  anl [1.8.2.3 | VERB / COQUE-INFUNDE]
+
+Строка 27,+P0 [КОНЕЦ МЫСЛИ <$>]:
+  daiin [5.1.1.7 | TERM / FINIS]  ->  chckhal [1.2.3.5 | VERB / COQUE-INFUNDE]  ->  daiil [5.3.2.4 | GOAL/CLAUSE]  ->  aldy [7.1.3.8 | HERBA[f14r, f26v, f31r, f33r] (Бот: Black Salsify, Viper’s Grass)]
+
+Строка 28,+P0 [НАЧАЛО АБЗАЦА]:
+  orain [2.9.1.5 | FORM/PREP]  ->  ol [2.1.1.5 | PREP / IN-CUM]  ->  qokeedy [3.4.1.4 | VERB / TERE-CONTERE]  ->  kchol [1.2.3.5 | VERB / COQUE-INFUNDE]  ->  tchal [1.4.3.8 | VERB / FAC-EST]  ->  olkee [2.5.3.5 | FORM/PREP]  ->  yfchey [6.1.2.4 | QUAL/SYMPT]  ->  ofchedy [2.7.1.4 | FORM/PREP]  ->  taly [8.8.3.8 | RUBRICA/DOSE]
+
+Строка 29,+P0:
+  ssheky [1.6.3.5 | TERM]  ->  ol [2.7.3.7 | PREP / DE-EX]  ->  kedy [1.4.1.4 | VERB / COQUE-INFUNDE]  ->  chckhy [1.5.1.6 | VERB / COQUE-INFUNDE]  ->  dain [5.1.1.7 | TERM / FINIS]  ->  oty [2.5.1.3 | FORM/PREP]  ->  qokor [3.6.1.5 | VERB / COQUE-INFUNDE]  ->  oky [2.6.2.1 | VAS/FORM (Банка: orald)]  ->  dain [5.1.1.7 | TERM / FINIS]  ->  chy [1.7.3.8 | TERM]  ->  ol [2.9.1.2 | PREP / AD-PER (Банка: os)]
+
+Строка 30,+P0:
+  qokeedy [3.6.3.5 | VERB / TERE-CONTERE]  ->  qokey [3.4.1.3 | VERB / PRAEPARA]  ->  daiin [5.2.2.2 | TERM / PROBATUM (Банка: dan)]  ->  olkain [2.5.1.5 | VAS/FORM (Банка: otoldy)]  ->  dal [5.4.2.6 | CONJ / UT-QUOD (Банка: dar)]  ->  chedy [1.6.3.6 | VERB / FAC-EST]  ->  ololdal [2.7.1.8 | FORM/PREP]  ->  chchty [1.9.1.3 | VERB / COQUE-INFUNDE]  ->  tedy [1.5.2.7 | INIT / CONTRA (Банка: cpheor)]
+
+Строка 31,+P0:
+  solkeedy [7.9.3.3 | SIMPLICIA]  ->  sheckhy [1.9.1.3 | VERB / COQUE-INFUNDE]  ->  qokedy [3.6.3.5 | VERB / TERE-CONTERE]  ->  otal [2.3.3.5 | FORM/PREP]  ->  shedy [1.7.2.1 | TERM]  ->  otar [2.5.2.2 | FORM/PREP]  ->  olchedy [2.1.3.2 | FORM/PREP]  ->  cthdy [1.2.1.6 | VERB / FAC-EST]
+
+Строка 32,+P0:
+  qokedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  ckhdy [1.5.1.7 | INIT / RECIPE]  ->  qokain [3.4.1.2 | VERB / COQUE-INFUNDE]  ->  chedy [1.7.2.1 | TERM]  ->  dalky [5.7.3.7 | GOAL/CLAUSE (Банка: dytolg)]  ->  lkain [7.2.3.7 | HERBA[f7r, f35r, f42r] (Бот: Starflower)]  ->  ykeedy [6.2.2.5 | SYMPT / MORBUS (Зод: Sagittarius; Банка: ykyd)]  ->  okaly [2.3.2.5 | VAS/FORM (Банка: osain)]  ->  dy [5.3.2.3 | PREP / CUM-IN (Банка: dy)]
+
+Строка 33,+P0:
+  ytedy [6.3.2.8 | SYMPT / MORBUS (Зод: Scorpio)]  ->  daiin [5.3.2.5 | TERM / VALET]  ->  ykedy [6.5.3.6 | SYMPT / MORBUS (Зод: Aquarius; Банка: yorain)]  ->  olsheey [2.9.1.3 | FORM/PREP]  ->  qokeey [3.5.3.1 | VERB / COQUE-INFUNDE]  ->  okal [2.6.1.6 | FORM/PREP]  ->  ol [2.6.3.4 | PREP / SUB-SUPER]  ->  keedy [1.3.1.1 | VERB / MISCE-ADDE]  ->  dyky [5.8.2.7 | GOAL/CLAUSE]
+
+Строка 34,+P0:
+  dshedy [5.1.3.2 | GOAL/CLAUSE]  ->  qokeedy [3.4.2.7 | VERB / COQUE-INFUNDE]  ->  qopchedy [3.7.3.2 | VERB / PRAEPARA]  ->  qokaly [3.7.1.6 | VERB / APPLICA-DA]  ->  dar [5.1.1.5 | PREP / CONTRA-AD (Банка: daiiinc)]  ->  okaiin [2.4.1.2 | TERM (Банка: oldar)]  ->  keeal [1.3.2.8 | VERB / FAC-EST]  ->  am [1.8.2.2 | PART / HOC (Банка: aora)]
+
+Строка 35,+P0:
+  sain [7.4.2.8 | SIMPLICIA (Бот: Healall)]  ->  checkhy [1.8.3.3 | VERB / COQUE-INFUNDE (Банка: choeesy)]  ->  qokain [3.6.3.3 | VERB / TERE-CONTERE]  ->  cheeky [1.6.3.5 | TERM]  ->  daiin [5.2.2.2 | TERM / PROBATUM (Банка: dan)]  ->  daiin [5.4.2.8 | TERM / SANABITUR]  ->  tees [1.2.2.8 | VERB / APPLICA-DA]  ->  ol [2.7.3.7 | PREP / DE-EX]
+
+Строка 36,+P0:
+  qotchedy [3.5.1.4 | VERB / PRAEPARA]  ->  lchedy [7.5.1.3 | HERBA [f45r] (Бот: Orach, Saltbush)]  ->  lchedykedy [7.6.2.6 | HERBA[f34v] (Бот: Honesty, Money plant)]  ->  qolsaiin [3.6.2.3 | VERB / PRAEPARA]  ->  ckhain [1.1.1.4 | VERB / FAC-EST]  ->  or [2.7.3.7 | PREP / DE-EX]
+
+Строка 37,+P0:
+  osal [2.3.2.3 | FORM/PREP]  ->  ol [2.1.1.5 | PREP / IN-CUM]  ->  aiin [1.5.3.4 | VERB / MISCE-ADDE]  ->  shee [1.7.2.4 | VERB / COQUE-INFUNDE]  ->  aiin [1.8.1.2 | VERB / MISCE-ADDE (Банка: ain)]  ->  oly [2.1.1.5 | PREP / IN-CUM]
+
+Строка 38,+P0:
+  sar [7.4.2.6 | SIMPLICIA (Бот: Wild Marjoram)]  ->  aiin [1.8.1.2 | VERB / MISCE-ADDE (Банка: ain)]  ->  oteedy [2.7.2.2 | FORM/PREP]  ->  ol [2.6.3.4 | PREP / SUB-SUPER]  ->  aiin [1.6.3.7 | TERM]  ->  chedy [1.9.1.4 | TERM]
+
+Строка 39,+P0:
+  qotaiin [3.4.2.2 | VERB / PRAEPARA]  ->  qokaiin [3.5.1.5 | VERB / COQUE-INFUNDE]  ->  otedy [2.6.1.7 | FORM/PREP]  ->  keedy [1.4.2.7 | VERB / TERE-CONTERE]
+
+Строка 40,+P0:
+  shedy [1.7.2.1 | TERM]  ->  qol [3.1.1.5 | VERB / COQUE-INFUNDE]  ->  shedy [1.1.1.7 | VERB / TERE-CONTERE]  ->  qokaiin [3.3.2.2 | VERB / PRAEPARA]  ->  ol [2.7.3.7 | PREP / DE-EX]
+
+Строка 41,+P0:
+  ykain [6.2.2.3 | QUAL / MODIF]  ->  chdar [1.1.3.4 | VERB / MISCE-ADDE (Банка: koeeorain)]  ->  chedy [1.9.1.4 | TERM]  ->  qokain [3.6.3.3 | VERB / TERE-CONTERE]  ->  dy [5.1.1.5 | PREP / CONTRA-AD (Банка: daiiinc)]
+
+Строка 42,+P0:
+  dain [5.3.2.5 | TERM / VALET]  ->  chfaiin [1.8.1.5 | PRED/ACT]  ->  opaly [2.4.3.2 | FORM/PREP]  ->  kotaly [1.2.3.2 | VERB / FAC-EST]
+
+Строка 43,+P0 [КОНЕЦ МЫСЛИ <$>]:
+  lchedy [7.7.2.1 | HERBA[f58v] (Банка: salo)]  ->  pchedy [1.3.3.6 | VERB / FAC-EST]  ->  qokaiin [3.4.2.5 | VERB / COQUE-INFUNDE]  ->  dar [5.3.2.3 | PREP / CUM-IN (Банка: dy)]
+
+Строка 44,@Lt:
+  dar [5.2.1.8 | GOAL/CLAUSE (Банка: dag)]  ->  aloy [7.4.1.2 | SIMPLICIA]
+
+Строка 45,@Lt:
+  dchedaly [5.5.2.4 | GOAL/CLAUSE]
+
+Строка 46,@Lt:
+  otarodla [2.4.2.7 | VAS / UNGUENTUM (Банка: otoram)]  ->  yorory [6.7.2.5 | QUAL/SYMPT]
+
+Строка 47,@Lt:
+  okaral [2.2.2.5 | FORM/PREP]
+
+================ СЛЕПОЙ ТЕСТ [f48r — ТРАВНИК (Белена чёрная / Hyoscyamus niger)] ================
+
+Строка 1,@P0 [НАЧАЛО АБЗАЦА]:
+  pshdaiin [1.6.1.2 | INIT]  ->  ypchdy [6.3.3.6 | SYMPT / MORBUS]  ->  opchey [2.4.3.8 | VAS/FORM (Банка: otal)]  ->  dal [5.3.2.3 | PREP / CUM-IN (Банка: dy)]  ->  sheodaiin [1.9.2.5 | VERB / FAC-EST (Банка: chalsain)]  ->  sheokeol [1.6.1.2 | INIT]  ->  ykeeody [6.2.3.8 | ASTRO / TEMPUS]  ->  olaiin [2.9.1.5 | FORM/PREP]  ->  opaldy [2.8.2.3 | FORM/PREP]
+
+Строка 2,+P0:
+  daiin [5.2.2.2 | TERM / PROBATUM (Банка: dan)]  ->  yteeol [6.4.1.6 | SYMPT / MORBUS (Зод: Cancer)]  ->  cheody [1.9.2.7 | VERB / FAC-EST]  ->  kechodshey [1.1.3.5 | VERB / COQUE-INFUNDE]  ->  qotedy [3.6.1.7 | VERB / COQUE-INFUNDE]  ->  chtaiin [1.5.1.2 | VERB / FAC-EST]  ->  otchdy [2.7.2.2 | FORM/PREP]  ->  tedain [1.2.2.4 | VERB / APPLICA-DA]  ->  okain [2.4.1.2 | TERM (Банка: oldar)]  ->  ckhy [1.4.1.3 | VERB / TERE-CONTERE]
+
+Строка 3,+P0:
+  sheody [1.6.2.6 | VERB / COQUE-INFUNDE]  ->  she [1.7.2.4 | VERB / COQUE-INFUNDE]  ->  teoteey [1.4.3.3 | VERB / MISCE-ADDE]  ->  oteodaiin [2.6.2.8 | FORM/PREP]  ->  ody [2.1.1.8 | VAS/FORM (Банка: olaiin)]  ->  qoteo [3.5.3.2 | VERB / TERE-CONTERE]  ->  kedy [1.3.2.4 | INIT]  ->  dol [5.4.2.6 | CONJ / UT-QUOD (Банка: dar)]  ->  odal [2.1.3.5 | FORM/PREP]  ->  qotar [3.5.2.2 | VERB / PRAEPARA]  ->  opchety [2.6.3.6 | FORM/PREP]  ->  ldy [7.1.1.8 | SIMPLICIA (Бот: Tassel Flower)]
+
+Строка 4,+P0:
+  tolkeol [8.1.3.2 | RUBRICA/DOSE]  ->  dain [5.3.2.5 | TERM / VALET]  ->  otaiin [2.7.1.8 | FORM/PREP]  ->  ykeedy [6.2.2.5 | SYMPT / MORBUS (Зод: Sagittarius; Банка: ykyd)]  ->  chet [1.7.3.3 | VERB / FAC-EST]  ->  ytedy [6.4.3.3 | SYMPT / MORBUS]  ->  tedy [1.6.1.7 | VERB / FAC-EST]  ->  qokdy [3.4.1.4 | VERB / TERE-CONTERE]  ->  tshdy [1.4.1.1 | INIT]  ->  chetedy [1.9.1.4 | TERM]  ->  ctheety [1.6.1.6 | VERB / COQUE-INFUNDE (Банка: cheody)]
+
+Строка 5,+P0:
+  yteey [6.3.1.3 | SYMPT / MORBUS (Зод: Capricorn)]  ->  teol [1.4.2.8 | VERB / FAC-EST]  ->  okeody [2.5.3.2 | FORM/PREP]  ->  cheockhy [1.6.2.5 | VERB / FAC-EST]  ->  olsheey [2.9.1.3 | FORM/PREP]  ->  qoekaiin [3.9.3.8 | VERB_PREP]  ->  octhey [2.7.2.1 | VAS/FORM (Банка: opchyt)]  ->  cholkar [1.6.2.1 | VERB / FAC-EST]  ->  aiin [1.6.3.7 | TERM]  ->  cthar [1.4.3.7 | VERB / COQUE-INFUNDE]  ->  od [2.1.1.5 | PREP / IN-CUM]
+
+Строка 6,+P0:
+  alshey [7.5.3.2 | HERBA[f41r, f48r] (Бот: Wild Marjoram)]  ->  lkeedy [7.1.1.6 | HERBA[f48r] (Бот: Henbane)]  ->  ytchedy [6.6.1.6 | QUAL / MODIF]  ->  qokedy [3.3.2.4 | VERB / COQUE-INFUNDE]  ->  lotal [7.3.3.7 | HERBA[f8v, f25r, f48r, f66r] (Бот: Comfrey; Банка: ralol)]  ->  qotol [3.7.1.6 | VERB / APPLICA-DA]  ->  otal [2.7.1.6 | VAS/FORM (Банка: opcheedey)]  ->  ched [1.6.1.6 | VERB / COQUE-INFUNDE (Банка: cheody)]  ->  key [1.2.3.8 | VERB / APPLICA-DA]  ->  ykeey [6.4.1.6 | SYMPT / MORBUS (Зод: Cancer)]  ->  daldy [5.8.3.2 | GOAL/CLAUSE]
+
+Строка 7,+P0:
+  tocthy [8.2.3.5 | RUBRICA/DOSE]  ->  qokeol [3.5.3.6 | VERB / PRAEPARA]  ->  yteedy [6.5.3.6 | SYMPT / MORBUS (Зод: Aquarius; Банка: yorain)]  ->  lolkeol [7.2.3.4 | HERBA[f48r, f66r] (Бот: Henbane)]  ->  otolches [2.4.2.6 | VAS/FORM (Банка: osal)]  ->  al [1.7.1.7 | CONJ / ET (Банка: am)]  ->  ar [1.8.2.2 | PART / HOC (Банка: aora)]  ->  ykeeodam [6.1.2.8 | SYMPT / MORBUS]  ->  okedy [2.4.1.4 | FORM/PREP]  ->  okam [2.4.2.2 | VAS/FORM (Банка: otorain)]
+
+Строка 8,+Pr:
+  otchdain [2.5.1.2 | VAS/FORM (Банка: olkor)]  ->  shol [1.8.1.8 | VERB / APPLICA-DA]  ->  oteol [2.7.1.6 | VAS/FORM (Банка: opcheedey)]  ->  oteoly [2.3.2.2 | FORM/PREP]  ->  ykeey [6.3.1.3 | SYMPT / MORBUS (Зод: Capricorn)]  ->  dam [5.2.3.3 | GOAL/CLAUSE]  ->  dr [5.4.2.6 | CONJ / UT-QUOD (Банка: dar)]
+
+Строка 9,+Pc [КОНЕЦ МЫСЛИ <$>]:
+  yteched [6.3.1.8 | QUAL / MODIF (Банка: yteold)]  ->  ar [1.7.1.7 | CONJ / ET (Банка: am)]  ->  olkey [2.6.2.1 | VAS/FORM (Банка: orald)]  ->  okeoam [2.2.1.4 | VAS/FORM (Банка: okolo)]
