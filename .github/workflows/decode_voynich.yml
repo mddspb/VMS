@@ -29,7 +29,8 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-            python blind_test_balneo_herbal.py | tee docs/last_experiment.txt
+          python analyze_r4_and_r8_measures.py| tee docs/last_experiment.txt
+          # python blind_test_balneo_herbal.py | tee docs/last_experiment.txt
           # python map_zodiac_melothesia.py | tee docs/last_experiment.txt
           # python explore_balneo_and_zodiac.py | tee docs/last_experiment.txt
           # ####python rebuild_lexicon_and_read_recipes.py | tee docs/last_experiment.txt
