@@ -1,163 +1,121 @@
-=== ПОЛНЫЙ ПОСТРОЧНЫЙ РАЗБОР РОЗЕТТСКОГО ЛИСТА [f39v] ===
+Выгрузка всего корпуса завершена:
+  - docs/voynich_decoded_corpus.txt (5146 строк, 36525 декодированных токенов)
+  - docs/voynich_decoded_corpus.jsonl
 
---- Строка 1,@P0 [НАЧАЛО АБЗАЦА] ---
-  pdair        -> [1.5.1.7] | INIT / RECIPE          | Рец: 31x | Зачин рецепта/раздела («Возьми» / Recipe)
-  chdy         -> [1.3.2.6] | PRED/ACT               | Рец:  8x | Базовый глагол действия или предикативная связка
-  fdykain      -> [1.4.1.3] | PRED/ACT               | Рец: 29x | Базовый глагол действия или предикативная связка
-  or           -> [2.7.3.7] | PREP / DE-EX           | Рец: 63x | Предлог извлечения («из / от» / de, ex)
-  air          -> [1.7.3.7] | PRED/ACT               | Рец: 27x | Базовый глагол действия или предикативная связка
-  sheykaiiin   -> [1.9.3.5] | PRED/ACT               | Рец: 30x | Базовый глагол действия или предикативная связка
-  ofchy        -> [2.5.1.8] | FORM/PREP              | Рец:  5x | Аптекарская основа или связочный предлог
-  kar          -> [1.2.3.4] | PRED/ACT               | Рец:  8x | Базовый глагол действия или предикативная связка
-  or           -> [2.9.1.2] | PREP / AD-PER          | Рец: 63x | Предлог направления/способа («к / через» / ad, per) | Банки: f102v2.29,@Lf:os
-  aiin         -> [1.9.1.5] | PRED/ACT               | Рец: 95x | Базовый глагол действия или предикативная связка
-  dolky        -> [5.6.2.1] | GOAL/CLAUSE            | Рец:  0x | Целевой предлог или финальный предикат результата
-  sh           -> [1.6.3.4] | PRED/ACT               | Рец: 26x | Базовый глагол действия или предикативная связка
-  dy           -> [5.3.2.3] | PREP / CUM-IN          | Рец: 28x | Инструментальный предлог («с / в» / cum, in) | Банки: f89r2.10,@Lf:dy
+================ СЛЕПОЙ ТЕСТ: ЛИСТ [f1r] ================
 
---- Строка 2,+P0 ---
-  sor          -> [7.3.2.3] | SIMPLICIA              | Рец: 28x | Растительное сырьё / часть растения (трава, корень, лист) | Банки: f99v.18,@Lf:saiino, f100r.5,@Lf:sar
-  shy          -> [1.7.3.8] | TERM                   | Рец: 58x | Финальный маркер клаузулы (завершает 6 абзацев)
-  kar          -> [1.3.1.7] | PRED/ACT               | Рец: 13x | Базовый глагол действия или предикативная связка
-  chol         -> [1.9.2.3] | PRED/ACT               | Рец: 14x | Базовый глагол действия или предикативная связка
-  qoty         -> [3.4.2.3] | VERB_PREP              | Рец: 12x | Глагол приготовления/обработки сырья (класс qok-)
-  kchdy        -> [1.3.1.1] | PRED/ACT               | Рец: 12x | Базовый глагол действия или предикативная связка
-  olky         -> [2.5.1.6] | FORM/PREP              | Рец: 45x | Аптекарская основа или связочный предлог
-  dar          -> [5.4.2.6] | CONJ / UT-QUOD         | Рец: 43x | Целевой союз («чтобы / так что» / ut, quod) | Банки: f99r.35,@Lf:dar
-  chdy         -> [1.9.3.5] | PRED/ACT               | Рец: 30x | Базовый глагол действия или предикативная связка
-  ykar         -> [6.2.3.3] | QUAL/ASTRO             | Рец:  8x | Свойство/астро-метка (Зодиак: f67r2.61,&Ls:ytokar, f69r.10,&L0:ytal) | Банки: f89r2.33,@Lf:ytarem, f101v.4,@Lf:ytal
-  olkedaiin    -> [2.4.3.5] | VAS/FORM               | Рец:  5x | Аптекарский сосуд/форма (этикетки: f99v.6,@Lf:otaly) | Банки: f99v.6,@Lf:otaly
-  ody          -> [2.4.3.1] | VAS/FORM               | Рец:  2x | Аптекарский сосуд/форма (этикетки: f99v.4,@Lf:oldy, f99v.7,@Lf:olsy) | Банки: f99v.4,@Lf:oldy, f99v.7,@Lf:olsy
-  dy           -> [5.1.1.5] | PREP / CONTRA-AD       | Рец: 37x | Целевой предлог («против / для» / contra, ad) | Банки: f99v.16,@Lf:daiiinc, f102r2.15,+Lc:dch
+Строка 1,@P0 [НАЧАЛО АБЗАЦА]:
+  fachys [1.7.3.1] (PRED/ACT)  |  ykal [6.1.2.8] (QUAL/ASTRO)  |  ar [1.6.1.4] (INIT)  |  ataiin [1.7.2.2] (PRED/ACT)  |  shol [1.1.1.3] (PRED/ACT)  |  shory [1.6.1.8] (TERM)  |  cthres [1.3.2.3] (PRED/ACT)  |  kor [1.5.1.2] (PRED/ACT)  |  sholdy [1.6.1.7] (PRED/ACT)
 
---- Строка 3,+P0 ---
-  daiin        -> [5.3.2.5] | TERM / VALET           | Рец: 55x | Финальная формула («помогает / действует» / valet)
-  chor         -> [1.1.1.2] | INIT                   | Рец: 29x | Инициатор абзаца/рецепта (начинает 6 абзацев) | Банки: f99v.44,@Lf:koleearol
-  okain        -> [2.2.1.7] | VAS / EXTRACTUM        | Рец: 23x | Аптекарский сосуд/препарат (банки f88v.14, f89r2.29) | Банки: f88v.14,@Lf:okaiin, f89r2.29,@Lc:okain
-  okaii        -> [2.3.3.7] | FORM/PREP              | Рец: 43x | Аптекарская основа или связочный предлог
-  fchody       -> [1.6.2.4] | PRED/ACT               | Рец: 29x | Базовый глагол действия или предикативная связка
-  saiin        -> [7.6.3.6] | SIMPLICIA              | Рец: 28x | Растительное сырьё / часть растения (трава, корень, лист)
-  or           -> [2.6.3.4] | PREP / SUB-SUPER       | Рец: 56x | Предлог положения («под / над» / sub, super)
-  aiin         -> [1.6.3.7] | TERM                   | Рец: 76x | Финальный маркер клаузулы (завершает 5 абзацев)
-  qokaiin      -> [3.6.1.8] | VERB_PREP              | Рец: 35x | Глагол приготовления/обработки сырья (класс qok-)
-  ytodaiin     -> [6.5.1.4] | QUAL/SYMPT             | Рец:  1x | Качество сырья, симптом или анатомический термин
-  okam         -> [2.2.1.4] | VAS/FORM               | Рец: 19x | Аптекарский сосуд/форма (этикетки: f99r.12,@Lf:okolo, f99v.29,@Lf:okeodor) | Банки: f99r.12,@Lf:okolo, f99v.29,@Lf:okeodor
+Строка 2,+P0:
+  sory [7.8.1.5] (HERBA[f1r, f48v])  |  ckhar [1.4.2.2] (PRED/ACT)  |  or [2.6.3.4] (PREP / SUB-SUPER)  |  kair [1.3.3.7] (PRED/ACT)  |  chtaiin [1.6.1.5] (TERM)  |  shar [1.6.1.1] (PRED/ACT)  |  ase [1.6.1.4] (INIT)  |  cthar [1.4.3.7] (PRED/ACT)  |  cthar [1.2.3.1] (PRED/ACT)  |  dan [5.1.1.7] (TERM / FINIS)
 
---- Строка 4,+P0 ---
-  okeey        -> [2.2.3.8] | VAS / AQUA             | Рец: 53x | Аптекарский сосуд/жидкость (банки f99r.4, f99v.26) | Банки: f99r.4,@Lf:oky, f99v.26,@Lf:okechy
-  chody        -> [1.7.3.1] | PRED/ACT               | Рец: 13x | Базовый глагол действия или предикативная связка
-  cheor        -> [1.8.2.7] | PRED/ACT               | Рец: 55x | Базовый глагол действия или предикативная связка | Банки: f100r.1,@Lf:chosaro
-  aiin         -> [1.9.1.5] | PRED/ACT               | Рец: 95x | Базовый глагол действия или предикативная связка
-  okody        -> [2.2.2.1] | VAS/FORM               | Рец: 23x | Аптекарский сосуд/форма (этикетки: f99v.14,@Lc:okoldody, f102v2.10,@Lf:okody) | Банки: f99v.14,@Lc:okoldody, f102v2.10,@Lf:okody
-  chodal       -> [1.7.2.5] | PRED/ACT               | Рец: 19x | Базовый глагол действия или предикативная связка
-  ykedy        -> [6.4.3.3] | QUAL/SYMPT             | Рец:  6x | Качество сырья, симптом или анатомический термин
-  qokedy       -> [3.7.2.5] | VERB_PREP              | Рец: 46x | Глагол приготовления/обработки сырья (класс qok-)
-  dal          -> [5.1.1.5] | PREP / CONTRA-AD       | Рец: 37x | Целевой предлог («против / для» / contra, ad) | Банки: f99v.16,@Lf:daiiinc, f102r2.15,+Lc:dch
-  aiin         -> [1.6.3.7] | TERM                   | Рец: 76x | Финальный маркер клаузулы (завершает 5 абзацев)
-  shky         -> [1.4.1.3] | PRED/ACT               | Рец: 29x | Базовый глагол действия или предикативная связка
+Строка 3,+P0:
+  syaiir [1.1.3.4] (PRED/ACT)  |  sheky [1.8.3.3] (PRED/ACT)  |  or [2.1.1.5] (PREP / IN-CUM)  |  ykaiin [6.2.2.3] (QUAL/SYMPT)  |  shod [1.7.2.1] (TERM)  |  cthoary [1.4.3.6] (PRED/ACT)  |  cthes [1.6.2.1] (PRED/ACT)  |  daraiin [5.3.2.8] (GOAL/CLAUSE)  |  sy [1.1.3.8] (PRED/ACT)
 
---- Строка 5,+P0 ---
-  ytedykor     -> [6.3.1.3] | QUAL/ASTRO             | Рец:  9x | Свойство/астро-метка (Зодиак: f69r.13,&L0:ytey, f69r.14,&L0:yteey)
-  or           -> [2.9.1.2] | PREP / AD-PER          | Рец: 63x | Предлог направления/способа («к / через» / ad, per) | Банки: f102v2.29,@Lf:os
-  sheky        -> [1.9.3.6] | PRED/ACT               | Рец: 43x | Базовый глагол действия или предикативная связка
-  kain         -> [1.1.1.4] | PRED/ACT               | Рец: 19x | Базовый глагол действия или предикативная связка
-  otar         -> [2.4.3.7] | VAS/FORM               | Рец: 26x | Аптекарский сосуд/форма (этикетки: f88r.24,@Lf:otor, f88v.4,@Lf:otar) | Банки: f88r.24,@Lf:otor, f88v.4,@Lf:otar
-  or           -> [2.9.1.2] | PREP / AD-PER          | Рец: 63x | Предлог направления/способа («к / через» / ad, per) | Банки: f102v2.29,@Lf:os
-  aiin         -> [1.9.1.5] | PRED/ACT               | Рец: 95x | Базовый глагол действия или предикативная связка
-  okaiin       -> [2.2.3.7] | VAS/FORM               | Рец: 33x | Аптекарский сосуд/форма (этикетки: f89r1.14,@Lf:okaiin) | Банки: f89r1.14,@Lf:okaiin
-  ckhol        -> [1.2.3.5] | PRED/ACT               | Рец: 14x | Базовый глагол действия или предикативная связка
-  ol           -> [2.9.1.2] | PREP / AD-PER          | Рец: 63x | Предлог направления/способа («к / через» / ad, per) | Банки: f102v2.29,@Lf:os
-  kor          -> [1.5.1.2] | PRED/ACT               | Рец: 10x | Базовый глагол действия или предикативная связка
-  oto          -> [2.3.1.4] | FORM/PREP              | Рец: 16x | Аптекарская основа или связочный предлог
-  ofchy        -> [2.6.2.3] | FORM/PREP              | Рец:  3x | Аптекарская основа или связочный предлог
+Строка 4,+P0:
+  soiin [7.6.3.6] (SIMPLICIA)  |  oteey [2.3.3.8] (FORM/PREP)  |  oteos [2.4.2.6] (VAS/FORM)  |  roloty [7.5.1.5] (HERBA[f1r, f40v])  |  cthiar [1.6.1.2] (INIT)  |  daiin [5.1.1.7] (TERM / FINIS)  |  okaiin [2.4.1.2] (TERM)  |  or [2.9.1.2] (PREP / AD-PER)  |  okan [2.6.1.7] (FORM/PREP)
 
---- Строка 6,+P0 [КОНЕЦ МЫСЛИ <$>] ---
-  lkedy        -> [7.3.1.1] | HERBA [f39v]           | Рец: 17x | Растение / корень с листа f39v
-  okchey       -> [2.2.3.8] | VAS / AQUA             | Рец: 53x | Аптекарский сосуд/жидкость (банки f99r.4, f99v.26) | Банки: f99r.4,@Lf:oky, f99v.26,@Lf:okechy
-  shor         -> [1.7.1.4] | PRED/ACT               | Рец: 33x | Базовый глагол действия или предикативная связка | Банки: f89v2.6,@Lf:chokam
-  qoykam       -> [3.1.1.5] | VERB_PREP              | Рец: 13x | Глагол приготовления/обработки сырья (класс qok-)
-  cho          -> [1.9.2.2] | PRED/ACT               | Рец: 38x | Базовый глагол действия или предикативная связка
-  ckhy         -> [1.1.1.5] | INIT                   | Рец: 26x | Инициатор абзаца/рецепта (начинает 7 абзацев)
-  or           -> [2.7.3.7] | PREP / DE-EX           | Рец: 63x | Предлог извлечения («из / от» / de, ex)
-  aly          -> [7.5.3.1] | SIMPLICIA              | Рец: 27x | Растительное сырьё / часть растения (трава, корень, лист)
-  shody        -> [1.9.2.7] | PRED/ACT               | Рец: 91x | Базовый глагол действия или предикативная связка
+Строка 5,+P0:
+  sair [7.3.2.3] (SIMPLICIA)  |  chear [1.8.2.7] (PRED/ACT)  |  cthaiin [1.5.2.5] (PRED/ACT)  |  cphar [1.3.3.1] (PRED/ACT)  |  cfhaiin [1.5.1.7] (INIT / RECIPE)
 
---- Строка 7,+P0 [НАЧАЛО АБЗАЦА] ---
-  pardy        -> [1.5.2.4] | INIT / DEINDE          | Рец: 18x | Зачин шага («Затем возьми» / Deinde)
-  shedy        -> [1.1.1.7] | PRED/ACT               | Рец: 58x | Базовый глагол действия или предикативная связка
-  qokar        -> [3.3.1.7] | VERB_PREP              | Рец: 17x | Глагол приготовления/обработки сырья (класс qok-)
-  sheedy       -> [1.7.2.1] | TERM                   | Рец: 74x | Финальный маркер клаузулы (завершает 5 абзацев)
-  oralyolaiir  -> [2.8.2.2] | VAS/FORM               | Рец: 21x | Аптекарский сосуд/форма (этикетки: f100r.18,@Lf:orol, f101v.12,@Lf:oraram) | Банки: f100r.18,@Lf:orol, f101v.12,@Lf:oraram
-  okar         -> [2.6.1.5] | VAS/FORM               | Рец: 37x | Аптекарский сосуд/форма (этикетки: f102v2.9,@Lf:ok) | Банки: f102v2.9,@Lf:ok
-  ar           -> [1.5.1.1] | PRED/ACT               | Рец: 74x | Базовый глагол действия или предикативная связка
+Строка 6,=Pt [КОНЕЦ МЫСЛИ <$>]:
+  ydaraishy [6.8.2.2] (QUAL/SYMPT)
 
---- Строка 8,+P0 ---
-  oar          -> [2.7.1.7] | TERM                   | Рец: 18x | Финальный маркер клаузулы (завершает 7 абзацев) | Банки: f100r.6,@Lf:oraro, f102v2.3,@Lf:oror
-  aiin         -> [1.8.1.2] | PRED/ACT               | Рец: 58x | Базовый глагол действия или предикативная связка | Банки: f99r.7,+Lf:ain
-  olkaiin      -> [2.6.1.8] | FORM/PREP              | Рец: 41x | Аптекарская основа или связочный предлог
-  olky         -> [2.2.3.8] | VAS / AQUA             | Рец: 53x | Аптекарский сосуд/жидкость (банки f99r.4, f99v.26) | Банки: f99r.4,@Lf:oky, f99v.26,@Lf:okechy
-  dar          -> [5.2.1.8] | GOAL/CLAUSE            | Рец: 29x | Целевой предлог или финальный предикат результата | Банки: f102r2.13,@Lc:dag
-  aldshek      -> [7.9.3.8] | HERBA[f39v]            | Рец:  0x | Узкий растительный якорь (Травник: f39v)
-  chek         -> [1.1.1.1] | INIT                   | Рец: 27x | Инициатор абзаца/рецепта (начинает 14 абзацев)
-  qokchy       -> [3.3.2.3] | VERB_PREP              | Рец: 38x | Глагол приготовления/обработки сырья (класс qok-)
-  dar          -> [5.2.1.8] | GOAL/CLAUSE            | Рец: 29x | Целевой предлог или финальный предикат результата | Банки: f102r2.13,@Lc:dag
-  ain          -> [1.8.1.2] | PRED/ACT               | Рец: 58x | Базовый глагол действия или предикативная связка | Банки: f99r.7,+Lf:ain
+Строка 7,*P0 [НАЧАЛО АБЗАЦА]:
+  odar [2.2.3.7] (VAS/FORM)  |  shol [1.8.3.8] (PRED/ACT)  |  cphoy [1.6.2.6] (PRED/ACT)  |  oydar [2.6.3.4] (PREP / SUB-SUPER)  |  sh [1.6.3.4] (PRED/ACT)  |  cfhoaiin [1.6.3.2] (PRED/ACT)  |  shodary [1.1.1.1] (INIT)
 
---- Строка 9,+P0 ---
-  tar          -> [8.5.3.1] | RUBRICA / NOTA         | Рец: 21x | Рубрикатор / Примечание («Заметь» / Nota) | Банки: f102v2.16,@Lf:tod
-  aiin         -> [1.8.1.2] | PRED/ACT               | Рец: 58x | Базовый глагол действия или предикативная связка | Банки: f99r.7,+Lf:ain
-  dal          -> [5.4.2.6] | CONJ / UT-QUOD         | Рец: 43x | Целевой союз («чтобы / так что» / ut, quod) | Банки: f99r.35,@Lf:dar
-  ar           -> [1.5.1.1] | PRED/ACT               | Рец: 74x | Базовый глагол действия или предикативная связка
-  ain          -> [1.6.3.7] | TERM                   | Рец: 76x | Финальный маркер клаузулы (завершает 5 абзацев)
-  cheor        -> [1.8.2.7] | PRED/ACT               | Рец: 55x | Базовый глагол действия или предикативная связка | Банки: f100r.1,@Lf:chosaro
-  ydamshody    -> [6.9.1.6] | QUAL/SYMPT             | Рец:  0x | Качество сырья, симптом или анатомический термин
-  okal         -> [2.2.1.5] | VAS/FORM               | Рец:  6x | Аптекарский сосуд/форма (этикетки: f88r.15,@Lf:okol, f101v.10,@Lf:okol) | Банки: f88r.15,@Lf:okol, f101v.10,@Lf:okol
-  shd          -> [1.1.1.4] | PRED/ACT               | Рец: 19x | Базовый глагол действия или предикативная связка
-  kshy         -> [1.4.2.6] | PRED/ACT               | Рец: 10x | Базовый глагол действия или предикативная связка
-  or           -> [2.6.3.4] | PREP / SUB-SUPER       | Рец: 56x | Предлог положения («под / над» / sub, super)
+Строка 8,+P0:
+  yshey [6.4.2.7] (QUAL/SYMPT)  |  shody [1.8.2.4] (TERM)  |  okchoy [2.6.1.1] (FORM/PREP)  |  otchol [2.3.3.5] (FORM/PREP)  |  chocthy [1.7.2.8] (PRED/ACT)  |  os [2.9.1.2] (PREP / AD-PER)  |  chy [1.1.1.6] (TERM)  |  dain [5.1.1.7] (TERM / FINIS)  |  chor [1.7.3.4] (PRED/ACT)  |  kos [1.3.3.6] (PRED/ACT)
 
---- Строка 10,+P0 ---
-  dar          -> [5.2.1.8] | GOAL/CLAUSE            | Рец: 29x | Целевой предлог или финальный предикат результата | Банки: f102r2.13,@Lc:dag
-  ar           -> [1.7.1.7] | CONJ / ET              | Рец: 95x | Соединительный союз («и / а также» / et, ac) | Банки: f88r.24,@Lf:am
-  ykar         -> [6.5.1.1] | QUAL/ASTRO             | Рец:  7x | Свойство/астро-метка (Зодиак: f69v.2,@Cc:ykar, f71r.1,@Cc:yko)
-  or           -> [2.6.3.4] | PREP / SUB-SUPER       | Рец: 56x | Предлог положения («под / над» / sub, super)
-  yky          -> [6.3.2.3] | QUAL/SYMPT             | Рец:  7x | Качество сырья, симптом или анатомический термин
-  chdy         -> [1.3.1.3] | PRED/ACT               | Рец:  5x | Базовый глагол действия или предикативная связка
-  fchorqokain  -> [1.7.3.4] | PRED/ACT               | Рец: 25x | Базовый глагол действия или предикативная связка
-  ar           -> [1.5.1.1] | PRED/ACT               | Рец: 74x | Базовый глагол действия или предикативная связка
-  sheedy       -> [1.8.1.1] | TERM                   | Рец: 54x | Финальный маркер клаузулы (завершает 7 абзацев)
-  olchef       -> [2.1.1.1] | FORM/PREP              | Рец:  3x | Аптекарская основа или связочный предлог
+Строка 9,+P0:
+  daiin [5.4.2.8] (TERM / SANABITUR)  |  shos [1.6.1.8] (TERM)  |  cfhol [1.5.1.5] (PRED/ACT)  |  shody [1.8.3.4] (PRED/ACT)
 
---- Строка 11,+P0 ---
-  sarol        -> [7.5.3.4] | HERBA [f39r-v]         | Рец: 27x | Растение с разворота f39r–f39v + банка f102v2.14 | Банки: f102v2.14,@Lf:sarol
-  chedy        -> [1.7.2.1] | TERM                   | Рец: 74x | Финальный маркер клаузулы (завершает 5 абзацев)
-  shekam       -> [1.8.2.7] | PRED/ACT               | Рец: 55x | Базовый глагол действия или предикативная связка | Банки: f100r.1,@Lf:chosaro
-  qokar        -> [3.6.2.8] | VERB_PREP              | Рец: 18x | Глагол приготовления/обработки сырья (класс qok-)
-  chlykeedy    -> [1.6.1.6] | PRED/ACT               | Рец: 81x | Базовый глагол действия или предикативная связка | Банки: f89r2.19,@Lf:cheody
-  chckhy       -> [1.2.1.8] | PRED/ACT               | Рец: 20x | Базовый глагол действия или предикативная связка
-  dalor        -> [5.4.3.3] | GOAL/CLAUSE            | Рец:  3x | Целевой предлог или финальный предикат результата | Банки: f100r.5,@Lf:daiindy
-  dy           -> [5.4.2.6] | CONJ / UT-QUOD         | Рец: 43x | Целевой союз («чтобы / так что» / ut, quod) | Банки: f99r.35,@Lf:dar
+Строка 10,=Pt [КОНЕЦ МЫСЛИ <$>]:
+  dain [5.1.1.7] (TERM / FINIS)  |  os [2.7.3.7] (PREP / DE-EX)  |  teody [1.4.2.4] (PRED/ACT)
 
---- Строка 12,+P0 ---
-  paiin        -> [1.6.1.2] | INIT                   | Рец: 28x | Инициатор абзаца/рецепта (начинает 13 абзацев)
-  alaiin       -> [7.6.3.7] | HERBA[f33r, f39v, f46r, f58r] | Рец: 25x | Узкий растительный якорь (Травник: f33r, f39v, f46r, f58r)
-  otal         -> [2.3.3.5] | FORM/PREP              | Рец: 18x | Аптекарская основа или связочный предлог
-  chd          -> [1.1.1.4] | PRED/ACT               | Рец: 19x | Базовый глагол действия или предикативная связка
-  okar         -> [2.4.2.2] | VAS/FORM               | Рец: 24x | Аптекарский сосуд/форма (этикетки: f89r1.13,@Lf:otorain) | Банки: f89r1.13,@Lf:otorain
-  amokar       -> [1.8.2.2] | PART / HOC             | Рец:109x | Указательная частица / Артикль («это / сего» / hoc) | Банки: f99r.22,@Lf:aora
-  cheodal      -> [1.6.1.2] | INIT                   | Рец: 28x | Инициатор абзаца/рецепта (начинает 13 абзацев)
-  ockhy        -> [2.3.2.3] | FORM/PREP              | Рец: 14x | Аптекарская основа или связочный предлог
+Строка 11,*P0 [НАЧАЛО АБЗАЦА]:
+  ydain [6.6.3.6] (QUAL/SYMPT)  |  cphesaiin [1.6.1.2] (INIT)  |  ols [2.1.1.5] (PREP / IN-CUM)  |  cphey [1.3.3.5] (INIT)  |  ytain [6.3.2.6] (QUAL/SYMPT)  |  shoshy [1.8.2.3] (PRED/ACT)  |  cphodal [1.6.2.3] (PRED/ACT)  |  es [1.5.2.1] (PRED/ACT)
 
---- Строка 13,+P0 ---
-  dain         -> [5.4.2.8] | TERM / SANABITUR       | Рец: 53x | Финальная формула («и исцелится» / et sanabitur)
-  ockhedy      -> [2.3.1.1] | FORM/PREP              | Рец: 25x | Аптекарская основа или связочный предлог
-  otedy        -> [2.5.1.4] | VAS/FORM               | Рец: 34x | Аптекарский сосуд/форма (этикетки: f88v.29,@Lf:otdordy) | Банки: f88v.29,@Lf:otdordy
-  okedylchdy   -> [2.4.3.7] | VAS/FORM               | Рец: 26x | Аптекарский сосуд/форма (этикетки: f88r.24,@Lf:otor, f88v.4,@Lf:otar) | Банки: f88r.24,@Lf:otor, f88v.4,@Lf:otar
-  okaiin       -> [2.6.1.8] | FORM/PREP              | Рец: 41x | Аптекарская основа или связочный предлог
-  daiiin       -> [5.1.1.7] | TERM / FINIS           | Рец: 35x | Заключительная частица клаузулы
+Строка 12,+P0:
+  oksho [2.2.1.4] (VAS/FORM)  |  kshoy [1.2.1.8] (PRED/ACT)  |  otairin [2.6.1.4] (TERM)  |  oteol [2.6.3.6] (FORM/PREP)  |  okan [2.2.3.6] (FORM/PREP)  |  shodain [1.7.2.7] (PRED/ACT)  |  sckhey [1.3.1.3] (PRED/ACT)  |  daiin [5.4.2.8] (TERM / SANABITUR)
 
---- Строка 14,+P0 [КОНЕЦ МЫСЛИ <$>] ---
-  tar          -> [8.5.3.1] | RUBRICA / NOTA         | Рец: 21x | Рубрикатор / Примечание («Заметь» / Nota) | Банки: f102v2.16,@Lf:tod
-  aiin         -> [1.8.1.2] | PRED/ACT               | Рец: 58x | Базовый глагол действия или предикативная связка | Банки: f99r.7,+Lf:ain
-  okaiin       -> [2.6.1.8] | FORM/PREP              | Рец: 41x | Аптекарская основа или связочный предлог
-  cholody      -> [1.6.2.6] | PRED/ACT               | Рец: 14x | Базовый глагол действия или предикативная связка
+Строка 13,+P0:
+  shoy [1.6.1.5] (TERM)  |  ckhey [1.2.1.8] (PRED/ACT)  |  kodaiin [1.3.2.2] (PRED/ACT)  |  cphy [1.6.2.6] (PRED/ACT)  |  cphodaiils [1.3.1.7] (PRED/ACT)  |  cthey [1.3.3.8] (PRED/ACT)  |  sho [1.8.2.7] (PRED/ACT)  |  oldain [2.5.1.8] (FORM/PREP)
+
+Строка 14,+P0:
+  dain [5.2.2.2] (TERM / PROBATUM)  |  oiin [2.9.1.4] (FORM/PREP)  |  chol [1.1.1.3] (PRED/ACT)  |  odaiin [2.1.3.7] (FORM/PREP)  |  chodain [1.7.1.7] (CONJ / ET)  |  chdy [1.3.1.3] (PRED/ACT)  |  okain [2.5.2.8] (FORM/PREP)  |  n [1.5.3.3] (PRED/ACT)  |  cthy [1.3.3.8] (PRED/ACT)  |  kod [1.3.2.4] (INIT)
+
+Строка 15,+P0:
+  daiin [5.1.1.7] (TERM / FINIS)  |  shckhey [1.2.3.8] (PRED/ACT)  |  eo [1.7.1.7] (CONJ / ET)  |  char [1.9.2.2] (PRED/ACT)  |  shey [1.6.3.5] (TERM)  |  kol [1.2.1.5] (PRED/ACT)  |  chol [1.8.1.8] (PRED/ACT)  |  chol [1.6.3.2] (PRED/ACT)  |  kor [1.1.1.1] (INIT)  |  chal [1.7.1.5] (PRED/ACT)
+
+Строка 16,+P0:
+  sho [1.8.1.7] (PRED/ACT)  |  chol [1.1.1.3] (PRED/ACT)  |  shodan [1.6.1.3] (INIT)  |  kshy [1.2.1.8] (PRED/ACT)  |  kchy [1.4.1.3] (PRED/ACT)  |  or [2.1.1.5] (PREP / IN-CUM)  |  chodaiin [1.6.1.4] (INIT)  |  sho [1.7.1.4] (PRED/ACT)  |  koeam [1.3.3.7] (PRED/ACT)
+
+Строка 17,+P0:
+  ycho [6.6.2.1] (QUAL/ASTRO)  |  tchey [1.2.1.5] (PRED/ACT)  |  chekain [1.7.3.6] (PRED/ACT)  |  sheo [1.8.1.7] (PRED/ACT)  |  pshol [1.7.1.3] (PRED/ACT)  |  dydyd [5.4.3.2] (GOAL/CLAUSE)  |  cthy [1.3.1.8] (PRED/ACT)  |  dai [5.3.2.3] (PREP / CUM-IN)
+
+Строка 18,+P0:
+  yto [6.2.3.3] (QUAL/ASTRO)  |  shol [1.8.3.8] (PRED/ACT)  |  she [1.9.3.2] (PRED/ACT)  |  kodshey [1.1.2.5] (PRED/ACT)  |  cphealy [1.4.3.2] (PRED/ACT)  |  dar [5.3.2.3] (PREP / CUM-IN)  |  ain [1.9.1.5] (PRED/ACT)  |  dain [5.1.1.7] (TERM / FINIS)  |  ckhyds [1.3.1.3] (PRED/ACT)
+
+Строка 19,+P0:
+  dchar [5.3.3.3] (GOAL/CLAUSE)  |  shcthaiin [1.5.2.5] (PRED/ACT)  |  okaiir [2.2.3.4] (VAS/FORM)  |  chey [1.7.1.8] (PRED/ACT)  |  chy [1.9.1.3] (PRED/ACT)  |  tol [8.7.3.7] (RUBRICA/DOSE)  |  cthols [1.2.1.7] (PRED/ACT)  |  dloo [5.3.2.8] (GOAL/CLAUSE)
+
+Строка 20,+P0:
+  shok [1.1.1.1] (INIT)  |  chor [1.6.3.1] (PRED/ACT)  |  chey [1.7.3.8] (TERM)  |  dain [5.3.2.5] (TERM / VALET)  |  ckhey [1.5.1.6] (PRED/ACT)
+
+Строка 21,=Pt [КОНЕЦ МЫСЛИ <$>]:
+  otol [2.4.3.8] (VAS/FORM)  |  daiiin [5.3.2.5] (TERM / VALET)
+
+Строка 22,*P0 [НАЧАЛО АБЗАЦА]:
+  cpho [1.5.1.7] (INIT / RECIPE)  |  shaiin [1.1.1.5] (INIT)  |  shokcheey [1.6.1.5] (TERM)  |  chol [1.7.3.5] (PRED/ACT)  |  tshodeesy [1.4.3.3] (PRED/ACT)  |  shey [1.9.2.6] (PRED/ACT)  |  pydeey [1.3.3.5] (INIT)  |  cha [1.7.1.4] (PRED/ACT)  |  ro [7.5.1.1] (SIMPLICIA)  |  dar [5.4.2.6] (CONJ / UT-QUOD)
+
+Строка 23,+P0:
+  ydoin [6.5.3.3] (QUAL/SYMPT)  |  chol [1.7.3.5] (PRED/ACT)  |  dain [5.3.2.5] (TERM / VALET)  |  cthal [1.6.1.3] (INIT)  |  dar [5.1.1.5] (PREP / CONTRA-AD)  |  shear [1.7.2.4] (PRED/ACT)  |  kaiin [1.3.2.2] (PRED/ACT)  |  dar [5.4.2.6] (CONJ / UT-QUOD)  |  shey [1.6.3.5] (TERM)  |  cthar [1.3.1.4] (INIT)
+
+Строка 24,+P0:
+  cho [1.8.1.7] (PRED/ACT)  |  kaiin [1.5.1.5] (PRED/ACT)  |  shoaiin [1.6.2.4] (PRED/ACT)  |  okol [2.3.1.8] (FORM/PREP)  |  daiin [5.3.2.5] (TERM / VALET)  |  far [1.8.1.2] (PRED/ACT)  |  cthol [1.2.1.2] (PRED/ACT)  |  daiin [5.2.2.2] (TERM / PROBATUM)  |  ctholdar [1.4.1.7] (PRED/ACT)
+
+Строка 25,+P0:
+  ycheey [6.6.3.5] (QUAL/SYMPT)  |  okeey [2.2.1.8] (VAS/FORM)  |  oky [2.4.1.3] (VAS/FORM)  |  daiin [5.3.2.5] (TERM / VALET)  |  okchey [2.6.2.1] (VAS/FORM)  |  kokaiin [1.1.1.4] (PRED/ACT)  |  chol [1.7.3.5] (PRED/ACT)  |  dchy [5.2.2.1] (GOAL/CLAUSE)  |  dal [5.2.1.8] (GOAL/CLAUSE)
+
+Строка 26,+P0:
+  dcheo [5.4.1.3] (GOAL/CLAUSE)  |  shody [1.9.2.7] (PRED/ACT)  |  koshey [1.1.2.5] (PRED/ACT)  |  cthy [1.3.3.8] (PRED/ACT)  |  ok [2.5.1.2] (VAS/FORM)  |  chey [1.9.2.6] (PRED/ACT)  |  keey [1.1.1.5] (INIT)  |  keey [1.4.1.3] (PRED/ACT)  |  dal [5.3.2.3] (PREP / CUM-IN)  |  chtor [1.6.1.2] (INIT)
+
+Строка 27,+P0:
+  eo [1.5.1.1] (PRED/ACT)  |  chol [1.7.3.5] (PRED/ACT)  |  chok [1.8.2.6] (PRED/ACT)  |  choty [1.9.2.6] (PRED/ACT)  |  chotey [1.6.1.5] (TERM)
+
+Строка 28,=Pt [КОНЕЦ МЫСЛИ <$>]:
+  dchaiin [5.4.2.6] (CONJ / UT-QUOD)
+
+================ СЛЕПОЙ ТЕСТ: ЛИСТ [f1v] ================
+
+Строка 1,@P0 [НАЧАЛО АБЗАЦА]:
+  kchsy [1.1.1.5] (INIT)  |  chydaiin [1.7.1.7] (CONJ / ET)  |  olo [2.8.2.2] (VAS/FORM)  |  tchey [1.5.2.6] (PRED/ACT)  |  char [1.6.1.1] (PRED/ACT)  |  cfhar [1.5.1.4] (PRED/ACT)  |  am [1.7.1.7] (CONJ / ET)
+
+Строка 2,+P0:
+  yteey [6.3.1.3] (QUAL/ASTRO)  |  char [1.8.3.7] (PRED/ACT)  |  or [2.1.1.5] (PREP / IN-CUM)  |  ochydcho [2.7.3.4] (FORM/PREP)  |  lkody [7.9.2.3] (HERBA[f1v])  |  okodar [2.4.2.2] (VAS/FORM)  |  chody [1.9.3.7] (TERM)
+
+Строка 3,+P0:
+  da [5.1.2.8] (GOAL/CLAUSE)  |  ckhy [1.4.1.3] (PRED/ACT)  |  ckhockhy [1.4.2.6] (PRED/ACT)  |  shydksheey [1.6.1.5] (TERM)  |  cthy [1.3.1.8] (PRED/ACT)  |  kotchody [1.3.2.4] (INIT)  |  dal [5.4.2.6] (CONJ / UT-QUOD)
+
+Строка 4,+P0 [КОНЕЦ МЫСЛИ <$>]:
+  dol [5.1.1.5] (PREP / CONTRA-AD)  |  chokeo [1.7.1.4] (PRED/ACT)  |  dair [5.3.2.3] (PREP / CUM-IN)  |  chey [1.7.3.8] (TERM)  |  chokody [1.8.2.4] (TERM)
+
+Строка 5,+P0 [НАЧАЛО АБЗАЦА]:
+  potoy [8.3.2.8] (RUBRICA/DOSE)  |  shol [1.9.2.3] (PRED/ACT)  |  dair [5.1.1.5] (PREP / CONTRA-AD)  |  cphoaldar [1.4.1.4] (PRED/ACT)  |  chey [1.9.1.3] (PRED/ACT)  |  tody [8.3.1.3] (RUBRICA/DOSE)  |  otoaiin [2.3.2.7] (FORM/PREP)  |  shoshy [1.7.2.8] (PRED/ACT)
+
+Строка 6,+P0:
+  choky [1.9.2.6] (PRED/ACT)  |  chol [1.6.3.2] (PRED/ACT)  |  ctho [1.3.2.4] (INIT)  |  shol [1.8.1.8] (PRED/ACT)  |  okaldolchey [2.6.1.1] (FORM/PREP)  |  chodo [1.6.2.1] (PRED/ACT)  |  lol [7.3.3.6] (HERBA [f1v,f6v])  |  chy [1.9.1.3] (PRED/ACT)  |  cthy [1.5.2.6] (PRED/ACT)
+
+Строка 7,+P0:
+  qo [4.9.2.5] (PRED/ACT)  |  ol [2.9.1.2] (PREP / AD-PER)  |  choees [1.1.1.1] (INIT)  |  cheol [1.6.2.2] (PRED/ACT)  |  dol [5.2.1.8] (GOAL/CLAUSE)  |  ctheyykol [1.4.2.8] (PRED/ACT)  |  dol [5.4.2.6] (CONJ / UT-QUOD)  |  dolo [5.2.2.5] (GOAL/CLAUSE)  |  ykol [6.2.3.3] (QUAL/ASTRO)  |  do [5.2.3.3] (GOAL/CLAUSE)  |  lchiody [7.8.1.1] (HERBA[f1v, f40r, f46v, f48v])
+
+Строка 8,+P0:
+  okolshol [2.2.2.5] (FORM/PREP)  |  kol [1.2.3.5] (PRED/ACT)  |  kechy [1.3.3.3] (PRED/ACT)  |  chol [1.9.2.3] (PRED/ACT)  |  kychol [1.1.1.2] (INIT)  |  cthol [1.3.3.5] (INIT)  |  chody [1.8.3.4] (PRED/ACT)  |  chol [1.1.1.3] (PRED/ACT)  |  daiin [5.1.1.7] (TERM / FINIS)
+
+Строка 9,+P0:
+  shor [1.7.3.4] (PRED/ACT)  |  okol [2.4.2.3] (VAS/FORM)  |  chol [1.9.2.3] (PRED/ACT)  |  dol [5.1.1.5] (PREP / CONTRA-AD)  |  ky [1.2.3.8] (PRED/ACT)  |  darshol [5.3.3.4] (GOAL/CLAUSE)  |  dchor [5.5.2.6] (GOAL/CLAUSE)  |  tcho [1.2.1.1] (PRED/ACT)  |  dar [5.2.1.8] (GOAL/CLAUSE)  |  sh [1.7.3.7] (PRED/ACT)  |  ody [2.5.2.1] (FORM/PREP)
+
+Строка 10,+P0 [КОНЕЦ МЫСЛИ <$>]:
+  taor [8.5.1.1] (RUBRICA/DOSE)  |  chotchey [1.8.2.3] (PRED/ACT)  |  dal [5.4.2.6] (CONJ / UT-QUOD)  |  chodys [1.7.2.3] (PRED/ACT)  |  chody [1.8.2.4] (TERM)  |  pol [8.7.3.7] (RUBRICA/DOSE)  |  chodar [1.6.1.1] (PRED/ACT)
