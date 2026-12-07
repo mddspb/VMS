@@ -29,7 +29,7 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python map_pharma_shelves_to_recipes.py | tee docs/last_experiment.txt
+          python link_herbal_pharma_recipes.py | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
