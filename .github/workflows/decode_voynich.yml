@@ -29,8 +29,9 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python export_decoded_corpus_and_test_f1.py | tee docs/last_experiment.txt
-          python enrich_lexicon_and_verbs.py 
+          python cluster_verbs_by_valency.py
+          # python export_decoded_corpus_and_test_f1.py | tee docs/last_experiment.txt
+          # python enrich_lexicon_and_verbs.py 
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
