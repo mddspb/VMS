@@ -29,7 +29,8 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python cluster_qualities_and_symptoms.py | tee docs/last_experiment.txt
+          python rebuild_lexicon_and_read_recipes.py
+          # python cluster_qualities_and_symptoms.py | tee docs/last_experiment.txt
           # python cluster_verbs_by_valency.py
           # python export_decoded_corpus_and_test_f1.py | tee docs/last_experiment.txt
           # python enrich_lexicon_and_verbs.py 
@@ -41,6 +42,7 @@ jobs:
           path: |
             docs/last_experiment.txt
             docs/NOMENCLATOR_LEXICON.md
+            docs/voynich_decoded_corpus.txt
             docs/voynich_nomenclator_lexicon.json
             docs/voynich_botany_index.json
             docs/voynich_decoded_corpus.jsonl
