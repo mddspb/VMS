@@ -29,7 +29,8 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python explore_balneo_and_zodiac.py | tee docs/last_experiment.txt
+          python map_zodiac_melothesia.py | tee docs/last_experiment.txt
+          # python explore_balneo_and_zodiac.py | tee docs/last_experiment.txt
           # python rebuild_lexicon_and_read_recipes.py | tee docs/last_experiment.txt
           # python cluster_qualities_and_symptoms.py | tee docs/last_experiment.txt
           # python cluster_verbs_by_valency.py
