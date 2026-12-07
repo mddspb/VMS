@@ -1,28 +1,65 @@
-=== ТОП-25 УЗЛОВ СЕКТОРА R1=6 (КАЧЕСТВА, СИМПТОМЫ, АНАТОМИЯ И АСТРОЛОГИЯ) ===
-  6.1.3.8 (ykeey   ) | 65x | Трав:17 Бан: 1 Зод:15 Рец:16 УЦели:14 => QUAL / MODIF    | Травы: Deadly Nightshade, Belladonna(3), Healall(2)
-  6.2.3.3 (ytar    ) | 63x | Трав:28 Бан: 2 Зод:10 Рец: 8 УЦели:25 => SYMPT / MORBUS  | Травы: Canadian Thistle(2), Fleabane, Blue Fleabane(2)
-  6.1.2.8 (ykar    ) | 58x | Трав:28 Бан: 4 Зод: 7 Рец: 8 УЦели:20 => SYMPT / MORBUS  | Травы: Fern, Fiddle Head, Lady Fern(2), Valerian(2)
-  6.3.1.3 (yteey   ) | 55x | Трав:18 Бан: 7 Зод: 4 Рец: 9 УЦели:15 => SYMPT / MORBUS  | Травы: Broccoli(2), Cloves(1)
-  6.3.3.6 (ykar    ) | 42x | Трав:23 Бан: 0 Зод: 4 Рец: 3 УЦели:20 => SYMPT / MORBUS  | Травы: Deadly Nightshade, Belladonna(1), Comfrey(1)
-  6.2.2.3 (ykaiin  ) | 40x | Трав:13 Бан: 5 Зод: 0 Рец: 8 УЦели: 7 => QUAL / MODIF    | Травы: Cloves(1), Cloves(1)
-  6.5.1.1 (ykar    ) | 37x | Трав:15 Бан: 3 Зод: 4 Рец: 7 УЦели:19 => SYMPT / MORBUS  | Травы: Henbit, Deadnettle(1), Sage(1)
-  6.2.3.8 (yteody  ) | 35x | Трав:11 Бан: 0 Зод:11 Рец: 5 УЦели: 3 => ASTRO / TEMPUS  | Травы: Diffuse Knapweed(1), Sage(1)
-  6.5.2.1 (ykeey   ) | 34x | Трав: 6 Бан: 2 Зод: 9 Рец:11 УЦели:12 => SYMPT / MORBUS  | Травы: 7.1.3.2(1), Black Currant(1)
-  6.4.1.6 (ykeey   ) | 34x | Трав: 8 Бан: 3 Зод: 4 Рец: 4 УЦели:12 => SYMPT / MORBUS  | Травы: Comfrey(1)
-  6.4.2.7 (ytchy   ) | 32x | Трав:21 Бан: 1 Зод: 0 Рец: 4 УЦели:16 => SYMPT / MORBUS  | Травы: Healall(1), Crocus, Saffron(1)
-  6.2.2.5 (ykeedy  ) | 31x | Трав: 7 Бан:12 Зод: 2 Рец: 8 УЦели: 9 => SYMPT / MORBUS  | Травы: Fern, Fiddle Head, Lady Fern(1), Starflower(1)
-  6.3.2.8 (yteedy  ) | 29x | Трав: 6 Бан: 8 Зод: 2 Рец: 8 УЦели: 8 => SYMPT / MORBUS  | Травы: Black Salsify, Viper’s Grass(1), 7.6.2.8(1)
-  6.3.2.6 (ytaiin  ) | 28x | Трав: 9 Бан: 1 Зод: 0 Рец: 8 УЦели: 5 => QUAL / MODIF    | Травы: Curly Dock(1), 7.8.2.3(1)
-  6.3.2.4 (ykchy   ) | 28x | Трав:12 Бан: 1 Зод: 6 Рец: 3 УЦели: 8 => SYMPT / MORBUS  | Травы: Mandrake(1), Orach, Saltbush(1)
-  6.5.3.4 (ykaiin  ) | 27x | Трав:12 Бан: 0 Зод: 1 Рец: 5 УЦели: 9 => SYMPT / MORBUS  | Травы: Fern, Fiddle Head, Lady Fern(1), Black Currant(1)
-  6.4.1.3 (ykeody  ) | 27x | Трав: 9 Бан: 0 Зод: 8 Рец: 4 УЦели: 8 => SYMPT / MORBUS  | Травы: 7.3.1.7(1), Nymphoides(1)
-  6.4.3.1 (ytaiin  ) | 26x | Трав:13 Бан: 2 Зод: 0 Рец: 4 УЦели:11 => SYMPT / MORBUS  | Травы: 7.9.1.7(1), Crocus, Giant Crocus(1)
-  6.3.2.3 (yty     ) | 24x | Трав:11 Бан: 2 Зод: 0 Рец: 7 УЦели:10 => SYMPT / MORBUS  | Травы: 7.5.1.7(1)
-  6.5.3.6 (ytedy   ) | 23x | Трав: 9 Бан: 5 Зод: 2 Рец: 4 УЦели:10 => SYMPT / MORBUS  | Травы: Henbane(1), European Searocket(1)
-  6.2.1.8 (yty     ) | 20x | Трав:16 Бан: 0 Зод: 2 Рец: 2 УЦели: 6 => SYMPT / MORBUS  | Травы: Fern, Fiddle Head, Lady Fern(1), 7.5.2.8(1)
-  6.2.3.4 (ycheey  ) | 20x | Трав: 8 Бан: 2 Зод: 4 Рец: 3 УЦели: 3 => QUAL / MODIF    | Травы: Deadly Nightshade, Belladonna(1), Healall(1)
-  6.4.2.6 (yty     ) | 19x | Трав: 6 Бан: 1 Зод: 4 Рец: 4 УЦели: 7 => SYMPT / MORBUS  | Травы: 7.7.2.5(1)
-  6.5.1.6 (yteeody ) | 19x | Трав: 8 Бан: 0 Зод: 0 Рец: 3 УЦели: 5 => SYMPT / MORBUS  | Травы: Black Salsify, Viper’s Grass(1), Healall(1)
-  6.1.3.5 (ykeeody ) | 19x | Трав: 7 Бан: 0 Зод: 7 Рец: 2 УЦели: 1 => ASTRO / TEMPUS  | Травы: Cloves(1), Fleabane, Blue Fleabane(1)
+Обновлены файлы: docs/NOMENCLATOR_LEXICON.md, docs/voynich_decoded_corpus.txt, docs/voynich_decoded_corpus.jsonl
 
-В словаре docs/voynich_nomenclator_lexicon.json уточнено статей сектора R1=6: 112
+================ КОНТРОЛЬНОЕ ЧТЕНИЕ [f103r] (С ОБОГАЩЁННЫМ СЛОВАРЁМ) ================
+
+Строка 1,@P0 [НАЧАЛО РЕЦЕПТА]:
+  pchedal [1.5.2.8 | INIT / PRIMUM]  ->  shdy [1.3.2.6 | VERB / FAC-EST]  ->  ytechypchy [6.2.1.4 | SYMPT / MORBUS]  ->  otey [2.5.1.3 | FORM/PREP]  ->  lshey [7.6.1.5 | HERBA[f14r, f43v] ~ Black Salsify, Viper’s Grass]  ->  qoteey [3.7.3.4 | VERB / PRAEPARA]  ->  qotal [3.4.3.8 | VERB / APPLICA-DA]  ->  shedy [1.7.2.1 | TERM]  ->  yshdal [6.8.2.7 | QUAL / HUMOR]  ->  dain [5.4.2.8 | TERM / SANABITUR]  ->  okal [2.2.3.5 | VAS/FORM]  ->  daldy [5.5.3.4 | GOAL/CLAUSE]
+
+Строка 2,+P0:
+  dain [5.4.2.8 | TERM / SANABITUR]  ->  shek [1.6.2.8 | VERB / MISCE-ADDE]  ->  chdy [1.1.3.8 | VERB / FAC-EST]  ->  daloky [5.5.1.7 | GOAL/CLAUSE]  ->  opchedy [2.7.3.2 | FORM/PREP]  ->  peshol [1.3.2.2 | VERB / FAC-EST]  ->  chep [1.7.3.3 | VERB / FAC-EST]  ->  ar [1.7.1.7 | CONJ / ET]  ->  otchy [2.7.2.1 | VAS/FORM]  ->  sal [7.3.2.3 | SIMPLICIA ~ Comfrey]  ->  lkeey [7.9.3.2 | HERBA [f51r] ~ European Searocket]  ->  sar [7.5.3.1 | SIMPLICIA ~ Fern, Fiddle Head, Lady Fern]  ->  ain [1.9.1.5 | VERB / MISCE-ADDE]  ->  ok [2.2.3.4 | VAS/FORM]  ->  chedy [1.7.2.1 | TERM]
+
+Строка 3,+P0:
+  yshdain [6.9.3.4 | QUAL / HUMOR]  ->  sheek [1.6.2.8 | VERB / MISCE-ADDE]  ->  cheoty [1.7.1.8 | VERB / COQUE-INFUNDE]  ->  eeokal [1.7.1.8 | VERB / COQUE-INFUNDE]  ->  chedy [1.1.1.7 | VERB / TERE-CONTERE]  ->  chckhy [1.1.1.5 | INIT]  ->  or [2.7.3.7 | PREP / DE-EX]  ->  orol [2.8.2.2 | VAS/FORM]  ->  okaiin [2.6.1.8 | FORM/PREP]  ->  eeal [1.5.2.2 | INIT]  ->  ot [2.4.3.7 | VAS/FORM]  ->  kar [1.3.3.7 | VERB / FAC-EST]  ->  otar [2.7.1.5 | FORM/PREP]  ->  chal [1.6.1.2 | INIT]
+
+Строка 4,+P0 [КОНЕЦ <$>]:
+  ychedy [6.4.2.8 | QUAL / MODIF]  ->  qokedy [3.5.3.2 | VERB / TERE-CONTERE]  ->  okedy [2.6.2.2 | VAS/FORM]  ->  qokeey [3.4.1.3 | VERB / PRAEPARA]  ->  okey [2.4.1.3 | VAS/FORM]  ->  chdar [1.2.1.7 | VERB / FAC-EST]  ->  ol [2.1.1.5 | PREP / IN-CUM]  ->  loty [7.2.3.7 | HERBA[f7r, f35r, f42r] ~ Starflower]  ->  chedaraly [1.7.3.2 | VERB / FAC-EST]
+
+Строка 5,+P0 [НАЧАЛО РЕЦЕПТА]:
+  pocharal [8.7.1.5 | RUBRICA / DOSE]  ->  okedar [2.6.1.5 | VAS/FORM]  ->  shedy [1.6.1.6 | VERB / COQUE-INFUNDE]  ->  oteey [2.4.2.3 | VAS/FORM]  ->  qokey [3.6.2.1 | VERB / COQUE-INFUNDE]  ->  lkar [7.2.3.4 | HERBA[f48r, f66r] ~ Henbane]  ->  sheeky [1.6.3.5 | TERM]  ->  okalor [2.3.2.7 | FORM/PREP]  ->  shedy [1.8.2.4 | TERM]  ->  yt [6.2.1.1 | QUAL / HUMOR]  ->  rkar [7.8.2.3 | HERBA[f58r]]  ->  ota [2.4.1.7 | VAS/FORM]  ->  okdy [2.5.1.7 | FORM/PREP]
+
+Строка 6,+P0:
+  ocheey [2.7.1.8 | FORM/PREP]  ->  dain [5.2.2.2 | TERM / PROBATUM]  ->  shek [1.8.3.6 | VERB / COQUE-INFUNDE]  ->  okeedy [2.5.3.2 | FORM/PREP]  ->  okey [2.2.3.8 | VAS / AQUA]  ->  shedy [1.7.2.1 | TERM]  ->  qokealdy [3.6.2.3 | VERB / PRAEPARA]  ->  shcthy [1.6.1.6 | VERB / COQUE-INFUNDE]  ->  qotedy [3.5.1.4 | VERB / PRAEPARA]  ->  qoto [3.5.2.2 | VERB / PRAEPARA]  ->  ota [2.5.2.2 | FORM/PREP]  ->  san [7.6.3.6 | SIMPLICIA ~ Cloves]  ->  am [1.5.1.1 | VERB / COQUE-INFUNDE]
+
+Строка 7,+P0 [КОНЕЦ <$>]:
+  saiin [7.4.2.8 | SIMPLICIA ~ Healall]  ->  chey [1.9.1.3 | VERB / COQUE-INFUNDE]  ->  shs [1.1.2.1 | VERB / FAC-EST]  ->  olshedy [2.8.1.1 | FORM/PREP]  ->  qokeey [3.4.2.6 | VERB / COQUE-INFUNDE]  ->  okeeody [2.4.2.7 | VAS / UNGUENTUM]  ->  qoedy [3.2.2.5 | VERB_PREP]  ->  ol [2.6.3.4 | PREP / SUB-SUPER]  ->  shedy [1.8.1.1 | TERM]
+
+Строка 8,+P0 [НАЧАЛО РЕЦЕПТА]:
+  daroal [5.3.3.6 | GOAL/CLAUSE]  ->  okey [2.3.2.3 | FORM/PREP]  ->  chedy [1.8.2.4 | TERM]  ->  okey [2.5.3.1 | FORM/PREP]  ->  rain [7.3.2.6 | HERBA[f8v, f50r] ~ Comfrey]  ->  okechy [2.3.3.3 | FORM/PREP]  ->  qoisal [3.1.1.6 | VERB_PREP]  ->  qotar [3.8.1.8 | VERB / MISCE-ADDE]  ->  adchey [1.5.1.5 | VERB / FAC-EST]  ->  ofeeo [2.6.1.7 | FORM/PREP]  ->  lt [7.2.1.1 | SIMPLICIA]  ->  dy [5.4.2.6 | CONJ / UT-QUOD]  ->  olkechdy [2.2.3.1 | VAS/FORM]  ->  lo [7.3.3.6 | HERBA [f1v,f6v] ~ Deadly Nightshade, Belladonna]
+
+Строка 9,+P0:
+  oteeos [2.4.2.6 | VAS/FORM]  ->  ar [1.7.1.7 | CONJ / ET]  ->  cheal [1.9.3.3 | VERB / FAC-EST]  ->  okeey [2.2.1.8 | VAS/FORM]  ->  shey [1.7.1.8 | VERB / COQUE-INFUNDE]  ->  lkaiin [7.1.1.4 | HERBA[f22v, f24v, f54r, f66r] ~ Tulips]  ->  shey [1.9.2.6 | VERB / TERE-CONTERE]  ->  lkeor [7.8.2.3 | HERBA[f58r]]  ->  otaiin [2.5.1.2 | VAS/FORM]  ->  shedy [1.8.2.4 | TERM]  ->  otey [2.6.3.1 | VAS/FORM]  ->  dy [5.1.1.5 | PREP / CONTRA-AD]  ->  okeedaram [2.3.2.7 | FORM/PREP]
+
+Строка 10,+P0:
+  daiin [5.3.2.5 | TERM / VALET]  ->  ol [2.1.1.5 | PREP / IN-CUM]  ->  oain [2.6.3.7 | FORM/PREP]  ->  okeol [2.3.2.8 | FORM/PREP]  ->  chol [1.8.1.8 | VERB / APPLICA-DA]  ->  okam [2.5.3.5 | FORM/PREP]  ->  chety [1.6.3.5 | TERM]  ->  shedy [1.8.1.1 | TERM]  ->  otaiin [2.5.2.5 | FORM/PREP]  ->  shedy [1.9.2.7 | VERB / FAC-EST]  ->  teolshy [1.2.3.5 | VERB / COQUE-INFUNDE]  ->  oteedy [2.5.1.4 | VAS/FORM]  ->  sor [7.5.3.1 | SIMPLICIA ~ Fern, Fiddle Head, Lady Fern]  ->  ain [1.9.1.5 | VERB / MISCE-ADDE]
+
+Строка 11,+P0:
+  dar [5.1.1.5 | PREP / CONTRA-AD]  ->  oteey [2.5.1.3 | FORM/PREP]  ->  otain [2.6.1.5 | VAS/FORM]  ->  lolshedy [7.6.2.1 | HERBA[f34r, f48v] ~ Canadian Thistle]  ->  okain [2.2.3.7 | VAS/FORM]  ->  chey [1.7.1.8 | VERB / COQUE-INFUNDE]  ->  qorain [3.1.1.8 | VERB / COQUE-INFUNDE]  ->  shey [1.1.1.6 | TERM]  ->  otoy [2.3.2.8 | FORM/PREP]  ->  qokeol [3.4.3.3 | VERB / MISCE-ADDE]  ->  key [1.4.1.3 | VERB / TERE-CONTERE]  ->  dayky [5.4.3.2 | GOAL/CLAUSE]
+
+Строка 12,+P0 [КОНЕЦ <$>]:
+  oain [2.8.1.2 | FORM/PREP]  ->  shey [1.9.1.3 | VERB / COQUE-INFUNDE]  ->  shckhy [1.4.2.6 | VERB / TERE-CONTERE]  ->  oteey [2.3.3.8 | FORM/PREP]  ->  qokeol [3.4.3.3 | VERB / MISCE-ADDE]  ->  keedy [1.4.1.4 | VERB / COQUE-INFUNDE]  ->  shar [1.9.2.2 | VERB / FAC-EST]  ->  aiin [1.5.3.4 | VERB / MISCE-ADDE]  ->  otedy [2.5.1.4 | VAS/FORM]
+
+================ КОНТРОЛЬНОЕ ЧТЕНИЕ [f111v] (С ОБОГАЩЁННЫМ СЛОВАРЁМ) ================
+
+Строка 1,@P0 [НАЧАЛО РЕЦЕПТА]:
+  koshey [1.1.1.5 | INIT]  ->  qokal [3.5.1.3 | VERB / APPLICA-DA]  ->  chckheal [1.3.2.8 | VERB / FAC-EST]  ->  opcheodair [2.7.3.5 | FORM/PREP]  ->  alkain [7.7.3.6 | SIMPLICIA]  ->  sheokain [1.7.2.6 | VERB / FAC-EST]  ->  cheok [1.8.2.6 | VERB / FAC-EST]  ->  okeal [2.6.1.6 | FORM/PREP]  ->  shedy [1.6.1.6 | VERB / COQUE-INFUNDE]  ->  ralchy [7.4.1.2 | SIMPLICIA]
+
+Строка 2,+P0:
+  sheekeey [1.9.3.6 | VERB / COQUE-INFUNDE]  ->  cheol [1.6.2.2 | VERB / FAC-EST]  ->  keedy [1.2.2.1 | VERB / FAC-EST]  ->  qokair [3.6.1.5 | VERB / COQUE-INFUNDE]  ->  shecthy [1.1.1.6 | TERM]  ->  qokeol [3.3.3.8 | VERB / PRAEPARA]  ->  okechedy [2.3.3.4 | FORM/PREP]  ->  qokedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  qopchedy [3.8.3.5 | VERB_PREP]  ->  qokedam [3.3.3.7 | VERB / PRAEPARA]  ->  chy [1.7.1.8 | VERB / COQUE-INFUNDE]
+
+Строка 3,+P0:
+  dain [5.4.2.8 | TERM / SANABITUR]  ->  chedy [1.6.3.6 | VERB / FAC-EST]  ->  shedal [1.7.2.5 | VERB / COQUE-INFUNDE]  ->  otedy [2.5.2.7 | FORM/PREP]  ->  oteey [2.7.2.1 | VAS/FORM]  ->  chedy [1.6.1.6 | VERB / COQUE-INFUNDE]  ->  qokeey [3.4.2.6 | VERB / COQUE-INFUNDE]  ->  dain [5.3.2.5 | TERM / VALET]  ->  chcthar [1.6.1.2 | INIT]  ->  otar [2.3.3.4 | FORM/PREP]  ->  qotain [3.6.1.5 | VERB / COQUE-INFUNDE]  ->  otaim [2.6.1.2 | FORM/PREP]
+
+Строка 4,+P0:
+  daiin [5.4.2.8 | TERM / SANABITUR]  ->  chey [1.6.3.5 | TERM]  ->  chokedair [1.7.1.4 | VERB / COQUE-INFUNDE]  ->  air [1.7.3.7 | VERB / FAC-EST]  ->  alo [7.6.1.4 | HERBA [f31r,f42v,f50r] ~ Fleabane, Blue Fleabane]  ->  lshedy [7.4.2.8 | SIMPLICIA ~ Healall]  ->  qotedy [3.5.2.7 | VERB / PRAEPARA]  ->  qokedar [3.5.3.5 | VERB / PRAEPARA]  ->  oteedy [2.7.2.2 | FORM/PREP]  ->  okedy [2.3.1.1 | FORM/PREP]  ->  chedy [1.7.2.1 | TERM]  ->  lkam [7.1.2.1 | HERBA[f41r] ~ Wild Marjoram]
+
+Строка 5,+P0:
+  qokeed [3.7.2.5 | VERB / TERE-CONTERE]  ->  aiin [1.5.3.4 | VERB / MISCE-ADDE]  ->  otedy [2.5.1.4 | VAS/FORM]  ->  qokedy [3.6.2.2 | VERB / MISCE-ADDE]  ->  chedy [1.9.2.7 | VERB / FAC-EST]  ->  qokeey [3.3.2.3 | VERB / PRAEPARA]  ->  qokeedy [3.5.1.7 | VERB / TERE-CONTERE]  ->  qokeol [3.5.3.6 | VERB / PRAEPARA]  ->  shedy [1.9.2.7 | VERB / FAC-EST]  ->  qotedal [3.4.3.8 | VERB / APPLICA-DA]  ->  lol [7.3.3.6 | HERBA [f1v,f6v] ~ Deadly Nightshade, Belladonna]
+
+Строка 6,+P0:
+  okeeo [2.2.1.4 | VAS/FORM]  ->  okchor [2.3.3.7 | FORM/PREP]  ->  oteedy [2.6.1.7 | FORM/PREP]  ->  cheal [1.1.1.3 | VERB / TERE-CONTERE]  ->  qokeey [3.3.2.3 | VERB / PRAEPARA]  ->  lkeey [7.9.3.2 | HERBA [f51r] ~ European Searocket]  ->  chol [1.8.1.8 | VERB / APPLICA-DA]  ->  kaiin [1.4.2.5 | VERB / FAC-EST]  ->  oteedaiin [2.3.2.7 | FORM/PREP]  ->  as [1.6.2.3 | VERB / APPLICA-DA]  ->  alkeedym [7.1.3.6 | HERBA[f31v] ~ Valerian]
+
+Строка 7,+P0:
+  qokeechey [3.7.1.4 | VERB / MISCE-ADDE]  ->  qokaiin [3.4.1.2 | VERB / COQUE-INFUNDE]  ->  oteaiin [2.4.3.2 | FORM/PREP]  ->  fcheeo [1.6.2.7 | VERB / FAC-EST]  ->  kain [1.4.2.5 | VERB / FAC-EST]  ->  okeey [2.2.3.8 | VAS / AQUA]  ->  lcheedy [7.5.1.3 | HERBA [f45r] ~ Orach, Saltbush]  ->  otal [2.5.2.3 | FORM/PREP]  ->  kain [1.5.1.5 | VERB / FAC-EST]  ->  chedain [1.6.3.4 | VERB / FAC-EST]  ->  al [1.6.1.4 | INIT]
+
+Строка 8,+P0:
+  sho [1.8.2.7 | VERB / TERE-CONTERE]  ->  otchey [2.6.3.1 | VAS/FORM]  ->  cheol [1.6.3.2 | VERB / FAC-EST]  ->  kechy [1.2.3.8 | VERB / APPLICA-DA]  ->  chcthey [1.5.1.3 | VERB / COQUE-INFUNDE]  ->  okain [2.6.1.8 | FORM/PREP]  ->  ol [2.6.3.4 | PREP / SUB-SUPER]  ->  keey [1.2.1.8 | VERB / COQUE-INFUNDE]  ->  qokain [3.6.1.8 | VERB / COQUE-INFUNDE]  ->  checkhy [1.1.1.6 | TERM]  ->  chedar [1.6.2.1 | VERB / FAC-EST]  ->  am [1.6.1.4 | INIT]
