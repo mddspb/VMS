@@ -29,7 +29,8 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python cluster_verbs_by_valency.py
+          python cluster_qualities_and_symptoms.py | tee docs/last_experiment.txt
+          # python cluster_verbs_by_valency.py
           # python export_decoded_corpus_and_test_f1.py | tee docs/last_experiment.txt
           # python enrich_lexicon_and_verbs.py 
 
