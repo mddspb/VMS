@@ -29,7 +29,7 @@ jobs:
 
       - name: Run Voynich Oracle Decoder
         run: |
-          python reconstruct_interlinear_recipes.py | tee docs/last_experiment.txt
+          python build_nomenclator_lexicon.py | tee docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
@@ -37,13 +37,14 @@ jobs:
           name: voynich-oracle-output
           path: |
             docs/last_experiment.txt
-
+            docs/NOMENCLATOR_LEXICON.md
+            docs/voynich_nomenclator_lexicon.json
 
       - name: Commit generated JSON tables for GitHub Pages
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git pull
-          git add docs/*.txt docs/*.json
+          git add docs/*.txt docs/*.json docs/*.md
           git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
           git push
