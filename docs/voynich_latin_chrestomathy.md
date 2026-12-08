@@ -93,11 +93,11 @@
   *EVA:* `okeey chody cheor aiin okody chodal ykedy qokedy dal aiin shky`
 * **`<f39v.5,+P0>`**: **dolorem genuum per coque fac vas per misce vas coque per fac speciem**  
   *EVA:* `ytedykor or sheky kain otar or aiin okaiin ckhol ol kor oto ofchy`
-* **`<f39v.6,+P0>` [EOT]**: **Tagetes patula aquam coque coque fac Accipe ex herbam fac.**  
+* **`<f39v.6,+P0>` [EOT]**: **Calendula officinalis aquam coque coque fac Accipe ex herbam fac.**  
   *EVA:* `lkedy okchey shor qoykam cho ckhy or aly shody`
 * **`<f39v.7,+P0>` [PARA]**: **Deinde tere praepara sic vas vas coque**  
   *EVA:* `pardy shedy qokar sheedy oralyolaiir okar ar`
-* **`<f39v.8,+P0>`**: **sic misce speciem aquam ad sanitatem Tagetes patula Accipe praepara ad sanitatem misce**  
+* **`<f39v.8,+P0>`**: **sic misce speciem aquam ad sanitatem Calendula officinalis Accipe praepara ad sanitatem misce**  
   *EVA:* `oar aiin olkaiin olky dar aldshek chek qokchy dar ain`
 * **`<f39v.9,+P0>`**: **Nota: misce ut coque sic tere aegritudinem vas fac tere super**  
   *EVA:* `tar aiin dal ar ain cheor ydamshody okal shd kshy or`
@@ -119,7 +119,7 @@
   *EVA:* `pshdaiin ypchdy opchey dal sheodaiin sheokeol ykeeody olaiin opaldy`
 * **`<f48r.2,+P0>`**: **probatum est dolorem stomachi fac coque coque fac speciem applica sic tere**  
   *EVA:* `daiin yteeol cheody kechodshey qotedy chtaiin otchdy tedain okain ckhy`
-* **`<f48r.3,+P0>`**: **coque coque misce speciem vas tere Accipe ut speciem praepara speciem Emilia fosbergii**  
+* **`<f48r.3,+P0>`**: **coque coque misce speciem vas tere Accipe ut speciem praepara speciem Senecio vulgaris**  
   *EVA:* `sheody she teoteey oteodaiin ody qoteo kedy dol odal qotar opchety ldy`
 * **`<f48r.4,+P0>`**: **partem valet speciem dolorem femorum fac morbum fac tere Accipe sic coque**  
   *EVA:* `tolkeol dain otaiin ykeedy chet ytedy tedy qokdy tshdy chetedy ctheety`
