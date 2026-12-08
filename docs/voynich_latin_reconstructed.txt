@@ -1212,9 +1212,9 @@
   EVA : oldy shey chol doiin ykolyok chal daldy
   MAP : oldy[2.5.2.1:speciem] shey[1.6.3.5:sic] chol[1.7.3.5:applica] doiin[5.3.2.5:valet] ykolyok[6.1.3.7:dolorem pedum] chal[1.7.3.5:applica] daldy[5.7.2.7:ad sanitatem]
 <f13r.10,+P0> [EOT]
-  LAT : Musa acuminata applica vas.
+  LAT : Plantago major applica vas.
   EVA : sotchy kchy okorory
-  MAP : sotchy[7.8.3.7:Musa acuminata] kchy[1.2.3.8:applica] okorory[2.4.3.1:vas]
+  MAP : sotchy[7.8.3.7:Plantago major] kchy[1.2.3.8:applica] okorory[2.4.3.1:vas]
 
 ==================== FOLIO f13v ====================
 <f13v.1,@P0> [PARA]
@@ -3730,9 +3730,9 @@
   EVA : chor shyly sheaiin do tody
   MAP : chor[1.1.1.2:Accipe] shyly[1.6.3.7:sic] sheaiin[1.7.2.7:coque] do[5.2.3.3:ad sanitatem] tody[8.3.1.3:Dosis:]
 <f37v.13,+P0> [EOT]
-  LAT : Emilia fosbergii.
+  LAT : Senecio vulgaris.
   EVA : sotoiiin
-  MAP : sotoiiin[7.1.1.8:Emilia fosbergii]
+  MAP : sotoiiin[7.1.1.8:Senecio vulgaris]
 <f37v.14,+P0> [PARA]
   LAT : Caput: Accipe fac
   EVA : todain cphaiin cphorods
@@ -3746,9 +3746,9 @@
   EVA : qotor daiin chotaiin
   MAP : qotor[3.4.3.7:praepara] daiin[5.2.2.2:probatum est] chotaiin[1.8.2.2:hoc]
 <f37v.17,+P0>
-  LAT : Emilia fosbergii infunde dolorem femorum
+  LAT : Senecio vulgaris infunde dolorem femorum
   EVA : sokchor qokoiiin ykeeols
-  MAP : sokchor[7.2.1.4:Emilia fosbergii] qokoiiin[3.3.2.1:infunde] ykeeols[6.3.1.1:dolorem femorum]
+  MAP : sokchor[7.2.1.4:Senecio vulgaris] qokoiiin[3.3.2.1:infunde] ykeeols[6.3.1.1:dolorem femorum]
 <f37v.18,+P0>
   LAT : vas et sanabitur ad sanitatem
   EVA : oyteey daiin daiinody
@@ -3922,17 +3922,17 @@
   EVA : ytedykor or sheky kain otar or aiin okaiin ckhol ol kor oto ofchy
   MAP : ytedykor[6.3.1.3:dolorem genuum] or[2.9.1.2:per] sheky[1.9.3.6:coque] kain[1.1.1.4:fac] otar[2.4.3.7:vas] or[2.9.1.2:per] aiin[1.9.1.5:misce] okaiin[2.2.3.7:vas] ckhol[1.2.3.5:coque] ol[2.9.1.2:per] kor[1.5.1.2:fac] oto[2.3.1.4:speciem] ofchy[2.6.2.3:speciem]
 <f39v.6,+P0> [EOT]
-  LAT : Tagetes patula aquam coque coque fac Accipe ex herbam fac.
+  LAT : Calendula officinalis aquam coque coque fac Accipe ex herbam fac.
   EVA : lkedy okchey shor qoykam cho ckhy or aly shody
-  MAP : lkedy[7.3.1.1:Tagetes patula] okchey[2.2.3.8:aquam] shor[1.7.1.4:coque] qoykam[3.1.1.5:coque] cho[1.9.2.2:fac] ckhy[1.1.1.5:Accipe] or[2.7.3.7:ex] aly[7.5.3.1:herbam] shody[1.9.2.7:fac]
+  MAP : lkedy[7.3.1.1:Calendula officinalis] okchey[2.2.3.8:aquam] shor[1.7.1.4:coque] qoykam[3.1.1.5:coque] cho[1.9.2.2:fac] ckhy[1.1.1.5:Accipe] or[2.7.3.7:ex] aly[7.5.3.1:herbam] shody[1.9.2.7:fac]
 <f39v.7,+P0> [PARA]
   LAT : Deinde tere praepara sic vas vas coque
   EVA : pardy shedy qokar sheedy oralyolaiir okar ar
   MAP : pardy[1.5.2.4:Deinde] shedy[1.1.1.7:tere] qokar[3.3.1.7:praepara] sheedy[1.7.2.1:sic] oralyolaiir[2.8.2.2:vas] okar[2.6.1.5:vas] ar[1.5.1.1:coque]
 <f39v.8,+P0>
-  LAT : sic misce speciem aquam ad sanitatem Tagetes patula Accipe praepara ad sanitatem misce
+  LAT : sic misce speciem aquam ad sanitatem Calendula officinalis Accipe praepara ad sanitatem misce
   EVA : oar aiin olkaiin olky dar aldshek chek qokchy dar ain
-  MAP : oar[2.7.1.7:sic] aiin[1.8.1.2:misce] olkaiin[2.6.1.8:speciem] olky[2.2.3.8:aquam] dar[5.2.1.8:ad sanitatem] aldshek[7.9.3.8:Tagetes patula] chek[1.1.1.1:Accipe] qokchy[3.3.2.3:praepara] dar[5.2.1.8:ad sanitatem] ain[1.8.1.2:misce]
+  MAP : oar[2.7.1.7:sic] aiin[1.8.1.2:misce] olkaiin[2.6.1.8:speciem] olky[2.2.3.8:aquam] dar[5.2.1.8:ad sanitatem] aldshek[7.9.3.8:Calendula officinalis] chek[1.1.1.1:Accipe] qokchy[3.3.2.3:praepara] dar[5.2.1.8:ad sanitatem] ain[1.8.1.2:misce]
 <f39v.9,+P0>
   LAT : Nota: misce ut coque sic tere aegritudinem vas fac tere super
   EVA : tar aiin dal ar ain cheor ydamshody okal shd kshy or
@@ -4838,9 +4838,9 @@
   EVA : qotcheey chety chol chol dain
   MAP : qotcheey[3.6.3.1:coque] chety[1.1.1.6:sic] chol[1.6.3.2:fac] chol[1.8.3.8:tere] dain[5.3.2.5:valet]
 <f47v.10,+P0>
-  LAT : fac Musa acuminata Accipe coque ad sanitatem coque ad sanitatem
+  LAT : fac Plantago major Accipe coque ad sanitatem coque ad sanitatem
   EVA : chotcho ltchey tcho tchy dychol chody dar
-  MAP : chotcho[1.9.2.2:fac] ltchey[7.8.3.7:Musa acuminata] tcho[1.3.1.4:Accipe] tchy[1.5.1.3:coque] dychol[5.4.3.7:ad sanitatem] chody[1.6.1.6:coque] dar[5.2.1.8:ad sanitatem]
+  MAP : chotcho[1.9.2.2:fac] ltchey[7.8.3.7:Plantago major] tcho[1.3.1.4:Accipe] tchy[1.5.1.3:coque] dychol[5.4.3.7:ad sanitatem] chody[1.6.1.6:coque] dar[5.2.1.8:ad sanitatem]
 <f47v.11,+P0>
   LAT : vas tere fac sic coque sic et sanabitur sic
   EVA : oteey cho chdy chy key chykydchy daiin chy
@@ -4868,9 +4868,9 @@
   EVA : daiin yteeol cheody kechodshey qotedy chtaiin otchdy tedain okain ckhy
   MAP : daiin[5.2.2.2:probatum est] yteeol[6.4.1.6:dolorem stomachi] cheody[1.9.2.7:fac] kechodshey[1.1.3.5:coque] qotedy[3.6.1.7:coque] chtaiin[1.5.1.2:fac] otchdy[2.7.2.2:speciem] tedain[1.2.2.4:applica] okain[2.4.1.2:sic] ckhy[1.4.1.3:tere]
 <f48r.3,+P0>
-  LAT : coque coque misce speciem vas tere Accipe ut speciem praepara speciem Emilia fosbergii
+  LAT : coque coque misce speciem vas tere Accipe ut speciem praepara speciem Senecio vulgaris
   EVA : sheody she teoteey oteodaiin ody qoteo kedy dol odal qotar opchety ldy
-  MAP : sheody[1.6.2.6:coque] she[1.7.2.4:coque] teoteey[1.4.3.3:misce] oteodaiin[2.6.2.8:speciem] ody[2.1.1.8:vas] qoteo[3.5.3.2:tere] kedy[1.3.2.4:Accipe] dol[5.4.2.6:ut] odal[2.1.3.5:speciem] qotar[3.5.2.2:praepara] opchety[2.6.3.6:speciem] ldy[7.1.1.8:Emilia fosbergii]
+  MAP : sheody[1.6.2.6:coque] she[1.7.2.4:coque] teoteey[1.4.3.3:misce] oteodaiin[2.6.2.8:speciem] ody[2.1.1.8:vas] qoteo[3.5.3.2:tere] kedy[1.3.2.4:Accipe] dol[5.4.2.6:ut] odal[2.1.3.5:speciem] qotar[3.5.2.2:praepara] opchety[2.6.3.6:speciem] ldy[7.1.1.8:Senecio vulgaris]
 <f48r.4,+P0>
   LAT : partem valet speciem dolorem femorum fac morbum fac tere Accipe sic coque
   EVA : tolkeol dain otaiin ykeedy chet ytedy tedy qokdy tshdy chetedy ctheety
@@ -5386,9 +5386,9 @@
   EVA : oor chor chochar ls chteeor ytol sheol otam
   MAP : oor[2.9.2.5:vas] chor[1.6.3.1:fac] chochar[1.7.1.4:coque] ls[7.5.3.1:herbam] chteeor[1.5.3.2:Accipe] ytol[6.1.2.8:morbum] sheol[1.7.2.5:coque] otam[2.5.3.2:speciem]
 <f52v.4,+P0>
-  LAT : Accipe tere fac coque coque Emilia fosbergii
+  LAT : Accipe tere fac coque coque Senecio vulgaris
   EVA : tchor ctheor ctheol cheeor cheol chckheey sody
-  MAP : tchor[1.3.3.4:Accipe] ctheor[1.4.2.7:tere] ctheol[1.5.3.3:fac] cheeor[1.6.3.1:fac] cheol[1.7.2.5:coque] chckheey[1.3.2.3:coque] sody[7.1.1.8:Emilia fosbergii]
+  MAP : tchor[1.3.3.4:Accipe] ctheor[1.4.2.7:tere] ctheol[1.5.3.3:fac] cheeor[1.6.3.1:fac] cheol[1.7.2.5:coque] chckheey[1.3.2.3:coque] sody[7.1.1.8:Senecio vulgaris]
 <f52v.5,+P0>
   LAT : dolorem genuum coque Accipe misce ad sanitatem
   EVA : yteey cthor cheos cpheodar dysarg
@@ -6024,9 +6024,9 @@
   EVA : sholaiin cheey yteodaiin qoar aiin arary sheey daiin alam
   MAP : sholaiin[1.9.2.5:fac] cheey[1.6.3.5:sic] yteodaiin[6.2.3.6:calidum] qoar[3.9.2.5:praepara] aiin[1.9.1.5:misce] arary[7.3.1.2:Crocus vernus] sheey[1.7.3.8:sic] daiin[5.3.2.5:valet] alam[7.2.3.3:Symphytum officinale]
 <f58r.10,+P0>
-  LAT : Nota: et hoc fac coque speciem Emilia fosbergii speciem coque coque speciem misce
+  LAT : Nota: et hoc fac coque speciem Senecio vulgaris speciem coque coque speciem misce
   EVA : tal ar am shar chepchey otar aldy otal cheam qokaiin ote sy
-  MAP : tal[8.5.3.1:Nota:] ar[1.7.1.7:et] am[1.8.2.2:hoc] shar[1.6.3.1:fac] chepchey[1.7.2.8:coque] otar[2.5.2.2:speciem] aldy[7.1.1.8:Emilia fosbergii] otal[2.3.1.5:speciem] cheam[1.7.2.4:coque] qokaiin[3.5.2.8:coque] ote[2.6.3.5:speciem] sy[1.9.1.5:misce]
+  MAP : tal[8.5.3.1:Nota:] ar[1.7.1.7:et] am[1.8.2.2:hoc] shar[1.6.3.1:fac] chepchey[1.7.2.8:coque] otar[2.5.2.2:speciem] aldy[7.1.1.8:Senecio vulgaris] otal[2.3.1.5:speciem] cheam[1.7.2.4:coque] qokaiin[3.5.2.8:coque] ote[2.6.3.5:speciem] sy[1.9.1.5:misce]
 <f58r.11,+P0>
   LAT : praepara praepara Accipe praepara speciem ad sanitatem sic
   EVA : qocphody qokalam chairal qoaiin otalal dalor orar
@@ -6464,9 +6464,9 @@
   EVA : shor sheodal sholdy qokchedy qopchy qoty chedaiir chees kardy
   MAP : shor[1.7.3.4:coque] sheodal[1.8.1.8:applica] sholdy[1.1.1.8:coque] qokchedy[3.3.2.4:coque] qopchy[3.6.2.6:applica] qoty[3.7.2.1:tere] chedaiir[1.1.1.2:Accipe] chees[1.6.2.8:misce] kardy[1.2.3.1:fac]
 <f66r.61,+P0>
-  LAT : tere praepara sic ad sanitatem et sanabitur contra sic Emilia fosbergii super speciem
+  LAT : tere praepara sic ad sanitatem et sanabitur contra sic Senecio vulgaris super speciem
   EVA : qokchey qokaiir cheky daly daiin dal shedy chedy lkar ol okedy
-  MAP : qokchey[3.7.2.4:tere] qokaiir[3.3.3.7:praepara] cheky[1.7.3.8:sic] daly[5.4.3.7:ad sanitatem] daiin[5.4.2.8:et sanabitur] dal[5.1.1.5:contra] shedy[1.8.1.1:sic] chedy[1.9.1.4:sic] lkar[7.2.1.4:Emilia fosbergii] ol[2.6.3.4:super] okedy[2.4.1.4:speciem]
+  MAP : qokchey[3.7.2.4:tere] qokaiir[3.3.3.7:praepara] cheky[1.7.3.8:sic] daly[5.4.3.7:ad sanitatem] daiin[5.4.2.8:et sanabitur] dal[5.1.1.5:contra] shedy[1.8.1.1:sic] chedy[1.9.1.4:sic] lkar[7.2.1.4:Senecio vulgaris] ol[2.6.3.4:super] okedy[2.4.1.4:speciem]
 <f66r.62,+P0> [EOT]
   LAT : in fac ad sanitatem tere hoc coque valet.
   EVA : ol cheeky daiir chky axor akar daiin
@@ -6528,9 +6528,9 @@
   EVA : daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
   MAP : daiin[5.1.1.7:finis] sheol[1.7.2.5:coque] qocthedy[3.6.3.2:tere] qokedy[3.7.2.5:tere] lchey[7.3.3.7:Symphytum officinale] qokaly[3.4.3.8:applica] shcthy[1.5.1.3:coque] qotal[3.8.2.1:tere] otchdy[2.4.1.1:pulverem]
 <f66r.77,+P0>
-  LAT : coque hoc speciem applica coque calidum coque sic coque Emilia fosbergii
+  LAT : coque hoc speciem applica coque calidum coque sic coque Senecio vulgaris
   EVA : qokey ar olkeol qokal cheoky ykchdy chody sheody qoky ldy
-  MAP : qokey[3.6.2.1:coque] ar[1.8.2.2:hoc] olkeol[2.2.2.5:speciem] qokal[3.5.1.3:applica] cheoky[1.8.3.3:coque] ykchdy[6.9.3.5:calidum] chody[1.6.1.6:coque] sheody[1.7.2.1:sic] qoky[3.5.3.1:coque] ldy[7.1.1.8:Emilia fosbergii]
+  MAP : qokey[3.6.2.1:coque] ar[1.8.2.2:hoc] olkeol[2.2.2.5:speciem] qokal[3.5.1.3:applica] cheoky[1.8.3.3:coque] ykchdy[6.9.3.5:calidum] chody[1.6.1.6:coque] sheody[1.7.2.1:sic] qoky[3.5.3.1:coque] ldy[7.1.1.8:Senecio vulgaris]
 <f66r.78,+P0>
   LAT : ad sanitatem misce fac Prunella vulgaris Salvia officinalis sic fac ad sanitatem Symphytum officinale
   EVA : dor aiin sheeol lshedy lchedy cheedy shekol dalol lodaiin
@@ -7860,9 +7860,9 @@
   EVA : ykechody otar
   MAP : ykechody[6.2.1.5:purum] otar[2.4.3.7:vas]
 <f69r.29,@Ro>
-  LAT : ad sanitatem ut Tagetes patula
+  LAT : ad sanitatem ut Calendula officinalis
   EVA : dary dar aloly
-  MAP : dary[5.6.2.7:ad sanitatem] dar[5.4.2.6:ut] aloly[7.3.1.1:Tagetes patula]
+  MAP : dary[5.6.2.7:ad sanitatem] dar[5.4.2.6:ut] aloly[7.3.1.1:Calendula officinalis]
 <f69r.30,@Ro>
   LAT : speciem vas hoc
   EVA : okeeocthy okar ar
@@ -8994,9 +8994,9 @@
   EVA : chy
   MAP : chy[1.8.2.3:coque]
 <f72v3.24,&Lz>
-  LAT : Tagetes patula
+  LAT : Calendula officinalis
   EVA : laly
-  MAP : laly[7.3.1.1:Tagetes patula]
+  MAP : laly[7.3.1.1:Calendula officinalis]
 <f72v3.25,&Lz>
   LAT : speciem
   EVA : oeedy
@@ -10208,9 +10208,9 @@
   EVA : qkor shedy shey keedy sal raiin opchdy dar chedy qopchedy rorol
   MAP : qkor[4.5.1.2:modo] shedy[1.7.2.1:sic] shey[1.9.1.3:coque] keedy[1.4.2.7:tere] sal[7.3.2.3:Symphytum officinale] raiin[7.4.3.1:Prunella vulgaris] opchdy[2.7.1.7:sic] dar[5.4.2.6:ut] chedy[1.6.3.6:fac] qopchedy[3.7.1.7:praepara] rorol[7.5.1.2:Celosia argentea]
 <f76r.52,+P0>
-  LAT : speciem coque tere misce Tagetes patula Astragalus hypoglottis speciem sic speciem
+  LAT : speciem coque tere misce Calendula officinalis Astragalus hypoglottis speciem sic speciem
   EVA : olsheed qokedy qokeedy qokedy lkedy lsheedy okar shedy otain
-  MAP : olsheed[2.1.3.2:speciem] qokedy[3.3.2.4:coque] qokeedy[3.5.1.7:tere] qokedy[3.6.2.2:misce] lkedy[7.3.1.1:Tagetes patula] lsheedy[7.3.3.8:Astragalus hypoglottis] okar[2.3.1.7:speciem] shedy[1.8.2.4:sic] otain[2.6.2.8:speciem]
+  MAP : olsheed[2.1.3.2:speciem] qokedy[3.3.2.4:coque] qokeedy[3.5.1.7:tere] qokedy[3.6.2.2:misce] lkedy[7.3.1.1:Calendula officinalis] lsheedy[7.3.3.8:Astragalus hypoglottis] okar[2.3.1.7:speciem] shedy[1.8.2.4:sic] otain[2.6.2.8:speciem]
 <f76r.53,+P0>
   LAT : Rumex crispus coque sic in fac applica sic praepara ad sanitatem speciem tere
   EVA : saiin qol shedy ol chedor chal shed qoteedy dshdy okal chedyl
@@ -10730,9 +10730,9 @@
   EVA : qokaiin cheky rar chedy qokal dar qotal dal rain
   MAP : qokaiin[3.5.1.5:coque] cheky[1.9.1.3:coque] rar[7.6.1.4:Erigeron acris] chedy[1.6.3.6:fac] qokal[3.4.2.3:applica] dar[5.3.2.3:cum] qotal[3.4.3.8:applica] dal[5.2.1.8:ad sanitatem] rain[7.5.3.4:herbam]
 <f77v.34,+P0>
-  LAT : Tagetes patula fac dolorem ventris cum ad sanitatem herbam tere herbam
+  LAT : Calendula officinalis fac dolorem ventris cum ad sanitatem herbam tere herbam
   EVA : solkchedy shar ytal dy dychedy lkchey qokedy rched
-  MAP : solkchedy[7.3.1.1:Tagetes patula] shar[1.6.1.1:fac] ytal[6.2.3.3:dolorem ventris] dy[5.3.2.3:cum] dychedy[5.5.3.3:ad sanitatem] lkchey[7.7.3.7:herbam] qokedy[3.5.1.7:tere] rched[7.6.1.6:herbam]
+  MAP : solkchedy[7.3.1.1:Calendula officinalis] shar[1.6.1.1:fac] ytal[6.2.3.3:dolorem ventris] dy[5.3.2.3:cum] dychedy[5.5.3.3:ad sanitatem] lkchey[7.7.3.7:herbam] qokedy[3.5.1.7:tere] rched[7.6.1.6:herbam]
 <f77v.35,+P0>
   LAT : Accipe coque tere coque applica tere tere ad sanitatem
   EVA : tchor sheey qokain qokain sheol qokeedy qokal dary
@@ -12092,9 +12092,9 @@
   EVA : qokeey lcheckhedy qokalysolkaiin chckhy qokaiin
   MAP : qokeey[3.6.3.4:applica] lcheckhedy[7.4.2.8:Prunella vulgaris] qokalysolkaiin[3.4.3.5:praepara] chckhy[1.4.1.3:tere] qokaiin[3.7.2.3:praepara]
 <f82r.4,+P0>
-  LAT : coque speciem tere Emilia fosbergii praepara sic coque
+  LAT : coque speciem tere Senecio vulgaris praepara sic coque
   EVA : qokaiin octheol chkeey ldyoteey qokal sheckhy qoky
-  MAP : qokaiin[3.5.1.5:coque] octheol[2.4.2.8:speciem] chkeey[1.4.1.3:tere] ldyoteey[7.1.1.8:Emilia fosbergii] qokal[3.3.1.8:praepara] sheckhy[1.7.3.8:sic] qoky[3.5.3.1:coque]
+  MAP : qokaiin[3.5.1.5:coque] octheol[2.4.2.8:speciem] chkeey[1.4.1.3:tere] ldyoteey[7.1.1.8:Senecio vulgaris] qokal[3.3.1.8:praepara] sheckhy[1.7.3.8:sic] qoky[3.5.3.1:coque]
 <f82r.5,+P0>
   LAT : Symphytum officinale herbam misce coque coque praepara coque
   EVA : sol lkchedy qokeedy qokalcthol chedy qoteedy qokal
@@ -12504,9 +12504,9 @@
   EVA : qockhol sheckhy otal qokeal sheckhdy al okedy qokedy qokal
   MAP : qockhol[3.3.3.8:praepara] sheckhy[1.7.3.8:sic] otal[2.5.2.3:speciem] qokeal[3.7.1.1:praepara] sheckhdy[1.6.3.6:fac] al[1.6.1.4:Accipe] okedy[2.5.1.7:speciem] qokedy[3.7.2.5:tere] qokal[3.3.3.8:praepara]
 <f83r.13,+P0>
-  LAT : Dictamnus albus unciam tere herbam Origanum vulgare misce partem Tagetes patula herbam
+  LAT : Dictamnus albus unciam tere herbam Origanum vulgare misce partem Calendula officinalis herbam
   EVA : salcheol tar shedy altedy sair qokedy qedy lchcphedy ldar
-  MAP : salcheol[7.5.2.7:Dictamnus albus] tar[8.6.3.4:unciam] shedy[1.1.1.7:tere] altedy[7.8.3.8:herbam] sair[7.4.2.6:Origanum vulgare] qokedy[3.6.2.2:misce] qedy[4.6.3.7:partem] lchcphedy[7.9.3.8:Tagetes patula] ldar[7.7.3.6:herbam]
+  MAP : salcheol[7.5.2.7:Dictamnus albus] tar[8.6.3.4:unciam] shedy[1.1.1.7:tere] altedy[7.8.3.8:herbam] sair[7.4.2.6:Origanum vulgare] qokedy[3.6.2.2:misce] qedy[4.6.3.7:partem] lchcphedy[7.9.3.8:Calendula officinalis] ldar[7.7.3.6:herbam]
 <f83r.14,+P0>
   LAT : misce tere coque coque cum Atropa belladonna praepara applica cum fac
   EVA : qokchedy qokeedy shedy qokshedy dal lchedy qokaiin shcthy dal sy
@@ -12540,9 +12540,9 @@
   EVA : solkeedy qokedy otedy sol chedy lkedy qokchedy qokedy chckhdy sar
   MAP : solkeedy[7.9.3.3:herbam] qokedy[3.6.2.2:misce] otedy[2.7.2.2:speciem] sol[7.3.2.3:Symphytum officinale] chedy[1.8.1.1:sic] lkedy[7.1.1.6:Hyoscyamus niger] qokchedy[3.7.2.5:tere] qokedy[3.4.1.4:tere] chckhdy[1.3.1.1:misce] sar[7.5.3.1:herbam]
 <f83r.22,+P0>
-  LAT : coque speciem tere tere tere misce vas speciem Emilia fosbergii
+  LAT : coque speciem tere tere tere misce vas speciem Senecio vulgaris
   EVA : schedair otchedy qokeedy chedain chedy qotedaiin otaiin otedy ldy
-  MAP : schedair[1.9.3.2:coque] otchedy[2.3.2.1:speciem] qokeedy[3.5.1.7:tere] chedain[1.9.1.2:tere] chedy[1.1.1.7:tere] qotedaiin[3.5.1.2:misce] otaiin[2.5.1.2:vas] otedy[2.6.1.7:speciem] ldy[7.1.1.8:Emilia fosbergii]
+  MAP : schedair[1.9.3.2:coque] otchedy[2.3.2.1:speciem] qokeedy[3.5.1.7:tere] chedain[1.9.1.2:tere] chedy[1.1.1.7:tere] qotedaiin[3.5.1.2:misce] otaiin[2.5.1.2:vas] otedy[2.6.1.7:speciem] ldy[7.1.1.8:Senecio vulgaris]
 <f83r.23,+P0>
   LAT : Accipe tere tere coque coque sic coque speciem sic
   EVA : tchedy qotedy qokal shedy qokedy shecthedy shecthy otor chedy
@@ -12600,9 +12600,9 @@
   EVA : sor aiin shy shey lshedy qoky
   MAP : sor[7.6.3.4:Valeriana officinalis] aiin[1.5.3.4:misce] shy[1.7.3.8:sic] shey[1.9.1.3:coque] lshedy[7.8.1.1:Atropa belladonna] qoky[3.3.2.3:praepara]
 <f83r.37,+P1>
-  LAT : herbam Tagetes patula Astragalus hypoglottis applica sic
+  LAT : herbam Calendula officinalis Astragalus hypoglottis applica sic
   EVA : sol lkedy lchedy qokol shedy
-  MAP : sol[7.5.3.1:herbam] lkedy[7.3.1.1:Tagetes patula] lchedy[7.3.3.8:Astragalus hypoglottis] qokol[3.4.2.3:applica] shedy[1.8.2.4:sic]
+  MAP : sol[7.5.3.1:herbam] lkedy[7.3.1.1:Calendula officinalis] lchedy[7.3.3.8:Astragalus hypoglottis] qokol[3.4.2.3:applica] shedy[1.8.2.4:sic]
 <f83r.38,+P1>
   LAT : super sic coque ad sanitatem
   EVA : or chey qockhey dairydy
@@ -13260,9 +13260,9 @@
   EVA : pdar ol shdair qopcheedy dal chdal chor shef shoro raiin dolor aiin opakam
   MAP : pdar[1.5.3.7:Item] ol[2.1.1.5:in] shdair[1.9.3.1:fac] qopcheedy[3.6.2.7:applica] dal[5.3.2.3:cum] chdal[1.4.1.3:tere] chor[1.6.3.1:fac] shef[1.8.3.6:coque] shoro[1.9.2.2:fac] raiin[7.3.2.6:Symphytum officinale] dolor[5.4.1.8:ad sanitatem] aiin[1.8.1.2:misce] opakam[2.7.2.5:speciem]
 <f85r1.12,+P0>
-  LAT : fac unguentum Emilia fosbergii Carthamus lanatus speciem cum fac speciem probatum est ad sanitatem hoc
+  LAT : fac unguentum Senecio vulgaris Carthamus lanatus speciem cum fac speciem probatum est ad sanitatem hoc
   EVA : tdain okeody lchdy lkor oeeseary dar shedaiin oto daiin dlar am
-  MAP : tdain[1.3.3.7:fac] okeody[2.4.2.7:unguentum] lchdy[7.1.1.8:Emilia fosbergii] lkor[7.7.3.3:Carthamus lanatus] oeeseary[2.7.3.6:speciem] dar[5.3.2.3:cum] shedaiin[1.9.3.5:fac] oto[2.3.2.4:speciem] daiin[5.2.2.2:probatum est] dlar[5.5.2.3:ad sanitatem] am[1.8.2.2:hoc]
+  MAP : tdain[1.3.3.7:fac] okeody[2.4.2.7:unguentum] lchdy[7.1.1.8:Senecio vulgaris] lkor[7.7.3.3:Carthamus lanatus] oeeseary[2.7.3.6:speciem] dar[5.3.2.3:cum] shedaiin[1.9.3.5:fac] oto[2.3.2.4:speciem] daiin[5.2.2.2:probatum est] dlar[5.5.2.3:ad sanitatem] am[1.8.2.2:hoc]
 <f85r1.13,+P0>
   LAT : herbam coque fac speciem purum coque per misce super ad sanitatem sic
   EVA : rsheodar qocthy kar okaiin ykeeeody qotal ol aiin ol daldy shody
@@ -13654,9 +13654,9 @@
   EVA : daiin ar qotal tshdy otar shcthdy qokol chotal kar ol kar alky
   MAP : daiin[5.1.1.7:finis] ar[1.6.1.4:Accipe] qotal[3.7.1.6:applica] tshdy[1.6.1.7:fac] otar[2.3.3.4:speciem] shcthdy[1.4.1.1:Accipe] qokol[3.6.1.6:coque] chotal[1.9.3.3:fac] kar[1.1.1.1:Accipe] ol[2.7.3.7:ex] kar[1.3.3.7:fac] alky[7.2.3.8:Brassica oleracea]
 <f86v6.41,+P0>
-  LAT : coque speciem vas applica Musa acuminata tere praepara purum tempore lunae
+  LAT : coque speciem vas applica Plantago major tere praepara purum tempore lunae
   EVA : qokaiin octhy oltchey qotal lkalol sheol qotaiin ytain ytody
-  MAP : qokaiin[3.5.1.5:coque] octhy[2.6.1.6:speciem] oltchey[2.7.2.1:vas] qotal[3.4.3.8:applica] lkalol[7.8.3.7:Musa acuminata] sheol[1.8.3.8:tere] qotaiin[3.7.3.3:praepara] ytain[6.2.2.3:purum] ytody[6.2.3.8:tempore lunae]
+  MAP : qokaiin[3.5.1.5:coque] octhy[2.6.1.6:speciem] oltchey[2.7.2.1:vas] qotal[3.4.3.8:applica] lkalol[7.8.3.7:Plantago major] sheol[1.8.3.8:tere] qotaiin[3.7.3.3:praepara] ytain[6.2.2.3:purum] ytody[6.2.3.8:tempore lunae]
 <f86v6.42,+P0>
   LAT : vas coque vas vas Symphytum officinale et Hyoscyamus niger misce praepara coque
   EVA : otaiin qokain otal otal lt al lkar chdy qotol qokain
@@ -13954,9 +13954,9 @@
   EVA : ytchey yteey chdal or cheey daiin cheokaii
   MAP : ytchey[6.4.2.7:morbum] yteey[6.4.1.6:dolorem stomachi] chdal[1.4.1.3:tere] or[2.6.3.4:super] cheey[1.7.3.8:sic] daiin[5.3.2.5:valet] cheokaii[1.9.2.2:fac]
 <f86v3.31,+Pb>
-  LAT : Accipe coque fac pulverem applica speciem Emilia fosbergii
+  LAT : Accipe coque fac pulverem applica speciem Senecio vulgaris
   EVA : tchedy chy tchey otchedy qokal oeedy lkam
-  MAP : tchedy[1.3.2.1:Accipe] chy[1.8.2.3:coque] tchey[1.5.2.6:fac] otchedy[2.4.1.1:pulverem] qokal[3.5.1.3:applica] oeedy[2.9.1.7:speciem] lkam[7.2.1.4:Emilia fosbergii]
+  MAP : tchedy[1.3.2.1:Accipe] chy[1.8.2.3:coque] tchey[1.5.2.6:fac] otchedy[2.4.1.1:pulverem] qokal[3.5.1.3:applica] oeedy[2.9.1.7:speciem] lkam[7.2.1.4:Senecio vulgaris]
 <f86v3.32,+Pb>
   LAT : speciem sic calidum tere praepara fac
   EVA : oees aiiin yteeedy chedy qotaiin cheody
@@ -15644,9 +15644,9 @@
   EVA : saiiny
   MAP : saiiny[7.3.2.7:herbam]
 <f99r.39,@Lf>
-  LAT : Dionaea muscipula
+  LAT : Parietaria officinalis
   EVA : sory
-  MAP : sory[7.8.3.5:Dionaea muscipula]
+  MAP : sory[7.8.3.5:Parietaria officinalis]
 <f99r.40,@Lf>
   LAT : ad sanitatem
   EVA : dam
@@ -15766,9 +15766,9 @@
   EVA : daiiinc
   MAP : daiiinc[5.1.1.5:contra]
 <f99v.17,@Lf>
-  LAT : Dionaea muscipula
+  LAT : Parietaria officinalis
   EVA : sary
-  MAP : sary[7.8.3.5:Dionaea muscipula]
+  MAP : sary[7.8.3.5:Parietaria officinalis]
 <f99v.18,@Lf>
   LAT : Symphytum officinale
   EVA : saiino
@@ -17022,9 +17022,9 @@
   EVA : oteey chees ol chey chey chol keechy
   MAP : oteey[2.5.1.3:speciem] chees[1.9.1.6:misce] ol[2.1.1.5:in] chey[1.6.3.5:sic] chey[1.9.1.3:coque] chol[1.8.3.8:tere] keechy[1.5.1.6:coque]
 <f103v.39,+P0> [PARA]
-  LAT : Caput: coque aquam herbam tere vas sic speciem Emilia fosbergii
+  LAT : Caput: coque aquam herbam tere vas sic speciem Senecio vulgaris
   EVA : polshor keeolshey okey lcharar shol okeedar shes aiin oty lchdy
-  MAP : polshor[8.7.1.4:Caput:] keeolshey[1.5.1.6:coque] okey[2.2.3.8:aquam] lcharar[7.5.1.6:herbam] shol[1.8.3.8:tere] okeedar[2.6.1.5:vas] shes[1.6.1.8:sic] aiin[1.6.3.7:sic] oty[2.6.1.6:speciem] lchdy[7.1.1.8:Emilia fosbergii]
+  MAP : polshor[8.7.1.4:Caput:] keeolshey[1.5.1.6:coque] okey[2.2.3.8:aquam] lcharar[7.5.1.6:herbam] shol[1.8.3.8:tere] okeedar[2.6.1.5:vas] shes[1.6.1.8:sic] aiin[1.6.3.7:sic] oty[2.6.1.6:speciem] lchdy[7.1.1.8:Senecio vulgaris]
 <f103v.40,+P0>
   LAT : dolorem genuum coque sic praepara ex tere praepara coque Atriplex hortensis herbam
   EVA : yteey sheal shey qoain ol keey qokaiin shckhy lchedy rain
@@ -17536,9 +17536,9 @@
   EVA : oleedar aiildy dar oiin teey tair cheody qokolky cheolkary
   MAP : oleedar[2.7.2.7:speciem] aiildy[1.8.1.5:fiat] dar[5.4.2.6:ut] oiin[2.6.3.6:speciem] teey[1.5.1.3:coque] tair[8.7.3.7:per dies] cheody[1.6.1.6:coque] qokolky[3.4.3.6:misce] cheolkary[1.9.1.6:misce]
 <f105r.31,+P0> [PARA]
-  LAT : Fac herbam misce hoc fac vas Tagetes patula herbam sic coque in fac
+  LAT : Fac herbam misce hoc fac vas Calendula officinalis herbam sic coque in fac
   EVA : kodeey lchl shx ar aiijy cpheesy okal lkedy lkar chedy qokaiin or fchoky
-  MAP : kodeey[1.1.2.5:fac] lchl[7.4.3.7:herbam] shx[1.9.1.6:misce] ar[1.8.2.2:hoc] aiijy[1.5.3.5:fac] cpheesy[1.4.2.8:fac] okal[2.4.2.3:vas] lkedy[7.3.1.1:Tagetes patula] lkar[7.8.2.3:herbam] chedy[1.7.2.1:sic] qokaiin[3.5.2.8:coque] or[2.1.1.5:in] fchoky[1.4.1.5:fac]
+  MAP : kodeey[1.1.2.5:fac] lchl[7.4.3.7:herbam] shx[1.9.1.6:misce] ar[1.8.2.2:hoc] aiijy[1.5.3.5:fac] cpheesy[1.4.2.8:fac] okal[2.4.2.3:vas] lkedy[7.3.1.1:Calendula officinalis] lkar[7.8.2.3:herbam] chedy[1.7.2.1:sic] qokaiin[3.5.2.8:coque] or[2.1.1.5:in] fchoky[1.4.1.5:fac]
 <f105r.32,+P0>
   LAT : aegritudinem Coriandrum sativum finis per dies speciem ut applica ad sanitatem speciem hoc coque
   EVA : ycheochy lkeol daiin qkair olkchey dar qopchdy dair otar ar ajam
@@ -17756,9 +17756,9 @@
   EVA : ychor chol qokain chocphol lchedy qocheo qokar
   MAP : ychor[6.3.3.3:calidum] chol[1.8.3.8:tere] qokain[3.6.3.3:tere] chocphol[1.6.2.2:fac] lchedy[7.5.3.3:Salvia officinalis] qocheo[3.1.2.5:infunde] qokar[3.6.2.8:praepara]
 <f106r.10,+P0> [PARA]
-  LAT : Recipe Tagetes patula coque fac tere herbam coque vas coque
+  LAT : Recipe Calendula officinalis coque fac tere herbam coque vas coque
   EVA : pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky
-  MAP : pshoair[1.5.1.7:Recipe] lkeeshedy[7.3.1.1:Tagetes patula] qokain[3.4.1.2:coque] cheoly[1.7.3.2:fac] qokedy[3.5.3.2:tere] lchedy[7.7.2.1:herbam] qokedy[3.3.2.4:coque] otedy[2.5.1.4:vas] qotoky[3.6.3.1:coque]
+  MAP : pshoair[1.5.1.7:Recipe] lkeeshedy[7.3.1.1:Calendula officinalis] qokain[3.4.1.2:coque] cheoly[1.7.3.2:fac] qokedy[3.5.3.2:tere] lchedy[7.7.2.1:herbam] qokedy[3.3.2.4:coque] otedy[2.5.1.4:vas] qotoky[3.6.3.1:coque]
 <f106r.11,+P0>
   LAT : Symphytum officinale sic coque misce sic Prunella vulgaris coque tere speciem sic speciem herbam
   EVA : sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey lchg
@@ -17986,9 +17986,9 @@
   EVA : darshy otaiin otal chedy ain olaiin otaiin sain
   MAP : darshy[5.3.2.4:ad sanitatem] otaiin[2.5.2.5:speciem] otal[2.7.1.6:vas] chedy[1.6.1.6:coque] ain[1.6.3.7:sic] olaiin[2.9.1.5:speciem] otaiin[2.7.1.8:speciem] sain[7.3.2.5:Rumex crispus]
 <f106v.20,+P0> [PARA]
-  LAT : Partem Emilia fosbergii fac coque fac praepara fac vas
+  LAT : Partem Senecio vulgaris fac coque fac praepara fac vas
   EVA : polchs lkaiir shokar choefy shor qokor sheeo koles okcharain
-  MAP : polchs[8.8.1.3:partem] lkaiir[7.2.1.4:Emilia fosbergii] shokar[1.6.2.1:fac] choefy[1.7.2.8:coque] shor[1.8.3.7:fac] qokor[3.6.2.8:praepara] sheeo[1.6.2.1:fac] koles[1.2.3.3:fac] okcharain[2.4.2.5:vas]
+  MAP : polchs[8.8.1.3:partem] lkaiir[7.2.1.4:Senecio vulgaris] shokar[1.6.2.1:fac] choefy[1.7.2.8:coque] shor[1.8.3.7:fac] qokor[3.6.2.8:praepara] sheeo[1.6.2.1:fac] koles[1.2.3.3:fac] okcharain[2.4.2.5:vas]
 <f106v.21,+P0> [EOT]
   LAT : purum herbam coque Rumex crispus speciem vas sic tere.
   EVA : ycheo lkaiin cheo lchdaiin osaiin okal sheedy qokchedy
@@ -18482,9 +18482,9 @@
   EVA : kaich air arody qokeey qokeey
   MAP : kaich[1.1.1.1:Accipe] air[1.6.3.4:fac] arody[7.5.1.6:herbam] qokeey[3.7.2.4:tere] qokeey[3.5.1.6:coque]
 <f107v.45,+P0> [PARA]
-  LAT : Caput: speciem vas ad sanitatem fac speciem coque Emilia fosbergii misce Accipe
+  LAT : Caput: speciem vas ad sanitatem fac speciem coque Senecio vulgaris misce Accipe
   EVA : porain okain okechdy dal keeedal shedy okeeolk cheey lkar aiin al
-  MAP : porain[8.9.1.7:Caput:] okain[2.5.2.8:speciem] okechdy[2.2.3.1:vas] dal[5.2.1.8:ad sanitatem] keeedal[1.3.2.8:fac] shedy[1.9.2.7:fac] okeeolk[2.4.1.6:speciem] cheey[1.8.2.3:coque] lkar[7.2.1.4:Emilia fosbergii] aiin[1.5.3.4:misce] al[1.6.1.4:Accipe]
+  MAP : porain[8.9.1.7:Caput:] okain[2.5.2.8:speciem] okechdy[2.2.3.1:vas] dal[5.2.1.8:ad sanitatem] keeedal[1.3.2.8:fac] shedy[1.9.2.7:fac] okeeolk[2.4.1.6:speciem] cheey[1.8.2.3:coque] lkar[7.2.1.4:Senecio vulgaris] aiin[1.5.3.4:misce] al[1.6.1.4:Accipe]
 <f107v.46,+P0>
   LAT : herbam misce sic praepara et tere sic coque speciem misce
   EVA : soain aiin chey qolaiin al chedy kedy qoteey oteey qokeeylkain
@@ -18572,9 +18572,9 @@
   EVA : fcheokair okedaiin chedy qokeed okain chdy laiin ofar chedy tedam
   MAP : fcheokair[1.7.2.2:fac] okedaiin[2.2.2.7:vas] chedy[1.7.2.1:sic] qokeed[3.5.3.2:tere] okain[2.6.1.8:speciem] chdy[1.9.1.5:misce] laiin[7.4.3.1:Prunella vulgaris] ofar[2.8.1.2:speciem] chedy[1.9.2.7:fac] tedam[1.2.3.1:fac]
 <f108r.18,+P0>
-  LAT : speciem herbam valet morbum praepara sic tere Tagetes patula vas applica
+  LAT : speciem herbam valet morbum praepara sic tere Calendula officinalis vas applica
   EVA : okeedy lkal daiin ykchedy qokol chedy qokedy lkedy okalo chedl
-  MAP : okeedy[2.3.1.1:speciem] lkal[7.9.2.7:herbam] daiin[5.3.2.5:valet] ykchedy[6.6.3.6:morbum] qokol[3.3.1.8:praepara] chedy[1.7.2.1:sic] qokedy[3.5.3.2:tere] lkedy[7.3.1.1:Tagetes patula] okalo[2.2.1.4:vas] chedl[1.7.3.5:applica]
+  MAP : okeedy[2.3.1.1:speciem] lkal[7.9.2.7:herbam] daiin[5.3.2.5:valet] ykchedy[6.6.3.6:morbum] qokol[3.3.1.8:praepara] chedy[1.7.2.1:sic] qokedy[3.5.3.2:tere] lkedy[7.3.1.1:Calendula officinalis] okalo[2.2.1.4:vas] chedl[1.7.3.5:applica]
 <f108r.19,+P0>
   LAT : probatum est speciem coque speciem misce speciem applica Silene vulgaris pulverem Accipe et
   EVA : dchedy okeedar shchy okol kedy okeedy chal raiin otedy chtal om
@@ -18628,9 +18628,9 @@
   EVA : keol sheody qokedy qokeedy qokoy qoiiedy otedy qokedy qokedy qokal
   MAP : keol[1.1.2.2:fac] sheody[1.7.3.1:fac] qokedy[3.5.3.2:tere] qokeedy[3.7.2.5:tere] qokoy[3.3.2.3:praepara] qoiiedy[3.9.1.7:praepara] otedy[2.6.1.7:speciem] qokedy[3.7.2.5:tere] qokedy[3.5.1.7:tere] qokal[3.5.1.3:applica]
 <f108r.32,+P0>
-  LAT : purum sic coque Tagetes patula pulverem speciem vas Accipe Atropa belladonna per Cirsium arvense
+  LAT : purum sic coque Calendula officinalis pulverem speciem vas Accipe Atropa belladonna per Cirsium arvense
   EVA : ykedar chedy qokey lkeedy otedy okedy otedy otal shol alodar or alold
-  MAP : ykedar[6.1.3.8:purum] chedy[1.8.1.1:sic] qokey[3.5.3.1:coque] lkeedy[7.3.1.1:Tagetes patula] otedy[2.4.1.1:pulverem] okedy[2.4.1.4:speciem] otedy[2.6.1.7:speciem] otal[2.7.1.6:vas] shol[1.6.1.2:Accipe] alodar[7.3.3.6:Atropa belladonna] or[2.9.1.2:per] alold[7.6.2.1:Cirsium arvense]
+  MAP : ykedar[6.1.3.8:purum] chedy[1.8.1.1:sic] qokey[3.5.3.1:coque] lkeedy[7.3.1.1:Calendula officinalis] otedy[2.4.1.1:pulverem] okedy[2.4.1.4:speciem] otedy[2.6.1.7:speciem] otal[2.7.1.6:vas] shol[1.6.1.2:Accipe] alodar[7.3.3.6:Atropa belladonna] or[2.9.1.2:per] alold[7.6.2.1:Cirsium arvense]
 <f108r.33,+P0>
   LAT : herbam speciem tere speciem misce speciem coque
   EVA : solkedy okchd qokedy okedy okeol chdy okar okedy okedy chlar
@@ -18648,9 +18648,9 @@
   EVA : okechy okeol okeedy cheedar okedy qotal chdy chedal chedy
   MAP : okechy[2.2.3.8:aquam] okeol[2.3.2.8:speciem] okeedy[2.5.1.7:speciem] cheedar[1.1.1.2:Accipe] okedy[2.2.2.1:vas] qotal[3.6.1.3:coque] chdy[1.2.2.3:misce] chedal[1.9.3.3:fac] chedy[1.6.3.6:fac]
 <f108r.37,+P0> [PARA]
-  LAT : Accipe coque vas Cannabis sativa sic coque applica fac Accipe herbam Tagetes patula Symphytum officinale
+  LAT : Accipe coque vas Cannabis sativa sic coque applica fac Accipe herbam Calendula officinalis Symphytum officinale
   EVA : tchedy qokey okeey lkeey chedy cheokeey qokeey chedl al lkair alkeedy ram
-  MAP : tchedy[1.3.2.1:Accipe] qokey[3.6.2.1:coque] okeey[2.6.2.1:vas] lkeey[7.8.2.7:Cannabis sativa] chedy[1.7.2.1:sic] cheokeey[1.8.2.3:coque] qokeey[3.6.3.4:applica] chedl[1.6.3.2:fac] al[1.6.1.4:Accipe] lkair[7.1.3.1:herbam] alkeedy[7.3.1.1:Tagetes patula] ram[7.2.3.3:Symphytum officinale]
+  MAP : tchedy[1.3.2.1:Accipe] qokey[3.6.2.1:coque] okeey[2.6.2.1:vas] lkeey[7.8.2.7:Cannabis sativa] chedy[1.7.2.1:sic] cheokeey[1.8.2.3:coque] qokeey[3.6.3.4:applica] chedl[1.6.3.2:fac] al[1.6.1.4:Accipe] lkair[7.1.3.1:herbam] alkeedy[7.3.1.1:Calendula officinalis] ram[7.2.3.3:Symphytum officinale]
 <f108r.38,+P0> [EOT]
   LAT : ad sanitatem sic tere pulverem partem coque.
   EVA : dcheeody cheedy qokeedy otedy qeeey chey
@@ -18696,9 +18696,9 @@
   EVA : pcheedy qokeo okeol keol dain ar otedy qokedy qokeedy qokeedy lchdy
   MAP : pcheedy[1.5.2.4:Deinde] qokeo[3.6.3.8:praepara] okeol[2.2.3.5:vas] keol[1.2.2.5:fac] dain[5.3.2.5:valet] ar[1.8.2.2:hoc] otedy[2.4.1.1:pulverem] qokedy[3.5.1.7:tere] qokeedy[3.6.2.2:misce] qokeedy[3.4.1.4:tere] lchdy[7.6.3.7:Silene vulgaris]
 <f108r.49,+P0>
-  LAT : speciem herbam tere tere praepara herbam applica praepara herbam Tagetes patula
+  LAT : speciem herbam tere tere praepara herbam applica praepara herbam Calendula officinalis
   EVA : oteedy lchedy qokeedy qokeedy qokeo lchedy qokey qokeey lkedy lkedy
-  MAP : oteedy[2.4.2.4:speciem] lchedy[7.6.1.6:herbam] qokeedy[3.6.3.5:tere] qokeedy[3.5.1.7:tere] qokeo[3.4.2.2:praepara] lchedy[7.6.1.6:herbam] qokey[3.6.3.4:applica] qokeey[3.4.1.3:praepara] lkedy[7.9.3.3:herbam] lkedy[7.3.1.1:Tagetes patula]
+  MAP : oteedy[2.4.2.4:speciem] lchedy[7.6.1.6:herbam] qokeedy[3.6.3.5:tere] qokeedy[3.5.1.7:tere] qokeo[3.4.2.2:praepara] lchedy[7.6.1.6:herbam] qokey[3.6.3.4:applica] qokeey[3.4.1.3:praepara] lkedy[7.9.3.3:herbam] lkedy[7.3.1.1:Calendula officinalis]
 <f108r.50,+P0> [EOT]
   LAT : tere Atriplex hortensis herbam fac praepara speciem vas fac coque speciem.
   EVA : qokeedy lchedy lkaiin chdy qokey okedy okaram chdar ar okam
@@ -18714,9 +18714,9 @@
   EVA : daiin shal qokedy qoeechy okain oteey checkhy lkeedy qokeedar araiin okam
   MAP : daiin[5.3.2.5:valet] shal[1.1.1.3:tere] qokedy[3.3.2.4:coque] qoeechy[3.8.3.6:praepara] okain[2.5.1.5:vas] oteey[2.7.2.1:vas] checkhy[1.6.3.5:sic] lkeedy[7.9.1.3:Prunella vulgaris] qokeedar[3.5.3.5:praepara] araiin[7.6.3.7:Silene vulgaris] okam[2.2.1.4:vas]
 <f108v.3,+P0>
-  LAT : applica per Tagetes patula Fumaria officinalis sic Hyoscyamus niger praepara speciem Syzygium aromaticum
+  LAT : applica per Calendula officinalis Fumaria officinalis sic Hyoscyamus niger praepara speciem Syzygium aromaticum
   EVA : ssheedal ol lkedy lkeedy chedalkedy lkeedy qokechedy otedain oteey lol
-  MAP : ssheedal[1.7.3.5:applica] ol[2.9.1.2:per] lkedy[7.3.1.1:Tagetes patula] lkeedy[7.8.2.8:Fumaria officinalis] chedalkedy[1.8.1.1:sic] lkeedy[7.1.1.6:Hyoscyamus niger] qokechedy[3.7.1.5:praepara] otedain[2.3.2.7:speciem] oteey[2.5.1.3:speciem] lol[7.5.1.1:Syzygium aromaticum]
+  MAP : ssheedal[1.7.3.5:applica] ol[2.9.1.2:per] lkedy[7.3.1.1:Calendula officinalis] lkeedy[7.8.2.8:Fumaria officinalis] chedalkedy[1.8.1.1:sic] lkeedy[7.1.1.6:Hyoscyamus niger] qokechedy[3.7.1.5:praepara] otedain[2.3.2.7:speciem] oteey[2.5.1.3:speciem] lol[7.5.1.1:Syzygium aromaticum]
 <f108v.4,+P0> [EOT]
   LAT : ad sanitatem fac coque tere praepara Symphytum officinale Accipe coque.
   EVA : dchedy shedy qokeed qoteedy qoteedy arain al keedy
@@ -19024,17 +19024,17 @@
   EVA : soaiin shecthy oteodaiin chedy otedar air ykeey shedain chedy qokeedy qoteedaiin
   MAP : soaiin[7.6.3.7:Silene vulgaris] shecthy[1.6.2.5:fac] oteodaiin[2.4.3.2:speciem] chedy[1.8.2.4:sic] otedar[2.7.1.5:speciem] air[1.5.3.1:fac] ykeey[6.3.1.3:dolorem genuum] shedain[1.8.3.2:misce] chedy[1.9.2.7:fac] qokeedy[3.3.2.4:coque] qoteedaiin[3.5.3.5:praepara]
 <f111r.27,+P0>
-  LAT : cum fac praepara coque speciem Tagetes patula Accipe herbam valet coque coque speciem
+  LAT : cum fac praepara coque speciem Calendula officinalis Accipe herbam valet coque coque speciem
   EVA : dar sheod qokeey qokeody otey lkeedy chl lkeey daiin chedar chedyteedain olkal
-  MAP : dar[5.3.2.3:cum] sheod[1.9.2.7:fac] qokeey[3.3.2.3:praepara] qokeody[3.4.2.7:coque] otey[2.6.1.6:speciem] lkeedy[7.3.1.1:Tagetes patula] chl[1.6.1.2:Accipe] lkeey[7.9.1.2:herbam] daiin[5.3.2.5:valet] chedar[1.9.3.2:coque] chedyteedain[1.6.2.4:coque] olkal[2.3.1.8:speciem]
+  MAP : dar[5.3.2.3:cum] sheod[1.9.2.7:fac] qokeey[3.3.2.3:praepara] qokeody[3.4.2.7:coque] otey[2.6.1.6:speciem] lkeedy[7.3.1.1:Calendula officinalis] chl[1.6.1.2:Accipe] lkeey[7.9.1.2:herbam] daiin[5.3.2.5:valet] chedar[1.9.3.2:coque] chedyteedain[1.6.2.4:coque] olkal[2.3.1.8:speciem]
 <f111r.28,+P0>
   LAT : praepara fac applica coque coque coque coque Accipe valet tere praepara Atropa belladonna
   EVA : qokeeol shedy qokeod cheokeey sheokar shekeey qotees al dain chedy qotain alam
   MAP : qokeeol[3.5.3.6:praepara] shedy[1.9.2.7:fac] qokeod[3.3.3.4:applica] cheokeey[1.7.2.8:coque] sheokar[1.8.1.7:coque] shekeey[1.9.3.6:coque] qotees[3.5.1.6:coque] al[1.6.1.4:Accipe] dain[5.3.2.5:valet] chedy[1.1.1.7:tere] qotain[3.4.2.2:praepara] alam[7.3.3.6:Atropa belladonna]
 <f111r.29,+P0>
-  LAT : Valeriana officinalis Tagetes patula coque Cakile maritima coque speciem fac Accipe et tere tere coque coque
+  LAT : Valeriana officinalis Calendula officinalis coque Cakile maritima coque speciem fac Accipe et tere tere coque coque
   EVA : salkeedy lkeedy chckhy rky chey okeeo chr al ar qokeedy qokedy qoteedy qod
-  MAP : salkeedy[7.1.3.6:Valeriana officinalis] lkeedy[7.3.1.1:Tagetes patula] chckhy[1.1.3.5:coque] rky[7.9.3.2:Cakile maritima] chey[1.8.2.3:coque] okeeo[2.5.3.5:speciem] chr[1.6.1.1:fac] al[1.6.1.4:Accipe] ar[1.7.1.7:et] qokeedy[3.7.2.5:tere] qokedy[3.4.1.4:tere] qoteedy[3.6.1.7:coque] qod[3.1.1.5:coque]
+  MAP : salkeedy[7.1.3.6:Valeriana officinalis] lkeedy[7.3.1.1:Calendula officinalis] chckhy[1.1.3.5:coque] rky[7.9.3.2:Cakile maritima] chey[1.8.2.3:coque] okeeo[2.5.3.5:speciem] chr[1.6.1.1:fac] al[1.6.1.4:Accipe] ar[1.7.1.7:et] qokeedy[3.7.2.5:tere] qokedy[3.4.1.4:tere] qoteedy[3.6.1.7:coque] qod[3.1.1.5:coque]
 <f111r.30,+P0>
   LAT : tere misce tere Accipe coque applica herbam misce fac coque coque
   EVA : qockhedy qokeechy qotchey chtar ar chkeey lkar aiin chedy qokeey qoirain
@@ -19044,9 +19044,9 @@
   EVA : sheotchedy shedain shkeyqokeaiin shkeody qokeey qokeedy chkal checthy
   MAP : sheotchedy[1.9.2.7:fac] shedain[1.6.2.4:coque] shkeyqokeaiin[1.2.3.7:fac] shkeody[1.3.2.4:Accipe] qokeey[3.7.2.4:tere] qokeedy[3.4.1.4:tere] chkal[1.2.3.5:coque] checthy[1.9.1.3:coque]
 <f111r.32,+P0>
-  LAT : ad sanitatem praepara coque Accipe applica coque tere Tagetes patula Prunella vulgaris coque
+  LAT : ad sanitatem praepara coque Accipe applica coque tere Calendula officinalis Prunella vulgaris coque
   EVA : dsheeoteey qokeeo keey tear qoteey qotain cho lkeeedy lchechdy qokechy
-  MAP : dsheeoteey[5.1.3.1:ad sanitatem] qokeeo[3.4.3.2:praepara] keey[1.3.2.3:coque] tear[1.5.3.2:Accipe] qoteey[3.5.1.3:applica] qotain[3.6.1.5:coque] cho[1.8.2.7:tere] lkeeedy[7.3.1.1:Tagetes patula] lchechdy[7.4.2.8:Prunella vulgaris] qokechy[3.5.1.6:coque]
+  MAP : dsheeoteey[5.1.3.1:ad sanitatem] qokeeo[3.4.3.2:praepara] keey[1.3.2.3:coque] tear[1.5.3.2:Accipe] qoteey[3.5.1.3:applica] qotain[3.6.1.5:coque] cho[1.8.2.7:tere] lkeeedy[7.3.1.1:Calendula officinalis] lchechdy[7.4.2.8:Prunella vulgaris] qokechy[3.5.1.6:coque]
 <f111r.33,+P0>
   LAT : praepara misce Accipe per coque herbam coque applica coque Primum sic tere ut
   EVA : qoeeeo ain ar ol keey lkair cheda chkal keeodal eees chody qokeedy dl
@@ -19100,29 +19100,29 @@
   EVA : oain ain keeey teed checkhed iir okeey lkeeey okeeo lkeey lkeey lkeedy qoky
   MAP : oain[2.9.1.5:speciem] ain[1.9.1.5:misce] keeey[1.1.2.5:fac] teed[1.4.1.1:Accipe] checkhed[1.9.1.4:sic] iir[1.9.1.2:tere] okeey[2.2.3.8:aquam] lkeeey[7.9.2.2:herbam] okeeo[2.4.2.2:vas] lkeey[7.2.3.8:Brassica oleracea] lkeey[7.9.3.2:Cakile maritima] lkeedy[7.9.3.3:herbam] qoky[3.6.2.1:coque]
 <f111r.46,+P0>
-  LAT : coque herbam speciem Fumaria officinalis speciem coque Emilia fosbergii coque speciem per misce fac
+  LAT : coque herbam speciem Fumaria officinalis speciem coque Senecio vulgaris coque speciem per misce fac
   EVA : cheeo lkeey oteed lkeedy okeeshey chey lkar al olchal or aiin cheom
-  MAP : cheeo[1.7.2.4:coque] lkeey[7.1.1.5:herbam] oteed[2.7.2.2:speciem] lkeedy[7.8.2.8:Fumaria officinalis] okeeshey[2.3.3.3:speciem] chey[1.8.2.3:coque] lkar[7.2.1.4:Emilia fosbergii] al[1.5.1.1:coque] olchal[2.8.3.8:speciem] or[2.9.1.2:per] aiin[1.9.1.5:misce] cheom[1.6.1.1:fac]
+  MAP : cheeo[1.7.2.4:coque] lkeey[7.1.1.5:herbam] oteed[2.7.2.2:speciem] lkeedy[7.8.2.8:Fumaria officinalis] okeeshey[2.3.3.3:speciem] chey[1.8.2.3:coque] lkar[7.2.1.4:Senecio vulgaris] al[1.5.1.1:coque] olchal[2.8.3.8:speciem] or[2.9.1.2:per] aiin[1.9.1.5:misce] cheom[1.6.1.1:fac]
 <f111r.47,+P0> [EOT]
   LAT : sic coque tere praepara partem et tere vas sic.
   EVA : sheedy qokeey sheey qoteedy qeear al chedy okeey chedy
   MAP : sheedy[1.8.1.1:sic] qokeey[3.5.3.1:coque] sheey[1.9.2.6:tere] qoteedy[3.4.2.4:praepara] qeear[4.9.3.5:partem] al[1.7.1.7:et] chedy[1.1.1.7:tere] okeey[2.2.1.8:vas] chedy[1.7.2.1:sic]
 <f111r.48,+P0> [PARA]
-  LAT : Caput: Tagetes patula applica sic tere coque herbam applica tere ut
+  LAT : Caput: Calendula officinalis applica sic tere coque herbam applica tere ut
   EVA : poeokeey lkeedy tedain shecthy qokeedy chckhy lfchy cheal chepcham daim
-  MAP : poeokeey[8.6.1.8:Caput:] lkeedy[7.3.1.1:Tagetes patula] tedain[1.2.2.4:applica] shecthy[1.7.3.8:sic] qokeedy[3.5.3.2:tere] chckhy[1.5.1.6:coque] lfchy[7.2.2.7:herbam] cheal[1.7.3.5:applica] chepcham[1.8.2.7:tere] daim[5.4.2.6:ut]
+  MAP : poeokeey[8.6.1.8:Caput:] lkeedy[7.3.1.1:Calendula officinalis] tedain[1.2.2.4:applica] shecthy[1.7.3.8:sic] qokeedy[3.5.3.2:tere] chckhy[1.5.1.6:coque] lfchy[7.2.2.7:herbam] cheal[1.7.3.5:applica] chepcham[1.8.2.7:tere] daim[5.4.2.6:ut]
 <f111r.49,+P0>
-  LAT : ad sanitatem applica coque tere Astragalus hypoglottis misce speciem Tagetes patula Cannabis sativa coque per
+  LAT : ad sanitatem applica coque tere Astragalus hypoglottis misce speciem Calendula officinalis Cannabis sativa coque per
   EVA : dcheey keeey qockhey qokeey lchedy keeor okeey lkeedy lkeey qokaiin ol
-  MAP : dcheey[5.2.2.1:ad sanitatem] keeey[1.2.3.8:applica] qockhey[3.6.2.1:coque] qokeey[3.7.2.4:tere] lchedy[7.3.3.8:Astragalus hypoglottis] keeor[1.2.3.4:misce] okeey[2.5.1.6:speciem] lkeedy[7.3.1.1:Tagetes patula] lkeey[7.8.2.7:Cannabis sativa] qokaiin[3.5.1.5:coque] ol[2.9.1.2:per]
+  MAP : dcheey[5.2.2.1:ad sanitatem] keeey[1.2.3.8:applica] qockhey[3.6.2.1:coque] qokeey[3.7.2.4:tere] lchedy[7.3.3.8:Astragalus hypoglottis] keeor[1.2.3.4:misce] okeey[2.5.1.6:speciem] lkeedy[7.3.1.1:Calendula officinalis] lkeey[7.8.2.7:Cannabis sativa] qokaiin[3.5.1.5:coque] ol[2.9.1.2:per]
 <f111r.50,+P0> [EOT]
   LAT : vas sic fac misce coque applica applica praepara fac herbam.
   EVA : okeey chedy cheekain qokeeokain chckhy cheal keel qokain chckhal lkal
   MAP : okeey[2.2.1.8:vas] chedy[1.7.2.1:sic] cheekain[1.8.3.1:fac] qokeeokain[3.7.1.2:misce] chckhy[1.1.3.5:coque] cheal[1.7.3.5:applica] keel[1.3.3.8:applica] qokain[3.7.2.3:praepara] chckhal[1.1.3.2:fac] lkal[7.9.2.7:herbam]
 <f111r.51,+P0> [PARA]
-  LAT : Dosis: tere Accipe applica fac misce fac sic et Tagetes patula praepara vas
+  LAT : Dosis: tere Accipe applica fac misce fac sic et Calendula officinalis praepara vas
   EVA : polkeeo shey cheokeain chl kar aiin char ain al lkeedy qokal okchy
-  MAP : polkeeo[8.2.1.4:Dosis:] shey[1.9.2.6:tere] cheokeain[1.6.1.4:Accipe] chl[1.7.3.5:applica] kar[1.3.1.7:fac] aiin[1.9.1.5:misce] char[1.6.3.1:fac] ain[1.6.3.7:sic] al[1.7.1.7:et] lkeedy[7.3.1.1:Tagetes patula] qokal[3.3.3.8:praepara] okchy[2.4.1.3:vas]
+  MAP : polkeeo[8.2.1.4:Dosis:] shey[1.9.2.6:tere] cheokeain[1.6.1.4:Accipe] chl[1.7.3.5:applica] kar[1.3.1.7:fac] aiin[1.9.1.5:misce] char[1.6.3.1:fac] ain[1.6.3.7:sic] al[1.7.1.7:et] lkeedy[7.3.1.1:Calendula officinalis] qokal[3.3.3.8:praepara] okchy[2.4.1.3:vas]
 <f111r.52,+P0>
   LAT : ut coque coque coque tere coque applica Salvia officinalis coque fac sic Syzygium aromaticum
   EVA : dair al qokeey qokaiin sheal qokeain shckhy sain chckhy char aiin alom
@@ -19250,9 +19250,9 @@
   EVA : qorchain okain chear lkain
   MAP : qorchain[3.2.3.3:infunde] okain[2.2.1.7:res] chear[1.7.3.4:coque] lkain[7.1.1.4:herbam]
 <f111v.29,+P0> [PARA]
-  LAT : Dosis: fac speciem sic Accipe vas praepara Accipe speciem Emilia fosbergii
+  LAT : Dosis: fac speciem sic Accipe vas praepara Accipe speciem Senecio vulgaris
   EVA : polkiin cheopaiin otain shedy pchedy opcheedy qokain chcfhey otchey lldy
-  MAP : polkiin[8.2.3.6:Dosis:] cheopaiin[1.9.3.5:fac] otain[2.3.1.7:speciem] shedy[1.7.2.1:sic] pchedy[1.6.1.4:Accipe] opcheedy[2.8.2.2:vas] qokain[3.3.2.2:praepara] chcfhey[1.5.3.8:Accipe] otchey[2.5.2.6:speciem] lldy[7.1.1.8:Emilia fosbergii]
+  MAP : polkiin[8.2.3.6:Dosis:] cheopaiin[1.9.3.5:fac] otain[2.3.1.7:speciem] shedy[1.7.2.1:sic] pchedy[1.6.1.4:Accipe] opcheedy[2.8.2.2:vas] qokain[3.3.2.2:praepara] chcfhey[1.5.3.8:Accipe] otchey[2.5.2.6:speciem] lldy[7.1.1.8:Senecio vulgaris]
 <f111v.30,+P0> [EOT]
   LAT : coque vas fac praepara sic coque modo speciem Accipe Fagopyrum esculentum Brassica oleracea.
   EVA : shokar okeokain sheekain qokain chechey qokeey qetain otain ar lkain lky
@@ -20018,9 +20018,9 @@
   EVA : olkeey lcheey loar cheos
   MAP : olkeey[2.3.2.3:speciem] lcheey[7.6.1.5:Scorzonera hispanica] loar[7.6.1.4:Erigeron acris] cheos[1.6.1.8:sic]
 <f113v.25,+P0> [PARA]
-  LAT : Caput: Fumaria officinalis Tagetes patula speciem fac tere Accipe vas ex tere speciem praepara
+  LAT : Caput: Fumaria officinalis Calendula officinalis speciem fac tere Accipe vas ex tere speciem praepara
   EVA : tokary lkchey lkeedy otey pcheol qopchey cthol opaiin ol keeor opshedy qotam
-  MAP : tokary[8.1.2.8:Caput:] lkchey[7.1.3.5:Fumaria officinalis] lkeedy[7.3.1.1:Tagetes patula] otey[2.3.3.8:speciem] pcheol[1.4.2.5:fac] qopchey[3.8.2.1:tere] cthol[1.6.1.3:Accipe] opaiin[2.4.3.7:vas] ol[2.7.3.7:ex] keeor[1.3.2.7:tere] opshedy[2.7.3.2:speciem] qotam[3.4.1.7:praepara]
+  MAP : tokary[8.1.2.8:Caput:] lkchey[7.1.3.5:Fumaria officinalis] lkeedy[7.3.1.1:Calendula officinalis] otey[2.3.3.8:speciem] pcheol[1.4.2.5:fac] qopchey[3.8.2.1:tere] cthol[1.6.1.3:Accipe] opaiin[2.4.3.7:vas] ol[2.7.3.7:ex] keeor[1.3.2.7:tere] opshedy[2.7.3.2:speciem] qotam[3.4.1.7:praepara]
 <f113v.26,+P0>
   LAT : speciem Accipe fac misce speciem Accipe speciem coque vas speciem praepara Trientalis europaea
   EVA : okiin al keechy qoteeol otar ar otchey otaiin al otaiin otol qotody loty
@@ -20236,9 +20236,9 @@
   EVA : chol oeedy keedy cheey cheodeey keedeedy daiiin ald air ar shol chedy otchedy qoty
   MAP : chol[1.7.3.5:applica] oeedy[2.9.1.7:speciem] keedy[1.5.1.7:Recipe] cheey[1.6.1.5:sic] cheodeey[1.7.1.8:coque] keedeedy[1.4.1.4:coque] daiiin[5.4.2.8:et sanabitur] ald[7.3.2.3:Symphytum officinale] air[1.6.3.4:fac] ar[1.7.1.7:et] shol[1.1.1.3:tere] chedy[1.6.3.6:fac] otchedy[2.4.2.4:speciem] qoty[3.7.2.1:tere]
 <f114r.30,+P0>
-  LAT : coque unguentum Tagetes patula misce speciem coque dolorem crurum vas speciem coque misce aquam Atropa belladonna
+  LAT : coque unguentum Calendula officinalis misce speciem coque dolorem crurum vas speciem coque misce aquam Atropa belladonna
   EVA : chedar okeedy lkeedy aiin oeedaiin qoaiin ykedy okair olkeedy qoain ain okeey ram
-  MAP : chedar[1.7.3.4:coque] okeedy[2.4.2.7:unguentum] lkeedy[7.3.1.1:Tagetes patula] aiin[1.5.3.4:misce] oeedaiin[2.7.3.2:speciem] qoaiin[3.1.1.8:coque] ykedy[6.5.3.6:dolorem crurum] okair[2.2.3.4:vas] olkeedy[2.4.1.4:speciem] qoain[3.1.1.8:coque] ain[1.9.1.5:misce] okeey[2.2.3.8:aquam] ram[7.3.3.6:Atropa belladonna]
+  MAP : chedar[1.7.3.4:coque] okeedy[2.4.2.7:unguentum] lkeedy[7.3.1.1:Calendula officinalis] aiin[1.5.3.4:misce] oeedaiin[2.7.3.2:speciem] qoaiin[3.1.1.8:coque] ykedy[6.5.3.6:dolorem crurum] okair[2.2.3.4:vas] olkeedy[2.4.1.4:speciem] qoain[3.1.1.8:coque] ain[1.9.1.5:misce] okeey[2.2.3.8:aquam] ram[7.3.3.6:Atropa belladonna]
 <f114r.31,+P0> [EOT]
   LAT : herbam misce coque speciem applica speciem.
   EVA : sair aiin cheedain okaiin otedy qokeedain orain
@@ -20710,9 +20710,9 @@
   EVA : saiin chol qotain qokain chl lr chdain qoteey rcheey ar rodam
   MAP : saiin[7.5.3.3:Salvia officinalis] chol[1.1.1.3:tere] qotain[3.4.2.2:praepara] qokain[3.5.1.5:coque] chl[1.8.1.8:applica] lr[7.6.3.4:Valeriana officinalis] chdain[1.9.3.4:fac] qoteey[3.5.2.6:coque] rcheey[7.6.1.5:Scorzonera hispanica] ar[1.8.2.2:hoc] rodam[7.2.3.3:Symphytum officinale]
 <f115v.16,+P0>
-  LAT : probatum est et vas praepara misce coque Fumaria officinalis misce coque Emilia fosbergii Brassica oleracea Origanum vulgare
+  LAT : probatum est et vas praepara misce coque Fumaria officinalis misce coque Senecio vulgaris Brassica oleracea Origanum vulgare
   EVA : dain ar oteey qoteol kar sheo lkechdy qokar qokey lko rokeedy ld
-  MAP : dain[5.2.2.2:probatum est] ar[1.7.1.7:et] oteey[2.7.2.1:vas] qoteol[3.4.2.8:praepara] kar[1.2.3.4:misce] sheo[1.9.3.2:coque] lkechdy[7.8.2.8:Fumaria officinalis] qokar[3.5.1.2:misce] qokey[3.6.2.1:coque] lko[7.2.1.4:Emilia fosbergii] rokeedy[7.2.3.8:Brassica oleracea] ld[7.4.2.6:Origanum vulgare]
+  MAP : dain[5.2.2.2:probatum est] ar[1.7.1.7:et] oteey[2.7.2.1:vas] qoteol[3.4.2.8:praepara] kar[1.2.3.4:misce] sheo[1.9.3.2:coque] lkechdy[7.8.2.8:Fumaria officinalis] qokar[3.5.1.2:misce] qokey[3.6.2.1:coque] lko[7.2.1.4:Senecio vulgaris] rokeedy[7.2.3.8:Brassica oleracea] ld[7.4.2.6:Origanum vulgare]
 <f115v.17,+P0> [EOT]
   LAT : vas coque coque herbam Trientalis europaea.
   EVA : okai chey keey lcho racthy
@@ -20730,9 +20730,9 @@
   EVA : ysheey qoteey lkeey raiin cheo lor otal otchedy
   MAP : ysheey[6.4.2.7:morbum] qoteey[3.6.3.1:coque] lkeey[7.2.3.8:Brassica oleracea] raiin[7.3.2.6:Symphytum officinale] cheo[1.7.1.4:coque] lor[7.5.1.1:Syzygium aromaticum] otal[2.7.1.6:vas] otchedy[2.4.1.1:pulverem]
 <f115v.21,+P0> [PARA]
-  LAT : Accipe sic Tagetes patula fac Atropa belladonna applica misce speciem praepara herbam
+  LAT : Accipe sic Calendula officinalis fac Atropa belladonna applica misce speciem praepara herbam
   EVA : tshedy sheolkeedy lkeeshdy cheeo lor eees aiin okchedy qopcheddy lky
-  MAP : tshedy[1.4.1.1:Accipe] sheolkeedy[1.9.1.4:sic] lkeeshdy[7.3.1.1:Tagetes patula] cheeo[1.6.2.1:fac] lor[7.3.3.6:Atropa belladonna] eees[1.7.3.6:applica] aiin[1.9.1.5:misce] okchedy[2.3.1.1:speciem] qopcheddy[3.7.1.7:praepara] lky[7.1.1.5:herbam]
+  MAP : tshedy[1.4.1.1:Accipe] sheolkeedy[1.9.1.4:sic] lkeeshdy[7.3.1.1:Calendula officinalis] cheeo[1.6.2.1:fac] lor[7.3.3.6:Atropa belladonna] eees[1.7.3.6:applica] aiin[1.9.1.5:misce] okchedy[2.3.1.1:speciem] qopcheddy[3.7.1.7:praepara] lky[7.1.1.5:herbam]
 <f115v.22,+P0>
   LAT : Rumex crispus coque tere fac speciem tere tere misce Trientalis europaea
   EVA : soiin shedain qokeedy chodain otedain qokeedy qokeedy qotedy rosy
@@ -20818,9 +20818,9 @@
   EVA : yair al sheey oteeol keody rcheey lkchdy qokchey lkar lkl rodam
   MAP : yair[6.3.2.3:morbum] al[1.7.1.7:et] sheey[1.1.1.6:sic] oteeol[2.3.3.5:speciem] keody[1.2.2.1:fac] rcheey[7.6.1.5:Scorzonera hispanica] lkchdy[7.2.2.1:herbam] qokchey[3.4.1.3:praepara] lkar[7.9.2.6:Lamium amplexicaule] lkl[7.1.3.2:herbam] rodam[7.6.1.4:Erigeron acris]
 <f115v.43,+P0>
-  LAT : dolorem ventris praepara Valeriana officinalis Tagetes patula praepara fac coque fac
+  LAT : dolorem ventris praepara Valeriana officinalis Calendula officinalis praepara fac coque fac
   EVA : ysheokaiin qotchdal lkchdy lkshedy qokar cheos qokaiin aky
-  MAP : ysheokaiin[6.2.3.3:dolorem ventris] qotchdal[3.5.2.3:praepara] lkchdy[7.1.3.6:Valeriana officinalis] lkshedy[7.3.1.1:Tagetes patula] qokar[3.3.3.7:praepara] cheos[1.7.3.3:fac] qokaiin[3.5.2.8:coque] aky[1.8.2.6:fac]
+  MAP : ysheokaiin[6.2.3.3:dolorem ventris] qotchdal[3.5.2.3:praepara] lkchdy[7.1.3.6:Valeriana officinalis] lkshedy[7.3.1.1:Calendula officinalis] qokar[3.3.3.7:praepara] cheos[1.7.3.3:fac] qokaiin[3.5.2.8:coque] aky[1.8.2.6:fac]
 <f115v.44,+P0>
   LAT : vas coque applica praepara coque Syzygium aromaticum herbam speciem Atriplex hortensis
   EVA : ototar sheey qokey qokchey qokchey ral rchos oty lchedy

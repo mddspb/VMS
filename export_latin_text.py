@@ -108,6 +108,14 @@ MELOTHESIA_LATIN = {
     "Pisces": "dolorem pedum",
 }
 
+# Историческая коррекция анахронизмов Нового Света на фармакологию Северной Италии XV в.
+HISTORICAL_BOTANY_OVERRIDES = {
+    "Musa acuminata": "Plantago major",            # Подорожник вместо тропического банана
+    "Tagetes patula": "Calendula officinalis",     # Ноготки вместо мексиканских бархатцев
+    "Dionaea muscipula": "Parietaria officinalis", # Постенница вместо американской мухоловки
+    "Emilia fosbergii": "Senecio vulgaris",        # Крестовник вместо американского сорняка
+}
+
 def token_to_latin(addr: str, entry: dict) -> str:
     if addr in EXACT_LATIN:
         return EXACT_LATIN[addr]
@@ -119,7 +127,8 @@ def token_to_latin(addr: str, entry: dict) -> str:
     if bot_list:
         m = re.search(r"\(([A-Z][a-z]+ [a-z]+)\)", bot_list[0])
         if m:
-            return m.group(1)
+            species = m.group(1)
+            return HISTORICAL_BOTANY_OVERRIDES.get(species, species)
 
     # 2. Если это симптом, привязанный к знаку Зодиака через мелотезию
     mel_list = entry.get("melothesia_signs", [])
