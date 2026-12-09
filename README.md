@@ -1,56 +1,54 @@
-# Voynich Manuscript — Rosette Volvelle & 4-Tier Nomenclator Cryptanalysis
+# Voynich Manuscript (MS 408) — Rosette Volvelle & 4-Tier Nomenclator Cryptanalysis
 
-Исследовательский репозиторий по криптоанализу, полной построчной дешифровке и структурно-семантической реконструкции **Рукописи Войнича (MS 408)**.
+Research repository dedicated to the cryptanalysis, structural-semantic reconstruction, and line-by-line decoding of the **Voynich Manuscript (Beinecke Rare Book & Manuscript Library, Yale University, MS 408)**.
 
-Проект решает центральную загадку манускрипта: как единый средневековый медико-ботанический и фармацевтический компендиум XV века был записан несколькими разными писцами (`Currier Hand 1–5`, «языки A и B») с экстремально низкой условной энтропией символов ($H_2 \approx 2.0\text{–}2.3\text{ бит/символ}$), сохранив при этом строгую синтаксическую, ботаническую, астромедицинскую и фармацевтическую связность.
-
----
-
-## 1. Архитектурная модель: 4-ступенчатая вольвелла и номенклатор `R1.R2.R3.R4`
-
-Рукопись Войнича представляет собой **многоступенчатый кодовый шифр-номенклатор**, управляемый механическим шифровальным диском (**вольвеллой из 9 розеток**, изображённой на раскладном развороте **`f85r–f86v`**). Шифровальный вариант текста передавался писцам-копировщикам для защиты коммерческих и профессиональных рецептур с сильнодействующими ядами и наркотиками (белладонна, белена, опийный мак, аконит, мандрагора, морозник).
-
-Каждый лексический узел исходного протографа кодируется **4-значным координатным адресом `R1.R2.R3.R4`** в таблице на **$8 \times 9 \times 3 \times 8 = 1\,728$ ячеек** (в полном корпусе версии `H` активно задействованы **$1\,408$ ячеек** на **`5\,146` строках / `36\,525` токенах**):
-
-| Сектор `R1` | Домен и грамматическая роль | Активных ячеек | Ключевые расшифрованные подклассы и адреса |
-|---|---|---:|---|
-| **`R1 = 1`** | Глаголы зачина, базовые предикаты действия и служебные связки | `215` | `1.5.1.7` (*Recipe*), `1.5.2.4` (*Deinde*), `1.5.3.7` (*Item*), `1.7.1.7` (*et/ac*), `1.8.2.2` (*hoc*) |
-| **`R1 = 2`** | Аптекарские сосуды (*albarelli*), жидкие/порошковые формы и предлоги | `210` | `2.2.3.8` (*Vas/Aqua*), `2.4.2.7` (*Unguentum*), `2.4.1.1` (*Pulvis*), `2.1.1.5` (*in/cum*), `2.6.3.4` (*sub/super*) |
-| **`R1 = 3`** | Технологические глаголы обработки сырья (класс `qok-`) | `196` | `COQUE/INFUNDE` (`3.6.2.1`, `3.5.1.6`), `TERE/CONTERE` (`3.7.2.5`, `3.6.3.5`), `MISCE/ADDE` (`3.6.2.2`), `APPLICA/DA` (`3.5.1.3`) |
-| **`R1 = 4`** | Пропорции, специальные модификаторы и градуировка шкал | `81` | `MENSURA/PARS` (`4.9.2.5` *ana/pars*), `MODUS/GRADUS` (`4.2.1.8` на карте розеток `f86v3`), `TEMPUS/REGIMEN` (`4.8.2.2`) |
-| **`R1 = 5`** | Целевые предлоги и финальные клаузулы прописей (класс `dar / daiin`) | `191` | `5.1.1.5` (*contra/ad*), `5.4.2.8` (*et sanabitur*), `5.2.2.2` (*probatum*), `5.3.2.5` (*valet*), `5.1.1.7` (*finis*) |
-| **`R1 = 6`** | Симптомы/болезни (`SYMPT`), астро-метки (`ASTRO`) и качества (класс `y-`) | `179` | `6.5.1.1` (*Taurus*: горло), `6.3.1.3` (*Capricorn*: суставы), `6.2.3.3` (*Virgo*: живот), `6.5.3.1` (*Aries*: голова), `6.2.3.8` (*Tempus*) |
-| **`R1 = 7`** | Собственные имена растений и растительного сырья — *Simplicia* (класс `l-/r-/s-`) | `205` | **99 якорных узлов** с ботаническими видами (`7.3.3.6` Белладонна, `7.5.3.4` Шафран, `7.1.1.6` Белена, `7.3.2.3` Окопник и др.) |
-| **`R1 = 8`** | Рубрикаторы глав, аптекарские меры веса и режим приёма (класс `p-/t-/f-`) | `131` | `MENSURA/PARS` (`8.5.3.1` *tol*, `8.6.3.4` *pol*, `8.5.3.3` *taiin*), `RUBRICA/CAPUT` (`8.8.1.4`, `8.7.2.1`), `TEMPUS/REGIMEN` (`8.7.3.7`) |
+The project addresses the statistical and structural paradox of MS 408: how a fifteenth-century Latin medico-botanical compendium with low conditional entropy ($H_2 \approx 2.0\text{–}2.3\text{ bits/character}$) across multiple scribal hands maintains strict botanical, astromedical, and pharmaceutical coherence.
 
 ---
 
-## 2. Сквозная реконструкция всех разделов Рукописи Войнича
+## 1. Architectural Model: Four-Tier Volvelle & Nomenclator (`R1.R2.R3.R4`)
 
-1. **Пролог (`f1r`)**: 4 законченных текстовых блока (каждый закрыт знаком конца мысли `<$>`), вводящих базовые классы сырья (`sory`, `roloty`), зачины `cfhaiin / cpho` (*Recipe*) и терапевтические итоги `sanabitur`, `probatum`, `valet`.
-2. **Травник (`f1v–f66r`)**: под ботаническими иллюстрациями записаны **практические медицинские прописи из изображённого растения** (по образцу средневековых травников *Circa Instans* и *Pseudo-Apuleius*):
-   * **`f1v` (Белладонна / *Atropa belladonna*)**: два рецепта вокруг якорей `lkody` и `lol` (встречается 39 раз в звёздных рецептах и на 3 банках);
-   * **`f39v` (Разворот Шафрана / Бархатцев)**: две прописи с якорями `lkedy` и `sarol` (27 раз в рецептах + банка `f102v2.14`) и прямыми ссылками на банки `f88v` и `f99r–v`;
-   * **`f48r` (Белена чёрная / *Hyoscyamus niger*)**: рецепты с учётом астрологического времени сбора `ykeeody`, соединением белены `lkeedy` с окопником `lotal` и применением при суставных болях `ykeey`.
-3. **Зодиак / Гороскоп (`f70v1–f73v`)**: астромедицинский календарь (*Melothesia / Iatromathematica*). Свыше 60% специфичных узлов зодиакальных кругов составляют лекарственные формы (`R1 = 2`) и показания (`R1 = 6`). **38 узлов сектора `R1 = 6`** получили точную мелотезическую привязку к органам, совпавшую с их ботаническими соседями в Травнике (например, `6.5.1.1` *Taurus* / горло $\leftrightarrow$ **Шалфей**; `6.3.1.3` *Capricorn* / колени и суставы $\leftrightarrow$ **Гвоздика**).
-4. **Бальнеология (`f75r–f84v`)**: трактат о лечебных травяных ваннах и гидротерапии (*De Balneis*). До **65%–70% всех вхождений** специализированных глаголов `3.2.1.8` и `3.7.3.7` (`qol`) сосредоточены в разделе купален рядом с водой (`2.2.3.8`) и травами (окопник, душица, валериана, черноголовка), а подписи `@Lt` на `f78r` маркируют бальнеологические мази (`2.4.2.7` *Unguentum*).
-5. **Карта 9 розеток (`f85r–f86v`)**: сводный космолого-фармацевтический реестр (*Antidotarium*), группирующий многокомпонентные составы, градуировку мер (`4.2.1.8` *Modus/Gradus*, `8.5.3.3` *Mensura*) и ключевые растения по 9 секторам вольвеллы.
-6. **Аптекарские сосуды (`f88r–f102v`) и Звёздные рецепты (`f103r–f116r`, 285 прописей)**: свод практических рецептур с параллельными редакциями разных писцов (`f111r.6 <-> f111v.1` — 99 общих адресов), где поверхностная орфография различается, но последовательность кодов номенклатора идентична.
+The manuscript is analyzed as a multi-tier syllabic code nomenclator mapped via a mechanical cipher device—a **volvelle of nine interconnected rosettes** (`f85r–f86v`). This structure protected proprietary formulas featuring potent *materia medica* (such as *Atropa belladonna*, *Hyoscyamus niger*, and *Papaver somniferum*).
+
+Lexical nodes map to a **four-coordinate address `R1.R2.R3.R4`** within a matrix of **1,728 cells (1,408 active cells** across **5,146 lines / 36,525 tokens**):
+
+* **`R1 = 1`**: Formulaic openers, base predicates & conjunctions (215 active cells, e.g., *Recipe*, *Deinde*, *Item*).
+* **`R1 = 2`**: Apothecary vessels (*albarelli*), physical forms & prepositions (210 active cells, e.g., *Vas/Aqua*, *Unguentum*, *Pulvis*).
+* **`R1 = 3`**: Pharmaceutical processing verbs (`qok-` class, 196 active cells: *COQUE/INFUNDE*, *TERE*, *MISCE*).
+* **`R1 = 4`**: Proportions, special modifiers & scale graduations (81 active cells: *MENSURA*, *GRADUS*).
+* **`R1 = 5`**: Goal prepositions & therapeutic clausulae (`dar`/`daiin` class, 191 active cells: *contra/ad*, *et sanabitur*, *valet*).
+* **`R1 = 6`**: Symptoms, astrological markers (*melothesia*) & qualities (179 active cells).
+* **`R1 = 7`**: Medicinal plants & spices — *Simplicia* (205 active cells, featuring 99 botanical anchors).
+* **`R1 = 8`**: Chapter rubrics, apothecary weights & regimen (131 active cells).
 
 ---
 
-## 3. Артефакты и структура репозитория
+## 2. Cross-Sectional Reconstruction of MS 408
 
-### Сгенерированные базы данных (`docs/`)
-* `docs/voynich_nomenclator_lexicon.json` — полный машиночитаемый словарь-номенклатор (**`1 408` словарных статей**) со всеми глоссами, частотами, формами EVA, ботаническими, зодиакальными и фармацевтическими якорями.
-* `docs/NOMENCLATOR_LEXICON.md` — структурированный справочник номенклатора по 8 секторам `R1 = 1..8`.
-* `docs/voynich_decoded_corpus.txt` — полный построчный интерлинеарный подстрочник всей рукописи (`5 146` строк, `36 525` токенов).
-* `docs/voynich_decoded_corpus.jsonl` — машиночитаемая построчная выгрузка декодированного корпуса.
-* `docs/voynich_botany_index.json` — индекс ботанических соответствий по листам Травника и Фармации.
+* **Prologue (`f1r`)**: Paragraphs closed by `<$>` markers introducing base *materia medica* and therapeutic formulas.
+* **Herbal (`f1v–f66r`)**: Practical recipes beneath botanical illustrations (e.g., *Atropa belladonna* on `f1v`, Saffron on `f39v`, *Hyoscyamus niger* on `48r`).
+* **Zodiac / Astronomical (`f70v1–f73v`)**: Astromedical calendar (*Melothesia*), where nodes in sector `R1 = 6` map to anatomical regions and matching botanical neighbors.
+* **Balneological Section (`f75r–f84v`)**: *De Balneis* treatise on therapeutic baths and hydrotherapy clustering processing verbs and water/infusion elements.
+* **Nine-Rosette Foldout (`f85r–f86v`) & Pharmacy (`f88r–f116r`)**: Master cosmological index (*Antidotarium*) and 285 starred recipes demonstrating invariant coordinate addresses across scribal hands.
 
-### Исследовательские скрипты
-* `RosetteVolvelleCodec.py` — детерминированный кодек 4-ступенчатой вольвеллы с 9 розетками (`R1.R2.R3.R4`), поддержкой составных слов и контрольных ключей `@L0`.
-* `build_nomenclator_lexicon.py` — первичная сборка словаря номенклатора (`1 408` статей).
-* `export_decoded_corpus_and_test_f1.py` — экспорт полного декодированного корпуса (`txt` + `jsonl`) и слепой тест первого разворота `f1r–f1v`.
-* `enrich_lexicon_and_verbs.py`, `cluster_verbs_by_valency.py`, `cluster_qualities_and_symptoms.py`, `map_zodiac_melothesia.py`, `analyze_r4_and_r8_measures.py` — пайплайн дистрибутивно-семантического восстановления всех 8 секторов номенклатора.
-* `rebuild_lexicon_and_read_recipes.py`, `decode_rosetta_folio.py`, `blind_test_balneo_herbal.py`, `decode_rosettes_map.py` — инструменты сборки финального справочника и построчного чтения отдельных листов и разделов.
+---
+
+## 3. Repository Artifacts & Structure
+
+### Generated Datasets (`docs/`)
+* `docs/voynich_nomenclator_lexicon.json` — Complete machine-readable lexicon (1,408 entries).
+* `docs/NOMENCLATOR_LEXICON.md` — Human-readable reference guide partitioned across sectors `R1 = 1..8`.
+* `docs/voynich_decoded_corpus.txt` / `.jsonl` — Full interlinear decoded corpus (5,146 lines, 36,525 tokens).
+* `docs/voynich_botany_index.json` — Botanical cross-reference index.
+
+### Cryptanalytic & Reconstruction Scripts
+* `RosetteVolvelleCodec.py` — Deterministic four-tier nine-rosette volvelle encoder/decoder.
+* `build_nomenclator_lexicon.py` — Primary lexicon assembly script.
+* `export_decoded_corpus_and_test_f1.py` & support pipelines (`enrich_lexicon_and_verbs.py`, `map_zodiac_melothesia.py`, etc.) for distributional-semantic reconstruction.
+
+---
+
+## Citation & Contact
+
+**Author:** Dmitrii Markov (M.Sc. in Computer Science, Independent Researcher)  
+**Repository:** [https://github.com/mddspb/VMS](https://github.com/mddspb/VMS)
