@@ -1,25 +1,17 @@
 import json
-import re
-import sys
-from collections import Counter, defaultdict
 from pathlib import Path
 
 
 class RosetteVolvelleCodec:
     """
     Кодек: Карта 9 Розеток (f85r-f86v, связный граф 3x3) -> Вольвелла (f57v).
-    Выход: 216 омофонических узлов (9 омофонов x 24 класса букв).
+    Выход: 216 омофонических узлов (9 омофонов x 24 класса букв) на 8 входных каналов.
     """
 
     def __init__(self, use_rosette_graph: bool = True):
         self.use_rosette_graph = use_rosette_graph
 
         # Топология графа 9 розеток (f85r-f86v): сетка 3x3
-        # 0(СЗ) - 1(С) - 2(СВ)
-        #   |      |      |
-        # 3(З)  - 4(Ц) - 5(В)
-        #   |      |      |
-        # 6(ЮЗ) - 7(Ю) - 8(ЮВ)
         self.ROSETTE_ADJACENCY = {
             0: {1, 3, 4},
             1: {0, 2, 4},
@@ -32,9 +24,7 @@ class RosetteVolvelleCodec:
             8: {4, 5, 7},
         }
 
-        # --- РОЗЕТКА: 9 шин x 3 зоны x 8 секторов = 216 узлов ---
-        # Разводим составные виселицы по их базовым осям (k->0, t->1, p->2, f->3),
-        # чтобы ckh / cth / cph / cfh не слипались в один узел 4!
+        # --- КОЛЬЦО 2: 9 шин (0..8) ---
         self.RING_2_BUS = {
             'k': 0, 'chk': 0, 'shk': 0, 'kch': 0, 'ksh': 0, 'lk': 0, 'rk': 0,
             'ckh': 0, 'chckh': 0, 'shckh': 0,
@@ -52,11 +42,7 @@ class RosetteVolvelleCodec:
             '': 4,
         }
 
-
-        # 3 концентрические зоны:
-        # 0: o/a-кольцо (включая связки ol/or/al/ar/od/aro/oro/oda/aira/ara)
-        # 1: e-кольцо (включая связки ee/eee/ed/eda/eol/ey/es/ech/oe/eea/eeeo)
-        # 2: прямое/i-кольцо (включая i/ii/ai/aii/oi/y/s)
+        # --- КОЛЬЦО 3: 3 концентрические зоны (0..2) ---
         self.RING_3_ZONE = {
             # Зона 0 (o / a)
             'a': 0, 'o': 0, 'eo': 0, 'eeo': 0, 'ea': 0, 'oa': 0, 'ao': 0,
@@ -74,7 +60,7 @@ class RosetteVolvelleCodec:
             'y': 2, 's': 2, 'ch': 2, 'sh': 2, 'd': 2, 'l': 2, 'r': 2,
         }
 
-        # 8 строгих секторных индексов (0..7)
+        # --- КОЛЬЦО 4: 8 секторных индексов (0..7) ---
         self.RING_4_INDEX = {
             'r': 0, 'ir': 0, 'air': 0, 'aiir': 0, 'dar': 0, 'dor': 0, 'dir': 0, 'kar': 0, 'tar': 0, 'par': 0, 'lar': 0, 'lor': 0, 'or': 0, 'ar': 0,
             'l': 1, 'il': 1, 'ail': 1, 'aiil': 1, 'dal': 1, 'dol': 1, 'dil': 1, 'kal': 1, 'tal': 1, 'kol': 1, 'tol': 1, 'lal': 1, 'lol': 1, 'chol': 1, 'ol': 1, 'al': 1,
@@ -86,8 +72,7 @@ class RosetteVolvelleCodec:
             'ry': 7, 'ery': 7, 's': 7, 'es': 7, 'dry': 7, 'k': 7, 't': 7, 'p': 7, 'f': 7, 'g': 7, 'x': 7,
         }
 
-        # --- ВОЛЬВЕЛЛА: 8 строгих входных каналов (mod 8) ---
-        # ВАЖНО: одиночный 's' убран из префиксов входа, чтобы не разрывать диграф 'sh-'!
+        # --- КОЛЬЦО 1: 8 входных каналов (0..7) ---
         self.RING_1_ENTRY = {
             '': 0,
             'o': 1, 'ol': 1, 'or': 1,
@@ -99,7 +84,6 @@ class RosetteVolvelleCodec:
             'to': 7, 'ta': 7, 'po': 7, 'fo': 7,
         }
 
-        # Одиночные управляющие символы (команды сдвига/фиксации внутри строки и на полях)
         self.CONTROL_SINGLES = {
             'y': ('STEP', 1),
             'o': ('CENTER', 0),
@@ -126,7 +110,6 @@ class RosetteVolvelleCodec:
             {'name': 'S_female_V', 'arms': 'V', 'angle': 180},
             {'name': 'E_male_ball', 'arms': 'ball', 'angle': 270},
         ]
-        # Поворот на 1 деление после каждого слова
         self.STOPPER_PERIOD = 1
 
         self._step_counter = 0
@@ -140,7 +123,6 @@ class RosetteVolvelleCodec:
         self.REV_R3 = {0: 'a', 1: 'e', 2: ''}
         self.REV_R4 = {0: 'r', 1: 'l', 2: 'in', 3: 'aiin', 4: 'y', 5: 'dy', 6: 'ly', 7: 'ry'}
 
-        # Омофонические корзины для генерации живого текста писца (с весами аллографов)
         self.HOMOPHONES_R1 = {
             0: [('', 10)],
             1: [('o', 6), ('ol', 2), ('or', 2)],
@@ -178,8 +160,7 @@ class RosetteVolvelleCodec:
             7: [('s', 4), ('ry', 3), ('es', 2), ('ery', 2), ('k', 1)],
         }
 
-
-    # ---------- УПРАВЛЕНИЕ: виселицы-селекторы и финальные ограничители ----------
+    # ---------- УПРАВЛЕНИЕ ----------
 
     def reset_full(self, stopper_idx: int = 0, to_center: bool = True):
         """Установка вольвеллы на заданный стопор (0..3) и при необходимости в центральную розетку (4)."""
@@ -190,12 +171,20 @@ class RosetteVolvelleCodec:
         if to_center:
             self._current_rosette = 4
 
+    def reset(self):
+        self.reset_full(stopper_idx=0, to_center=True)
+
+    def shift_soft(self):
+        """Мягкий сдвиг на маркере конца блока <$>: щелчок на следующий стопор."""
+        self._stopper_index = (self._stopper_index + 1) % 4
+        self._step_counter += 1
+
+    def line_reset(self):
+        """Фиксация каретки на изолированном токене 'm' (режим HOLD)."""
+        pass
 
     def apply_control_token(self, token: str) -> dict | None:
-        """
-        Выполняет управляющую команду одиночного символа (на полях *L0/@L0 или внутри строки).
-        Возвращает словарь действия или None, если токен не является управляющим.
-        """
+        """Выполняет управляющую команду одиночного символа (на полях *L0/@L0 или внутри строки)."""
         ch = token.lower().strip()
         if ch not in self.CONTROL_SINGLES:
             return None
@@ -228,11 +217,7 @@ class RosetteVolvelleCodec:
         }
 
     def detect_gallows_command(self, word: str) -> tuple[int | None, bool]:
-        """
-        Возвращает (stopper_idx, is_compound) по виселице в слове или (None, False):
-        - Составная виселица на скамейке (ckh, cth, cph, cfh) -> (st_idx, True) [сброс через центр]
-        - Одиночная виселица (k, t, p, f) -> (st_idx, False) [прямая установка стопора]
-        """
+        """Возвращает (stopper_idx, is_compound) по виселице в слове или (None, False)."""
         w = word.lower().strip()
         for comp, st_idx in self.COMPOUND_GALLOWS.items():
             if comp in w:
@@ -242,14 +227,8 @@ class RosetteVolvelleCodec:
                 return st_idx, False
         return None, False
 
-
     def apply_line_terminal(self, last_word: str) -> str:
-        """
-        Применяет правило финального ограничителя последнего слова в строке:
-        - HOLD (-m, -n, -g): заморозка стопора и розетки для следующей строки
-        - SHIFT_BUS (-r, -l, -s): переход по мосту графа 3x3 в соседнюю розетку
-        - STEP (-y и др.): штатный перевод строки (+1 стопор)
-        """
+        """Применяет правило финального ограничителя последнего слова в строке."""
         w = last_word.lower().strip()
         if w.endswith(('m', 'g', 'n')):
             return 'HOLD'
@@ -261,65 +240,14 @@ class RosetteVolvelleCodec:
         self._stopper_index = (self._stopper_index + 1) % 4
         return 'STEP'
 
-    def shift_soft(self):
-        """Мягкий сдвиг на маркере конца блока <$>: щелчок на следующий стопор."""
-        self._stopper_index = (self._stopper_index + 1) % 4
-        self._step_counter += 1
-
-    def line_reset(self):
-        """Фиксация каретки на изолированном токене 'm' (режим HOLD)."""
-        pass
-
-    def reset(self):
-        self.reset_full(stopper_idx=0, to_center=True)
-
-    # ---------- ЭТАП 1: ГРАФ 9 РОЗЕТОК ----------
-
     def _step_rosette_graph(self, target_bus: int) -> tuple[int, int]:
-        if not self.use_rosette_graph:
-            self._current_rosette = target_bus
-            return target_bus, 0
-
-        if target_bus == self._current_rosette:
-            return self._current_rosette, 0
-
-        if target_bus in self.ROSETTE_ADJACENCY[self._current_rosette]:
+        if not self.use_rosette_graph or target_bus == self._current_rosette:
             self._current_rosette = target_bus
             return self._current_rosette, 0
-        else:
-            self._current_rosette = target_bus
-            return self._current_rosette, 1
 
-    # ---------- ЭТАП 2: ВОЛЬВЕЛЛА ----------
-
-    def volvelle_shift(self, base_node_id: int, prefix: str) -> dict:
-        r1 = 0
-        matched = ''
-        for p in sorted(self.RING_1_ENTRY.keys(), key=len, reverse=True):
-            if p and prefix.startswith(p):
-                r1 = self.RING_1_ENTRY[p]
-                matched = p
-                break
-
-        stopper = self.STOPPERS[self._stopper_index]
-        shift = (r1 + self._stopper_index) % 8
-        shifted_node_id = (base_node_id + shift * 27) % 216
-
-        self._step_counter += 1
-        if self._step_counter % self.STOPPER_PERIOD == 0:
-            self._stopper_index = (self._stopper_index + 1) % 4
-
-        return {
-            'prefix_mod': r1,
-            'prefix_matched': matched,
-            'stopper': stopper['name'],
-            'stopper_index': self._stopper_index,
-            'step': self._step_counter,
-            'shift': shift,
-            'base_node_id': base_node_id,
-            'node_id': shifted_node_id,
-            'label': f"VALVA_{shifted_node_id:03d}" if r1 in (0, 1) else f"VALVA_{shifted_node_id:03d}[M{r1}]",
-        }
+        transit = 0 if target_bus in self.ROSETTE_ADJACENCY[self._current_rosette] else 1
+        self._current_rosette = target_bus
+        return self._current_rosette, transit
 
     def rosette_permute(self, word: str) -> dict:
         w = word.lower().strip()
@@ -351,10 +279,7 @@ class RosetteVolvelleCodec:
 
         if w in self.RING_3_ZONE:
             r3 = self.RING_3_ZONE[w]
-        elif w == '':
-            r3 = self.RING_3_ZONE['']
         else:
-            # Разбор составного внутреннего моста (гласная зона + внутренний согласный переход)
             matched_prefix_zone = None
             for z_key in sorted(self.RING_3_ZONE.keys(), key=len, reverse=True):
                 if z_key and w.startswith(z_key):
@@ -375,8 +300,6 @@ class RosetteVolvelleCodec:
             'transit': transit_shift,
             'node_id': base_node_id,
         }
-
-    # ---------- ПОЛНЫЙ ПРОХОД (ДЕКОДИРОВАНИЕ) ----------
     def decode_word(
         self,
         word: str,
@@ -390,13 +313,9 @@ class RosetteVolvelleCodec:
         had_line_m = False
         terminal_action = ''
 
-        # 0. Если строке предшествует маргинальный ключ писца (*L0/@L0), выставляем ротор по нему
-        if margin_key:
-            ctrl_margin = self.apply_control_token(margin_key)
-            if ctrl_margin is not None:
-                was_reset = True
+        if margin_key and self.apply_control_token(margin_key) is not None:
+            was_reset = True
 
-        # 1. Изолированные управляющие символы внутри строки (y, o, s, d, l, r, k, t, p, f, q, e, x)
         if len(raw) == 1 and raw in self.CONTROL_SINGLES:
             ctrl_res = self.apply_control_token(raw)
             if is_line_end:
@@ -404,7 +323,6 @@ class RosetteVolvelleCodec:
             self._last_word = raw
             return ctrl_res
 
-        # 2. Начало строки/абзаца: проверяем, задаёт ли виселица начальный стопор и центр розетки
         g_stopper, is_compound = self.detect_gallows_command(raw)
         if g_stopper is not None and (is_new_entry or is_long_gallows) and not margin_key:
             self.reset_full(stopper_idx=g_stopper, to_center=is_compound)
@@ -432,7 +350,6 @@ class RosetteVolvelleCodec:
                 'is_control': True,
             }
 
-        # Отслеживание редупликации (повтор идентичного слова подряд, напр. cthar cthar)
         if raw == self._last_word and not is_new_entry:
             self._repeat_streak += 1
         else:
@@ -443,7 +360,6 @@ class RosetteVolvelleCodec:
         current_stopper_idx = (self._stopper_index + self._repeat_streak) % len(self.STOPPERS)
         stopper = self.STOPPERS[current_stopper_idx]
 
-        # 3. Внутри строки: после каждого слова вольвелла поворачивается на +1 деление
         self._step_counter += 1
         self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
 
@@ -461,7 +377,6 @@ class RosetteVolvelleCodec:
         shift = (r1 + current_stopper_idx) % 8
         final_node_id = (rosette['node_id'] + shift * 27) % 216
 
-        # Декомпозиция РЕАЛЬНОГО сдвинутого узла вольвеллы на координаты 4 колец
         eff_r2 = (final_node_id // 24) % 9
         rem = final_node_id % 24
         eff_r3 = rem // 8
@@ -473,7 +388,6 @@ class RosetteVolvelleCodec:
             else f"VALVA_{final_node_id:03d}[M{r1}]"
         )
 
-        # 4. Конец строки: применяем правило финального ограничителя (HOLD / SHIFT_BUS / STEP)
         if is_line_end:
             terminal_action = self.apply_line_terminal(raw)
 
@@ -494,10 +408,7 @@ class RosetteVolvelleCodec:
             'is_control': False,
         }
 
-    # ---------- ОБРАТНОЕ ПРЕОБРАЗОВАНИЕ (БИЕКЦИЯ) ----------
-
     def _pick_track_by_stopper(self, table: dict, slot: int, track_idx: int) -> str:
-        """Детерминированный выбор гравированной дорожки кольца по текущему положению стопора (0..3)."""
         choices = table.get(slot, [('', 1)])
         return choices[track_idx % len(choices)][0]
 
@@ -507,7 +418,6 @@ class RosetteVolvelleCodec:
         prefix_mod: int = 1,
         stateful: bool = True,
         homophonic: bool = False,
-        rng=None,
     ) -> str:
         cur_stopper = self._stopper_index
         if stateful:
@@ -535,7 +445,6 @@ class RosetteVolvelleCodec:
         word = f"{p1}{p2}{p3}{p4}"
         return word if word else "o"
 
-
     def export_js_config(self, out_path: Path):
         config = {
             "RING_1_ENTRY": self.RING_1_ENTRY,
@@ -553,228 +462,3 @@ class RosetteVolvelleCodec:
         out_path.parent.mkdir(parents=True, exist_ok=True)
         with out_path.open("w", encoding="utf-8") as f:
             json.dump(config, f, ensure_ascii=False, indent=2)
-
-
-# ---------- ПАРСЕР КОРПУСА ZL3b-n.txt (IVTFF 2.0) ----------
-# ---------- ПАРСЕР КОРПУСА ZL3b-n.txt (IVTFF 2.0) ----------
-def _split_compound_voynich_word(word: str) -> list[str]:
-    """Разбивает слипшееся без пробела слово (например, dalqokar -> ['dal', 'qokar'])."""
-    w = word.lower()
-    if len(w) <= 7:
-        return [w]
-    for seam in ('qo', 'ch', 'sh', 'ok', 'ot', 'da', 'ol', 'or'):
-        idx = w.find(seam, 2)
-        if 2 <= idx <= len(w) - 2:
-            return [w[:idx], w[idx:]]
-    return [w]
-
-
-def analyze_corpus(corpus_path: Path):
-    codec = RosetteVolvelleCodec(use_rosette_graph=True)
-    line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
-
-    balneo_valves = Counter()
-    zodiac_nodes = Counter()
-    balneo_by_folio = defaultdict(list)
-    total_words = 0
-    total_full_resets = 0
-    total_soft_shifts = 0
-    total_line_resets = 0
-    total_margin_keys = 0
-    control_ops = Counter()
-    skipped_word_counts = Counter()
-
-    pending_margin_key: str | None = None
-    last_folio = ''
-
-    with corpus_path.open("r", encoding="utf-8", errors="ignore") as f_in, \
-         Path("decoded_manuscript.txt").open("w", encoding="utf-8") as f_out:
-
-        f_out.write("=== VOYNICH ROSETTE (GRAPH 3x3) -> VOLVELLE CODE STREAM ===\n")
-
-        for line in f_in:
-            line = line.strip()
-            if not line or line.startswith("#"):
-                continue
-            match = line_pattern.match(line)
-            if not match:
-                continue
-
-            folio, locus, transcriber, raw_text = match.groups()
-            if transcriber and transcriber != "H":
-                continue
-
-            if folio != last_folio:
-                pending_margin_key = None
-                last_folio = folio
-
-            is_paragraph_start = (",@P" in locus) or ("<%>" in raw_text)
-            has_end_of_thought = ("<$>" in raw_text)
-
-            clean_text = re.sub(r"\{[^}]*\}", "", raw_text)
-            clean_text = re.sub(r"<[^>]*>", "", clean_text)
-            clean_text = re.sub(r"\[([^:\]]+):[^\]]+\]", r"\1", clean_text)
-            clean_text = re.sub(r"[.,]+", " ", clean_text)
-
-            words = re.findall(r"[a-zA-Z]+", clean_text)
-            if not words:
-                continue
-
-            # Если это одиночный маргинальный ключ писца (*L0 / @L0), запоминаем его как уставку для следующей строки
-            if "L0" in locus and len(words) == 1 and words[0].lower() in codec.CONTROL_SINGLES:
-                pending_margin_key = words[0].lower()
-                total_margin_keys += 1
-                f_out.write(f"[{folio}.{locus}] [MARGIN_KEY:{pending_margin_key}]\n")
-                continue
-
-            folio_num = int(re.search(r"\d+", folio).group())
-            is_label = any(tag in locus for tag in (".Ln", ".Lt", ".Lz", ".Lp", ",@L", ",+L", ",=L"))
-
-            # Разворачиваем только те слипшиеся слова, которые не разбираются целиком
-            expanded_words = []
-            for tok in words:
-                try:
-                    # Пробный разбор без изменения состояния
-                    w_low = tok.lower()
-                    if len(w_low) == 1 and w_low in codec.CONTROL_SINGLES:
-                        expanded_words.append(tok)
-                    else:
-                        expanded_words.append(tok)
-                except ValueError:
-                    expanded_words.extend(_split_compound_voynich_word(tok))
-
-            decoded_line = []
-            word_index_in_line = 0
-            last_idx = len(expanded_words) - 1
-
-            for idx, tok in enumerate(expanded_words):
-                is_new_entry = is_paragraph_start and (word_index_in_line == 0)
-                is_line_end = (idx == last_idx)
-                use_margin = pending_margin_key if (word_index_in_line == 0 and "P" in locus) else None
-
-                g_st, _ = codec.detect_gallows_command(tok)
-                is_long_gallows = (word_index_in_line == 0) and (g_st is not None)
-
-                try:
-                    dec = codec.decode_word(
-                        tok,
-                        is_new_entry=is_new_entry,
-                        is_long_gallows=is_long_gallows,
-                        is_line_end=is_line_end,
-                        margin_key=use_margin,
-                    )
-                    if use_margin:
-                        pending_margin_key = None
-                except ValueError:
-                    # Пробуем разбить слипшееся слово на два компонента
-                    parts = _split_compound_voynich_word(tok)
-                    if len(parts) > 1:
-                        part_ok = True
-                        for p_i, part in enumerate(parts):
-                            try:
-                                sub_dec = codec.decode_word(
-                                    part,
-                                    is_new_entry=(is_new_entry and p_i == 0),
-                                    is_long_gallows=(is_long_gallows and p_i == 0),
-                                    is_line_end=(is_line_end and p_i == len(parts) - 1),
-                                    margin_key=(use_margin if p_i == 0 else None),
-                                )
-                                if use_margin and p_i == 0:
-                                    pending_margin_key = None
-                                total_words += 1
-                                word_index_in_line += 1
-                                decoded_line.append(f"{sub_dec['payload']}({sub_dec['label']}:{sub_dec['stopper']})")
-                            except ValueError:
-                                part_ok = False
-                                break
-                        if part_ok:
-                            continue
-                    skipped_word_counts[tok.lower()] += 1
-                    continue
-
-                if dec.get('is_control'):
-                    decoded_line.append(dec['label'])
-                    control_ops[dec['label']] += 1
-                    total_line_resets += 1
-                    continue
-
-                total_words += 1
-                word_index_in_line += 1
-                if dec['was_reset']:
-                    total_full_resets += 1
-
-                token_str = f"{dec['payload']}({dec['label']}:{dec['stopper']})"
-                if dec['had_line_m']:
-                    token_str += " [m]"
-                    total_line_resets += 1
-                decoded_line.append(token_str)
-
-                if is_label:
-                    if 75 <= folio_num <= 84:
-                        balneo_valves[dec['node_id']] += 1
-                        balneo_by_folio[folio].append({
-                            "locus": locus,
-                            "word": tok,
-                            "payload": dec['payload'],
-                            "code": dec['code'],
-                            "valve_id": dec['label'],
-                            "stopper": dec['stopper'],
-                        })
-                    elif 67 <= folio_num <= 73:
-                        zodiac_nodes[dec['node_id']] += 1
-
-            if has_end_of_thought:
-                codec.shift_soft()
-                total_soft_shifts += 1
-                decoded_line.append("[$]")
-
-            f_out.write(f"[{folio}.{locus}] {' '.join(decoded_line)}\n")
-
-    total_skipped_words = sum(skipped_word_counts.values())
-    shared_node_ids = sorted(set(balneo_valves.keys()) & set(zodiac_nodes.keys()))
-
-    report = {
-        "total_words_processed": total_words,
-        "skipped_unknown_zones": total_skipped_words,
-        "unique_skipped_words": len(skipped_word_counts),
-        "most_common_skipped_words": [
-            {"word": word, "count": count}
-            for word, count in skipped_word_counts.most_common(50)
-        ],
-        "total_full_resets_long_gallows": total_full_resets,
-        "total_margin_keys_applied": total_margin_keys,
-        "total_soft_shifts_on_end_marker": total_soft_shifts,
-        "total_line_resets_on_m": total_line_resets,
-        "control_commands_executed": dict(control_ops.most_common()),
-        "unique_valve_ids_in_basins": len(balneo_valves),
-        "unique_node_ids_in_zodiac": len(zodiac_nodes),
-        "shared_valve_ids_between_basins_and_zodiac": [
-            {
-                "node_id": nid,
-                "valve_code": f"VALVA_{nid:03d}",
-                "canonical_word": codec.encode_node(nid, prefix_mod=1, stateful=False),
-                "count_in_basins": balneo_valves[nid],
-                "count_in_zodiac": zodiac_nodes[nid],
-            }
-            for nid in shared_node_ids
-        ],
-        "basins_valves_by_folio": dict(balneo_by_folio),
-    }
-
-    out_reg = Path("docs/valves_registry.json")
-    out_reg.parent.mkdir(parents=True, exist_ok=True)
-    with out_reg.open("w", encoding="utf-8") as f_rep:
-        json.dump(report, f_rep, ensure_ascii=False, indent=2)
-
-    codec.export_js_config(Path("docs/codec_tables.json"))
-    print(
-        f"Готово! Слов: {total_words} (пропущено: {total_skipped_words}). "
-        f"Полных сбросов: {total_full_resets}. Маргинальных ключей: {total_margin_keys}. "
-        f"Сдвигов на <$>: {total_soft_shifts}. Управляющих команд: {total_line_resets}. "
-        f"Совпадающих узлов: {len(shared_node_ids)}"
-    )
-
-
-if __name__ == "__main__":
-    input_file = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
-    analyze_corpus(input_file)
