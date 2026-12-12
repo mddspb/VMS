@@ -462,3 +462,14 @@ class RosetteVolvelleCodec:
         out_path.parent.mkdir(parents=True, exist_ok=True)
         with out_path.open("w", encoding="utf-8") as f:
             json.dump(config, f, ensure_ascii=False, indent=2)
+            
+def _split_compound_voynich_word(word: str) -> list[str]:
+    """Разбивает слипшееся без пробела слово (например, dalqokar -> ['dal', 'qokar'])."""
+    w = word.lower()
+    if len(w) <= 7:
+        return [w]
+    for seam in ('qo', 'ch', 'sh', 'ok', 'ot', 'da', 'ol', 'or'):
+        idx = w.find(seam, 2)
+        if 2 <= idx <= len(w) - 2:
+            return [w[:idx], w[idx:]]
+    return [w]
