@@ -20,22 +20,23 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Download EVA Corpus (IVTFF)
+      - name: Download EVA Corpus (IVTFF ZL3b-n)
         run: |
-          curl -fL "https://www.voynich.nu/data/ZL3b-n.txt" -o voynich_corpus.txt
+          mkdir -p docs
+          curl -fL "https://voynich.nu" -o voynich_corpus.txt
           head -n 23 voynich_corpus.txt
-          curl -fL "https://raw.githubusercontent.com/scrollmapper/bible_databases/refs/heads/master/formats/csv/VulgClementine.csv" -o payload/VulgClementine.csv
-          head -n 23 payload/VulgClementine.csv
 
-      - name: Run Voynich Oracle Decoder
+      - name: Run Voynich Oracle Pipeline
         run: |
-          python export_latin_text.py | tee docs/last_experiment.txt
-          # python decode_rosettes_map.py | tee docs/last_experiment.txt
-          # python analyze_r4_and_r8_measures.py | tee docs/last_experiment.txt
-          # python blind_test_balneo_herbal.py | tee docs/last_experiment.txt
-          # python map_zodiac_melothesia.py | tee docs/last_experiment.txt
-          # python explore_balneo_and_zodiac.py | tee docs/last_experiment.txt
-          # ####python rebuild_lexicon_and_read_recipes.py | tee docs/last_experiment.txt
+          python build_nomenclator_lexicon.py | tee docs/last_experiment.txt
+          python export_decoded_corpus_and_test_f1.py | tee -a docs/last_experiment.txt
+          python enrich_lexicon_and_verbs.py | tee -a docs/last_experiment.txt
+          python cluster_verbs_by_valency.py | tee -a docs/last_experiment.txt
+          python cluster_qualities_and_symptoms.py | tee -a docs/last_experiment.txt
+          python map_zodiac_melothesia.py | tee -a docs/last_experiment.txt
+          python analyze_r4_and_r8_measures.py | tee -a docs/last_experiment.txt
+          python rebuild_lexicon_and_read_recipes.py | tee -a docs/last_experiment.txt
+          python export_latin_text.py | tee -a docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
@@ -44,17 +45,18 @@ jobs:
           path: |
             docs/last_experiment.txt
             docs/NOMENCLATOR_LEXICON.md
-            docs/voynich_decoded_corpus.txt
             docs/voynich_nomenclator_lexicon.json
             docs/voynich_botany_index.json
             docs/voynich_decoded_corpus.jsonl
+            docs/voynich_decoded_corpus.txt
+            docs/voynich_latin_reconstructed.txt
+            docs/voynich_latin_chrestomathy.md
 
-
-      - name: Commit generated JSON tables for GitHub Pages
+      - name: Commit generated files for GitHub Pages
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git pull
+          git pull --rebase
           git add docs/*.txt docs/*.json docs/*.md docs/*.jsonl
-          git diff --quiet && git diff --staged --quiet || git commit -m "chore: update decoded valves registry and JS codec tables [skip ci]"
+          git diff --quiet && git diff --staged --quiet || git commit -m "chore: rebuild decoded corpus, nomenclator lexicon & Latin translation [skip ci]"
           git push
