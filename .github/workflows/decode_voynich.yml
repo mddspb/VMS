@@ -36,6 +36,7 @@ jobs:
           python analyze_r4_and_r8_measures.py | tee -a docs/last_experiment.txt
           python rebuild_lexicon_and_read_recipes.py | tee -a docs/last_experiment.txt
           python export_latin_text.py | tee -a docs/last_experiment.txt
+          python resolve_sector_r4_measures.py | tee -a docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
@@ -50,6 +51,7 @@ jobs:
             docs/voynich_decoded_corpus.txt
             docs/voynich_latin_reconstructed.txt
             docs/voynich_latin_chrestomathy.md
+            docs/SECTOR_R4_MEASURES.md
 
       - name: Commit generated files for GitHub Pages
         run: |
