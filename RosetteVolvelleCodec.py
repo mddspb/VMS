@@ -116,7 +116,6 @@ class RosetteVolvelleCodec:
         self._stopper_index = 0
         self._current_rosette = 4
         self._last_word = ''
-        self._repeat_streak = 0
 
         self.REV_R1 = {0: '', 1: 'o', 2: 'qo', 3: 'q', 4: 'd', 5: 'y', 6: 'so', 7: 'to'}
         self.REV_R2 = {0: 'k', 1: 't', 2: 'p', 3: 'f', 4: 'cph', 5: 'ch', 6: 'l', 7: 'r', 8: 's'}
@@ -167,7 +166,6 @@ class RosetteVolvelleCodec:
         self._step_counter = 0
         self._stopper_index = stopper_idx % 4
         self._last_word = ''
-        self._repeat_streak = 0
         if to_center:
             self._current_rosette = 4
 
@@ -357,7 +355,7 @@ class RosetteVolvelleCodec:
         self._last_word = raw
 
         current_step = self._step_counter
-        current_stopper_idx = (self._stopper_index + self._repeat_streak) % len(self.STOPPERS)
+        current_stopper_idx = self._stopper_index
         stopper = self.STOPPERS[current_stopper_idx]
 
         self._step_counter += 1
