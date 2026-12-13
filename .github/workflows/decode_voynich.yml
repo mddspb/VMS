@@ -27,6 +27,7 @@ jobs:
 
       - name: Run Voynich Oracle Pipeline
         run: |
+          python verify_codec_mechanics.py | tee docs/last_experiment.txt
           python test_stopper_period.py | tee docs/last_experiment.txt
          # python build_nomenclator_lexicon.py | tee docs/last_experiment.txt
          # python export_decoded_corpus_and_test_f1.py | tee -a docs/last_experiment.txt
