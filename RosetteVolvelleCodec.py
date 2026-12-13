@@ -361,7 +361,9 @@ class RosetteVolvelleCodec:
         stopper = self.STOPPERS[current_stopper_idx]
 
         self._step_counter += 1
-        self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
+        if not had_line_m and (self._step_counter % self.STOPPER_PERIOD == 0):
+            self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
+
 
         w = payload
         prefix = ''
