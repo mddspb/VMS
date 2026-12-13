@@ -27,15 +27,16 @@ jobs:
 
       - name: Run Voynich Oracle Pipeline
         run: |
-          python build_nomenclator_lexicon.py | tee docs/last_experiment.txt
-          python export_decoded_corpus_and_test_f1.py | tee -a docs/last_experiment.txt
-          python enrich_lexicon_and_verbs.py | tee -a docs/last_experiment.txt
-          python cluster_verbs_by_valency.py | tee -a docs/last_experiment.txt
-          python cluster_qualities_and_symptoms.py | tee -a docs/last_experiment.txt
-          python map_zodiac_melothesia.py | tee -a docs/last_experiment.txt
-          python analyze_r4_and_r8_measures.py | tee -a docs/last_experiment.txt
-          python rebuild_lexicon_and_read_recipes.py | tee -a docs/last_experiment.txt
-          python export_latin_text.py | tee -a docs/last_experiment.txt
+          python test_stopper_period.py | tee docs/last_experiment.txt
+         # python build_nomenclator_lexicon.py | tee docs/last_experiment.txt
+         # python export_decoded_corpus_and_test_f1.py | tee -a docs/last_experiment.txt
+         # python enrich_lexicon_and_verbs.py | tee -a docs/last_experiment.txt
+         # python cluster_verbs_by_valency.py | tee -a docs/last_experiment.txt
+         # python cluster_qualities_and_symptoms.py | tee -a docs/last_experiment.txt
+         # python map_zodiac_melothesia.py | tee -a docs/last_experiment.txt
+         # python analyze_r4_and_r8_measures.py | tee -a docs/last_experiment.txt
+         # python rebuild_lexicon_and_read_recipes.py | tee -a docs/last_experiment.txt
+         # python export_latin_text.py | tee -a docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
