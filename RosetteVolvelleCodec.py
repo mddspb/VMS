@@ -117,9 +117,9 @@ class RosetteVolvelleCodec:
         self._current_rosette = 4
         self._last_word = ''
 
-        self.REV_R1 = {0: '', 1: 'o', 2: 'qo', 3: 'q', 4: 'd', 5: 'y', 6: 'so', 7: 'to'}
-        self.REV_R2 = {0: 'k', 1: 't', 2: 'p', 3: 'f', 4: 'cph', 5: 'ch', 6: 'l', 7: 'r', 8: 's'}
-        self.REV_R3 = {0: 'a', 1: 'e', 2: ''}
+        self.REV_R1 = {0: '', 1: 'o', 2: 'qo', 3: 'q', 4: 'da', 5: 'y', 6: 'so', 7: 'to'}
+        self.REV_R2 = {0: 'k', 1: 't', 2: 'p', 3: 'f', 4: 'c', 5: 'ch', 6: 'l', 7: 'r', 8: 's'}
+        self.REV_R3 = {0: 'o', 1: 'e', 2: 'i'}
         self.REV_R4 = {0: 'r', 1: 'l', 2: 'in', 3: 'aiin', 4: 'y', 5: 'dy', 6: 'ly', 7: 'ry'}
 
         self.HOMOPHONES_R1 = {
@@ -421,25 +421,36 @@ class RosetteVolvelleCodec:
     ) -> str:
         cur_stopper = self._stopper_index
         if stateful:
-            shift = (prefix_mod + self._stopper_index) % 8
+            shift = (prefix_mod + cur_stopper) % 8
             base_node_id = (target_node_id - shift * 27) % 216
             self._step_counter += 1
             if self._step_counter % self.STOPPER_PERIOD == 0:
-                self._stopper_index = (self._stopper_index + 1) % 4
+                self._stopper_index = (self._stopper_index + 1) % len(self.STOPPERS)
         else:
             base_node_id = target_node_id % 216
 
         r2 = (base_node_id // 24) % 9
         rem = base_node_id % 24
-        r3 = rem // 8
+        eff_r3 = rem // 8
         r4 = rem % 8
 
+        # Обратный шаг по графу 9 розеток: синхронизируем _current_rosette и компенсируем transit_shift
+        _, transit_shift = self._step_rosette_graph(r2)
+        raw_r3 = (eff_r3 - transit_shift) % 3
+
         if not homophonic:
-            return f"{self.REV_R1.get(prefix_mod, 'o')}{self.REV_R2[r2]}{self.REV_R3[r3]}{self.REV_R4[r4]}"
+            p1 = self.REV_R1.get(prefix_mod, 'o')
+            p2 = self.REV_R2[r2]
+            p3 = self.REV_R3[raw_r3]
+            p4 = self.REV_R4[r4]
+            # Если суффикс начинается на ту же букву, что и зона (напр. 'i' + 'in'), убираем дубль зоны
+            if p3 == 'i' and p4.startswith('i'):
+                p3 = ''
+            return f"{p1}{p2}{p3}{p4}"
 
         p1 = self._pick_track_by_stopper(self.HOMOPHONES_R1, prefix_mod, cur_stopper)
         p2 = self._pick_track_by_stopper(self.HOMOPHONES_R2, r2, cur_stopper)
-        p3 = self._pick_track_by_stopper(self.HOMOPHONES_R3, r3, cur_stopper)
+        p3 = self._pick_track_by_stopper(self.HOMOPHONES_R3, raw_r3, cur_stopper)
         p4 = self._pick_track_by_stopper(self.HOMOPHONES_R4, r4, cur_stopper)
 
         word = f"{p1}{p2}{p3}{p4}"
