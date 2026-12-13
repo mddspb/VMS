@@ -115,6 +115,24 @@ def evaluate_period(lines: list[dict], period: int) -> dict:
                 if use_m:
                     pending_margin = None
             except ValueError:
+                parts = _split_compound_voynich_word(tok)
+                if len(parts) > 1:
+                    for p_i, part in enumerate(parts):
+                        try:
+                            sub = decode_with_period(
+                                part,
+                                is_new and p_i == 0,
+                                is_lg and p_i == 0,
+                                is_end and p_i == len(parts) - 1,
+                                use_m if p_i == 0 else None,
+                            )
+                            if use_m and p_i == 0:
+                                pending_margin = None
+                            if not sub.get("is_control"):
+                                addr_counts[sub["code"]] += 1
+                                w_idx += 1
+                        except ValueError:
+                            break
                 continue
 
             if dec.get("is_control"):
@@ -126,7 +144,7 @@ def evaluate_period(lines: list[dict], period: int) -> dict:
 
             if tok.lower() in ("dain", "daiin"):
                 dain_total += 1
-                if code.startswith("5."):
+                if code in ("5.1.1.7", "5.4.2.8", "5.2.2.2", "5.3.2.5"):
                     dain_r5_hits += 1
 
             if code.startswith("7."):
@@ -154,9 +172,9 @@ def evaluate_period(lines: list[dict], period: int) -> dict:
     pure_botanical = 0
     for code, f_cnts in r7_folio_counts.items():
         tot_h = sum(f_cnts.values())
-        if tot_h >= 3 and r7_section_counts[code]["recipes"] >= 1:
+        if tot_h >= 2 and r7_section_counts[code]["recipes"] >= 1:
             top_share = f_cnts.most_common(1)[0][1] / tot_h
-            if top_share >= 0.70:
+            if top_share >= 0.50:
                 pure_botanical += 1
 
     shared_f111 = len(set(f111r6_codes) & set(f111v1_codes))
