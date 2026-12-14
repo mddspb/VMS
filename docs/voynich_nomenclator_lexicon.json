@@ -289,7 +289,11 @@
       "1.5.3.4": 32,
       "1.6.3.6": 23,
       "1.6.3.5": 19
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "1.9.1.3": {
     "address": "1.9.1.3",
@@ -583,7 +587,11 @@
       "1.8.1.2": 28,
       "1.9.1.3": 21,
       "1.9.1.4": 14
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "1.1.1.6": {
     "address": "1.1.1.6",
@@ -951,7 +959,11 @@
       "1.9.1.5": 25,
       "1.1.1.7": 19,
       "1.1.1.6": 17
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "2.6.3.4": {
     "address": "2.6.3.4",
@@ -1023,7 +1035,11 @@
       "1.6.3.7": 30,
       "1.8.1.1": 16,
       "2.7.3.7": 14
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "5.4.2.8": {
     "address": "5.4.2.8",
@@ -3054,7 +3070,11 @@
       "5.3.2.5": 7,
       "5.3.2.3": 6,
       "1.5.1.3": 5
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "1.7.2.4": {
     "address": "1.7.2.4",
@@ -3710,7 +3730,11 @@
       "3.5.1.7": 6,
       "5.2.1.8": 4,
       "3.5.1.6": 4
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "1.9.3.6": {
     "address": "1.9.3.6",
@@ -4148,7 +4172,11 @@
       "1.6.1.6": 6,
       "5.4.2.6": 6,
       "2.6.3.4": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "1.9.3.2": {
     "address": "1.9.3.2",
@@ -4432,7 +4460,11 @@
       "2.9.1.2": 6,
       "1.8.2.4": 5,
       "3.5.1.6": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "3.7.2.5": {
     "address": "3.7.2.5",
@@ -4649,7 +4681,11 @@
       "1.5.1.1": 7,
       "1.8.2.2": 4,
       "2.7.1.8": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "1.1.3.5": {
     "address": "1.1.3.5",
@@ -5071,7 +5107,11 @@
       "1.8.2.2": 5,
       "1.7.1.7": 4,
       "2.6.1.6": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "3.7.2.4": {
     "address": "3.7.2.4",
@@ -5569,7 +5609,11 @@
       "1.7.1.8": 6,
       "1.7.2.1": 6,
       "2.7.3.7": 5
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "3.4.1.3": {
     "address": "3.4.1.3",
@@ -5840,7 +5884,11 @@
       "5.1.1.7": 4,
       "5.1.1.5": 4,
       "3.4.1.3": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "3.3.2.4": {
     "address": "3.3.2.4",
@@ -6052,7 +6100,11 @@
       "1.7.1.7": 9,
       "2.9.1.2": 7,
       "2.5.1.7": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "3.3.2.3": {
     "address": "3.3.2.3",
@@ -6336,7 +6388,11 @@
       "5.4.2.6": 5,
       "3.7.2.4": 5,
       "1.9.2.6": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "3.5.1.3": {
     "address": "3.5.1.3",
@@ -7389,7 +7445,11 @@
       "2.5.1.6": 8,
       "5.3.2.5": 5,
       "5.3.2.3": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "2.7.2.1": {
     "address": "2.7.2.1",
@@ -7463,7 +7523,11 @@
       "5.1.1.5": 3,
       "7.2.3.3": 3,
       "1.1.3.5": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "3.7.2.1": {
     "address": "3.7.2.1",
@@ -7676,7 +7740,11 @@
       "2.9.1.2": 5,
       "1.8.2.3": 4,
       "1.6.1.4": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "3.7.2.3": {
     "address": "3.7.2.3",
@@ -7955,7 +8023,11 @@
       "3.6.2.1": 6,
       "3.6.2.2": 3,
       "3.6.1.6": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "2.5.1.5": {
     "address": "2.5.1.5",
@@ -8027,7 +8099,11 @@
       "1.9.2.6": 8,
       "1.9.2.7": 6,
       "2.6.1.8": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "1.9.1.2": {
     "address": "1.9.1.2",
@@ -8171,7 +8247,11 @@
       "1.5.1.1": 5,
       "2.7.1.8": 3,
       "2.3.1.1": 3
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "1.9.3.5": {
     "address": "1.9.3.5",
@@ -8459,7 +8539,11 @@
       "3.5.1.7": 7,
       "1.7.3.8": 4,
       "1.7.2.1": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "2.5.1.4": {
     "address": "2.5.1.4",
@@ -8533,7 +8617,11 @@
       "1.8.2.4": 5,
       "3.7.1.8": 5,
       "3.6.2.2": 4
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "7.6.3.6": {
     "address": "7.6.3.6",
@@ -8822,7 +8910,11 @@
       "2.9.1.2": 6,
       "2.5.1.3": 4,
       "1.4.1.3": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "2.4.1.7": {
     "address": "2.4.1.7",
@@ -8900,7 +8992,11 @@
       "5.3.2.3": 3,
       "5.3.2.5": 3,
       "1.7.1.7": 3
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "3.6.3.3": {
     "address": "3.6.3.3",
@@ -9186,7 +9282,11 @@
       "2.6.3.4": 6,
       "5.1.1.7": 5,
       "1.6.1.6": 5
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "1.9.3.3": {
     "address": "1.9.3.3",
@@ -9335,7 +9435,11 @@
       "1.8.1.8": 5,
       "1.8.2.3": 3,
       "5.3.2.3": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "2.2.2.1": {
     "address": "2.2.2.1",
@@ -9412,7 +9516,11 @@
       "3.5.1.6": 3,
       "1.7.3.8": 2,
       "6.3.2.6": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "2.6.1.4": {
     "address": "2.6.1.4",
@@ -9484,7 +9592,11 @@
       "1.6.3.7": 5,
       "1.7.3.8": 4,
       "1.7.2.8": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "3.4.2.6": {
     "address": "3.4.2.6",
@@ -9625,7 +9737,11 @@
       "3.7.2.5": 5,
       "2.1.1.5": 3,
       "1.9.2.6": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "3.5.1.5": {
     "address": "3.5.1.5",
@@ -9902,7 +10018,11 @@
       "1.6.3.7": 3,
       "2.7.3.7": 3,
       "5.2.1.8": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.2.1.8": {
     "address": "2.2.1.8",
@@ -9980,7 +10100,11 @@
       "2.4.1.3": 3,
       "1.7.2.4": 3,
       "7.4.2.6": 3
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "2.4.2.3": {
     "address": "2.4.2.3",
@@ -10056,7 +10180,11 @@
       "1.3.1.7": 2,
       "2.6.1.3": 2,
       "1.9.3.2": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "7.5.3.3": {
     "address": "7.5.3.3",
@@ -10271,7 +10399,11 @@
       "1.7.2.1": 5,
       "2.4.1.4": 3,
       "1.7.1.8": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.4.2.4": {
     "address": "2.4.2.4",
@@ -10343,7 +10475,11 @@
       "3.6.2.1": 4,
       "1.8.3.3": 4,
       "7.6.1.6": 3
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "2.4.2.5": {
     "address": "2.4.2.5",
@@ -10419,7 +10555,11 @@
       "2.6.1.8": 3,
       "1.9.2.6": 2,
       "1.1.1.2": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / PINGUEDO_CERA",
+    "r2_hypothesis_latin": "cera alba / virginea",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "3.4.1.2": {
     "address": "3.4.1.2",
@@ -10764,7 +10904,11 @@
       "5.2.1.8": 8,
       "2.7.3.7": 4,
       "1.7.1.8": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "3.6.1.5": {
     "address": "3.6.1.5",
@@ -10977,7 +11121,11 @@
       "7.5.1.1": 4,
       "5.4.2.8": 3,
       "1.9.3.2": 3
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "2.4.2.2": {
     "address": "2.4.2.2",
@@ -11050,7 +11198,11 @@
       "1.8.2.3": 3,
       "1.8.2.2": 3,
       "1.9.2.6": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.2.3.4": {
     "address": "2.2.3.4",
@@ -11127,7 +11279,11 @@
       "1.7.1.8": 5,
       "2.7.3.7": 4,
       "5.2.1.8": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.5.3.2": {
     "address": "2.5.3.2",
@@ -11199,7 +11355,11 @@
       "2.2.3.8": 3,
       "1.8.2.2": 3,
       "3.4.1.4": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.6.1.2": {
     "address": "2.6.1.2",
@@ -11271,7 +11431,11 @@
       "1.9.1.5": 5,
       "1.8.2.2": 5,
       "1.6.1.3": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "2.6.2.2": {
     "address": "2.6.2.2",
@@ -11345,7 +11509,11 @@
       "3.4.1.4": 7,
       "3.4.1.3": 5,
       "2.3.1.1": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "2.7.2.2": {
     "address": "2.7.2.2",
@@ -11410,7 +11578,11 @@
       "3.4.1.4": 4,
       "2.6.3.4": 3,
       "1.6.1.6": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "3.5.2.6": {
     "address": "3.5.2.6",
@@ -11745,7 +11917,11 @@
       "3.7.2.5": 5,
       "5.3.3.6": 2,
       "2.7.2.1": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "3.5.2.8": {
     "address": "3.5.2.8",
@@ -11882,7 +12058,11 @@
       "2.6.3.4": 4,
       "1.6.1.6": 3,
       "1.6.2.5": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "2.7.1.7": {
     "address": "2.7.1.7",
@@ -11958,7 +12138,11 @@
       "2.9.1.2": 2,
       "2.5.1.7": 2,
       "2.8.2.2": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "1.4.2.3": {
     "address": "1.4.2.3",
@@ -12331,7 +12515,11 @@
       "1.6.1.4": 5,
       "2.4.1.7": 3,
       "1.7.2.1": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.2.2.2": {
     "address": "2.2.2.2",
@@ -12406,7 +12594,11 @@
       "3.3.2.3": 3,
       "5.2.2.2": 2,
       "2.3.1.7": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.7.1.8": {
     "address": "2.7.1.8",
@@ -12476,7 +12668,11 @@
       "1.6.3.1": 4,
       "1.7.3.8": 3,
       "5.2.2.2": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "3.4.2.3": {
     "address": "3.4.2.3",
@@ -12746,7 +12942,11 @@
       "3.6.2.2": 3,
       "2.5.3.1": 2,
       "1.6.1.4": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.5.1.7": {
     "address": "2.5.1.7",
@@ -12810,7 +13010,11 @@
       "3.7.2.5": 5,
       "1.9.2.7": 4,
       "3.8.2.5": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "3.6.1.8": {
     "address": "3.6.1.8",
@@ -13017,7 +13221,11 @@
       "1.2.3.5": 3,
       "3.4.1.3": 3,
       "5.1.1.5": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "2.6.1.3": {
     "address": "2.6.1.3",
@@ -13089,7 +13297,11 @@
       "1.9.2.7": 4,
       "2.7.2.1": 3,
       "2.1.1.5": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.2.1.7": {
     "address": "2.2.1.7",
@@ -13163,7 +13375,11 @@
       "1.7.1.8": 4,
       "1.6.1.4": 3,
       "1.7.2.5": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.8.2.2": {
     "address": "2.8.2.2",
@@ -13235,7 +13451,11 @@
       "1.9.1.5": 2,
       "1.9.2.6": 2,
       "1.1.1.2": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "3.6.2.8": {
     "address": "3.6.2.8",
@@ -13801,7 +14021,11 @@
       "1.7.2.1": 3,
       "1.8.2.4": 2,
       "1.7.1.7": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "1.3.1.7": {
     "address": "1.3.1.7",
@@ -14072,7 +14296,11 @@
       "1.8.3.8": 3,
       "5.2.1.8": 2,
       "1.1.1.8": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "6.1.2.8": {
     "address": "6.1.2.8",
@@ -14291,7 +14519,11 @@
       "1.6.3.5": 4,
       "1.6.3.6": 3,
       "2.6.3.4": 3
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "6.3.1.3": {
     "address": "6.3.1.3",
@@ -14508,7 +14740,11 @@
       "1.6.1.4": 3,
       "3.1.1.5": 2,
       "1.8.3.4": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #2",
+    "r2_status": "homophone_variant"
   },
   "3.5.1.2": {
     "address": "3.5.1.2",
@@ -14720,7 +14956,11 @@
       "1.9.2.6": 4,
       "2.7.2.1": 2,
       "2.7.2.2": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "3.9.1.2": {
     "address": "3.9.1.2",
@@ -15209,7 +15449,11 @@
       "1.6.1.6": 3,
       "1.5.1.1": 2,
       "5.1.1.5": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.7.1.5": {
     "address": "2.7.1.5",
@@ -15281,7 +15525,11 @@
       "1.5.1.1": 4,
       "2.3.3.4": 3,
       "1.6.1.6": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "1.5.1.5": {
     "address": "1.5.1.5",
@@ -15421,7 +15669,11 @@
       "5.2.1.8": 3,
       "1.7.1.8": 3,
       "1.7.1.4": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "1.4.2.7": {
     "address": "1.4.2.7",
@@ -15902,7 +16154,11 @@
       "5.2.1.8": 2,
       "1.6.1.4": 2,
       "1.6.3.7": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.3.2.1": {
     "address": "2.3.2.1",
@@ -15972,7 +16228,11 @@
       "2.4.1.4": 3,
       "2.4.2.4": 2,
       "7.4.2.6": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "2.3.3.5": {
     "address": "2.3.3.5",
@@ -16041,7 +16301,11 @@
       "1.7.2.1": 4,
       "2.7.3.7": 2,
       "5.2.2.2": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "1.5.2.7": {
     "address": "1.5.2.7",
@@ -16256,7 +16520,11 @@
       "5.3.2.5": 4,
       "1.8.2.4": 4,
       "1.8.1.8": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "3.3.3.8": {
     "address": "3.3.3.8",
@@ -16598,7 +16866,11 @@
       "1.1.1.6": 3,
       "1.9.2.2": 3,
       "2.1.1.5": 3
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "1.1.1.8": {
     "address": "1.1.1.8",
@@ -17601,7 +17873,11 @@
       "5.1.1.5": 4,
       "2.2.3.8": 3,
       "3.3.3.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "3.8.2.5": {
     "address": "3.8.2.5",
@@ -17945,7 +18221,11 @@
       "2.6.3.4": 3,
       "1.6.3.5": 2,
       "1.6.2.5": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "3.3.3.7": {
     "address": "3.3.3.7",
@@ -18211,7 +18491,11 @@
       "2.7.3.7": 3,
       "1.2.3.8": 2,
       "2.3.3.7": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "1.2.3.1": {
     "address": "1.2.3.1",
@@ -18759,7 +19043,11 @@
       "1.8.2.3": 3,
       "1.8.2.4": 2,
       "5.4.1.2": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "6.2.3.8": {
     "address": "6.2.3.8",
@@ -19109,7 +19397,11 @@
       "1.8.3.4": 2,
       "1.8.1.8": 1,
       "3.7.2.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "3.5.1.4": {
     "address": "3.5.1.4",
@@ -19438,7 +19730,11 @@
       "1.9.3.2": 2,
       "2.5.3.6": 2,
       "1.9.3.7": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "2.4.3.6": {
     "address": "2.4.3.6",
@@ -19510,7 +19806,11 @@
       "2.7.1.5": 3,
       "2.5.3.3": 2,
       "1.7.1.7": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "2.5.2.8": {
     "address": "2.5.2.8",
@@ -19576,7 +19876,11 @@
       "1.6.3.5": 2,
       "1.2.3.5": 2,
       "1.1.3.5": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "3.8.2.4": {
     "address": "3.8.2.4",
@@ -19838,7 +20142,11 @@
       "2.3.1.1": 3,
       "1.6.3.5": 2,
       "1.7.1.4": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.5.2.2": {
     "address": "2.5.2.2",
@@ -19910,7 +20218,11 @@
       "5.4.2.6": 3,
       "1.9.2.7": 2,
       "1.8.1.7": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "5.2.3.3": {
     "address": "5.2.3.3",
@@ -20122,7 +20434,11 @@
       "1.7.2.1": 4,
       "1.7.1.5": 2,
       "3.5.1.3": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.5.2.3": {
     "address": "2.5.2.3",
@@ -20193,7 +20509,11 @@
       "1.9.2.3": 2,
       "1.1.1.3": 2,
       "5.4.2.8": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #3",
+    "r2_status": "homophone_variant"
   },
   "3.4.2.4": {
     "address": "3.4.2.4",
@@ -20596,7 +20916,11 @@
       "1.7.1.5": 3,
       "2.7.3.7": 2,
       "1.7.2.1": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "2.5.2.7": {
     "address": "2.5.2.7",
@@ -20666,7 +20990,11 @@
       "1.9.3.6": 2,
       "3.8.2.1": 1,
       "5.4.2.8": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.6.3.6": {
     "address": "2.6.3.6",
@@ -20736,7 +21064,11 @@
       "1.7.3.8": 3,
       "2.5.1.3": 2,
       "1.7.3.5": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "3.5.2.7": {
     "address": "3.5.2.7",
@@ -21890,7 +22222,11 @@
       "3.5.3.3": 2,
       "1.9.2.3": 1,
       "5.6.2.5": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "3.7.2.2": {
     "address": "3.7.2.2",
@@ -22297,7 +22633,11 @@
       "1.8.2.3": 2,
       "1.7.1.7": 2,
       "1.7.2.8": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.6.3.2": {
     "address": "2.6.3.2",
@@ -22369,7 +22709,11 @@
       "3.5.1.3": 3,
       "5.1.1.5": 2,
       "3.4.1.4": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.8.1.2": {
     "address": "2.8.1.2",
@@ -22434,7 +22778,11 @@
       "1.8.3.8": 3,
       "2.7.1.2": 2,
       "2.9.1.2": 2
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "3.3.1.8": {
     "address": "3.3.1.8",
@@ -22831,7 +23179,11 @@
       "2.6.1.5": 2,
       "2.6.2.1": 2,
       "2.1.1.7": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "5.3.2.4": {
     "address": "5.3.2.4",
@@ -23302,7 +23654,11 @@
       "2.7.2.1": 2,
       "7.4.2.6": 1,
       "2.2.2.1": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.6.1.1": {
     "address": "2.6.1.1",
@@ -23374,7 +23730,11 @@
       "2.3.3.5": 2,
       "1.6.2.1": 2,
       "1.8.2.2": 2
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "6.2.2.5": {
     "address": "6.2.2.5",
@@ -23987,7 +24347,11 @@
       "2.1.1.8": 1,
       "2.9.1.3": 1,
       "2.6.2.3": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "3.7.3.5": {
     "address": "3.7.3.5",
@@ -24391,7 +24755,11 @@
       "1.7.2.4": 1,
       "3.5.1.7": 1,
       "3.5.1.3": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "2.3.1.2": {
     "address": "2.3.1.2",
@@ -24460,7 +24828,11 @@
       "1.4.2.3": 1,
       "2.4.2.3": 1,
       "2.9.1.2": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "2.3.1.3": {
     "address": "2.3.1.3",
@@ -24530,7 +24902,11 @@
       "1.9.1.3": 4,
       "3.6.2.5": 2,
       "1.8.2.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "2.6.2.8": {
     "address": "2.6.2.8",
@@ -24598,7 +24974,11 @@
       "2.6.1.4": 2,
       "2.4.3.7": 2,
       "1.1.1.5": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "5.2.2.1": {
     "address": "5.2.2.1",
@@ -25202,7 +25582,11 @@
       "1.6.1.4": 2,
       "2.3.2.3": 1,
       "1.7.1.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "2.4.3.4": {
     "address": "2.4.3.4",
@@ -25272,7 +25656,11 @@
       "3.7.2.1": 1,
       "2.1.3.7": 1,
       "1.7.3.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #4",
+    "r2_status": "homophone_variant"
   },
   "2.6.2.6": {
     "address": "2.6.2.6",
@@ -25342,7 +25730,11 @@
       "1.3.3.2": 1,
       "5.1.1.7": 1,
       "1.6.2.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "3.4.1.7": {
     "address": "3.4.1.7",
@@ -25883,7 +26275,11 @@
       "5.3.2.3": 2,
       "2.5.1.7": 2,
       "1.7.3.6": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "2.5.3.6": {
     "address": "2.5.3.6",
@@ -25948,7 +26344,11 @@
       "1.6.2.7": 2,
       "2.3.2.4": 2,
       "1.2.3.6": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "6.3.2.3": {
     "address": "6.3.2.3",
@@ -26489,7 +26889,11 @@
       "1.6.3.5": 2,
       "2.2.1.5": 2,
       "1.2.3.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / PINGUEDO_CERA",
+    "r2_hypothesis_latin": "trementina et resina pini",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "2.8.1.1": {
     "address": "2.8.1.1",
@@ -26553,7 +26957,11 @@
       "1.9.1.3": 2,
       "1.8.2.7": 1,
       "2.5.1.3": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "3.7.3.3": {
     "address": "3.7.3.3",
@@ -27127,7 +27535,11 @@
       "2.7.3.6": 1,
       "7.4.2.5": 1,
       "1.7.3.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.6.3.5": {
     "address": "2.6.3.5",
@@ -27194,7 +27606,11 @@
       "1.5.1.1": 2,
       "5.2.1.8": 1,
       "1.6.2.5": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "2.7.1.2": {
     "address": "2.7.1.2",
@@ -27264,7 +27680,11 @@
       "1.6.2.5": 1,
       "6.2.3.2": 1,
       "1.9.3.2": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "3.4.3.8": {
     "address": "3.4.3.8",
@@ -27986,7 +28406,11 @@
       "1.8.1.1": 3,
       "1.7.1.7": 1,
       "1.7.3.8": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.3.3.3": {
     "address": "2.3.3.3",
@@ -28053,7 +28477,11 @@
       "1.7.2.4": 2,
       "3.6.3.1": 1,
       "2.7.3.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.4.1.5": {
     "address": "2.4.1.5",
@@ -28119,7 +28547,11 @@
       "1.9.2.3": 2,
       "7.9.3.4": 1,
       "1.9.1.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.5.2.1": {
     "address": "2.5.2.1",
@@ -28183,7 +28615,11 @@
       "5.4.2.8": 1,
       "1.6.3.5": 1,
       "5.1.1.7": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.7.3.8": {
     "address": "2.7.3.8",
@@ -28252,7 +28688,11 @@
       "1.7.1.4": 1,
       "8.7.2.3": 1,
       "3.4.2.6": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "3.5.3.5": {
     "address": "3.5.3.5",
@@ -28511,7 +28951,11 @@
       "1.7.1.8": 2,
       "1.9.2.6": 1,
       "2.5.1.5": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.4.3.1": {
     "address": "2.4.3.1",
@@ -28582,7 +29026,11 @@
       "1.1.1.1": 1,
       "5.1.1.5": 1,
       "1.6.1.4": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.6.2.4": {
     "address": "2.6.2.4",
@@ -28648,7 +29096,11 @@
       "2.7.3.7": 2,
       "1.6.3.7": 2,
       "2.8.1.2": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / PINGUEDO_CERA",
+    "r2_hypothesis_latin": "axungia porcina / sevum",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "2.9.1.3": {
     "address": "2.9.1.3",
@@ -28716,7 +29168,11 @@
       "3.5.3.1": 2,
       "3.5.2.6": 2,
       "5.3.3.1": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "3.7.1.1": {
     "address": "3.7.1.1",
@@ -29231,7 +29687,11 @@
       "2.6.1.5": 2,
       "3.8.1.6": 1,
       "1.9.2.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "2.9.1.4": {
     "address": "2.9.1.4",
@@ -29295,7 +29755,11 @@
       "1.1.1.3": 2,
       "1.9.2.2": 2,
       "2.5.3.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #5",
+    "r2_status": "homophone_variant"
   },
   "3.4.3.2": {
     "address": "3.4.3.2",
@@ -29934,7 +30398,11 @@
       "2.9.1.2": 3,
       "1.8.2.3": 1,
       "2.6.3.2": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "4.9.2.5": {
     "address": "4.9.2.5",
@@ -30386,7 +30854,11 @@
       "3.6.3.4": 2,
       "2.5.3.1": 1,
       "1.1.1.3": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "2.3.1.5": {
     "address": "2.3.1.5",
@@ -30455,7 +30927,11 @@
       "1.7.1.5": 3,
       "1.6.1.4": 2,
       "1.7.2.5": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.3.3.1": {
     "address": "2.3.3.1",
@@ -30524,7 +31000,11 @@
       "2.7.3.7": 1,
       "2.1.1.4": 1,
       "6.2.3.7": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "3.3.2.7": {
     "address": "3.3.2.7",
@@ -31553,7 +32033,11 @@
       "1.7.3.4": 1,
       "1.6.3.7": 1,
       "1.7.3.3": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "2.4.3.5": {
     "address": "2.4.3.5",
@@ -31623,7 +32107,11 @@
       "2.4.3.1": 1,
       "6.1.2.3": 1,
       "2.5.2.2": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.7.2.5": {
     "address": "2.7.2.5",
@@ -31687,7 +32175,11 @@
       "1.9.2.7": 1,
       "3.6.1.8": 1,
       "8.1.3.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "3.3.3.4": {
     "address": "3.3.3.4",
@@ -32686,7 +33178,11 @@
       "7.3.2.3": 2,
       "1.3.1.8": 1,
       "1.7.3.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "2.7.3.2": {
     "address": "2.7.3.2",
@@ -32752,7 +33248,11 @@
       "1.2.3.3": 1,
       "1.4.1.2": 1,
       "7.5.3.1": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "3.4.2.8": {
     "address": "3.4.2.8",
@@ -33634,7 +34134,11 @@
       "2.6.1.3": 1,
       "5.2.2.2": 1,
       "3.7.1.2": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.5.2.4": {
     "address": "2.5.2.4",
@@ -33696,7 +34200,11 @@
       "3.5.3.2": 2,
       "2.6.2.5": 1,
       "1.3.3.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "2.7.1.3": {
     "address": "2.7.1.3",
@@ -33763,7 +34271,11 @@
       "2.1.1.5": 1,
       "1.9.2.2": 1,
       "2.2.3.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "3.5.2.2": {
     "address": "3.5.2.2",
@@ -34714,7 +35226,11 @@
       "1.7.2.3": 1,
       "1.6.2.5": 1,
       "2.3.1.2": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #6",
+    "r2_status": "homophone_variant"
   },
   "2.7.1.1": {
     "address": "2.7.1.1",
@@ -34780,7 +35296,11 @@
       "5.1.1.5": 1,
       "1.6.2.2": 1,
       "1.6.2.5": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.8.2.3": {
     "address": "2.8.2.3",
@@ -34841,7 +35361,11 @@
       "1.4.1.7": 1,
       "2.8.2.8": 1,
       "3.5.2.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.8.2.4": {
     "address": "2.8.2.4",
@@ -34899,7 +35423,11 @@
       "2.4.2.3": 2,
       "2.5.2.8": 1,
       "3.5.3.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "3.3.2.5": {
     "address": "3.3.2.5",
@@ -36149,7 +36677,11 @@
       "3.7.1.5": 1,
       "5.3.2.4": 1,
       "5.4.2.6": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.6.2.3": {
     "address": "2.6.2.3",
@@ -36218,7 +36750,11 @@
       "2.6.3.4": 2,
       "1.8.2.6": 1,
       "7.4.3.3": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.7.3.4": {
     "address": "2.7.3.4",
@@ -36282,7 +36818,11 @@
       "2.6.1.6": 2,
       "7.9.2.3": 1,
       "3.9.3.2": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.8.3.2": {
     "address": "2.8.3.2",
@@ -36345,7 +36885,11 @@
       "5.5.2.3": 1,
       "1.6.2.6": 1,
       "3.2.1.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.9.2.6": {
     "address": "2.9.2.6",
@@ -36407,7 +36951,11 @@
       "3.7.3.4": 1,
       "1.9.2.8": 1,
       "1.4.2.6": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.9.2.7": {
     "address": "2.9.2.7",
@@ -36466,7 +37014,11 @@
       "3.6.3.5": 3,
       "7.6.3.4": 1,
       "3.3.2.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "3.1.3.8": {
     "address": "3.1.3.8",
@@ -37526,7 +38078,11 @@
       "1.2.3.1": 1,
       "2.2.1.4": 1,
       "7.7.2.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.1.3.2": {
     "address": "2.1.3.2",
@@ -37585,7 +38141,11 @@
       "3.3.1.8": 2,
       "7.3.2.3": 1,
       "2.3.1.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #7",
+    "r2_status": "homophone_variant"
   },
   "2.4.1.6": {
     "address": "2.4.1.6",
@@ -37649,7 +38209,11 @@
       "1.4.3.2": 1,
       "7.5.3.1": 1,
       "1.1.2.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.8.3.6": {
     "address": "2.8.3.6",
@@ -37715,7 +38279,11 @@
       "1.9.3.3": 2,
       "2.6.1.8": 1,
       "7.6.3.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "3.2.2.3": {
     "address": "3.2.2.3",
@@ -39205,7 +39773,11 @@
       "1.9.3.7": 1,
       "1.8.2.4": 1,
       "1.4.3.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.5.3.3": {
     "address": "2.5.3.3",
@@ -39273,7 +39845,11 @@
       "6.5.3.6": 1,
       "2.2.3.5": 1,
       "6.1.3.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / PINGUEDO_CERA",
+    "r2_hypothesis_latin": "butyrum recens",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "2.5.3.4": {
     "address": "2.5.3.4",
@@ -39339,7 +39915,11 @@
       "1.6.2.8": 1,
       "1.4.2.1": 1,
       "1.5.1.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.6.2.7": {
     "address": "2.6.2.7",
@@ -39402,7 +39982,11 @@
       "2.8.2.1": 1,
       "3.6.3.1": 1,
       "2.7.1.6": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.7.2.4": {
     "address": "2.7.2.4",
@@ -39467,7 +40051,11 @@
       "2.5.1.3": 1,
       "1.6.2.8": 1,
       "2.3.3.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.8.2.1": {
     "address": "2.8.2.1",
@@ -39531,7 +40119,11 @@
       "1.2.3.5": 2,
       "3.6.1.3": 1,
       "2.4.3.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.8.2.5": {
     "address": "2.8.2.5",
@@ -39597,7 +40189,11 @@
       "1.1.1.6": 1,
       "2.2.3.8": 1,
       "1.8.3.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #8",
+    "r2_status": "homophone_variant"
   },
   "2.9.3.5": {
     "address": "2.9.3.5",
@@ -39660,7 +40256,11 @@
       "1.6.3.1": 2,
       "1.6.3.5": 1,
       "1.4.2.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "3.4.1.5": {
     "address": "3.4.1.5",
@@ -41311,7 +41911,11 @@
       "1.7.3.8": 2,
       "2.3.2.3": 1,
       "1.6.1.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "2.8.2.7": {
     "address": "2.8.2.7",
@@ -41373,7 +41977,11 @@
       "2.2.2.2": 1,
       "5.3.2.5": 1,
       "2.6.1.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "2.8.3.7": {
     "address": "2.8.3.7",
@@ -41434,7 +42042,11 @@
       "1.8.3.3": 1,
       "2.7.3.2": 1,
       "3.8.2.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "3.4.3.5": {
     "address": "3.4.3.5",
@@ -42743,7 +43355,11 @@
       "1.6.2.5": 1,
       "2.1.1.5": 1,
       "3.7.1.2": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "2.1.3.1": {
     "address": "2.1.3.1",
@@ -42803,7 +43419,11 @@
       "1.6.3.4": 1,
       "1.3.3.2": 1,
       "1.6.2.5": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.3.3.6": {
     "address": "2.3.3.6",
@@ -42865,7 +43485,11 @@
       "1.8.2.4": 2,
       "2.6.1.3": 1,
       "1.7.1.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "2.6.3.8": {
     "address": "2.6.3.8",
@@ -42927,7 +43551,11 @@
       "1.7.3.8": 1,
       "1.6.3.5": 1,
       "1.8.2.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #9",
+    "r2_status": "homophone_variant"
   },
   "2.7.3.3": {
     "address": "2.7.3.3",
@@ -42991,7 +43619,11 @@
       "3.6.2.1": 1,
       "2.6.3.2": 1,
       "7.1.2.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.8.1.8": {
     "address": "2.8.1.8",
@@ -43052,7 +43684,11 @@
       "7.3.2.5": 1,
       "6.1.3.7": 1,
       "2.6.2.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.9.1.1": {
     "address": "2.9.1.1",
@@ -43119,7 +43755,11 @@
       "1.9.2.5": 1,
       "7.6.1.4": 1,
       "1.5.1.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.9.2.2": {
     "address": "2.9.2.2",
@@ -43181,7 +43821,11 @@
       "2.1.1.5": 1,
       "1.1.1.5": 1,
       "1.9.2.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "3.1.1.8": {
     "address": "3.1.1.8",
@@ -44625,7 +45269,11 @@
       "1.6.3.5": 1,
       "3.5.2.2": 1,
       "1.3.1.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.2.1.6": {
     "address": "2.2.1.6",
@@ -44673,7 +45321,11 @@
       "1.6.3.2": 1,
       "2.6.1.4": 1,
       "1.6.1.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.2.2.7": {
     "address": "2.2.2.7",
@@ -44736,7 +45388,11 @@
       "3.5.1.2": 1,
       "3.5.3.1": 1,
       "1.8.2.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #10",
+    "r2_status": "homophone_variant"
   },
   "2.7.2.3": {
     "address": "2.7.2.3",
@@ -44798,7 +45454,11 @@
       "1.5.3.8": 1,
       "7.6.1.2": 1,
       "1.8.3.7": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.7.2.6": {
     "address": "2.7.2.6",
@@ -44860,7 +45520,11 @@
       "1.9.2.6": 1,
       "1.9.3.1": 1,
       "6.3.1.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.7.2.8": {
     "address": "2.7.2.8",
@@ -44918,7 +45582,11 @@
       "2.3.3.4": 1,
       "3.7.1.4": 1,
       "5.9.2.5": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.7.3.5": {
     "address": "2.7.3.5",
@@ -44978,7 +45646,11 @@
       "2.7.3.7": 2,
       "6.9.2.5": 1,
       "7.7.3.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.8.1.3": {
     "address": "2.8.1.3",
@@ -45041,7 +45713,11 @@
       "5.4.2.8": 1,
       "1.8.1.8": 1,
       "1.8.1.7": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "olla rudis / terrea",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.8.1.7": {
     "address": "2.8.1.7",
@@ -45102,7 +45778,11 @@
       "5.3.1.3": 1,
       "1.9.1.2": 1,
       "1.9.1.3": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "mortarium et pistillum",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.8.3.5": {
     "address": "2.8.3.5",
@@ -45162,7 +45842,11 @@
       "2.1.1.1": 1,
       "3.7.2.1": 1,
       "1.8.2.2": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "3.2.2.1": {
     "address": "3.2.2.1",
@@ -47101,7 +47785,11 @@
       "1.7.2.5": 1,
       "1.6.3.6": 1,
       "3.6.1.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.1.2.3": {
     "address": "2.1.2.3",
@@ -47161,7 +47849,11 @@
       "5.1.1.5": 2,
       "1.1.2.6": 1,
       "1.6.3.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.2.3.2": {
     "address": "2.2.3.2",
@@ -47216,7 +47908,11 @@
       "f72v1.9,&Lz:okeeoly"
     ],
     "left_neighbors": {},
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.7.3.6": {
     "address": "2.7.3.6",
@@ -47272,7 +47968,11 @@
       "6.3.3.6": 1,
       "5.2.3.8": 1,
       "2.9.1.2": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / PINGUEDO_CERA",
+    "r2_hypothesis_latin": "farina hordei / tritici",
+    "r2_role": "CORE",
+    "r2_status": "core_hypothesis"
   },
   "2.8.1.5": {
     "address": "2.8.1.5",
@@ -47327,7 +48027,11 @@
       "5.1.1.5": 3,
       "5.8.2.1": 1,
       "7.2.3.3": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #11",
+    "r2_status": "homophone_variant"
   },
   "2.8.2.8": {
     "address": "2.8.2.8",
@@ -47386,7 +48090,11 @@
       "2.1.1.6": 1,
       "3.9.3.5": 1,
       "3.5.2.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "2.9.1.6": {
     "address": "2.9.1.6",
@@ -47448,7 +48156,11 @@
       "1.1.1.3": 1,
       "5.4.2.8": 1,
       "1.7.3.7": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "pannus lineus subtilissimus",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.9.1.7": {
     "address": "2.9.1.7",
@@ -47506,7 +48218,11 @@
       "1.1.1.3": 1,
       "7.2.1.4": 1,
       "5.4.2.8": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "patella / sartago ferrea",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.9.1.8": {
     "address": "2.9.1.8",
@@ -47565,7 +48281,11 @@
       "1.2.2.5": 1,
       "2.5.3.2": 1,
       "2.6.3.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "2.9.3.2": {
     "address": "2.9.3.2",
@@ -47625,7 +48345,11 @@
     "right_neighbors": {
       "3.2.1.5": 1,
       "7.2.1.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "3.6.2.4": {
     "address": "3.6.2.4",
@@ -49810,7 +50534,11 @@
       "2.5.1.7": 1,
       "7.9.1.1": 1,
       "2.6.1.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "2.8.2.6": {
     "address": "2.8.2.6",
@@ -49871,7 +50599,11 @@
       "1.5.1.1": 1,
       "2.9.1.2": 1,
       "3.1.1.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "2.8.3.3": {
     "address": "2.8.3.3",
@@ -49924,7 +50656,11 @@
     "right_neighbors": {
       "2.6.2.2": 1,
       "2.5.3.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "2.9.3.3": {
     "address": "2.9.3.3",
@@ -49984,7 +50720,11 @@
       "3.6.3.4": 1,
       "7.6.3.6": 1,
       "1.4.3.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #12",
+    "r2_status": "homophone_variant"
   },
   "3.2.2.5": {
     "address": "3.2.2.5",
@@ -52509,7 +53249,11 @@
       "2.7.3.7": 2,
       "1.7.2.7": 1,
       "1.6.1.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.8.1.6": {
     "address": "2.8.1.6",
@@ -52563,7 +53307,11 @@
       "2.4.2.3": 1,
       "2.3.3.5": 1,
       "1.9.2.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.8.3.1": {
     "address": "2.8.3.1",
@@ -52619,7 +53367,11 @@
       "5.1.1.7": 1,
       "1.9.1.5": 1,
       "3.7.2.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.9.3.6": {
     "address": "2.9.3.6",
@@ -52673,7 +53425,11 @@
       "1.6.2.2": 1,
       "1.1.1.6": 1,
       "1.6.1.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "3.1.1.7": {
     "address": "3.1.1.7",
@@ -55070,7 +55826,11 @@
       "3.3.2.5": 1,
       "3.6.3.3": 1,
       "1.6.2.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.1.2.5": {
     "address": "2.1.2.5",
@@ -55122,7 +55882,11 @@
       "7.3.3.8": 1,
       "1.1.1.1": 1,
       "2.4.1.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.1.3.6": {
     "address": "2.1.3.6",
@@ -55169,7 +55933,11 @@
     "right_neighbors": {
       "2.2.3.8": 1,
       "1.1.1.4": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #13",
+    "r2_status": "homophone_variant"
   },
   "2.2.1.1": {
     "address": "2.2.1.1",
@@ -55220,7 +55988,11 @@
       "2.4.2.3": 1,
       "1.6.3.6": 1,
       "1.5.1.6": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.7.3.1": {
     "address": "2.7.3.1",
@@ -55271,7 +56043,11 @@
       "8.4.1.4": 1,
       "2.4.1.1": 1,
       "1.4.2.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.8.1.4": {
     "address": "2.8.1.4",
@@ -55312,7 +56088,11 @@
       "5.3.2.3": 1,
       "3.6.3.3": 1,
       "1.4.1.4": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "vas vitreum bene obturatum",
+    "r2_role": "homophone #17",
+    "r2_status": "homophone_variant"
   },
   "2.8.3.8": {
     "address": "2.8.3.8",
@@ -55364,7 +56144,11 @@
       "2.4.2.7": 1,
       "1.9.1.2": 1,
       "3.5.2.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "3.1.1.1": {
     "address": "3.1.1.1",
@@ -59273,7 +60057,11 @@
     "right_neighbors": {
       "1.7.3.7": 1,
       "1.7.1.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.8.3.4": {
     "address": "2.8.3.4",
@@ -59315,7 +60103,11 @@
     },
     "right_neighbors": {
       "3.5.3.1": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.9.3.1": {
     "address": "2.9.3.1",
@@ -59357,7 +60149,11 @@
     },
     "right_neighbors": {
       "1.6.2.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.9.3.4": {
     "address": "2.9.3.4",
@@ -59398,7 +60194,11 @@
     },
     "right_neighbors": {
       "3.4.1.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #14",
+    "r2_status": "homophone_variant"
   },
   "2.9.3.8": {
     "address": "2.9.3.8",
@@ -59441,7 +60241,11 @@
       "2.3.2.5": 1,
       "2.6.3.4": 1,
       "1.6.3.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "3.1.1.2": {
     "address": "3.1.1.2",
@@ -64399,7 +65203,11 @@
       "1.8.2.7": 1,
       "2.7.1.3": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.1.2.8": {
     "address": "2.1.2.8",
@@ -64436,7 +65244,11 @@
     "right_neighbors": {
       "5.5.3.1": 1,
       "1.2.2.4": 1
-    }
+    },
+    "r2_subtype": "VAS / INSTRUMENTUM",
+    "r2_hypothesis_latin": "alembicus / cucurbita",
+    "r2_role": "homophone #17",
+    "r2_status": "homophone_variant"
   },
   "2.9.2.1": {
     "address": "2.9.2.1",
@@ -64470,7 +65282,11 @@
     "left_neighbors": {
       "7.1.1.4": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.9.2.8": {
     "address": "2.9.2.8",
@@ -64506,7 +65322,11 @@
     "left_neighbors": {
       "1.7.3.5": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.9.3.7": {
     "address": "2.9.3.7",
@@ -64541,7 +65361,11 @@
     },
     "right_neighbors": {
       "3.6.2.3": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "3.1.2.1": {
     "address": "3.1.2.1",
@@ -69404,7 +70228,11 @@
     "left_neighbors": {},
     "right_neighbors": {
       "2.5.1.8": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "lac caprinum / mulieris",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.1.2.6": {
     "address": "2.1.2.6",
@@ -69433,7 +70261,11 @@
     "left_neighbors": {},
     "right_neighbors": {
       "5.1.1.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "urina pueri / lixivium",
+    "r2_role": "homophone #15",
+    "r2_status": "homophone_variant"
   },
   "2.1.3.3": {
     "address": "2.1.3.3",
@@ -69462,7 +70294,11 @@
     "left_neighbors": {
       "1.1.1.3": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "vinum vermegium / album",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.2.1.2": {
     "address": "2.2.1.2",
@@ -69491,7 +70327,11 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.6.3.5": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "aqua pluvialis / fontana / rosacea",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.2.1.3": {
     "address": "2.2.1.3",
@@ -69520,7 +70360,11 @@
     },
     "right_neighbors": {
       "1.6.3.7": 1
-    }
+    },
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "acetum forte",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.3.1.6": {
     "address": "2.3.1.6",
@@ -69549,7 +70393,11 @@
     "left_neighbors": {
       "3.2.2.3": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "oleum commune / olivarum",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "2.9.2.3": {
     "address": "2.9.2.3",
@@ -69576,7 +70424,11 @@
       "f72r3.11,&Lz:ofsholdy"
     ],
     "left_neighbors": {},
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r2_subtype": "VEHICULUM / LIQUIDUM",
+    "r2_hypothesis_latin": "mel despumatum",
+    "r2_role": "homophone #16",
+    "r2_status": "homophone_variant"
   },
   "3.1.3.4": {
     "address": "3.1.3.4",
