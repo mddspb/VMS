@@ -367,6 +367,7 @@
 Сохранена свёрнутая таблица сектора R1=2: docs/SECTOR_R2_VESSELS_SUBSTRATES.md
 Обновлено статей R1=3 в словаре: 197 (базовых глаголов: 17)
 Сохранена свёрнутая таблица сектора R1=3: docs/SECTOR_R3_VERBS.md
+Обновлено статей R1 in (1, 5, 8): 535. Отчёт сохранён: docs/GRAMMAR_FRAME_R1_R5_R8.md
 Готово! Экспортировано 5146 строк открытого латинского текста:
   1. Полный корпус (все листы f1r–f116v): docs/voynich_latin_reconstructed.txt
   2. Хрестоматия для научной статьи:      docs/voynich_latin_chrestomathy.md
