@@ -359,8 +359,8 @@
 
 Строка 8,+P0:
   sho [1.7.2.4 | TERM]  ->  otchey [2.5.2.6 | FORM/PREP]  ->  cheol [1.1.1.3 | VERB / COQUE-INFUNDE]  ->  kechy [1.1.3.5 | VERB / COQUE-INFUNDE]  ->  chcthey [1.3.3.8 | VERB / APPLICA-DA]  ->  okain [2.5.1.5 | VAS/FORM]  ->  ol [2.1.1.5 | PREP / IN-CUM]  ->  keey [1.1.1.5 | INIT]  ->  qokain [3.5.1.5 | VERB / COQUE-INFUNDE]  ->  checkhy [1.9.1.3 | VERB / COQUE-INFUNDE]  ->  chedar [1.9.3.2 | VERB / FAC-EST]  ->  am [1.5.1.1 | VERB / COQUE-INFUNDE]
-Обновлено гипотетических статей R1=4 в словаре: 81
-Сохранена таблица всех 81 ячеек: docs/SECTOR_R4_MEASURES.md
+Обновлено статей R1=4 в словаре: 81 (уникальных смыслов: 19)
+Сохранена свёрнутая таблица (19 смыслов -> 81 ячеек): docs/SECTOR_R4_MEASURES.md
 Готово! Экспортировано 5146 строк открытого латинского текста:
   1. Полный корпус (все листы f1r–f116v): docs/voynich_latin_reconstructed.txt
   2. Хрестоматия для научной статьи:      docs/voynich_latin_chrestomathy.md
