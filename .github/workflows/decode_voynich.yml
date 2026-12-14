@@ -39,6 +39,7 @@ jobs:
           python resolve_sector_r6_zodiac_pathologies.py | tee -a docs/last_experiment.txt
           python resolve_sector_r2_vessels_substrates.py | tee -a docs/last_experiment.txt
           python resolve_sector_r3_verbs.py | tee -a docs/last_experiment.txt
+          python resolve_grammar_frame_r1_r5_r8.py | tee -a docs/last_experiment.txt
           python export_latin_text.py | tee -a docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
@@ -55,6 +56,10 @@ jobs:
             docs/voynich_latin_reconstructed.txt
             docs/voynich_latin_chrestomathy.md
             docs/SECTOR_R4_MEASURES.md
+            docs/SECTOR_R6_ZODIAC_PATHOLOGIES.md
+            docs/SECTOR_R2_VESSELS_SUBSTRATES.md
+            docs/SECTOR_R3_VERBS.md
+            docs/GRAMMAR_FRAME_R1_R5_R8.md
 
       - name: Commit generated files for GitHub Pages
         run: |

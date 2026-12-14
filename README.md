@@ -122,6 +122,39 @@
    * **`TEMPUS / REGIMEN`** (26 узлов, 60 токенов) — длительность курса и время приёма в конце рецептурной клаузулы. Пропорции верхних узлов совпадают с распределением сроков в 98 главах *Alchemical Herbal*: два абсолютных лидера у Понци — *per spatium XV dierum* (25 глав) и *per spatium XXX dierum* (8 глав) — занимают 1-е и 2-е места в `TEMPUS / REGIMEN` Войнича (`17` и `15` токенов);
    * **`MENSURA / VOLUMEN`** (6 узлов, 11 токенов) — чисто объёмные и бытовые меры (жидкие носители *vinum*, *acetum*, *oleum* исключены из `R1 = 4` и отнесены к сектору субстратов `R1 = 2`).
 4. **Эпистемический статус**: ядро маркируется в словаре как `"r4_status": "core_hypothesis"`, а периферийные ячейки — как `"homophone_variant"`, строго отделяясь от прямых изобразительных якорей (`R1 = 7` и `R1 = 6`).
+## Семантическая свёртка сектора `R1 = 6`: Зодиак и патологии (`resolve_sector_r6_zodiac_pathologies.py`)
+
+Для покрытия **178 активных ячеек** сектора `R1 = 6` в конвейер включён модуль **`resolve_sector_r6_zodiac_pathologies.py`**, формирующий таблицу **`docs/SECTOR_R6_ZODIAC_PATHOLOGIES.md`** и обновляющий статьи `6.x.y.z` в `docs/voynich_nomenclator_lexicon.json`.
+
+### Методика и структура сектора
+1. **Семантическая свёртка (23 базовых смысла → 178 омофонов)**:
+   * **Зодиакальное ядро (`ASTROLOGIA / SIGNUM_ZODIACI`)**: 9 знаков Зодиака получили прямую внешнюю привязку к своим листам в зодиакальном разделе `f70v1–f73v` (*Signum Sagittarius* — 66 токенов, *Cancer* — 65, *Scorpio* — 56, *Taurus* — 40, *Aries* — 37, *Pisces* — 34, *Virgo* — 32, *Libra* — 29, *Leo* — 7), а астрономическо-розеточный кластер *Punctum lune / Aspectus caelestis* объединяет 29 узлов-омофонов (488 токенов) на листах `f67r–f70r` и `f85r–f86v`.
+   * **Клинические показания (`PATHOLOGIA`, 13 базовых показаний из *Alchemical Herbal* Марко Понци)**: оставшиеся узлы разделены по синтаксическому окружению на **наружные поражения (`PATHOLOGIA / VULNERA_EXTERNA`)** — *vulnera et fistulae antiquae* (53), *apostemata et tumores* (38), *scabies et pruritus cutis* (35), *dolor et caligo oculorum* (32), *dolor dentium et gingivarum* (31), *morsus serpentis et venenosi* (29) — и **лихорадки / внутренние недуги (`PATHOLOGIA / FEBRIS_INTERNA`)** — *febris quartana et tertiana* (33), *dolor stomachi et ventris* (30), *hydropisis et opilatio splenis* (28), *morbus caducus* (26), *ictericia* (23), *tussis et dolor pectoris* (21), *dolor capitis et vertigines* (20).
+2. **Эпистемический статус**: прямые зодиакальные привязки с листов `f70v1–f73v` маркируются как `"r6_status": "zodiac_anchor"`, ядро патологий ($\ge 3$ вхождений) — как `"core_hypothesis"`, а периферийные омофоны — как `"homophone_variant"`.
+
+---
+
+## Семантическая свёртка сектора `R1 = 2`: сосуды и субстраты (`resolve_sector_r2_vessels_substrates.py`)
+
+Для покрытия **213 активных ячеек** сектора `R1 = 2` (лабораторная аппаратура и жидкие/жировые носители) в конвейер включён модуль **`resolve_sector_r2_vessels_substrates.py`**, формирующий сводку **`docs/SECTOR_R2_VESSELS_SUBSTRATES.md`**.
+
+### Методика и структура сектора
+1. **Семантическая свёртка (18 базовых типов → 213 омофонов)**: все ячейки сведены к 18 реальным типам посуды и эксципиентов из 98 глав *Alchemical Herbal* (Марко Понци):
+   * **`VAS / INSTRUMENTUM`** (6 базовых типов аппаратуры) — *vas vitreum bene obturatum* (`2.1.1.5`, 1 084 токена с омофонами), *alembicus / cucurbita* (`2.7.3.7`, 1 046), *olla rudis / terrea* (`2.9.1.2`, 1 014), *mortarium et pistillum* (`2.6.3.4`, 994), *pannus lineus subtilissimus* (`2.5.1.3`, 861), *patella / sartago ferrea* (`2.6.1.6`, 812);
+   * **`VEHICULUM / LIQUIDUM`** (7 жидких экстрагентов и носителей) — *vinum vermegium / album* (`2.2.3.8`, 415 токенов), *aqua pluvialis / fontana / rosacea* (`2.5.2.5`, 356), *acetum forte* (`2.4.1.7`, 329), *oleum commune / olivarum* (`2.2.2.1`, 308), *mel despumatum* (`2.4.2.7`, 301), *lac caprinum / mulieris* (`2.2.1.8`, 292), *urina pueri / lixivium* (`2.4.2.3`, 288);
+   * **`VEHICULUM / PINGUEDO_CERA`** (5 мазевых и пластырных основ) — *cera alba / virginea* (`2.4.2.5`, 74 токена), *trementina et resina pini* (`2.5.1.8`, 24), *axungia porcina / sevum* (`2.6.2.4`, 21), *butyrum recens* (`2.5.3.3`, 11), *farina hordei / tritici* (`2.7.3.6`, 7).
+
+---
+
+## Семантическая свёртка сектора `R1 = 3`: технологические операции (`resolve_sector_r3_verbs.py`)
+
+Для покрытия **197 активных ячеек** сектора `R1 = 3` в конвейер включён модуль **`resolve_sector_r3_verbs.py`**, формирующий сводку **`docs/SECTOR_R3_VERBS.md`**.
+
+### Методика и структура сектора
+1. **Семантическая свёртка (17 базовых операций → 197 омофонов)**: глагольные формы `qokeey / qokeedy / qokal / qokaiin` сведены к 17 фармацевтическим действиям из 98 глав *Alchemical Herbal*, разделённым по позиционной валентности внутри строки:
+   * **`OPERATIO / APPLICATIO_USUS`** (6 глаголов применения ближе к концу рецепта) — *bibe mane et sero* (`3.7.2.5`, 485 токенов), *unge locum dolentem* (`3.4.1.3`, 460), *superpone / emplastra* (`3.6.1.6`, 436), *lava / ablue* (`3.3.2.3`, 424), *instilla in oculos / aures* (`3.5.1.3`, 408), *tene in ore / gargariza* (`3.3.2.2`, 387);
+   * **`OPERATIO / PREPARATIO_IGNIS`** (7 глаголов обработки сырья рядом с `R1 = 7` и `R1 = 2`) — *tere / contere subtiliter* (`3.6.2.1`, 377 токенов), *coque / bulli lento igne* (`3.6.3.5`, 348), *misce simul et incorpora* (`3.7.2.4`, 328), *distilla per alembicum* (`3.4.1.4`, 316), *exprime succum per pannum* (`3.5.1.6`, 291), *distempera / dissolve* (`3.6.2.2`, 285), *pone in sole / in fimo equino* (`3.3.2.4`, 272);
+   * **`OPERATIO / COLLECTIO_CONSERVATIO`** (4 глагола зачина, сбора и хранения) — *accipe / recipe* (`3.5.3.2`, 156 токенов), *collige herbam / radicem* (`3.2.1.8`, 93), *dessicca in umbra* (`3.4.3.8`, 65), *serva in vase vitreo* (`3.6.3.8`, 58).
 
 > **Историко-географический контекст (Северная Италия, первая половина XV века):**
 > Травник *Alchemical Herbal* (Марко Понци) восходит к североитальянской традиции (ранний список Bodley Canon. Misc. 408 — Милан, 1378; основной текст Florence BBU 106 — Северная Италия, первая половина XV в.). Джованни Фонтана (ок. 1395–1455) родился в Венеции, получил степень по искусствам (1418) и медицине (1421) в Падуе, служил врачом венецианской армии в Брешии, а после 1438 года работал муниципальным врачом в Удине (~100 км от Венеции, ~120 км от Падуи, ~280 км от Милана и ~300 км от Флоренции — единый венецианский академический и аптекарский округ). Повышенная доля тяжёлых весовых доз (*onzias decem*, *onzias tres*) в `R1 = 4` по сравнению с книжными шаблонами травника согласуется с практикой муниципального врача, готовившего мази и припарки (*emplastra*) в больших объёмах.
@@ -144,6 +177,7 @@
    * `resolve_sector_r4_measures.py` — позиционно-метрологическая разметка сектора `R1 = 4
    * `resolve_sector_r6_zodiac_pathologies.py`— позиционно-метрологическая разметка сектора `R1 = 6
    * `resolve_sector_r2_vessels_substrates.py`— позиционно-метрологическая разметка сектора `R1 = 2
+   * `resolve_sector_r3_verbs.py`— позиционно-метрологическая разметка сектора `R1 = 3
 3. **Пересборка словаря и экспорт открытого латинского текста**:
 	* `rebuild_lexicon_and_read_recipes.py` — обновление `docs/NOMENCLATOR_LEXICON.md` и `docs/voynich_decoded_corpus.txt`.
 	* `export_latin_text.py` — генерация полного открытого латинского текста (`docs/voynich_latin_reconstructed.txt`) и хрестоматии (`docs/voynich_latin_chrestomathy.md`).
@@ -151,4 +185,8 @@
 
 ## 6. Локальный запуск
 
-bash curl -fL "https://voynich.nu" -o voynich_corpus.txt python build_nomenclator_lexicon.py python export_decoded_corpus_and_test_f1.py python enrich_lexicon_and_verbs.py python cluster_verbs_by_valency.py python cluster_qualities_and_symptoms.py python map_zodiac_melothesia.py python analyze_r4_and_r8_measures.py python rebuild_lexicon_and_read_recipes.py python export_latin_text.py 
+bash curl -fL "https://voynich.nu" -o voynich_corpus.txt python build_nomenclator_lexicon.py python export_decoded_corpus_and_test_f1.py python enrich_lexicon_and_verbs.py python cluster_verbs_by_valency.py python cluster_qualities_and_symptoms.py python map_zodiac_melothesia.py python analyze_r4_and_r8_measures.py python rebuild_lexicon_and_read_recipes.py           python resolve_sector_r4_measures.py | tee -a docs/last_experiment.txt
+          python resolve_sector_r6_zodiac_pathologies.py
+          python resolve_sector_r2_vessels_substrates.py
+          python resolve_sector_r3_verbs.py
+          python resolve_grammar_frame_r1_r5_r8.py          python export_latin_text.py 
