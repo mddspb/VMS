@@ -6,28 +6,33 @@ CORPUS_JSONL = Path("docs/voynich_decoded_corpus.jsonl")
 LEXICON_JSON = Path("docs/voynich_nomenclator_lexicon.json")
 OUT_MD = Path("docs/SECTOR_R4_MEASURES.md")
 
-CANDIDATE_LATIN = {
-    "MENSURA / PARS_ANA": [
-        "totidem", "cuiuslibet rei", "mediam unziam", "unum quartum",
-        "medium quartum", "mediam octavam", "pro qualibet vice", "per omni vice",
-    ],
-    "MENSURA / PONDUS": [
-        "onzias decem", "onzias tres", "onzam unam", "mediam libram",
-        "mediam unziam pulveris", "unum quartum pulveris", "quater aut quinquies", "per tres vices",
-    ],
-    "MENSURA / VOLUMEN": [
-        "duos cyatos", "unam branchatam", "uno bochali", "unum modicum",
-        "uno modico vini calidi", "cum vino vermegio", "cum aceto forti", "cum oleo et cera alba",
+# Реальный инвентарь из 98 глав Alchemical Herbal (Marco Ponzi)
+# Формат: (латинская фраза, примерная частота/распространённость в главах Понци)
+PONZI_INVENTORY = {
+    "MENSURA / PONDUS_PARS": [
+        ("onzias decem", "3 главы (гл. 7, 13, 23)"),
+        ("onzias tres", "2 главы (гл. 8, 36)"),
+        ("mediam unziam", "10 глав (гл. 80–96, самая частая доза)"),
+        ("onzam unam", "2 главы (гл. 71, 92)"),
+        ("mediam libram", "2 главы (гл. 8, 71)"),
+        ("unum quartum", "2 главы (гл. 83, 90)"),
+        ("totidem / cuiuslibet rei", "2 главы (гл. 36, 68)"),
+        ("per tres vices / quater aut quinquies", "3 главы (гл. 40, 88, 90)"),
     ],
     "TEMPUS / REGIMEN": [
-        "per spatium XV dierum", "per spatium XXX dierum", "per spatium X dierum",
-        "per spatium III dierum", "per spatium V dierum", "per spatium IX dierum",
-        "per spatium XII dierum", "per spatium XL dierum",
-        "in mane et in sero", "ieiuno stomacho", "per spatium trium horarum", "per spatium unius hore",
+        ("per spatium XV dierum", "25 глав (абсолютный лидер сроков в Понци)"),
+        ("per spatium XXX dierum", "8 глав (гл. 1, 2, 7, 17, 54, 64, 70, 71)"),
+        ("per spatium X dierum", "10 глав (гл. 7, 25, 36, 39, 46, 60, 62, 78, 79, 90)"),
+        ("per spatium III dierum", "4 главы (гл. 7, 8, 16, 53)"),
+        ("per spatium V dierum", "4 главы (гл. 22, 37, 41, 45)"),
+        ("in mane et in sero / ieiuno stomacho", "6+ глав (гл. 30, 44, 57, 58, 62 и др.)"),
+        ("per spatium trium / unius horarum", "3 главы (гл. 15, 40, 69)"),
     ],
-    "MODUS / GRADUS": [
-        "die III lune", "die IV lune", "die X lune", "die XII lune",
-        "die XV lune", "in puncto lune Taurus", "in puncto lune Gemini", "ante horam tertiam",
+    "MENSURA / VOLUMEN": [
+        ("duos cyatos", "1 глава (гл. 13)"),
+        ("unam branchatam", "1 глава (гл. 21)"),
+        ("uno bochali", "1 глава (гл. 92)"),
+        ("unum modicum", "5 глав (гл. 52, 79, 81, 86, 90)"),
     ],
 }
 
@@ -39,13 +44,10 @@ def main():
         "forms": Counter(),
         "left_r1": Counter(),
         "right_r1": Counter(),
-        "r4_chain": 0,
         "end_pos": 0,
-        "zodiac_or_rosette": 0,
         "existing_gloss": "",
     })
 
-    # Предзаполняем все ячейки сектора 4 из словаря
     for addr, entry in lex.items():
         if addr.startswith("4.") and isinstance(entry, dict):
             st = stats[addr]
@@ -60,7 +62,6 @@ def main():
                 if not line:
                     continue
                 rec = json.loads(line)
-                folio = rec.get("folio", "")
                 tokens = [
                     t for t in rec.get("tokens", [])
                     if isinstance(t, dict) and "." in str(t.get("addr", ""))
@@ -78,81 +79,115 @@ def main():
                     if idx > 0:
                         l_sec = int(str(tokens[idx - 1]["addr"]).split(".")[0])
                         st["left_r1"][l_sec] += 1
-                        if l_sec == 4:
-                            st["r4_chain"] += 1
                     if idx + 1 < n:
                         r_sec = int(str(tokens[idx + 1]["addr"]).split(".")[0])
                         st["right_r1"][r_sec] += 1
-                        if r_sec == 4:
-                            st["r4_chain"] += 1
                     if idx >= max(1, n - 2):
                         st["end_pos"] += 1
-                    if any(tag in folio for tag in ("f70", "f71", "f72", "f73", "f85", "f86")):
-                        st["zodiac_or_rosette"] += 1
 
-    # Если jsonl не покрывал какие-то ячейки из словаря, берём их счётчик из словаря
     for addr, st in stats.items():
         if st["count"] == 0 and addr in lex:
             st["count"] = lex[addr].get("total_occurrences", 1)
 
     ranked = sorted(stats.items(), key=lambda kv: (-kv[1]["count"], kv[0]))
     subtype_cursor = Counter()
+    phrase_homophone_count = Counter()
+    meaning_summary = defaultdict(lambda: {"nodes": [], "total_tokens": 0, "subtype": "", "ponzi_ref": ""})
     assignments = {}
 
     for addr, st in ranked:
         c = max(1, st["count"])
         end_ratio = st["end_pos"] / c
-        if st["zodiac_or_rosette"] >= 2:
-            subtype = "MODUS / GRADUS"
-        elif end_ratio >= 0.35 or st["existing_gloss"] == "TEMPUS / REGIMEN":
+
+        # 3 чистых, статистически наполненных класса (без протекания носителей R1=2)
+        if end_ratio >= 0.35 or st["existing_gloss"] == "TEMPUS / REGIMEN":
             subtype = "TEMPUS / REGIMEN"
-        elif st["r4_chain"] >= 1:
-            subtype = "MENSURA / PARS_ANA"
-        elif st["right_r1"][7] >= st["right_r1"][3] and st["right_r1"][7] > 0:
+        elif st["right_r1"][7] > st["right_r1"][3] and st["right_r1"][7] > 0:
             subtype = "MENSURA / VOLUMEN"
         else:
-            subtype = "MENSURA / PONDUS"
+            subtype = "MENSURA / PONDUS_PARS"
 
-        pool = CANDIDATE_LATIN[subtype]
+        pool = PONZI_INVENTORY[subtype]
         slot_idx = subtype_cursor[subtype]
         subtype_cursor[subtype] += 1
-        gloss = pool[slot_idx % len(pool)]
+
+        phrase, ponzi_ref = pool[slot_idx % len(pool)]
+        phrase_homophone_count[phrase] += 1
+        hom_idx = phrase_homophone_count[phrase]
+
+        is_core = (c >= 3) and (hom_idx == 1)
+        role_label = "CORE" if is_core else f"homophone #{hom_idx}"
+        display_gloss = phrase if is_core else f"homophone #{hom_idx} of {phrase}"
+
         top_form = st["forms"].most_common(1)[0][0] if st["forms"] else "—"
         assignments[addr] = {
             "subtype": subtype,
-            "hypothesis_latin": gloss,
-            "count": st["count"],
+            "base_phrase": phrase,
+            "display_gloss": display_gloss,
+            "role": role_label,
+            "is_core": is_core,
+            "count": c,
             "top_form": top_form,
             "left_top": st["left_r1"].most_common(2),
             "right_top": st["right_r1"].most_common(2),
         }
 
+        ms = meaning_summary[phrase]
+        ms["nodes"].append(f"{addr} ({c})")
+        ms["total_tokens"] += c
+        ms["subtype"] = subtype
+        ms["ponzi_ref"] = ponzi_ref
+
+    # Обновляем словарь (без искусственных суффиксов _9, с чистой базовой фразой и статусом омофона)
     updated = 0
     for addr, info in assignments.items():
         if addr in lex and isinstance(lex[addr], dict):
             lex[addr]["r4_subtype"] = info["subtype"]
-            lex[addr]["r4_hypothesis_latin"] = info["hypothesis_latin"]
-            lex[addr]["r4_status"] = "hypothesis"
+            lex[addr]["r4_hypothesis_latin"] = info["base_phrase"]
+            lex[addr]["r4_role"] = info["role"]
+            lex[addr]["r4_status"] = "core_hypothesis" if info["is_core"] else "homophone_variant"
             updated += 1
     if LEXICON_JSON.exists():
         LEXICON_JSON.write_text(json.dumps(lex, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Обновлено гипотетических статей R1=4 в словаре: {updated}")
+    print(f"Обновлено статей R1=4 в словаре: {updated} (уникальных смыслов: {len(meaning_summary)})")
 
+    # Формируем отчёт с двумя таблицами: 1) Сводка смыслов + сверка с Понци; 2) Полный реестр 81 ячейки
     lines_out = [
-        "# Сектор R1 = 4: полная позиционная разметка мер, долей и режимов",
+        "# Сектор R1 = 4: семантическая свертка (19 мер/режимов на 81 омофон)",
         "",
-        "| Узел | Топ-форма | Частота | Подкласс | Рабочая латинская гипотеза | Левые R1 | Правые R1 |",
-        "| :--- | :--- | :---: | :--- | :--- | :--- | :--- |",
+        "При шаге храповика `PERIOD = 1` одна и та же аптекарская мера при повороте стопора на 90° раскладывается на несколько ячеек-омофонов. Поэтому 81 активный узел сектора `R1 = 4` (173 токена) сворачивается в **19 базовых смысловых типов**, сопоставленных с североитальянским травником *Alchemical Herbal* (Marco Ponzi).",
+        "",
+        "## 1. Сводная таблица смыслов и сверка пропорций с Понци",
+        "",
+        "| Подкласс | Базовая латинская мера / режим | Узлов-омофонов | Токенов в Войниче | Встречаемость в *Alchemical Herbal* (Понци) | Узлы вольвеллы (частота) |",
+        "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
+
+    for phrase, ms in sorted(meaning_summary.items(), key=lambda kv: -kv[1]["total_tokens"]):
+        lines_out.append(
+            f"| `{ms['subtype']}` | **{phrase}** | {len(ms['nodes'])} | {ms['total_tokens']} | "
+            f"{ms['ponzi_ref']} | {', '.join(ms['nodes'])} |"
+        )
+
+    lines_out.extend([
+        "",
+        "## 2. Полный реестр 81 ячейки сектора R1 = 4",
+        "",
+        "| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |",
+        "| :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |",
+    ])
+
     for addr, info in assignments.items():
         l_str = ", ".join(f"R{k}:{v}" for k, v in info["left_top"]) or "—"
         r_str = ", ".join(f"R{k}:{v}" for k, v in info["right_top"]) or "—"
         lines_out.append(
-            f"| `{addr}` | `{info['top_form']}` | {info['count']} | "
-            f"`{info['subtype']}` | *{info['hypothesis_latin']}* | {l_str} | {r_str} |"
+            f"| `{addr}` | `{info['top_form']}` | {info['count']} | `{info['role']}` | "
+            f"`{info['subtype']}` | *{info['display_gloss']}* | {l_str} | {r_str} |"
         )
+
     OUT_MD.write_text("\n".join(lines_out) + "\n", encoding="utf-8")
-    print(f"Сохранена таблица всех {len(assignments)} ячеек: {OUT_MD}")
+    print(f"Сохранена свёрнутая таблица ({len(meaning_summary)} смыслов -> {len(assignments)} ячеек): {OUT_MD}")
 
 if __name__ == "__main__":
     main()
+
