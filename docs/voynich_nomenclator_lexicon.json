@@ -12104,7 +12104,11 @@
     "melothesia_signs": [
       "Scorpio (Пах / Мочевой пузырь)",
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Sagittarius",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "1.2.1.8": {
     "address": "1.2.1.8",
@@ -12251,7 +12255,11 @@
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)",
       "Libra (Поясница / Почки)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "2.3.3.4": {
     "address": "2.3.3.4",
@@ -14134,7 +14142,11 @@
       "1.6.1.4": 4,
       "5.2.2.2": 4,
       "2.4.1.2": 3
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "7.3.2.5": {
     "address": "7.3.2.5",
@@ -14352,7 +14364,11 @@
     },
     "melothesia_signs": [
       "Capricorn (Колени / Суставы)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Scorpio",
+    "r6_role": "CORE",
+    "r6_status": "zodiac_anchor"
   },
   "1.4.1.4": {
     "address": "1.4.1.4",
@@ -18466,7 +18482,11 @@
       "6.5.1.1": 4,
       "1.1.1.6": 4,
       "5.4.2.8": 2
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "1.1.3.2": {
     "address": "1.1.3.2",
@@ -18810,7 +18830,11 @@
       "1.7.3.4": 2,
       "2.6.1.6": 2,
       "1.9.1.4": 2
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Taurus",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "7.6.3.7": {
     "address": "7.6.3.7",
@@ -19210,7 +19234,11 @@
       "1.7.2.4": 3,
       "2.7.3.7": 3,
       "2.4.3.8": 2
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "1.1.3.6": {
     "address": "1.1.3.6",
@@ -20020,7 +20048,11 @@
     },
     "melothesia_signs": [
       "Taurus (Шея / Горло)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Aries",
+    "r6_role": "CORE",
+    "r6_status": "zodiac_anchor"
   },
   "2.2.2.5": {
     "address": "2.2.2.5",
@@ -21167,7 +21199,11 @@
       "1.3.2.3": 4,
       "5.3.2.3": 4,
       "1.9.1.3": 3
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.5.2.1": {
     "address": "6.5.2.1",
@@ -21238,7 +21274,11 @@
       "1.6.3.5": 2,
       "5.1.1.7": 2,
       "1.5.1.1": 2
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Pisces",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "7.2.3.8": {
     "address": "7.2.3.8",
@@ -21650,7 +21690,11 @@
     "melothesia_signs": [
       "Cancer (Грудь / Желудок)",
       "Libra (Поясница / Почки)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Taurus",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "7.3.3.8": {
     "address": "7.3.3.8",
@@ -21981,7 +22025,11 @@
     },
     "melothesia_signs": [
       "Scorpio (Пах / Мочевой пузырь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Virgo",
+    "r6_role": "CORE",
+    "r6_status": "zodiac_anchor"
   },
   "1.2.1.7": {
     "address": "1.2.1.7",
@@ -23395,7 +23443,11 @@
     "melothesia_signs": [
       "Sagittarius (Бёдра / Печень)",
       "Capricorn (Колени / Суставы)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Libra",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.3.2.4": {
     "address": "6.3.2.4",
@@ -23466,7 +23518,11 @@
     },
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "homophone #2",
+    "r6_status": "zodiac_anchor"
   },
   "6.4.3.1": {
     "address": "6.4.3.1",
@@ -23529,7 +23585,11 @@
       "1.1.1.6": 3,
       "5.4.2.6": 2,
       "6.5.3.4": 2
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "7.2.3.7": {
     "address": "7.2.3.7",
@@ -24737,7 +24797,11 @@
       "2.3.1.8": 2,
       "1.6.3.2": 1,
       "1.6.2.2": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "7.1.3.4": {
     "address": "7.1.3.4",
@@ -25553,7 +25617,11 @@
     "melothesia_signs": [
       "Pisces (Стопы / Флегма)",
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Aries",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "8.4.2.6": {
     "address": "8.4.2.6",
@@ -25944,7 +26012,11 @@
       "5.3.2.3": 2,
       "1.3.1.3": 2,
       "6.3.3.6": 2
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "vulnera et fistulae antiquae",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.3.2.6": {
     "address": "6.3.2.6",
@@ -26001,7 +26073,11 @@
       "1.8.2.3": 3,
       "1.9.1.3": 2,
       "2.9.1.2": 2
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "7.4.2.7": {
     "address": "7.4.2.7",
@@ -27389,7 +27465,11 @@
     },
     "melothesia_signs": [
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Sagittarius",
+    "r6_role": "homophone #2",
+    "r6_status": "zodiac_anchor"
   },
   "7.5.1.2": {
     "address": "7.5.1.2",
@@ -28764,7 +28844,11 @@
       "1.6.1.4": 2,
       "1.6.3.6": 1,
       "5.2.2.2": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "7.5.3.2": {
     "address": "7.5.3.2",
@@ -30046,7 +30130,11 @@
     },
     "melothesia_signs": [
       "Sagittarius (Бёдра / Печень)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Libra",
+    "r6_role": "homophone #2",
+    "r6_status": "zodiac_anchor"
   },
   "7.1.1.4": {
     "address": "7.1.1.4",
@@ -30827,7 +30915,11 @@
     },
     "melothesia_signs": [
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Sagittarius",
+    "r6_role": "homophone #3",
+    "r6_status": "zodiac_anchor"
   },
   "6.5.1.6": {
     "address": "6.5.1.6",
@@ -30894,7 +30986,11 @@
       "1.5.2.6": 1,
       "1.1.1.2": 1,
       "1.6.1.5": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #9",
+    "r6_status": "homophone_variant"
   },
   "7.1.3.5": {
     "address": "7.1.3.5",
@@ -31913,7 +32009,11 @@
     },
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "homophone #3",
+    "r6_status": "zodiac_anchor"
   },
   "6.4.2.6": {
     "address": "6.4.2.6",
@@ -31989,7 +32089,11 @@
       "Aries (Голова / Глаза / Лихорадка)",
       "Cancer (Грудь / Желудок)",
       "Libra (Поясница / Почки)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Pisces",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.4.3.3": {
     "address": "6.4.3.3",
@@ -32054,7 +32158,11 @@
       "3.7.2.5": 2,
       "2.6.1.5": 2,
       "1.1.1.7": 2
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #10",
+    "r6_status": "homophone_variant"
   },
   "6.4.3.6": {
     "address": "6.4.3.6",
@@ -32119,7 +32227,11 @@
       "7.2.1.8": 2,
       "1.1.1.6": 1,
       "7.1.2.2": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #11",
+    "r6_status": "homophone_variant"
   },
   "6.5.3.1": {
     "address": "6.5.3.1",
@@ -32183,7 +32295,11 @@
       "5.1.1.7": 1,
       "1.6.1.6": 1,
       "1.1.3.2": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #12",
+    "r6_status": "homophone_variant"
   },
   "6.6.3.5": {
     "address": "6.6.3.5",
@@ -32249,7 +32365,11 @@
       "2.2.1.8": 1,
       "2.3.1.5": 1,
       "3.5.1.7": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #13",
+    "r6_status": "homophone_variant"
   },
   "7.2.1.8": {
     "address": "7.2.1.8",
@@ -33896,7 +34016,11 @@
       "1.2.2.1": 1,
       "1.3.1.8": 1,
       "1.3.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "apostemata et tumores",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "7.1.3.8": {
     "address": "7.1.3.8",
@@ -35405,7 +35529,11 @@
       "5.2.1.8": 2,
       "1.7.1.8": 2,
       "7.9.1.1": 2
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.6.3.6": {
     "address": "6.6.3.6",
@@ -35468,7 +35596,11 @@
       "1.6.1.2": 1,
       "1.4.2.3": 1,
       "2.4.2.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "scabies et pruritus cutis",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "7.2.2.1": {
     "address": "7.2.2.1",
@@ -36689,7 +36821,11 @@
       "2.5.3.2": 2,
       "1.7.3.5": 1,
       "1.7.2.4": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #14",
+    "r6_status": "homophone_variant"
   },
   "7.1.1.1": {
     "address": "7.1.1.1",
@@ -38388,7 +38524,11 @@
       "Pisces (Стопы / Флегма)",
       "Aries (Голова / Глаза / Лихорадка)",
       "Capricorn (Колени / Суставы)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Pisces",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.3.2.5": {
     "address": "6.3.2.5",
@@ -38440,7 +38580,11 @@
       "1.3.1.8": 1,
       "3.5.2.6": 1,
       "3.9.1.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor et caligo oculorum",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.3.3.3": {
     "address": "6.3.3.3",
@@ -38502,7 +38646,11 @@
       "1.8.3.7": 2,
       "7.1.1.6": 2,
       "1.7.1.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.3.3.8": {
     "address": "6.3.3.8",
@@ -38565,7 +38713,11 @@
       "5.4.2.8": 1,
       "1.9.1.3": 1,
       "6.4.1.3": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #15",
+    "r6_status": "homophone_variant"
   },
   "6.4.2.8": {
     "address": "6.4.2.8",
@@ -38624,7 +38776,11 @@
       "3.5.3.2": 3,
       "3.5.2.5": 1,
       "1.9.1.4": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #16",
+    "r6_status": "homophone_variant"
   },
   "6.6.1.1": {
     "address": "6.6.1.1",
@@ -38685,7 +38841,11 @@
       "1.6.3.5": 1,
       "1.6.3.1": 1,
       "2.3.1.8": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #17",
+    "r6_status": "homophone_variant"
   },
   "7.2.3.5": {
     "address": "7.2.3.5",
@@ -40457,7 +40617,11 @@
       "3.5.1.6": 2,
       "1.7.2.4": 2,
       "5.3.2.4": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #18",
+    "r6_status": "homophone_variant"
   },
   "6.3.1.1": {
     "address": "6.3.1.1",
@@ -40526,7 +40690,11 @@
     },
     "melothesia_signs": [
       "Sagittarius (Бёдра / Печень)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Libra",
+    "r6_role": "homophone #3",
+    "r6_status": "zodiac_anchor"
   },
   "6.5.1.3": {
     "address": "6.5.1.3",
@@ -40585,7 +40753,11 @@
       "1.9.3.2": 2,
       "1.6.1.1": 1,
       "1.9.2.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor dentium et gingivarum",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "7.1.3.6": {
     "address": "7.1.3.6",
@@ -41826,7 +41998,11 @@
       "7.6.3.4": 1,
       "3.5.2.6": 1,
       "1.3.2.5": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #19",
+    "r6_status": "homophone_variant"
   },
   "6.5.3.2": {
     "address": "6.5.3.2",
@@ -41890,7 +42066,11 @@
       "1.6.2.7": 1,
       "6.6.1.5": 1,
       "1.4.2.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "morsus serpentis et venenosi",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.6.1.5": {
     "address": "6.6.1.5",
@@ -41951,7 +42131,11 @@
       "1.1.3.5": 1,
       "1.1.1.2": 1,
       "1.6.1.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "7.1.1.8": {
     "address": "7.1.1.8",
@@ -43649,7 +43833,11 @@
       "1.8.2.7": 2,
       "2.4.1.7": 1,
       "1.8.3.4": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #20",
+    "r6_status": "homophone_variant"
   },
   "6.6.1.6": {
     "address": "6.6.1.6",
@@ -43710,7 +43898,11 @@
       "3.3.2.4": 1,
       "2.6.1.4": 1,
       "3.4.3.4": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "vulnera et fistulae antiquae",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "7.2.1.7": {
     "address": "7.2.1.7",
@@ -45701,7 +45893,11 @@
       "5.3.2.8": 1,
       "1.9.2.7": 1,
       "2.4.3.7": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #21",
+    "r6_status": "homophone_variant"
   },
   "6.2.3.6": {
     "address": "6.2.3.6",
@@ -45768,7 +45964,11 @@
     },
     "melothesia_signs": [
       "Sagittarius (Бёдра / Печень)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Libra",
+    "r6_role": "homophone #4",
+    "r6_status": "zodiac_anchor"
   },
   "6.3.2.1": {
     "address": "6.3.2.1",
@@ -45830,7 +46030,11 @@
       "5.2.1.8": 2,
       "2.4.2.3": 1,
       "1.7.3.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.4.2.3": {
     "address": "6.4.2.3",
@@ -45891,7 +46095,11 @@
       "2.5.1.3": 1,
       "2.9.2.2": 1,
       "1.4.2.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "apostemata et tumores",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.5.2.6": {
     "address": "6.5.2.6",
@@ -45953,7 +46161,11 @@
       "1.1.1.3": 1,
       "2.5.3.1": 1,
       "1.6.3.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "scabies et pruritus cutis",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.6.2.1": {
     "address": "6.6.2.1",
@@ -46018,7 +46230,11 @@
     },
     "melothesia_signs": [
       "Cancer (Грудь / Желудок)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Taurus",
+    "r6_role": "homophone #3",
+    "r6_status": "zodiac_anchor"
   },
   "7.4.1.2": {
     "address": "7.4.1.2",
@@ -48221,7 +48437,11 @@
       "3.5.1.6": 1,
       "3.6.1.6": 1,
       "2.2.3.3": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor et caligo oculorum",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.2.3.1": {
     "address": "6.2.3.1",
@@ -48282,7 +48502,11 @@
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)",
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.2.3.7": {
     "address": "6.2.3.7",
@@ -48339,7 +48563,11 @@
       "6.4.2.4": 1,
       "1.3.2.4": 1,
       "1.6.1.4": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor dentium et gingivarum",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.3.1.2": {
     "address": "6.3.1.2",
@@ -48400,7 +48628,11 @@
       "1.9.1.1": 1,
       "2.9.1.2": 1,
       "2.9.1.4": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #22",
+    "r6_status": "homophone_variant"
   },
   "6.4.1.2": {
     "address": "6.4.1.2",
@@ -48462,7 +48694,11 @@
       "2.4.2.6": 2,
       "1.9.1.3": 1,
       "2.9.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "morsus serpentis et venenosi",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.4.1.4": {
     "address": "6.4.1.4",
@@ -48524,7 +48760,11 @@
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)",
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.5.1.2": {
     "address": "6.5.1.2",
@@ -48582,7 +48822,11 @@
       "3.6.3.5": 1,
       "1.4.2.7": 1,
       "2.6.2.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "vulnera et fistulae antiquae",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.5.1.7": {
     "address": "6.5.1.7",
@@ -48642,7 +48886,11 @@
     "melothesia_signs": [
       "Sagittarius (Бёдра / Печень)",
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Libra",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.6.2.3": {
     "address": "6.6.2.3",
@@ -48699,7 +48947,11 @@
     },
     "melothesia_signs": [
       "Libra (Поясница / Почки)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Leo",
+    "r6_role": "CORE",
+    "r6_status": "zodiac_anchor"
   },
   "7.1.3.1": {
     "address": "7.1.3.1",
@@ -50476,7 +50728,11 @@
     "melothesia_signs": [
       "Aries (Голова / Глаза / Лихорадка)",
       "Virgo (Живот / Кишечник)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Pisces",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.1.3.6": {
     "address": "6.1.3.6",
@@ -50533,7 +50789,11 @@
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)",
       "Sagittarius (Бёдра / Печень)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.2.1.1": {
     "address": "6.2.1.1",
@@ -50593,7 +50853,11 @@
       "3.8.3.2": 1,
       "1.2.3.5": 1,
       "1.7.1.4": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #23",
+    "r6_status": "homophone_variant"
   },
   "6.2.2.6": {
     "address": "6.2.2.6",
@@ -50648,7 +50912,11 @@
       "5.4.2.8": 1,
       "1.1.1.3": 1,
       "6.3.3.2": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #24",
+    "r6_status": "homophone_variant"
   },
   "6.3.1.4": {
     "address": "6.3.1.4",
@@ -50706,7 +50974,11 @@
       "1.2.1.4": 1,
       "1.8.2.3": 1,
       "6.1.2.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "apostemata et tumores",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.3.3.4": {
     "address": "6.3.3.4",
@@ -50763,7 +51035,11 @@
       "1.9.1.6": 1,
       "5.3.1.3": 1,
       "1.6.3.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.4.2.4": {
     "address": "6.4.2.4",
@@ -50817,7 +51093,11 @@
       "5.3.2.5": 1,
       "2.3.1.8": 1,
       "5.3.2.3": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "6.5.1.5": {
     "address": "6.5.1.5",
@@ -50879,7 +51159,11 @@
     },
     "right_neighbors": {
       "1.1.1.6": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #25",
+    "r6_status": "homophone_variant"
   },
   "6.6.3.1": {
     "address": "6.6.3.1",
@@ -50937,7 +51221,11 @@
       "1.2.1.5": 1,
       "5.1.1.5": 1,
       "1.6.2.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "CORE",
+    "r6_status": "core_hypothesis"
   },
   "7.1.1.5": {
     "address": "7.1.1.5",
@@ -53249,7 +53537,11 @@
     "right_neighbors": {
       "3.5.1.2": 1,
       "2.7.3.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "scabies et pruritus cutis",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.3.3.1": {
     "address": "6.3.3.1",
@@ -53303,7 +53595,11 @@
       "1.1.2.1": 1,
       "1.5.3.4": 1,
       "6.2.2.3": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #26",
+    "r6_status": "homophone_variant"
   },
   "6.4.1.7": {
     "address": "6.4.1.7",
@@ -53355,7 +53651,11 @@
       "2.1.1.5": 2,
       "1.8.2.3": 1,
       "2.9.1.2": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #27",
+    "r6_status": "homophone_variant"
   },
   "6.4.2.2": {
     "address": "6.4.2.2",
@@ -53411,7 +53711,11 @@
     },
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "homophone #7",
+    "r6_status": "zodiac_anchor"
   },
   "6.4.3.2": {
     "address": "6.4.3.2",
@@ -53467,7 +53771,11 @@
     },
     "melothesia_signs": [
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Sagittarius",
+    "r6_role": "homophone #4",
+    "r6_status": "zodiac_anchor"
   },
   "6.5.2.5": {
     "address": "6.5.2.5",
@@ -53520,7 +53828,11 @@
       "3.4.1.4": 1,
       "6.3.2.4": 1,
       "2.3.1.4": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #28",
+    "r6_status": "homophone_variant"
   },
   "6.5.2.7": {
     "address": "6.5.2.7",
@@ -53572,7 +53884,11 @@
     },
     "melothesia_signs": [
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Sagittarius",
+    "r6_role": "homophone #5",
+    "r6_status": "zodiac_anchor"
   },
   "6.7.2.6": {
     "address": "6.7.2.6",
@@ -53615,7 +53931,11 @@
       "1.3.2.3": 1,
       "3.5.3.1": 1,
       "4.7.1.4": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.9.2.5": {
     "address": "6.9.2.5",
@@ -53668,7 +53988,11 @@
       "6.1.2.8": 1,
       "1.8.1.1": 1,
       "2.1.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor et caligo oculorum",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.9.3.5": {
     "address": "6.9.3.5",
@@ -53724,7 +54048,11 @@
       "1.6.1.6": 1,
       "1.4.2.7": 1,
       "3.4.3.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor dentium et gingivarum",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "7.1.2.1": {
     "address": "7.1.2.1",
@@ -56785,7 +57113,11 @@
     },
     "melothesia_signs": [
       "Scorpio (Пах / Мочевой пузырь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Virgo",
+    "r6_role": "homophone #2",
+    "r6_status": "zodiac_anchor"
   },
   "6.4.1.5": {
     "address": "6.4.1.5",
@@ -56838,7 +57170,11 @@
     },
     "melothesia_signs": [
       "Aries (Голова / Глаза / Лихорадка)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Pisces",
+    "r6_role": "homophone #5",
+    "r6_status": "zodiac_anchor"
   },
   "6.5.2.2": {
     "address": "6.5.2.2",
@@ -56886,7 +57222,11 @@
       "1.9.3.5": 1,
       "2.2.3.5": 1,
       "1.1.1.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "morsus serpentis et venenosi",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.6.1.2": {
     "address": "6.6.1.2",
@@ -56936,7 +57276,11 @@
     },
     "melothesia_signs": [
       "Sagittarius (Бёдра / Печень)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Libra",
+    "r6_role": "homophone #6",
+    "r6_status": "zodiac_anchor"
   },
   "6.6.3.4": {
     "address": "6.6.3.4",
@@ -56984,7 +57328,11 @@
       "1.6.3.5": 1,
       "5.2.1.5": 1,
       "2.9.1.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.7.2.3": {
     "address": "6.7.2.3",
@@ -57028,7 +57376,11 @@
       "1.8.2.3": 1,
       "3.6.2.1": 1,
       "5.3.2.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.7.2.4": {
     "address": "6.7.2.4",
@@ -57076,7 +57428,11 @@
       "5.3.2.3": 1,
       "3.5.1.5": 1,
       "2.3.2.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.7.2.7": {
     "address": "6.7.2.7",
@@ -57121,7 +57477,11 @@
       "2.8.3.1": 1,
       "1.4.1.3": 1,
       "1.8.2.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "vulnera et fistulae antiquae",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.8.2.3": {
     "address": "6.8.2.3",
@@ -57163,7 +57523,11 @@
       "6.4.3.1": 1,
       "1.9.1.3": 1,
       "6.4.3.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.8.2.8": {
     "address": "6.8.2.8",
@@ -57209,7 +57573,11 @@
       "1.8.3.3": 1,
       "5.2.1.8": 1,
       "1.4.1.4": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.8.3.1": {
     "address": "6.8.3.1",
@@ -57256,7 +57624,11 @@
     },
     "melothesia_signs": [
       "Sagittarius (Бёдра / Печень)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Libra",
+    "r6_role": "homophone #7",
+    "r6_status": "zodiac_anchor"
   },
   "7.1.1.3": {
     "address": "7.1.1.3",
@@ -61220,7 +61592,11 @@
     },
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "homophone #8",
+    "r6_status": "zodiac_anchor"
   },
   "6.1.3.2": {
     "address": "6.1.3.2",
@@ -61262,7 +61638,11 @@
     "right_neighbors": {
       "1.6.3.2": 2,
       "6.2.3.3": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "homophone #2",
+    "r6_status": "homophone_variant"
   },
   "6.2.1.3": {
     "address": "6.2.1.3",
@@ -61302,7 +61682,11 @@
       "7.1.2.4": 1,
       "2.5.2.5": 1,
       "1.7.2.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "apostemata et tumores",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.2.2.2": {
     "address": "6.2.2.2",
@@ -61343,7 +61727,11 @@
       "2.5.3.1": 1,
       "1.7.2.8": 1,
       "7.9.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "scabies et pruritus cutis",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.2.3.2": {
     "address": "6.2.3.2",
@@ -61384,7 +61772,11 @@
       "6.3.3.1": 1,
       "1.3.2.6": 1,
       "2.4.3.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor et caligo oculorum",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.3.1.6": {
     "address": "6.3.1.6",
@@ -61428,7 +61820,11 @@
       "1.6.1.8": 1,
       "6.1.2.8": 1,
       "3.6.2.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor dentium et gingivarum",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.4.3.7": {
     "address": "6.4.3.7",
@@ -61461,7 +61857,11 @@
       "2.1.1.5": 1,
       "1.1.1.3": 1,
       "2.1.1.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "morsus serpentis et venenosi",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.5.1.4": {
     "address": "6.5.1.4",
@@ -61506,7 +61906,11 @@
       "2.2.1.4": 1,
       "3.7.1.7": 1,
       "5.5.2.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.5.1.8": {
     "address": "6.5.1.8",
@@ -61550,7 +61954,11 @@
     "right_neighbors": {
       "4.9.1.2": 1,
       "1.5.1.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.5.3.7": {
     "address": "6.5.3.7",
@@ -61591,7 +61999,11 @@
       "3.4.1.3": 1,
       "1.7.1.7": 1,
       "2.3.1.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "vulnera et fistulae antiquae",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.6.1.8": {
     "address": "6.6.1.8",
@@ -61634,7 +62046,11 @@
       "1.7.2.3": 1,
       "2.7.3.8": 1,
       "2.7.3.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "apostemata et tumores",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.6.2.2": {
     "address": "6.6.2.2",
@@ -61672,7 +62088,11 @@
       "1.6.3.1": 1,
       "1.1.1.5": 1,
       "1.1.3.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.6.2.5": {
     "address": "6.6.2.5",
@@ -61713,7 +62133,11 @@
       "1.2.1.5": 1,
       "5.1.1.7": 1,
       "1.6.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.6.3.2": {
     "address": "6.6.3.2",
@@ -61754,7 +62178,11 @@
       "1.1.1.1": 1,
       "1.6.3.2": 1,
       "1.6.2.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.6.3.7": {
     "address": "6.6.3.7",
@@ -61797,7 +62225,11 @@
     "right_neighbors": {
       "5.3.2.3": 1,
       "2.5.3.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.6.3.8": {
     "address": "6.6.3.8",
@@ -61838,7 +62270,11 @@
       "6.3.2.4": 1,
       "1.5.1.1": 1,
       "7.4.2.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "homophone #3",
+    "r6_status": "homophone_variant"
   },
   "6.8.2.6": {
     "address": "6.8.2.6",
@@ -61881,7 +62317,11 @@
       "1.9.2.2": 1,
       "8.7.3.7": 1,
       "7.9.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.9.2.1": {
     "address": "6.9.2.1",
@@ -61921,7 +62361,11 @@
       "1.5.2.8": 1,
       "2.7.2.8": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.9.2.6": {
     "address": "6.9.2.6",
@@ -61961,7 +62405,11 @@
       "1.9.1.2": 1,
       "1.8.3.7": 1,
       "1.4.3.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.9.3.4": {
     "address": "6.9.3.4",
@@ -62004,7 +62452,11 @@
       "5.3.2.5": 1,
       "1.3.2.1": 1,
       "1.6.2.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.9.3.6": {
     "address": "6.9.3.6",
@@ -62053,7 +62505,11 @@
     },
     "melothesia_signs": [
       "Sagittarius (Бёдра / Печень)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Libra",
+    "r6_role": "homophone #8",
+    "r6_status": "zodiac_anchor"
   },
   "7.1.1.7": {
     "address": "7.1.1.7",
@@ -66164,7 +66620,11 @@
     "right_neighbors": {
       "6.2.2.3": 1,
       "1.6.3.4": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.1.1.8": {
     "address": "6.1.1.8",
@@ -66202,7 +66662,11 @@
     "right_neighbors": {
       "2.6.3.7": 1,
       "7.5.3.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "scabies et pruritus cutis",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.1.2.3": {
     "address": "6.1.2.3",
@@ -66240,7 +66704,11 @@
     "right_neighbors": {
       "2.7.2.2": 1,
       "7.5.3.4": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor et caligo oculorum",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.1.2.6": {
     "address": "6.1.2.6",
@@ -66275,7 +66743,11 @@
     "right_neighbors": {
       "1.9.2.2": 1,
       "1.6.2.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.2.1.2": {
     "address": "6.2.1.2",
@@ -66313,7 +66785,11 @@
     },
     "melothesia_signs": [
       "Capricorn (Колени / Суставы)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Scorpio",
+    "r6_role": "homophone #2",
+    "r6_status": "zodiac_anchor"
   },
   "6.2.1.6": {
     "address": "6.2.1.6",
@@ -66351,7 +66827,11 @@
     "right_neighbors": {
       "2.5.2.6": 1,
       "2.9.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor dentium et gingivarum",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.2.2.1": {
     "address": "6.2.2.1",
@@ -66385,7 +66865,11 @@
     },
     "right_neighbors": {
       "1.7.3.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "homophone #4",
+    "r6_status": "homophone_variant"
   },
   "6.2.2.7": {
     "address": "6.2.2.7",
@@ -66426,7 +66910,11 @@
     },
     "melothesia_signs": [
       "Aquarius (Голени / Кровь)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Sagittarius",
+    "r6_role": "homophone #6",
+    "r6_status": "zodiac_anchor"
   },
   "6.3.2.7": {
     "address": "6.3.2.7",
@@ -66461,7 +66949,11 @@
     "right_neighbors": {
       "1.3.1.7": 1,
       "1.6.3.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.3.3.2": {
     "address": "6.3.3.2",
@@ -66498,7 +66990,11 @@
     },
     "right_neighbors": {
       "2.4.3.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "morsus serpentis et venenosi",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.4.1.1": {
     "address": "6.4.1.1",
@@ -66533,7 +67029,11 @@
     },
     "right_neighbors": {
       "6.9.1.7": 1
-    }
+    },
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Punctum lune / Aspectus caelestis",
+    "r6_role": "homophone #29",
+    "r6_status": "homophone_variant"
   },
   "6.4.1.8": {
     "address": "6.4.1.8",
@@ -66574,7 +67074,11 @@
     },
     "melothesia_signs": [
       "Virgo (Живот / Кишечник)"
-    ]
+    ],
+    "r6_subtype": "ASTROLOGIA / SIGNUM_ZODIACI",
+    "r6_hypothesis_latin": "Signum Cancer",
+    "r6_role": "homophone #9",
+    "r6_status": "zodiac_anchor"
   },
   "6.4.2.1": {
     "address": "6.4.2.1",
@@ -66608,7 +67112,11 @@
     "right_neighbors": {
       "7.6.3.6": 1,
       "1.1.1.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.4.2.5": {
     "address": "6.4.2.5",
@@ -66646,7 +67154,11 @@
     "right_neighbors": {
       "2.4.1.4": 1,
       "1.9.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "vulnera et fistulae antiquae",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.4.3.5": {
     "address": "6.4.3.5",
@@ -66684,7 +67196,11 @@
     "right_neighbors": {
       "2.1.1.7": 1,
       "1.3.2.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "apostemata et tumores",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.6.2.4": {
     "address": "6.6.2.4",
@@ -66716,7 +67232,11 @@
     ],
     "zodiac_labels": [],
     "left_neighbors": {},
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.6.2.8": {
     "address": "6.6.2.8",
@@ -66753,7 +67273,11 @@
     "right_neighbors": {
       "2.1.3.8": 1,
       "1.7.1.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "scabies et pruritus cutis",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.6.3.3": {
     "address": "6.6.3.3",
@@ -66788,7 +67312,11 @@
     "right_neighbors": {
       "2.5.1.5": 1,
       "2.4.2.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor et caligo oculorum",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.7.3.2": {
     "address": "6.7.3.2",
@@ -66823,7 +67351,11 @@
     "right_neighbors": {
       "1.9.1.3": 1,
       "1.8.1.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.7.3.7": {
     "address": "6.7.3.7",
@@ -66856,7 +67388,11 @@
     "right_neighbors": {
       "1.1.1.6": 1,
       "1.9.1.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.8.1.1": {
     "address": "6.8.1.1",
@@ -66893,7 +67429,11 @@
     "right_neighbors": {
       "1.5.2.6": 1,
       "2.2.2.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor dentium et gingivarum",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.8.1.2": {
     "address": "6.8.1.2",
@@ -66929,7 +67469,11 @@
     "right_neighbors": {
       "7.2.2.1": 1,
       "2.1.1.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "morsus serpentis et venenosi",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.8.2.7": {
     "address": "6.8.2.7",
@@ -66966,7 +67510,11 @@
     "right_neighbors": {
       "3.5.3.2": 1,
       "5.4.2.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.8.3.2": {
     "address": "6.8.3.2",
@@ -66999,7 +67547,11 @@
     },
     "right_neighbors": {
       "1.8.3.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "homophone #5",
+    "r6_status": "homophone_variant"
   },
   "6.9.1.1": {
     "address": "6.9.1.1",
@@ -67036,7 +67588,11 @@
     "right_neighbors": {
       "5.1.1.4": 1,
       "2.1.1.4": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.9.1.5": {
     "address": "6.9.1.5",
@@ -67070,7 +67626,11 @@
     "right_neighbors": {
       "3.3.2.4": 1,
       "1.6.3.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.9.1.6": {
     "address": "6.9.1.6",
@@ -67108,7 +67668,11 @@
     "right_neighbors": {
       "2.2.1.5": 1,
       "1.7.3.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "vulnera et fistulae antiquae",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.9.3.1": {
     "address": "6.9.3.1",
@@ -67143,7 +67707,11 @@
     "right_neighbors": {
       "1.6.2.2": 1,
       "1.5.1.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.9.3.2": {
     "address": "6.9.3.2",
@@ -67180,7 +67748,11 @@
     "right_neighbors": {
       "5.4.2.8": 1,
       "3.7.2.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.9.3.8": {
     "address": "6.9.3.8",
@@ -67217,7 +67789,11 @@
     },
     "right_neighbors": {
       "1.2.2.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "7.1.1.2": {
     "address": "7.1.1.2",
@@ -72104,7 +72680,11 @@
     "pharma_labels": [],
     "zodiac_labels": [],
     "left_neighbors": {},
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.1.1.3": {
     "address": "6.1.1.3",
@@ -72133,7 +72713,11 @@
     },
     "right_neighbors": {
       "1.7.2.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "homophone #6",
+    "r6_status": "homophone_variant"
   },
   "6.1.2.4": {
     "address": "6.1.2.4",
@@ -72162,7 +72746,11 @@
     },
     "right_neighbors": {
       "2.7.1.4": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "apostemata et tumores",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.1.2.7": {
     "address": "6.1.2.7",
@@ -72193,7 +72781,11 @@
     },
     "right_neighbors": {
       "2.7.3.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "scabies et pruritus cutis",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.3.3.5": {
     "address": "6.3.3.5",
@@ -72224,7 +72816,11 @@
     },
     "right_neighbors": {
       "3.4.3.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.4.3.4": {
     "address": "6.4.3.4",
@@ -72251,7 +72847,11 @@
       "f67r2.47,+L0:yfain"
     ],
     "left_neighbors": {},
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.5.2.3": {
     "address": "6.5.2.3",
@@ -72278,7 +72878,11 @@
     "left_neighbors": {},
     "right_neighbors": {
       "3.7.1.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.5.2.4": {
     "address": "6.5.2.4",
@@ -72309,7 +72913,11 @@
     },
     "right_neighbors": {
       "3.4.1.3": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.5.2.8": {
     "address": "6.5.2.8",
@@ -72338,7 +72946,11 @@
     },
     "right_neighbors": {
       "1.7.3.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.5.3.5": {
     "address": "6.5.3.5",
@@ -72369,7 +72981,11 @@
     },
     "right_neighbors": {
       "3.4.2.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.5.3.8": {
     "address": "6.5.3.8",
@@ -72398,7 +73014,11 @@
     },
     "right_neighbors": {
       "5.2.3.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.6.1.3": {
     "address": "6.6.1.3",
@@ -72429,7 +73049,11 @@
     },
     "right_neighbors": {
       "5.1.1.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "6.6.1.4": {
     "address": "6.6.1.4",
@@ -72456,7 +73080,11 @@
     "left_neighbors": {},
     "right_neighbors": {
       "2.6.2.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor et caligo oculorum",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.6.1.7": {
     "address": "6.6.1.7",
@@ -72487,7 +73115,11 @@
     },
     "right_neighbors": {
       "1.7.2.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "6.6.2.6": {
     "address": "6.6.2.6",
@@ -72514,7 +73146,11 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.5.1.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "6.7.2.5": {
     "address": "6.7.2.5",
@@ -72541,7 +73177,11 @@
     "left_neighbors": {
       "2.4.2.7": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "6.7.3.3": {
     "address": "6.7.3.3",
@@ -72572,7 +73212,11 @@
     },
     "right_neighbors": {
       "2.6.2.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "dolor dentium et gingivarum",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.7.3.6": {
     "address": "6.7.3.6",
@@ -72601,7 +73245,11 @@
     },
     "right_neighbors": {
       "2.6.3.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "morsus serpentis et venenosi",
+    "r6_role": "homophone #7",
+    "r6_status": "homophone_variant"
   },
   "6.7.3.8": {
     "address": "6.7.3.8",
@@ -72632,7 +73280,11 @@
     },
     "right_neighbors": {
       "3.6.2.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "6.8.1.5": {
     "address": "6.8.1.5",
@@ -72659,7 +73311,11 @@
     "left_neighbors": {
       "1.4.2.4": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "6.8.2.2": {
     "address": "6.8.2.2",
@@ -72686,7 +73342,11 @@
     "pharma_labels": [],
     "zodiac_labels": [],
     "left_neighbors": {},
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "6.8.3.4": {
     "address": "6.8.3.4",
@@ -72717,7 +73377,11 @@
     },
     "right_neighbors": {
       "1.5.1.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #9",
+    "r6_status": "homophone_variant"
   },
   "6.8.3.5": {
     "address": "6.8.3.5",
@@ -72748,7 +73412,11 @@
     },
     "right_neighbors": {
       "1.4.1.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #9",
+    "r6_status": "homophone_variant"
   },
   "6.8.3.6": {
     "address": "6.8.3.6",
@@ -72777,7 +73445,11 @@
     },
     "right_neighbors": {
       "5.2.2.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #9",
+    "r6_status": "homophone_variant"
   },
   "6.9.1.3": {
     "address": "6.9.1.3",
@@ -72806,7 +73478,11 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.9.2.5": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #9",
+    "r6_status": "homophone_variant"
   },
   "6.9.1.4": {
     "address": "6.9.1.4",
@@ -72835,7 +73511,11 @@
     },
     "right_neighbors": {
       "3.6.1.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #9",
+    "r6_status": "homophone_variant"
   },
   "6.9.1.7": {
     "address": "6.9.1.7",
@@ -72864,7 +73544,11 @@
     },
     "right_neighbors": {
       "6.1.3.7": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "tussis et dolor pectoris",
+    "r6_role": "homophone #9",
+    "r6_status": "homophone_variant"
   },
   "6.9.1.8": {
     "address": "6.9.1.8",
@@ -72891,7 +73575,11 @@
     "left_neighbors": {
       "7.2.1.2": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor capitis et vertigines",
+    "r6_role": "homophone #9",
+    "r6_status": "homophone_variant"
   },
   "6.9.2.2": {
     "address": "6.9.2.2",
@@ -72920,7 +73608,11 @@
     },
     "right_neighbors": {
       "1.6.1.6": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "febris quartana et tertiana",
+    "r6_role": "homophone #10",
+    "r6_status": "homophone_variant"
   },
   "6.9.2.3": {
     "address": "6.9.2.3",
@@ -72949,7 +73641,11 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.4.3.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "dolor stomachi et ventris",
+    "r6_role": "homophone #10",
+    "r6_status": "homophone_variant"
   },
   "6.9.2.4": {
     "address": "6.9.2.4",
@@ -72980,7 +73676,11 @@
     },
     "right_neighbors": {
       "2.4.3.8": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / VULNERA_EXTERNA",
+    "r6_hypothesis_latin": "vulnera et fistulae antiquae",
+    "r6_role": "homophone #8",
+    "r6_status": "homophone_variant"
   },
   "6.9.2.8": {
     "address": "6.9.2.8",
@@ -73011,7 +73711,11 @@
     },
     "right_neighbors": {
       "1.5.1.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "hydropisis et opilatio splenis",
+    "r6_role": "homophone #10",
+    "r6_status": "homophone_variant"
   },
   "6.9.3.3": {
     "address": "6.9.3.3",
@@ -73040,7 +73744,11 @@
     },
     "right_neighbors": {
       "6.4.1.1": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "morbus caducus (epilepsia)",
+    "r6_role": "homophone #10",
+    "r6_status": "homophone_variant"
   },
   "6.9.3.7": {
     "address": "6.9.3.7",
@@ -73071,7 +73779,11 @@
     },
     "right_neighbors": {
       "3.7.3.2": 1
-    }
+    },
+    "r6_subtype": "PATHOLOGIA / FEBRIS_INTERNA",
+    "r6_hypothesis_latin": "ictericia (morbus regius)",
+    "r6_role": "homophone #10",
+    "r6_status": "homophone_variant"
   },
   "7.1.2.7": {
     "address": "7.1.2.7",
