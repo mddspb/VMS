@@ -9,7 +9,8 @@ OUT_MD = Path("docs/SECTOR_R3_VERBS.md")
 # Реальный глагольный тезаурус из 98 глав Alchemical Herbal (Marco Ponzi)
 PONZI_VERBS = {
     "OPERATIO / PREPARATIO_IGNIS": [
-        ("tere / contere subtiliter", "Измельчение и растирание в ступке (главный механический глагол в Понци)"),
+        ("pista / contere subtiliter", "Измельчение и растирание в ступке (главный механический глагол в Понци)"),
+        ("pulveriza / fac pulverem", "Растирание в порошок (вторая по частоте операция в Понци)"),
         ("coque / bulli lento igne", "Варка и кипячение на медленном огне"),
         ("misce simul et incorpora", "Смешивание компонентов до однородности"),
         ("distilla per alembicum", "Перегонка через аламбик (алхимические главы Понци)"),
