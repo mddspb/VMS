@@ -116,7 +116,7 @@ def main():
         pool = CANDIDATE_LATIN[subtype]
         slot_idx = subtype_cursor[subtype]
         subtype_cursor[subtype] += 1
-        gloss = pool[slot_idx] if slot_idx < len(pool) else f"{pool[slot_idx % len(pool)]}_{slot_idx + 1}"
+        gloss = pool[slot_idx % len(pool)]
         top_form = st["forms"].most_common(1)[0][0] if st["forms"] else "—"
         assignments[addr] = {
             "subtype": subtype,
