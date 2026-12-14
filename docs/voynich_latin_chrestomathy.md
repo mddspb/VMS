@@ -87,15 +87,15 @@
   *EVA:* `pdair chdy fdykain or air sheykaiiin ofchy kar or aiin dolky sh dy`
 * **`<f39v.2,+P0>`**: **Pisum sativum et per cum superpone emplastrum cum vas vitreum et cessabit dolor per sub signo Cancri mortarium pannum lineum valet mirabiliter**  
   *EVA:* `sor shy kar chol qoty kchdy olky dar chdy ykar olkedaiin ody dy`
-* **`<f39v.3,+P0>`**: **probatum est cum vas vitreum mortarium cum Syzygium aromaticum in mortario donec coque lento igne febris quartana et tertiana vas vitreum**  
+* **`<f39v.3,+P0>`**: **probatum est cum vas vitreum mortarium cum Syzygium aromaticum in mortario donec pone in sole febris quartana et tertiana vas vitreum**  
   *EVA:* `daiin chor okain okaii fchody saiin or aiin qokaiin ytodaiin okam`
 * **`<f39v.4,+P0>`**: **vinum vermegium et cum oleum olivarum et puncto lune bibe mane et sero valet mirabiliter donec vel**  
   *EVA:* `okeey chody cheor aiin okody chodal ykedy qokedy dal aiin shky`
 * **`<f39v.5,+P0>`**: **sub signo Scorpionis in olla rudi vel et patellam ferream in olla rudi cum mortarium cum in olla rudi et patellam ferream acetum forte**  
   *EVA:* `ytedykor or sheky kain otar or aiin okaiin ckhol ol kor oto ofchy`
-* **`<f39v.6,+P0>` [EOT]**: **Calendula officinalis vinum vermegium donec distempera cum vel in mortario Centaurea diffusa vel.**  
+* **`<f39v.6,+P0>` [EOT]**: **Calendula officinalis vinum vermegium donec misce simul cum vel in mortario Centaurea diffusa vel.**  
   *EVA:* `lkedy okchey shor qoykam cho ckhy or aly shody`
-* **`<f39v.7,+P0>` [PARA]**: **Deinde per contere subtiliter donec alembicum cum**  
+* **`<f39v.7,+P0>` [PARA]**: **Deinde per exprime succum donec alembicum cum**  
   *EVA:* `pardy shedy qokar sheedy oralyolaiir okar ar`
 * **`<f39v.8,+P0>`**: **patellam ferream et mortarium vinum vermegium et liberabitur a morbo Calendula officinalis et ablue et liberabitur a morbo et**  
   *EVA:* `oar aiin olkaiin olky dar aldshek chek qokchy dar ain`
@@ -103,7 +103,7 @@
   *EVA:* `tar aiin dal ar ain cheor ydamshody okal shd kshy or`
 * **`<f39v.10,+P0>`**: **et liberabitur a morbo et sub signo Arietis in mortario vulnera et fistulae antiquae et cum vel mel despumatum**  
   *EVA:* `dar ar ykar or yky chdy fchorqokain ar sheedy olchef`
-* **`<f39v.11,+P0>`**: **Silene vulgaris donec et exprime succum donec vel et sanabitur**  
+* **`<f39v.11,+P0>`**: **Silene vulgaris donec et coque lento igne donec vel et sanabitur**  
   *EVA:* `sarol chedy shekam qokar chlykeedy chckhy dalor dy`
 * **`<f39v.12,+P0>`**: **donec Symphytum officinale vas vitreum et mortarium cum donec lixivium**  
   *EVA:* `paiin alaiin otal chd okar amokar cheodal ockhy`
@@ -117,15 +117,15 @@
 
 * **`<f48r.1,@P0>` [PARA]**: **Donec puncto lune pannum lineum et sanabitur donec sub signo Tauri ollam rudem vinum vermegium**  
   *EVA:* `pshdaiin ypchdy opchey dal sheodaiin sheokeol ykeeody olaiin opaldy`
-* **`<f48r.2,+P0>`**: **et fiat unguentum sub signo Tauri donec per pone in sole et ollam rudem per ollam rudem vel**  
+* **`<f48r.2,+P0>`**: **et fiat unguentum sub signo Tauri donec per distilla per alembicum et ollam rudem per ollam rudem vel**  
   *EVA:* `daiin yteeol cheody kechodshey qotedy chtaiin otchdy tedain okain ckhy`
 * **`<f48r.3,+P0>`**: **donec per vel alembicum lac caprinum Accipe donec et cessabit dolor mel despumatum superpone emplastrum aquam rosaceam Hyoscyamus niger**  
   *EVA:* `sheody she teoteey oteodaiin ody qoteo kedy dol odal qotar opchety ldy`
-* **`<f48r.4,+P0>`**: **Clavis: probatum est ollam rudem sub signo Libra cum puncto lune et distilla per alembicum Item ad idem vel per**  
+* **`<f48r.4,+P0>`**: **Clavis: probatum est ollam rudem sub signo Libra cum puncto lune et misce simul Item ad idem vel per**  
   *EVA:* `tolkeol dain otaiin ykeedy chet ytedy tedy qokdy tshdy chetedy ctheety`
-* **`<f48r.5,+P0>`**: **sub signo Scorpionis donec patellam ferream cum patellam ferream distilla per alembicum ollam rudem et donec cum in vase vitreo**  
+* **`<f48r.5,+P0>`**: **sub signo Scorpionis donec patellam ferream cum patellam ferream misce simul ollam rudem et donec cum in vase vitreo**  
   *EVA:* `yteey teol okeody cheockhy olsheey qoekaiin octhey cholkar aiin cthar od`
-* **`<f48r.6,+P0>`**: **Origanum vulgare Hyoscyamus niger vulnera et fistulae antiquae pone in sole Thymus capitata superpone emplastrum pannum lineum per sub signo Tauri et cessabit dolor**  
+* **`<f48r.6,+P0>`**: **Origanum vulgare Hyoscyamus niger vulnera et fistulae antiquae distempera Thymus capitata superpone emplastrum pannum lineum per sub signo Tauri et cessabit dolor**  
   *EVA:* `alshey lkeedy ytchedy qokedy lotal qotol otal ched key ykeey daldy`
 * **`<f48r.7,+P0>`**: **De virtute: instilla sub signo Sagittarius Lamium amplexicaule aquam rosaceam et cum puncto lune vas vitreum oleum olivarum**  
   *EVA:* `tocthy qokeol yteedy lolkeol otolches al ar ykeeodam okedy okam`
@@ -195,31 +195,31 @@
   *EVA:* `okchdldlo`
 * **`<f78r.2,@Lt>`**: **vas vitreum**  
   *EVA:* `okchdy`
-* **`<f78r.3,@P0>` [PARA]**: **Donec vel unge locum dolentem pone in sole et liberabitur a morbo superpone emplastrum pannum lineum**  
+* **`<f78r.3,@P0>` [PARA]**: **Donec vel unge locum dolentem distempera et liberabitur a morbo superpone emplastrum pannum lineum**  
   *EVA:* `tshedor shedy qopchedy qokedy dy qokol oky`
-* **`<f78r.4,+P0>`**: **coque lento igne distempera donec per patellam ferream pannum lineum et cessabit dolor**  
+* **`<f78r.4,+P0>`**: **pista exprime succum donec per patellam ferream pannum lineum et cessabit dolor**  
   *EVA:* `qokeedy qokedy shedy tchedy otar olkedy dam`
-* **`<f78r.5,+P0>`**: **onzias decem et et sanabitur per pone in sole distempera pannum lineum**  
+* **`<f78r.5,+P0>`**: **onzias decem et et sanabitur per distempera distilla per alembicum pannum lineum**  
   *EVA:* `qckhedy cheky dol chedy qokedy qokain olkedy`
-* **`<f78r.6,+P0>`**: **sub signo Virginis superpone emplastrum et cessabit dolor per misce simul donec mortarium valet mirabiliter per alembicum**  
+* **`<f78r.6,+P0>`**: **sub signo Virginis superpone emplastrum et cessabit dolor per pista donec mortarium valet mirabiliter per alembicum**  
   *EVA:* `yteedy qotal dol shedy qokedar chcthey otor dor or`
-* **`<f78r.7,+P0>`**: **superpone emplastrum ollam rudem distilla per alembicum coque lento igne et sanabitur bibe mane et sero distilla per alembicum vel**  
+* **`<f78r.7,+P0>`**: **superpone emplastrum ollam rudem misce simul pista et sanabitur bibe mane et sero misce simul vel**  
   *EVA:* `qokal otedy qokedy qokedy dal qokedy qokedy am`
-* **`<f78r.8,+P0>`**: **probatum est Accipe alembicum distilla per alembicum donec puncto lune per ablue**  
+* **`<f78r.8,+P0>`**: **probatum est Accipe alembicum misce simul donec puncto lune per ablue**  
   *EVA:* `dshedy qokedy okar qokedy shedy ykedy shedy qoky`
-* **`<f78r.9,+P0>`**: **vel distilla per alembicum cum coque lento igne donec bibe mane et sero et liberabitur a morbo**  
+* **`<f78r.9,+P0>`**: **vel misce simul cum pone in sole donec bibe mane et sero et liberabitur a morbo**  
   *EVA:* `schedy keedy qokedy chckhd qokain chedy qotedy dy`
-* **`<f78r.10,+P0>`**: **valet mirabiliter et cessabit dolor coque lento igne mortarium pannum lineum vel pannum lineum ollam rudem**  
+* **`<f78r.10,+P0>`**: **valet mirabiliter et cessabit dolor pista mortarium pannum lineum vel pannum lineum ollam rudem**  
   *EVA:* `dshedy deedy qokeedy otedy otal tedy otey oloiin`
-* **`<f78r.11,+P0>`**: **misce simul vas vitreum et unge locum dolentem ollam rudem vel herbam in olla rudi**  
+* **`<f78r.11,+P0>`**: **coque lento igne vas vitreum et unge locum dolentem ollam rudem vel herbam in olla rudi**  
   *EVA:* `qoky okeedy sheety qoteedy otey shckhedy sokol or`
 * **`<f78r.12,+P0>`**: **et cessabit dolor donec superpone emplastrum Virtus herbe ollam rudem in mortario Item ad idem et**  
   *EVA:* `dor shekedy qokol kechdy otedy ol tedy chckhedy`
-* **`<f78r.13,+P0>`**: **distilla per alembicum per alembicum et distilla per alembicum vas vitreum cum De virtute: et cessabit dolor instilla et liberabitur a morbo**  
+* **`<f78r.13,+P0>`**: **misce simul per alembicum et coque lento igne vas vitreum cum De virtute: et cessabit dolor instilla et liberabitur a morbo**  
   *EVA:* `qokedy ol kedy qokain okedy kedy tol dy qoteedy dy`
-* **`<f78r.14,+P0>`**: **Cirsium oleraceum cum per alembicum et et cessabit dolor vel misce simul pone in sole in vase vitreo**  
+* **`<f78r.14,+P0>`**: **Cirsium oleraceum cum per alembicum et et cessabit dolor vel pone in sole distilla per alembicum in vase vitreo**  
   *EVA:* `sor checkhy or chckhdy dol kedy qokededy qokan ol`
-* **`<f78r.15,+P0>`**: **probatum est coque lento igne distempera alembicum valet mirabiliter per alembicum pannum lineum mortarium**  
+* **`<f78r.15,+P0>`**: **probatum est pista exprime succum alembicum valet mirabiliter per alembicum pannum lineum mortarium**  
   *EVA:* `dchckhedy qokchdy qokedy okedy dal or okeed olkain`
 * **`<f78r.16,+P0>`**: **gargariza alembicum patellam ferream donec cum Erodium malacoides**  
   *EVA:* `qokol oted okain ched ar alory`
@@ -227,9 +227,9 @@
   *EVA:* `soiin kar kedy pche tchdoltdy`
 * **`<f78r.18,+P0>`**: **vel unge locum dolentem valet mirabiliter vel patellam ferream**  
   *EVA:* `chedy qokain dar ar okain`
-* **`<f78r.19,+P0>`**: **et donec pannum lineum distilla per alembicum donec**  
+* **`<f78r.19,+P0>`**: **et donec pannum lineum coque lento igne donec**  
   *EVA:* `ches aiin okeedy qokain chl`
-* **`<f78r.20,+P0>`**: **Centaurea diffusa vel valet mirabiliter pone in sole**  
+* **`<f78r.20,+P0>`**: **Centaurea diffusa vel valet mirabiliter distempera**  
   *EVA:* `sol shedy dalshdy qokychdy`
 * **`<f78r.21,+P0>`**: **herbam unge locum dolentem cum Pisum sativum**  
   *EVA:* `lchedy qokain cheeky lokedy`
@@ -237,7 +237,7 @@
   *EVA:* `yched qokain daiin chckhdy lr`
 * **`<f78r.23,+P0>`**: **Symphytum officinale per mel despumatum Symphytum officinale vas vitreum**  
   *EVA:* `sain sheor olkchdy roiin okeedy`
-* **`<f78r.24,+P0>`**: **distempera Recipe unge locum dolentem coque lento igne alembicum**  
+* **`<f78r.24,+P0>`**: **exprime succum Recipe unge locum dolentem pista alembicum**  
   *EVA:* `qokeedy kedy qokeey qokedy olol`
 * **`<f78r.25,+P0>`**: **herbam et Symphytum officinale vas vitreum Symphytum officinale**  
   *EVA:* `sokeedy keol lorain olkeey raiin`
@@ -245,19 +245,19 @@
 ---
 ## V. Карта 9 розеток: Круговые реестры вольвеллы (f86v4)
 
-* **`<f86v4.1,@Cc>`**: **acetum forte in vase vitreo per donec et patellam ferream distilla per alembicum et Atropa belladonna aquam rosaceam et et liberabitur a morbo unge locum dolentem cum in mortario cum mel despumatum cum et vas vitreum per lac caprinum pulverem et vel Inula conyza aquam rosaceam et cum et per superpone emplastrum mortarium per superpone emplastrum et liberabitur a morbo ollam rudem Symphytum officinale et liberabitur a morbo**  
+* **`<f86v4.1,@Cc>`**: **acetum forte in vase vitreo per donec et patellam ferream exprime succum et Atropa belladonna aquam rosaceam et et liberabitur a morbo unge locum dolentem cum in mortario cum mel despumatum cum et vas vitreum per lac caprinum pulverem et vel Inula conyza aquam rosaceam et cum et per superpone emplastrum mortarium per superpone emplastrum et liberabitur a morbo ollam rudem Symphytum officinale et liberabitur a morbo**  
   *EVA:* `opos os sheody pch ar odsheo qody cheepchdy lpchedy olkar shdar dchdor qopcher ches os eeedar odaiin pcheodar chdair orarorchy shar opchsey otedy chy chedy sarshed odar sheey scheor al cheefar shetchy qoteol otor shar qoteshy do ofor arar dl`
-* **`<f86v4.2,@Cc>`**: **aquam rosaceam et sanabitur vas vitreum alembicum patellam ferream vel aquam rosaceam et donec pannum lineum acetum forte et puncto lune vas vitreum donec vel per misce simul donec per superpone emplastrum vel probatum est alembicum Contra morbum sub signo Pisces et**  
+* **`<f86v4.2,@Cc>`**: **aquam rosaceam et sanabitur vas vitreum alembicum patellam ferream vel aquam rosaceam et donec pannum lineum acetum forte et puncto lune vas vitreum donec vel per pista donec per superpone emplastrum vel probatum est alembicum Contra morbum sub signo Pisces et**  
   *EVA:* `oeeey daiin otedaiin otedy oteey chedaiin octhedy chy shedaiin chotaiin oraiin otodeee ar yteeody oteedaraiin shedaiin chdar shedy qotedaiin chedy tchdy chetdy chedy qotar chedy chckhy daiin otedy seeedy yteey sam`
 * **`<f86v4.3,@Cc>`**: **cum et sanabitur Cirsium arvense vel unam branchatam in olla rudi ollam rudem per mel despumatum in olla rudi cum in mortario alembicum donec alembicum instilla alembicum vel alembicum valet mirabiliter per et per cum et cessabit dolor alembicum in mortario pannum lineum Pisum sativum alembicum bibe mane et sero et liberabitur a morbo et donec pannum lineum Deinde**  
   *EVA:* `tchey dair alody shes qeeor or odarchdy chdy orcheos os ain or oteed chedees oteedy qoty otedy shedy otedy dar shd shy schdy chdeedy dodar oiin or oiin sar orchedy qotchdy dchdes ar sheody opcho fcheom`
 * **`<f86v4.4,@Cc>`**: **Item cum patellam ferream lac caprinum oleum olivarum donec pannum lineum et liberabitur a morbo et et cessabit dolor et fiat unguentum patellam ferream donec et cessabit dolor pulverem et fiat unguentum patellam ferream et cessabit dolor ollam rudem probatum est et probatum est donec et vas vitreum serva in vase vitreo vel probatum est per alembicum et sanabitur ollam rudem et Nota: lixivium**  
   *EVA:* `pchedar ar oor otees oes aiir olkeor dar ain desy doeedey opchedy shedaiin dar otedy dain otey dam otedy daiin chocthy dtedair chody sheos otedos qokechy pchdeedy dan ol dol oty sho pol otoldyl`
-* **`<f86v4.5,@P0>` [PARA]**: **Recipe oleum olivarum exprime succum ablue unge locum dolentem valet mirabiliter per alembicum in olla rudi cum**  
+* **`<f86v4.5,@P0>` [PARA]**: **Recipe oleum olivarum pista ablue unge locum dolentem valet mirabiliter per alembicum in olla rudi cum**  
   *EVA:* `pcheodar oedy qokeol qoeolo qokeol dar ol olair am`
 * **`<f86v4.6,+P0>`**: **sub signo Taurus in mortario per alembicum et ablue in mortario donec et Cirsium oleraceum cum per alembicum et ablue**  
   *EVA:* `ycheoltar ol ol sheey qokey or aiin sheeor sar al ol sheey qockheey`
-* **`<f86v4.7,+P0>`**: **Nota: donec in vase vitreo cum per alembicum donec herbam oleum olivarum contere subtiliter coque lento igne cum**  
+* **`<f86v4.7,+P0>`**: **Nota: donec in vase vitreo cum per alembicum donec herbam oleum olivarum pone in sole distilla per alembicum cum**  
   *EVA:* `tol sh or aiin ol keeod lcheody okedy qokeody qoain a`
 * **`<f86v4.8,+P0>`**: **et fiat unguentum in olla rudi Recipe vas vitreum aquam rosaceam lixivium cum ollam rudem per et sanabitur**  
   *EVA:* `daiin ol keedy otar olshedy okol aiin okal cheockhy shoy daiin`
@@ -267,27 +267,27 @@
 ---
 ## V. Карта 9 розеток: Сводный антидотарий (f86v6)
 
-* **`<f86v6.1,@P0>` [PARA]**: **Contra ollam rudem vel donec aquam rosaceam donec vas vitreum mel despumatum contere subtiliter**  
+* **`<f86v6.1,@P0>` [PARA]**: **Contra ollam rudem vel donec aquam rosaceam donec vas vitreum mel despumatum distempera misce simul**  
   *EVA:* `pcheypchdar opory ches aiin ofy chedy otedalol orairody qotchdaiin qopy`
-* **`<f86v6.2,+P0>`**: **aquam rosaceam donec vel bibe mane et sero cum Accipe cum unge locum dolentem exprime succum vel superpone emplastrum Mentha longifolia**  
+* **`<f86v6.2,+P0>`**: **aquam rosaceam donec vel bibe mane et sero cum Accipe cum unge locum dolentem misce simul vel superpone emplastrum Mentha longifolia**  
   *EVA:* `ochody chol chey qotchdy kchdy qopchd chpchy qopchy qoky chedy qokol lray`
-* **`<f86v6.3,+P0>`**: **serva in vase vitreo patellam ferream donec vel per cum Ruta graveolens coque lento igne et aquam rosaceam cum mortarium**  
+* **`<f86v6.3,+P0>`**: **serva in vase vitreo patellam ferream donec vel per cum Ruta graveolens pista et aquam rosaceam cum mortarium**  
   *EVA:* `qolchy olkeedy chdal chedy chor ar arody qokchdy chdal okar chdy otaiin`
 * **`<f86v6.4,+P0>`**: **valet mirabiliter per donec per alembicum et alembicum donec patellam ferream cum pannum lineum probatum est**  
   *EVA:* `dshor shdy shor ol aiin olkeedy shdal oteor chdar karchees olkar dalam`
-* **`<f86v6.5,+P0>`**: **Nota: Syzygium aromaticum donec vas vitreum et fiat unguentum et in vase vitreo vas vitreum misce simul vinum vermegium De virtute: misce simul**  
+* **`<f86v6.5,+P0>`**: **Nota: Syzygium aromaticum donec vas vitreum et fiat unguentum et in vase vitreo vas vitreum pista vinum vermegium De virtute: pone in sole**  
   *EVA:* `tar lol chol olkar daiin chear or otshey qokar opchey taiky qotar`
-* **`<f86v6.6,+P0>`**: **et fiat unguentum vel et in mortario vel et vel instilla alembicum ollam rudem contere subtiliter in mortario**  
+* **`<f86v6.6,+P0>`**: **et fiat unguentum vel et in mortario vel et vel instilla alembicum ollam rudem distempera in mortario**  
   *EVA:* `daiin sheol keear or chedy ar sheeeb qotain odaiin olkeshar qokar or`
-* **`<f86v6.7,+P0>`**: **distempera herbam in mortario donec in olla rudi in vase vitreo ollam rudem per alembicum vel superpone emplastrum cum Origanum vulgare et sanabitur**  
+* **`<f86v6.7,+P0>`**: **distilla per alembicum herbam in mortario donec in olla rudi in vase vitreo ollam rudem per alembicum vel superpone emplastrum cum Origanum vulgare et sanabitur**  
   *EVA:* `qokaiin lchedor or aiin ol or olkal or shedy qokal ar archey dy`
 * **`<f86v6.8,+P0>`**: **puncto lune vas vitreum donec Cirsium oleraceum puncto lune donec Symphytum officinale vel dolor et caligo oculorum Rosmarinus officinalis et sanabitur**  
   *EVA:* `ykaiin odaiin chal sair ytar chody ldaly chdal ykchedy ltchedy dar`
-* **`<f86v6.9,+P0>`**: **et fiat unguentum puncto lune et liberabitur a morbo et superpone emplastrum cum acetum forte et cum exprime succum donec**  
+* **`<f86v6.9,+P0>`**: **et fiat unguentum puncto lune et liberabitur a morbo et superpone emplastrum cum acetum forte et cum misce simul donec**  
   *EVA:* `dshor ykaiin dar sheey qokol cheol otar ar aiiin qoteeos aiin`
 * **`<f86v6.10,+P0>`**: **Ribes nigrum puncto lune herbam donec per spatium III dierum et liberabitur a morbo lac caprinum mortarium gargariza**  
   *EVA:* `sarar ykaiin soldam sheol qckhy dalor olaiin olkaiin qodar`
-* **`<f86v6.11,+P0>`**: **pone in sole alembicum bibe mane et sero in vase vitreo cum sub signo Virginis exprime succum herbam in mortario donec et**  
+* **`<f86v6.11,+P0>`**: **exprime succum alembicum bibe mane et sero in vase vitreo cum sub signo Virginis coque lento igne herbam in mortario donec et**  
   *EVA:* `qokaiin olkeey qokeor or cheeaiin yteedy qoko lchdol or chcphar ar`
 * **`<f86v6.12,+P0>` [EOT]**: **sub signo Sagittarius instilla vas vitreum puncto lune.**  
   *EVA:* `ykeealor qokal otar ykairolky`
@@ -297,25 +297,25 @@
   *EVA:* `ykchy cholkaiin chey ykeedy okal or chcfhy lkey okar dar ol ain`
 * **`<f86v6.15,+P0>`**: **cum et per lac caprinum per ablue patellam ferream vel in mortario vel per**  
   *EVA:* `shol shotaiin shckhor olaiin chdy qokain odaiiin cheor ol kaiin chey`
-* **`<f86v6.16,+P0>`**: **Clavis: patellam ferream distilla per alembicum sub signo Sagittarius ollam rudem per mortarium contere subtiliter pone in sole ollam rudem**  
+* **`<f86v6.16,+P0>`**: **Clavis: patellam ferream coque lento igne sub signo Sagittarius ollam rudem per mortarium distempera exprime succum ollam rudem**  
   *EVA:* `taiin okaiin qokaiin ykeey otain chey okam qokar qokain okaiin`
 * **`<f86v6.17,+P0>`**: **Recipe in vase vitreo cum et liberabitur a morbo et onzam unam cum ablue patellam ferream lac caprinum cum herbam et**  
   *EVA:* `par or aiin dar aiiin qckhear shoy qotedy opchdy olain ar alkar am`
 * **`<f86v6.18,+P0>`**: **puncto lune sub signo Pisces valet mirabiliter puncto lune et liberabitur a morbo et donec lac caprinum herbam patellam ferream unge locum dolentem**  
   *EVA:* `ytaiin ytair dalol ytal dar aiiin chol olkchey lkar otal qotardam`
-* **`<f86v6.19,+P0>` [EOT]**: **De virtute: et Contra morbum per alembicum et distilla per alembicum et.**  
+* **`<f86v6.19,+P0>` [EOT]**: **De virtute: et Contra morbum per alembicum et coque lento igne et.**  
   *EVA:* `pol sheopchey pchecfhey or aiiin qokaiin cholkar`
-* **`<f86v6.20,+P0>` [PARA]**: **Vel pannum lineum De virtute: lixivium acetum forte patellam ferream pone in sole ollam rudem oleum olivarum et liberabitur a morbo**  
+* **`<f86v6.20,+P0>` [PARA]**: **Vel pannum lineum De virtute: lixivium acetum forte patellam ferream pulveriza ollam rudem oleum olivarum et liberabitur a morbo**  
   *EVA:* `pdaiiiy otol podaiin ocphey opchor olkshed qofod opdaiin odar dairody`
 * **`<f86v6.21,+P0>`**: **vinum vermegium Origanum vulgare et sanabitur aquam rosaceam Nota: alembicum puncto lune cum Nota: et cum alembicum**  
   *EVA:* `oreeey lkeeor daiin olteody tar otyteeodaiin yty sheey tar ar am ody`
-* **`<f86v6.22,+P0>`**: **herbam per bibe mane et sero per puncto lune et Experimentum: misce simul Nota: et**  
+* **`<f86v6.22,+P0>`**: **herbam per bibe mane et sero per puncto lune et Experimentum: pone in sole Nota: et**  
   *EVA:* `lshechy tshy qokeedy kain ytaiin chees tairoar qotar tay amom`
-* **`<f86v6.23,+P0>`**: **gargariza alembicum vas vitreum donec exprime succum pannum lineum valet mirabiliter sub signo Cancri et et cessabit dolor cum per alembicum per**  
+* **`<f86v6.23,+P0>`**: **gargariza alembicum vas vitreum donec coque lento igne pannum lineum valet mirabiliter sub signo Cancri et et cessabit dolor cum per alembicum per**  
   *EVA:* `qokar olkedy otor chedy qokar opchedy dar ykar ar dair ain ol keodar`
-* **`<f86v6.24,+P0>`**: **et per et sanabitur alembicum pone in sole vel morsus serpentis et venenosi Nota: valet mirabiliter Item ad idem gargariza in vase vitreo**  
+* **`<f86v6.24,+P0>`**: **et per et sanabitur alembicum distempera vel morsus serpentis et venenosi Nota: valet mirabiliter Item ad idem gargariza in vase vitreo**  
   *EVA:* `chey keody choty dal ody qokeedy pchedy ytshy tody dal tchedy qokar oly`
-* **`<f86v6.25,+P0>`**: **sub signo Virginis gargariza alembicum superpone emplastrum puncto lune in olla rudi pannum lineum distempera Syzygium aromaticum**  
+* **`<f86v6.25,+P0>`**: **sub signo Virginis gargariza alembicum superpone emplastrum puncto lune in olla rudi pannum lineum distilla per alembicum Syzygium aromaticum**  
   *EVA:* `yteedy qokar olkar qodar ykaiin or okeeeey ofchedy qokaiin araram`
 
 ---
@@ -329,7 +329,7 @@
   *EVA:* `yshdain sheek cheoty eeokal chedy chckhy or orol okaiin eeal ot kar otar chal`
 * **`<f103r.4,+P0>` [EOT]**: **puncto lune Accipe alembicum unge locum dolentem alembicum cum in vase vitreo Trientalis europaea et.**  
   *EVA:* `ychedy qokedy okedy qokeey okey chdar ol loty chedaraly`
-* **`<f103r.5,+P0>` [PARA]**: **Capitulum: alembicum per lixivium contere subtiliter Lamium amplexicaule cum vas vitreum vel puncto lune herbam acetum forte pannum lineum**  
+* **`<f103r.5,+P0>` [PARA]**: **Capitulum: alembicum per lixivium pista Lamium amplexicaule cum vas vitreum vel puncto lune herbam acetum forte pannum lineum**  
   *EVA:* `pocharal okedar shedy oteey qokey lkar sheeky okalor shedy yt rkar ota okdy`
 * **`<f103r.6,+P0>`**: **ollam rudem et fiat unguentum et patellam ferream vinum vermegium donec gargariza per instilla superpone emplastrum ollam rudem Syzygium aromaticum cum**  
   *EVA:* `ocheey dain shek okeedy okey shedy qokealdy shcthy qotedy qoto ota san am`
@@ -347,23 +347,23 @@
   *EVA:* `oain shey shckhy oteey qokeol keedy shar aiin otedy`
 * **`<f103r.13,+P0>` [PARA]**: **Nota: vel bibe mane et sero alembicum gargariza vel gargariza donec vel et valet mirabiliter vel**  
   *EVA:* `podar sheor qotedy okeey qokar checkhy qokain chedy pchdy tshdy dal kasol`
-* **`<f103r.14,+P0>`**: **mortarium et vel misce simul unge locum dolentem et Syzygium aromaticum cum donec misce simul**  
+* **`<f103r.14,+P0>`**: **mortarium et vel coque lento igne unge locum dolentem et Syzygium aromaticum cum donec coque lento igne**  
   *EVA:* `okain shekain chedy qokeechy qoky shey lol aiin chey eekain chcthy qoky`
-* **`<f103r.15,+P0>` [EOT]**: **pone in sole contere subtiliter cum superpone emplastrum vel.**  
+* **`<f103r.15,+P0>` [EOT]**: **distilla per alembicum pista cum superpone emplastrum vel.**  
   *EVA:* `qotedy qokeey shol qotey shkaiin`
 * **`<f103r.16,+P0>` [PARA]**: **Et fiat unguentum per Virtus herbe et Ricinus communis vinum vermegium per lac caprinum ollam rudem cum per**  
   *EVA:* `dshol sholkar shdaiin cheey rar okeey shcfhedy opcheol oteedy tchey shky`
-* **`<f103r.17,+P0>` [EOT]**: **Cirsium oleraceum cum exprime succum et misce simul per instilla patellam ferream in vase vitreo cum.**  
+* **`<f103r.17,+P0>` [EOT]**: **Cirsium oleraceum cum misce simul et coque lento igne per instilla patellam ferream in vase vitreo cum.**  
   *EVA:* `sar shey qokey keedy qokeey chckhy qokal oty or aiin`
-* **`<f103r.18,+P0>` [PARA]**: **De virtute: bibe mane et sero mortarium et mortarium pone in sole contere subtiliter pannum lineum**  
+* **`<f103r.18,+P0>` [PARA]**: **De virtute: bibe mane et sero mortarium et mortarium exprime succum pone in sole pannum lineum**  
   *EVA:* `polchedy qokeol okain checthy oteeylshedy okain qokain qokalshedy oteys`
-* **`<f103r.19,+P0>`**: **mortarium et distempera vel gargariza donec unge locum dolentem aquam rosaceam herbam mel despumatum herbam Cirsium oleraceum**  
+* **`<f103r.19,+P0>`**: **mortarium et misce simul vel gargariza donec unge locum dolentem aquam rosaceam herbam mel despumatum herbam Cirsium oleraceum**  
   *EVA:* `okaiin chey qoy shey qokaiin chedy qokain oteol lkar okaral lkldy lr`
-* **`<f103r.20,+P0>` [EOT]**: **vulnera et fistulae antiquae et coque lento igne et gargariza donec alembicum.**  
+* **`<f103r.20,+P0>` [EOT]**: **vulnera et fistulae antiquae et pone in sole et gargariza donec alembicum.**  
   *EVA:* `ychain shckhy qokaiin shey qokaiin shedy olor`
 * **`<f103r.21,+P0>` [PARA]**: **Contra Hyoscyamus niger et sanabitur vas vitreum instilla et patellam ferream unge locum dolentem vel pannum lineum bibe mane et sero Symphytum officinale**  
   *EVA:* `pcheam sokedy dalkar otal qokal chepy okedy qoky pchedy okaly qokeedy lor`
-* **`<f103r.22,+P0>`**: **et fiat unguentum ceram albam vel donec contere subtiliter vel unge locum dolentem cum et mortarium pannum lineum**  
+* **`<f103r.22,+P0>`**: **et fiat unguentum ceram albam vel donec pone in sole vel unge locum dolentem cum et mortarium pannum lineum**  
   *EVA:* `dalshy okain shckhody shdal qokeedy shedy qotar chcthy chep ar otar opchy`
 * **`<f103r.23,+P0>` [EOT]**: **probatum est vel Centaurea diffusa et per.**  
   *EVA:* `daiin sheckhy lchedy chckhy shol`
@@ -377,33 +377,33 @@
 
 * **`<f111v.1,@P0>` [PARA]**: **Vel instilla donec aquam rosaceam herbam donec patellam ferream per herbam**  
   *EVA:* `koshey qokal chckheal opcheodair alkain sheokain cheok okeal shedy ralchy`
-* **`<f111v.2,+P0>`**: **vel donec per gargariza vel gargariza vas vitreum distempera dessicca in umbra unge locum dolentem vel**  
+* **`<f111v.2,+P0>`**: **vel donec per gargariza vel gargariza vas vitreum exprime succum dessicca in umbra unge locum dolentem vel**  
   *EVA:* `sheekeey cheol keedy qokair shecthy qokeol okechedy qokedy qopchedy qokedam chy`
-* **`<f111v.3,+P0>`**: **probatum est per donec vinum vermegium patellam ferream donec ablue et fiat unguentum cum mortarium misce simul patellam ferream**  
+* **`<f111v.3,+P0>`**: **probatum est per donec vinum vermegium patellam ferream donec ablue et fiat unguentum cum mortarium pista patellam ferream**  
   *EVA:* `dain chedy shedal otedy oteey chedy qokeey dain chcthar otar qotain otaim`
-* **`<f111v.4,+P0>`**: **et fiat unguentum et donec Atropa belladonna Syzygium aromaticum exprime succum instilla alembicum pannum lineum donec herbam**  
+* **`<f111v.4,+P0>`**: **et fiat unguentum et donec Atropa belladonna Syzygium aromaticum pulveriza instilla alembicum pannum lineum donec herbam**  
   *EVA:* `daiin chey chokedair air alo lshedy qotedy qokedar oteedy okedy chedy lkam`
-* **`<f111v.5,+P0>`**: **distilla per alembicum donec mortarium bibe mane et sero per exprime succum distempera unge locum dolentem per unge locum dolentem Syzygium aromaticum**  
+* **`<f111v.5,+P0>`**: **misce simul donec mortarium bibe mane et sero per misce simul exprime succum unge locum dolentem per unge locum dolentem Syzygium aromaticum**  
   *EVA:* `qokeed aiin otedy qokedy chedy qokeey qokeedy qokeol shedy qotedal lol`
 * **`<f111v.6,+P0>`**: **vas vitreum mortarium donec ablue herbam per vel vas vitreum et Valeriana officinalis**  
   *EVA:* `okeeo okchor oteedy cheal qokeey lkeey chol kaiin oteedaiin as alkeedym`
-* **`<f111v.7,+P0>`**: **serva in vase vitreo distilla per alembicum vas vitreum Deinde per pannum lineum Astragalus hypoglottis alembicum per vel cum**  
+* **`<f111v.7,+P0>`**: **serva in vase vitreo coque lento igne vas vitreum Deinde per pannum lineum Astragalus hypoglottis alembicum per vel cum**  
   *EVA:* `qokeechey qokaiin oteaiin fcheeo kain okeey lcheedy otal kain chedain al`
-* **`<f111v.8,+P0>`**: **per vinum vermegium donec per et patellam ferream in vase vitreo vel distempera et vel cum**  
+* **`<f111v.8,+P0>`**: **per vinum vermegium donec per et patellam ferream in vase vitreo vel distilla per alembicum et vel cum**  
   *EVA:* `sho otchey cheol kechy chcthey okain ol keey qokain checkhy chedar am`
-* **`<f111v.9,+P0>`**: **Sonchus oleraceus et ollam rudem vel cum herbam vas vitreum misce simul unge locum dolentem distempera et**  
+* **`<f111v.9,+P0>`**: **Sonchus oleraceus et ollam rudem vel cum herbam vas vitreum coque lento igne unge locum dolentem distilla per alembicum et**  
   *EVA:* `lshey shedal okear kedy cheolkeey lkey okeey qokeey qokey qokain am`
 * **`<f111v.10,+P0>`**: **Salvia officinalis per instilla Atropa belladonna cum Ricinus communis cum et unge locum dolentem cum dessicca in umbra et Senecio vulgaris**  
   *EVA:* `soiin shed qoksheo lor cheo lol aiin shey qokain chear qoteol shcthy ldy`
-* **`<f111v.11,+P0>`**: **Origanum vulgare et cum et mortarium distilla per alembicum donec**  
+* **`<f111v.11,+P0>`**: **Origanum vulgare et cum et mortarium coque lento igne donec**  
   *EVA:* `lcheey shear aiin sheear otain otedy qokain chedkain shedaitain shalg`
-* **`<f111v.12,+P0>`**: **onzias tres cum et vas vitreum distilla per alembicum cum donec Centaurea diffusa vel donec**  
+* **`<f111v.12,+P0>`**: **onzias tres cum et vas vitreum coque lento igne cum donec Centaurea diffusa vel donec**  
   *EVA:* `qear ain shey okeeey qokaiin checkhy sho lchal sheey shckhey kshartar`
 * **`<f111v.13,+P0>`**: **donec vas vitreum per vel donec cum vas vitreum vel herbam Contra Capitulum: et**  
   *EVA:* `sheaiin okaiin shckhy cheol kedy chetar okaiin shal lchdal tedy tar amd`
-* **`<f111v.14,+P0>`**: **serva in vase vitreo gargariza cum in olla rudi alembicum per exprime succum serva in vase vitreo pannum lineum herbam Atropa belladonna donec**  
+* **`<f111v.14,+P0>`**: **serva in vase vitreo gargariza cum in olla rudi alembicum per coque lento igne serva in vase vitreo pannum lineum herbam Atropa belladonna donec**  
   *EVA:* `qocheol qokain chear ol oin shedy qotaiin qokeechy olkeey lkain lal gm`
-* **`<f111v.15,+P0>`**: **Pisum sativum vel oleum olivarum distempera et cum per alembicum herbam unge locum dolentem cum ollam rudem**  
+* **`<f111v.15,+P0>`**: **Pisum sativum vel oleum olivarum distilla per alembicum et cum per alembicum herbam unge locum dolentem cum ollam rudem**  
   *EVA:* `sar shey otain qokaiin al kain chedy otal lchedy qokain chtal otain`
 * **`<f111v.16,+P0>`**: **unge locum dolentem donec gargariza per herbam aquam rosaceam cum unge locum dolentem vel alembicum Item ad idem donec et**  
   *EVA:* `qokain sheol qokain shckhey lchedy okar al qotal shedy otain far aiin am`
@@ -411,15 +411,15 @@
   *EVA:* `solkain shey okaiin sheey qokain chkal chckhy saiin ar lchal she otain`
 * **`<f111v.18,+P0>`**: **Nota: vel exprime succum mortarium cum per et oleum olivarum herbam in olla rudi et sanabitur**  
   *EVA:* `tais shedy qoeedaiin okain ey kaiin shey otain alkain ol dain`
-* **`<f111v.19,+P0>`**: **pone in sole vel Nota: distilla per alembicum vel ablue cum per unge locum dolentem et unge locum dolentem**  
+* **`<f111v.19,+P0>`**: **exprime succum vel Nota: coque lento igne vel ablue cum per unge locum dolentem et unge locum dolentem**  
   *EVA:* `qokaiin cheal tain qokain shey qokain char shcthey qoky chy qokaiin`
-* **`<f111v.20,+P0>`**: **donec bibe mane et sero donec superpone emplastrum instilla per exprime succum donec bibe mane et sero misce simul vel**  
+* **`<f111v.20,+P0>`**: **donec bibe mane et sero donec superpone emplastrum instilla per coque lento igne donec bibe mane et sero pista vel**  
   *EVA:* `shain qokal shar qoteal qotain chedy qotain shcthy qokshedy qotain ar`
-* **`<f111v.21,+P0>`**: **Pisum sativum donec cum distilla per alembicum Syzygium aromaticum cum herbam Fagopyrum esculentum vel per onzias decem coque lento igne cum Symphytum officinale**  
+* **`<f111v.21,+P0>`**: **Pisum sativum donec cum pulveriza Syzygium aromaticum cum herbam Fagopyrum esculentum vel per onzias decem pone in sole cum Symphytum officinale**  
   *EVA:* `sair air ain qol rar ain cheey lkeey lkain cheokain sheo qo qokain chear alam`
 * **`<f111v.22,+P0>`**: **Symphytum officinale sub signo Aries vinum vermegium vel per ablue patellam ferream cum donec oleum olivarum herbam**  
   *EVA:* `saiin ychear olsheey chetain chedy qokain okain al chan okalchey lkeeey`
-* **`<f111v.23,+P0>`**: **pone in sole et exprime succum vel Dictamnus albus ceram albam distilla per alembicum cum et fiat unguentum Syzygium aromaticum**  
+* **`<f111v.23,+P0>`**: **exprime succum et coque lento igne vel Dictamnus albus ceram albam coque lento igne cum et fiat unguentum Syzygium aromaticum**  
   *EVA:* `qokaiin sheckhy qokar chalkain chckhedy lcheol okaiin qokain cheol daiin lam`
 * **`<f111v.24,+P0>`**: **cum instilla mortarium donec herbam et vel instilla vel instilla cum**  
   *EVA:* `cheodain qokar otain chedy lkain chey shckhy qokl chedy qokar chctham`
