@@ -38,6 +38,7 @@ jobs:
           python resolve_sector_r4_measures.py | tee -a docs/last_experiment.txt
           python resolve_sector_r6_zodiac_pathologies.py | tee -a docs/last_experiment.txt
           python resolve_sector_r2_vessels_substrates.py | tee -a docs/last_experiment.txt
+          python resolve_sector_r3_verbs.py | tee -a docs/last_experiment.txt
           python export_latin_text.py | tee -a docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
