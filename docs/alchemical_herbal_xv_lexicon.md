@@ -25,50 +25,58 @@
 повторяющиеся адреса (ср. пару `3.7.2.5` и `3.5.1.7`, которые в текущей сборке обе читаются
 как `tere`).
 
-| Латинская форма | Значение | Контекст в травнике |
-|---|---|---|
-| `accipe` / `accipiat` | возьми | `Accipe folia et radices…` |
-| `pista` / `pistet` / `pistentur` | истолки, разотри (от *pinsere*) | `…et pistet eam et faciat emplastrum` |
-| `tunde` | истолки (грубо, в ступке) | парный к *contere* в рефренах |
-| `contere` | разотри (в порошок) | парный к *tunde* в рефренах |
-| `pulveriza` / `fac pulverem` | растолки в порошок | `…fac pulverem et de pulvere pone in vulneribus` |
-| `coque` | вари | `…et coque eam cum vino vermegio` |
-| `fac bullire` | вскипяти, доведи до кипения | `…omnia ista fac bullire simul` |
-| `misce` / `misceantur` | смешай | `…insimul misce et coque cum ovis` |
-| `incorporentur` | смешай до однородности | `…tantum quod incorporentur` |
-| `infunde` / `tempera` | настои / разведи | `…tempera cum aceto` |
-| `distilla` (→ `aqua distillata`) | перегони | `…fac aquam distillatam` |
-| `emplastra` / `emplastretur` | наложи пластырь | `…emplastrentur super morsuram` |
-| `pone` | положи | `…pone super feritam` |
-| `unge` | намажь | `…unge os fractum` |
-| `confricet` | натри | `…confricet linguam superius et inferius` |
-| `calefac` / `calida` | нагрей | `…calefac ad ignem… sic calidam pone` |
-| `da bibere` / `da comedere` | дай выпить / съесть | `…da ei bibere cum bono vino` |
-| `comede` / `bibe` | ешь / пей | `…comede ieiuno stomacho` |
-| `collige` / `colligitur` | собери / собирается | `Colligitur de mense maii` |
+| Латинская форма | Значение | Контекст в травнике | Вхождений в травнике |
+|---|---|---|---:|
+| `accipe` / `accipiat` | возьми | `Accipe folia et radices…` | 158 |
+| `pista` / `pistet` / `pistentur` | истолки, разотри (от *pinsere*) | `…et pistet eam et faciat emplastrum` | 31 |
+| `tunde` | истолки (грубо, в ступке) | парный к *contere* в рефренах | 0 |
+| `contere` | разотри (в порошок) | парный к *tunde* в рефренах | 0 |
+| `pulveriza` / `fac pulverem` | растолки в порошок | `…fac pulverem et de pulvere pone in vulneribus` | 56 |
+| `coque` | вари | `…et coque eam cum vino vermegio` | 24 |
+| `fac bullire` | вскипяти, доведи до кипения | `…omnia ista fac bullire simul` | 5 |
+| `misce` / `misceantur` | смешай | `…insimul misce et coque cum ovis` | 11 |
+| `incorporentur` | смешай до однородности | `…tantum quod incorporentur` | 2 |
+| `infunde` / `tempera` | настои / разведи | `…tempera cum aceto` | 2 (*tempera*) |
+| `distilla` (→ `aqua distillata`) | перегони | `…fac aquam distillatam` | 1 |
+| `emplastra` / `emplastretur` | наложи пластырь | `…emplastrentur super morsuram` | 31 |
+| `pone` | положи | `…pone super feritam` | 50 |
+| `unge` | намажь | `…unge os fractum` | 3 |
+| `confricet` | натри | `…confricet linguam superius et inferius` | 1 |
+| `calefac` / `calida` | нагрей | `…calefac ad ignem… sic calidam pone` | 7 |
+| `da bibere` / `da comedere` | дай выпить / съесть | `…da ei bibere cum bono vino` | — |
+| `comede` / `bibe` | ешь / пей | `…comede ieiuno stomacho` | 15 / 14 |
+| `collige` / `colligitur` | собери / собирается | `Colligitur de mense maii` | 24 |
+
+> Частотность посчитана скриптом `analyze_ponzi_frequencies.py` по латинскому слою травника
+> (`docs/alchemical_herbal_latin.txt`): `0` — форма в тексте не встретилась, `—` — не считалось
+> отдельной конструкцией.
 
 ---
 
 ## 2. Меры веса, объёма и дозировки (секторы `R1 = 4`, `R1 = 8`)
 
-| Латинская форма | Значение |
-|---|---|
-| `uncia` / `onzia` | унция (≈ 27 г) |
-| `libra`; `media libra` | фунт; полфунта |
-| `drachma` | драхма (1/8 унции) |
-| `scrupulus` | скрупул (1/24 унции) |
-| `granum` | гран |
-| `cyatus` | киаф (жидкая мера) |
-| `manipulus` | горсть, пучок |
-| `pugillus` | щепотка |
-| `branchata` | охапка, горсть |
-| `media octava` | 1/8 унции |
-| `quartum` | четверть унции |
-| `quantum satis` | сколько потребуется |
-| `per spatium … dierum` | в течение N дней |
-| `in mane et in sero` | утром и вечером |
-| `ieiuno stomacho` | натощак |
-| `per dies XX` / `ad dies` | ежедневно N раз / до N дней |
+| Латинская форма | Значение | Вхождений в травнике |
+|---|---|---:|
+| `uncia` / `onzia` | унция (≈ 27 г) | 10 |
+| `libra`; `media libra` | фунт; полфунта | 2 |
+| `drachma` | драхма (1/8 унции) | 0 |
+| `scrupulus` | скрупул (1/24 унции) | 0 |
+| `granum` | гран | 1 |
+| `cyatus` | киаф (жидкая мера) | 2 |
+| `manipulus` | горсть, пучок | 0 |
+| `pugillus` | щепотка | 0 |
+| `branchata` | охапка, горсть | 1 |
+| `media octava` | 1/8 унции | 3 |
+| `quartum` | четверть унции | 5 |
+| `quantum satis` | сколько потребуется | — |
+| `per spatium … dierum` | в течение N дней | 66 |
+| `in mane et in sero` | утром и вечером | — |
+| `ieiuno stomacho` | натощак | — |
+| `per dies XX` / `ad dies` | ежедневно N раз / до N дней | — |
+
+> Частотность посчитана тем же скриптом `analyze_ponzi_frequencies.py` (`0` — форма в тексте
+> не встретилась; `—` — не считалось отдельно). Заметь: `drachma`, `scrupulus`, `manipulus`,
+> `pugillus` в травнике **не встречаются** — это книжные меры, а не реальные формы источника.
 
 ---
 
