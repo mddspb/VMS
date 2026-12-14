@@ -29901,7 +29901,10 @@
       "2.9.1.2": 3,
       "3.6.1.8": 3,
       "1.8.3.8": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias decem",
+    "r4_status": "hypothesis"
   },
   "5.2.3.5": {
     "address": "5.2.3.5",
@@ -30552,7 +30555,10 @@
       "3.4.1.3": 2,
       "1.6.3.6": 2,
       "1.6.1.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias tres",
+    "r4_status": "hypothesis"
   },
   "5.3.2.8": {
     "address": "5.3.2.8",
@@ -36551,7 +36557,10 @@
       "1.3.3.8": 2,
       "7.8.3.2": 1,
       "1.2.3.7": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XV dierum",
+    "r4_status": "hypothesis"
   },
   "5.3.1.3": {
     "address": "5.3.1.3",
@@ -40058,7 +40067,10 @@
       "1.6.1.6": 2,
       "1.5.1.6": 1,
       "1.9.2.2": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XXX dierum",
+    "r4_status": "hypothesis"
   },
   "5.1.2.5": {
     "address": "5.1.2.5",
@@ -55755,7 +55767,10 @@
       "7.2.3.3": 1,
       "1.5.1.1": 1,
       "3.4.1.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / VOLUMEN",
+    "r4_hypothesis_latin": "duos cyatos",
+    "r4_status": "hypothesis"
   },
   "5.1.1.8": {
     "address": "5.1.1.8",
@@ -59697,7 +59712,10 @@
       "1.5.1.5": 1,
       "1.9.1.5": 1,
       "1.9.3.1": 1
-    }
+    },
+    "r4_subtype": "MODUS / GRADUS",
+    "r4_hypothesis_latin": "die III lune",
+    "r4_status": "hypothesis"
   },
   "4.3.2.8": {
     "address": "4.3.2.8",
@@ -59739,7 +59757,10 @@
       "4.8.3.6": 1,
       "3.4.1.3": 1,
       "2.6.1.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PARS_ANA",
+    "r4_hypothesis_latin": "totidem",
+    "r4_status": "hypothesis"
   },
   "4.5.1.3": {
     "address": "4.5.1.3",
@@ -59779,7 +59800,10 @@
     "right_neighbors": {
       "5.1.2.8": 1,
       "1.7.3.5": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium X dierum",
+    "r4_status": "hypothesis"
   },
   "4.5.3.1": {
     "address": "4.5.3.1",
@@ -59821,7 +59845,10 @@
     "right_neighbors": {
       "5.4.3.3": 1,
       "5.3.2.5": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium III dierum",
+    "r4_status": "hypothesis"
   },
   "4.6.1.5": {
     "address": "4.6.1.5",
@@ -59863,7 +59890,10 @@
       "1.5.3.2": 1,
       "2.4.3.2": 1,
       "2.5.1.6": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium V dierum",
+    "r4_status": "hypothesis"
   },
   "4.7.2.4": {
     "address": "4.7.2.4",
@@ -59905,7 +59935,10 @@
       "7.6.2.2": 1,
       "1.5.1.8": 1,
       "1.9.3.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / VOLUMEN",
+    "r4_hypothesis_latin": "unam branchatam",
+    "r4_status": "hypothesis"
   },
   "4.8.3.2": {
     "address": "4.8.3.2",
@@ -59943,7 +59976,10 @@
       "1.7.3.5": 1,
       "2.3.2.4": 1,
       "1.7.3.8": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzam unam",
+    "r4_status": "hypothesis"
   },
   "4.9.1.2": {
     "address": "4.9.1.2",
@@ -59979,7 +60015,10 @@
     "right_neighbors": {
       "7.4.2.6": 1,
       "3.5.1.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / VOLUMEN",
+    "r4_hypothesis_latin": "uno bochali",
+    "r4_status": "hypothesis"
   },
   "4.9.3.5": {
     "address": "4.9.3.5",
@@ -60022,7 +60061,10 @@
       "1.8.1.2": 1,
       "2.9.1.2": 1,
       "7.5.3.1": 1
-    }
+    },
+    "r4_subtype": "MENSURA / VOLUMEN",
+    "r4_hypothesis_latin": "unum modicum",
+    "r4_status": "hypothesis"
   },
   "5.1.1.2": {
     "address": "5.1.1.2",
@@ -64596,7 +64638,10 @@
     "right_neighbors": {
       "2.2.3.5": 1,
       "7.9.2.7": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium IX dierum",
+    "r4_status": "hypothesis"
   },
   "4.3.2.7": {
     "address": "4.3.2.7",
@@ -64632,7 +64677,10 @@
     "right_neighbors": {
       "6.3.2.4": 1,
       "7.3.3.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / VOLUMEN",
+    "r4_hypothesis_latin": "uno modico vini calidi",
+    "r4_status": "hypothesis"
   },
   "4.4.2.5": {
     "address": "4.4.2.5",
@@ -64662,7 +64710,10 @@
     "right_neighbors": {
       "1.7.1.8": 1,
       "2.4.1.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam libram",
+    "r4_status": "hypothesis"
   },
   "4.6.3.1": {
     "address": "4.6.3.1",
@@ -64697,7 +64748,10 @@
     "right_neighbors": {
       "6.4.3.1": 1,
       "3.6.2.1": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam unziam pulveris",
+    "r4_status": "hypothesis"
   },
   "4.6.3.4": {
     "address": "4.6.3.4",
@@ -64728,7 +64782,10 @@
     "right_neighbors": {
       "1.9.2.7": 1,
       "2.1.1.5": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "unum quartum pulveris",
+    "r4_status": "hypothesis"
   },
   "4.6.3.5": {
     "address": "4.6.3.5",
@@ -64766,7 +64823,10 @@
     "right_neighbors": {
       "5.8.2.3": 1,
       "3.7.2.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "quater aut quinquies",
+    "r4_status": "hypothesis"
   },
   "4.6.3.7": {
     "address": "4.6.3.7",
@@ -64801,7 +64861,10 @@
     },
     "right_neighbors": {
       "7.9.3.8": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XII dierum",
+    "r4_status": "hypothesis"
   },
   "4.7.1.8": {
     "address": "4.7.1.8",
@@ -64837,7 +64900,10 @@
     },
     "right_neighbors": {
       "2.6.2.2": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XL dierum",
+    "r4_status": "hypothesis"
   },
   "4.7.2.7": {
     "address": "4.7.2.7",
@@ -64868,7 +64934,10 @@
     },
     "right_neighbors": {
       "2.6.3.4": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "in mane et in sero",
+    "r4_status": "hypothesis"
   },
   "4.8.1.3": {
     "address": "4.8.1.3",
@@ -64905,7 +64974,10 @@
     "right_neighbors": {
       "2.3.3.8": 1,
       "1.6.2.5": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "per tres vices",
+    "r4_status": "hypothesis"
   },
   "4.8.1.7": {
     "address": "4.8.1.7",
@@ -64941,7 +65013,10 @@
     "right_neighbors": {
       "1.2.3.5": 1,
       "3.5.3.2": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "ieiuno stomacho",
+    "r4_status": "hypothesis"
   },
   "4.8.1.8": {
     "address": "4.8.1.8",
@@ -64976,7 +65051,10 @@
     "right_neighbors": {
       "1.8.2.3": 1,
       "1.6.1.2": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias decem_9",
+    "r4_status": "hypothesis"
   },
   "4.8.2.6": {
     "address": "4.8.2.6",
@@ -65014,7 +65092,10 @@
     "right_neighbors": {
       "3.4.3.8": 1,
       "3.6.1.7": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium trium horarum",
+    "r4_status": "hypothesis"
   },
   "4.8.2.8": {
     "address": "4.8.2.8",
@@ -65050,7 +65131,10 @@
     "right_neighbors": {
       "3.7.3.4": 1,
       "2.3.3.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias tres_10",
+    "r4_status": "hypothesis"
   },
   "5.1.1.1": {
     "address": "5.1.1.1",
@@ -69350,7 +69434,10 @@
     },
     "right_neighbors": {
       "1.7.2.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzam unam_11",
+    "r4_status": "hypothesis"
   },
   "4.1.1.5": {
     "address": "4.1.1.5",
@@ -69379,7 +69466,10 @@
     },
     "right_neighbors": {
       "1.4.1.2": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam libram_12",
+    "r4_status": "hypothesis"
   },
   "4.1.2.1": {
     "address": "4.1.2.1",
@@ -69410,7 +69500,10 @@
     },
     "right_neighbors": {
       "5.4.2.7": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium unius hore",
+    "r4_status": "hypothesis"
   },
   "4.1.2.2": {
     "address": "4.1.2.2",
@@ -69437,7 +69530,10 @@
     "left_neighbors": {
       "2.2.1.8": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XV dierum_13",
+    "r4_status": "hypothesis"
   },
   "4.1.2.5": {
     "address": "4.1.2.5",
@@ -69466,7 +69562,10 @@
     },
     "right_neighbors": {
       "8.6.3.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam unziam pulveris_13",
+    "r4_status": "hypothesis"
   },
   "4.1.3.4": {
     "address": "4.1.3.4",
@@ -69495,7 +69594,10 @@
     },
     "right_neighbors": {
       "1.1.1.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "unum quartum pulveris_14",
+    "r4_status": "hypothesis"
   },
   "4.1.3.8": {
     "address": "4.1.3.8",
@@ -69524,7 +69626,10 @@
     },
     "right_neighbors": {
       "7.6.3.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / VOLUMEN",
+    "r4_hypothesis_latin": "cum vino vermegio",
+    "r4_status": "hypothesis"
   },
   "4.2.2.2": {
     "address": "4.2.2.2",
@@ -69553,7 +69658,10 @@
     },
     "right_neighbors": {
       "2.7.1.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "quater aut quinquies_15",
+    "r4_status": "hypothesis"
   },
   "4.2.2.3": {
     "address": "4.2.2.3",
@@ -69580,7 +69688,10 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.9.3.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "per tres vices_16",
+    "r4_status": "hypothesis"
   },
   "4.2.2.4": {
     "address": "4.2.2.4",
@@ -69609,7 +69720,10 @@
     },
     "right_neighbors": {
       "5.4.2.6": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XXX dierum_14",
+    "r4_status": "hypothesis"
   },
   "4.3.2.5": {
     "address": "4.3.2.5",
@@ -69638,7 +69752,10 @@
     },
     "right_neighbors": {
       "2.3.1.1": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias decem_17",
+    "r4_status": "hypothesis"
   },
   "4.3.2.6": {
     "address": "4.3.2.6",
@@ -69667,7 +69784,10 @@
     },
     "right_neighbors": {
       "1.6.3.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias tres_18",
+    "r4_status": "hypothesis"
   },
   "4.3.3.4": {
     "address": "4.3.3.4",
@@ -69698,7 +69818,10 @@
     },
     "right_neighbors": {
       "5.1.1.5": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium X dierum_15",
+    "r4_status": "hypothesis"
   },
   "4.4.2.3": {
     "address": "4.4.2.3",
@@ -69727,7 +69850,10 @@
     },
     "right_neighbors": {
       "1.7.3.7": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzam unam_19",
+    "r4_status": "hypothesis"
   },
   "4.5.1.2": {
     "address": "4.5.1.2",
@@ -69754,7 +69880,10 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.7.2.1": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam libram_20",
+    "r4_status": "hypothesis"
   },
   "4.5.1.6": {
     "address": "4.5.1.6",
@@ -69783,7 +69912,10 @@
     },
     "right_neighbors": {
       "1.7.2.4": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium III dierum_16",
+    "r4_status": "hypothesis"
   },
   "4.5.1.7": {
     "address": "4.5.1.7",
@@ -69810,7 +69942,10 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.7.3.8": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam unziam pulveris_21",
+    "r4_status": "hypothesis"
   },
   "4.5.2.5": {
     "address": "4.5.2.5",
@@ -69837,7 +69972,10 @@
     "left_neighbors": {
       "1.6.3.2": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium V dierum_17",
+    "r4_status": "hypothesis"
   },
   "4.5.2.6": {
     "address": "4.5.2.6",
@@ -69866,7 +70004,10 @@
     },
     "right_neighbors": {
       "7.5.1.2": 1
-    }
+    },
+    "r4_subtype": "MENSURA / VOLUMEN",
+    "r4_hypothesis_latin": "cum aceto forti",
+    "r4_status": "hypothesis"
   },
   "4.5.2.8": {
     "address": "4.5.2.8",
@@ -69895,7 +70036,10 @@
     },
     "right_neighbors": {
       "1.8.2.4": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium IX dierum_18",
+    "r4_status": "hypothesis"
   },
   "4.5.3.2": {
     "address": "4.5.3.2",
@@ -69924,7 +70068,10 @@
     },
     "right_neighbors": {
       "5.3.2.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "unum quartum pulveris_22",
+    "r4_status": "hypothesis"
   },
   "4.5.3.5": {
     "address": "4.5.3.5",
@@ -69951,7 +70098,10 @@
     "left_neighbors": {
       "7.4.2.4": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XII dierum_19",
+    "r4_status": "hypothesis"
   },
   "4.6.1.1": {
     "address": "4.6.1.1",
@@ -69982,7 +70132,10 @@
     },
     "right_neighbors": {
       "3.9.3.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "quater aut quinquies_23",
+    "r4_status": "hypothesis"
   },
   "4.6.1.3": {
     "address": "4.6.1.3",
@@ -70011,7 +70164,10 @@
     },
     "right_neighbors": {
       "3.7.1.5": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "per tres vices_24",
+    "r4_status": "hypothesis"
   },
   "4.6.1.8": {
     "address": "4.6.1.8",
@@ -70042,7 +70198,10 @@
     },
     "right_neighbors": {
       "3.4.2.8": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias decem_25",
+    "r4_status": "hypothesis"
   },
   "4.6.2.2": {
     "address": "4.6.2.2",
@@ -70071,7 +70230,10 @@
     },
     "right_neighbors": {
       "2.5.1.5": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias tres_26",
+    "r4_status": "hypothesis"
   },
   "4.6.2.5": {
     "address": "4.6.2.5",
@@ -70098,7 +70260,10 @@
     "left_neighbors": {
       "2.3.1.1": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XL dierum_20",
+    "r4_status": "hypothesis"
   },
   "4.6.3.6": {
     "address": "4.6.3.6",
@@ -70127,7 +70292,10 @@
     },
     "right_neighbors": {
       "1.7.2.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzam unam_27",
+    "r4_status": "hypothesis"
   },
   "4.7.1.4": {
     "address": "4.7.1.4",
@@ -70156,7 +70324,10 @@
     },
     "right_neighbors": {
       "6.9.1.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam libram_28",
+    "r4_status": "hypothesis"
   },
   "4.7.1.6": {
     "address": "4.7.1.6",
@@ -70185,7 +70356,10 @@
     },
     "right_neighbors": {
       "7.9.1.6": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "in mane et in sero_21",
+    "r4_status": "hypothesis"
   },
   "4.7.1.7": {
     "address": "4.7.1.7",
@@ -70214,7 +70388,10 @@
     },
     "right_neighbors": {
       "5.5.3.7": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "ieiuno stomacho_22",
+    "r4_status": "hypothesis"
   },
   "4.7.2.1": {
     "address": "4.7.2.1",
@@ -70243,7 +70420,10 @@
     },
     "right_neighbors": {
       "2.9.1.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam unziam pulveris_29",
+    "r4_status": "hypothesis"
   },
   "4.7.2.2": {
     "address": "4.7.2.2",
@@ -70272,7 +70452,10 @@
     },
     "right_neighbors": {
       "2.5.2.7": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "unum quartum pulveris_30",
+    "r4_status": "hypothesis"
   },
   "4.7.2.6": {
     "address": "4.7.2.6",
@@ -70301,7 +70484,10 @@
     },
     "right_neighbors": {
       "3.3.2.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "quater aut quinquies_31",
+    "r4_status": "hypothesis"
   },
   "4.7.2.8": {
     "address": "4.7.2.8",
@@ -70332,7 +70518,10 @@
     },
     "right_neighbors": {
       "2.7.1.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "per tres vices_32",
+    "r4_status": "hypothesis"
   },
   "4.7.3.1": {
     "address": "4.7.3.1",
@@ -70361,7 +70550,10 @@
     },
     "right_neighbors": {
       "5.4.2.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias decem_33",
+    "r4_status": "hypothesis"
   },
   "4.7.3.2": {
     "address": "4.7.3.2",
@@ -70388,7 +70580,10 @@
     "left_neighbors": {
       "2.9.1.2": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium trium horarum_23",
+    "r4_status": "hypothesis"
   },
   "4.7.3.4": {
     "address": "4.7.3.4",
@@ -70417,7 +70612,10 @@
     },
     "right_neighbors": {
       "1.9.2.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias tres_34",
+    "r4_status": "hypothesis"
   },
   "4.7.3.7": {
     "address": "4.7.3.7",
@@ -70446,7 +70644,10 @@
     },
     "right_neighbors": {
       "2.6.3.4": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzam unam_35",
+    "r4_status": "hypothesis"
   },
   "4.8.2.5": {
     "address": "4.8.2.5",
@@ -70475,7 +70676,10 @@
     "left_neighbors": {
       "1.6.2.5": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium unius hore_24",
+    "r4_status": "hypothesis"
   },
   "4.8.2.7": {
     "address": "4.8.2.7",
@@ -70504,7 +70708,10 @@
     },
     "right_neighbors": {
       "2.3.3.8": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam libram_36",
+    "r4_status": "hypothesis"
   },
   "4.8.3.1": {
     "address": "4.8.3.1",
@@ -70533,7 +70740,10 @@
     },
     "right_neighbors": {
       "7.8.2.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / VOLUMEN",
+    "r4_hypothesis_latin": "cum oleo et cera alba",
+    "r4_status": "hypothesis"
   },
   "4.8.3.4": {
     "address": "4.8.3.4",
@@ -70562,7 +70772,10 @@
     },
     "right_neighbors": {
       "1.9.3.2": 1
-    }
+    },
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XV dierum_25",
+    "r4_status": "hypothesis"
   },
   "4.8.3.6": {
     "address": "4.8.3.6",
@@ -70591,7 +70804,10 @@
     },
     "right_neighbors": {
       "2.9.1.3": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PARS_ANA",
+    "r4_hypothesis_latin": "cuiuslibet rei",
+    "r4_status": "hypothesis"
   },
   "4.8.3.7": {
     "address": "4.8.3.7",
@@ -70620,7 +70836,10 @@
     },
     "right_neighbors": {
       "1.6.1.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam unziam pulveris_37",
+    "r4_status": "hypothesis"
   },
   "4.8.3.8": {
     "address": "4.8.3.8",
@@ -70647,7 +70866,10 @@
     "left_neighbors": {},
     "right_neighbors": {
       "1.6.1.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "unum quartum pulveris_38",
+    "r4_status": "hypothesis"
   },
   "4.9.1.3": {
     "address": "4.9.1.3",
@@ -70676,7 +70898,10 @@
     },
     "right_neighbors": {
       "1.7.3.5": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "quater aut quinquies_39",
+    "r4_status": "hypothesis"
   },
   "4.9.2.1": {
     "address": "4.9.2.1",
@@ -70705,7 +70930,10 @@
     },
     "right_neighbors": {
       "1.9.3.2": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "per tres vices_40",
+    "r4_status": "hypothesis"
   },
   "4.9.2.2": {
     "address": "4.9.2.2",
@@ -70734,7 +70962,10 @@
     },
     "right_neighbors": {
       "2.7.2.7": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias decem_41",
+    "r4_status": "hypothesis"
   },
   "4.9.2.3": {
     "address": "4.9.2.3",
@@ -70761,7 +70992,10 @@
     "left_neighbors": {
       "2.7.1.7": 1
     },
-    "right_neighbors": {}
+    "right_neighbors": {},
+    "r4_subtype": "TEMPUS / REGIMEN",
+    "r4_hypothesis_latin": "per spatium XXX dierum_26",
+    "r4_status": "hypothesis"
   },
   "4.9.2.6": {
     "address": "4.9.2.6",
@@ -70790,7 +71024,10 @@
     },
     "right_neighbors": {
       "2.3.3.7": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzias tres_42",
+    "r4_status": "hypothesis"
   },
   "4.9.2.8": {
     "address": "4.9.2.8",
@@ -70819,7 +71056,10 @@
     },
     "right_neighbors": {
       "1.9.1.5": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "onzam unam_43",
+    "r4_status": "hypothesis"
   },
   "4.9.3.1": {
     "address": "4.9.3.1",
@@ -70848,7 +71088,10 @@
     },
     "right_neighbors": {
       "1.5.2.6": 1
-    }
+    },
+    "r4_subtype": "MENSURA / PONDUS",
+    "r4_hypothesis_latin": "mediam libram_44",
+    "r4_status": "hypothesis"
   },
   "5.1.1.3": {
     "address": "5.1.1.3",
