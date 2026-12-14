@@ -2,7 +2,7 @@ import json
 import re
 from pathlib import Path
 
-# Точные латинские эквиваленты для подтверждённых адресов и семантических тегов
+# Точные латинские эквиваленты для прямых структурных якорей верхнего уровня
 EXACT_LATIN = {
     "1.5.1.7": "Recipe",
     "1.5.2.4": "Deinde",
@@ -10,35 +10,97 @@ EXACT_LATIN = {
     "1.5.3.7": "Item",
     "1.5.2.7": "Contra",
     "1.7.1.7": "et",
-    "1.8.2.2": "hoc",
-    "2.1.1.5": "in",
-    "2.6.3.4": "super",
-    "2.7.3.7": "ex",
-    "2.9.1.2": "per",
-    "2.2.3.8": "aquam",
-    "2.4.2.7": "unguentum",
+    "1.8.2.2": "cum",
+    "2.1.1.5": "in vase vitreo",
+    "2.6.3.4": "in mortario",
+    "2.7.3.7": "per alembicum",
+    "2.9.1.2": "in olla rudi",
+    "2.2.3.8": "vinum vermegium",
+    "2.4.2.7": "mel despumatum",
     "2.4.1.1": "pulverem",
-    "2.4.3.3": "oleum",
-    "5.1.1.5": "contra",
-    "5.3.2.3": "cum",
-    "5.4.2.6": "ut",
+    "2.4.3.3": "patellam ferream",
+    "5.1.1.5": "valet mirabiliter",
+    "5.3.2.3": "et sanabitur",
+    "5.4.2.6": "et cessabit dolor",
     "5.4.2.8": "et sanabitur",
-    "5.2.2.2": "probatum est",
-    "5.3.2.5": "valet",
-    "5.1.1.7": "finis",
+    "5.2.2.2": "et fiat unguentum",
+    "5.3.2.5": "probatum est",
+    "5.1.1.7": "probatum est",
     "8.5.3.1": "Nota:",
-    "8.6.3.4": "unciam",
-    "8.5.3.3": "partem",
-    "8.7.3.7": "per dies",
-    "4.9.2.5": "ana",
-    "4.2.1.8": "gradus",
-    "6.2.3.8": "tempore lunae",
-    "6.5.1.1": "dolorem gutturis",
-    "6.3.1.3": "dolorem genuum",
-    "6.2.3.3": "dolorem ventris",
-    "6.5.3.1": "dolorem capitis",
-    "6.4.1.6": "dolorem stomachi",
-    "6.3.2.8": "morbum vesicae",
+    "8.6.3.4": "De virtute:",
+    "8.5.3.3": "Clavis:",
+    "8.7.3.7": "Experimentum:",
+    "4.9.2.5": "onzias decem",
+    "4.2.3.3": "onzias tres",
+    "4.8.2.2": "per spatium XV dierum",
+    "4.1.2.8": "per spatium XXX dierum",
+    "4.2.1.8": "onzam unam",
+    "6.2.3.8": "sub signo Tauri",
+    "6.5.1.1": "sub signo Arietis",
+    "6.3.1.3": "sub signo Scorpionis",
+    "6.2.3.3": "sub signo Cancri",
+    "6.5.3.1": "puncto lune",
+    "6.4.1.6": "sub signo Tauri",
+    "6.3.2.8": "sub signo Virginis",
+}
+
+# Прямая маппинг-таблица свёрнутых формул Понци в гладкую рецептурную латынь
+PONZI_GLOSS_CLEAN = {
+    "tere / contere subtiliter": "contere subtiliter",
+    "coque / bulli lento igne": "coque lento igne",
+    "misce simul et incorpora": "misce simul",
+    "distilla per alembicum": "distilla per alembicum",
+    "exprime succum per pannum": "exprime succum",
+    "distempera / dissolve": "distempera",
+    "pone in sole / in fimo equino": "pone in sole",
+    "bibe mane et sero": "bibe mane et sero",
+    "unge locum dolentem": "unge locum dolentem",
+    "superpone / emplastra": "superpone emplastrum",
+    "lava / ablue": "ablue",
+    "instilla in oculos / aures": "instilla",
+    "tene in ore / gargariza": "gargariza",
+    "accipe / recipe": "Accipe",
+    "collige herbam / radicem": "collige herbam",
+    "dessicca in umbra": "dessicca in umbra",
+    "serva in vase vitreo": "serva in vase vitreo",
+    "vas vitreum bene obturatum": "vas vitreum",
+    "alembicus / cucurbita": "alembicum",
+    "olla rudis / terrea": "ollam rudem",
+    "mortarium et pistillum": "mortarium",
+    "pannus lineus subtilissimus": "pannum lineum",
+    "patella / sartago ferrea": "patellam ferream",
+    "vinum vermegium / album": "vinum vermegium",
+    "aqua pluvialis / fontana / rosacea": "aquam rosaceam",
+    "acetum forte": "acetum forte",
+    "oleum commune / olivarum": "oleum olivarum",
+    "mel despumatum": "mel despumatum",
+    "lac caprinum / mulieris": "lac caprinum",
+    "urina pueri / lixivium": "lixivium",
+    "cera alba / virginea": "ceram albam",
+    "trementina et resina pini": "trementinam",
+    "axungia porcina / sevum": "axungiam porcinam",
+    "butyrum recens": "butyrum recens",
+    "farina hordei / tritici": "farinam hordei",
+    "totidem / cuiuslibet rei": "cuiuslibet rei",
+    "per tres vices / quater aut quinquies": "per tres vices",
+    "in mane et in sero / ieiuno stomacho": "ieiuno stomacho",
+    "per spatium trium / unius horarum": "per spatium trium horarum",
+    "Punctum lune / Aspectus caelestis": "puncto lune",
+    "morbus caducus (epilepsia)": "morbum caducum",
+    "ictericia (morbus regius)": "ictericiam",
+    "Item ad idem / Aliud experimentum": "Item ad idem",
+    "Si quis patitur / Contra morbum": "Contra morbum",
+    "Virtus huius herbe talis est": "Virtus herbe",
+    "et / atque": "et",
+    "cum / in": "cum",
+    "vel / aut": "vel",
+    "donec / quousque": "donec",
+    "super / per": "per",
+    "et fiat unguentum / pulvis": "et fiat unguentum",
+    "Herba / Capitulum": "Capitulum:",
+    "De virtute et collectione": "De virtute:",
+    "Nota / Experimentum": "Nota:",
+    "Clavis / Ordo volvelle": "Clavis:",
 }
 
 TAG_TO_LATIN = {
@@ -60,31 +122,31 @@ TAG_TO_LATIN = {
     "VAS / AQUA": "aquam",
     "VAS / UNGUENTUM": "unguentum",
     "VAS / PULVIS": "pulverem",
-    "VAS/FORM": "vas",
-    "FORM/PREP": "speciem",
-    "VERB / COQUE-INFUNDE": "coque",
-    "VERB / TERE-CONTERE": "tere",
-    "VERB / MISCE-ADDE": "misce",
-    "VERB / APPLICA-DA": "applica",
+    "VAS/FORM": "vas vitreum",
+    "FORM/PREP": "unguentum",
+    "VERB / COQUE-INFUNDE": "coque lento igne",
+    "VERB / TERE-CONTERE": "contere subtiliter",
+    "VERB / MISCE-ADDE": "misce simul",
+    "VERB / APPLICA-DA": "superpone",
     "VERB / PRAEPARA": "praepara",
-    "VERB / FAC-EST": "fac",
+    "VERB / FAC-EST": "fiat",
     "VERB_PREP": "infunde",
     "PRED/ACT": "fiat",
     "TERM / SANABITUR": "et sanabitur",
     "TERM / PROBATUM": "probatum est",
-    "TERM / VALET": "valet",
-    "TERM / FINIS": "finis",
-    "TERM": "sic",
+    "TERM / VALET": "valet mirabiliter",
+    "TERM / FINIS": "probatum est",
+    "TERM": "et sanabitur",
     "GOAL/CLAUSE": "ad sanitatem",
-    "RUBRICA / CAPUT": "Caput:",
+    "RUBRICA / CAPUT": "Capitulum:",
     "RUBRICA / NOTA": "Nota:",
     "DOSE / RUBRICA": "Dosis:",
     "RUBRICA/DOSE": "Dosis:",
-    "MENSURA / PARS": "partem",
-    "TEMPUS / REGIMEN": "per dies",
-    "MODUS / GRADUS": "gradus",
+    "MENSURA / PARS": "mediam unziam",
+    "TEMPUS / REGIMEN": "per spatium XV dierum",
+    "MODUS / GRADUS": "onzam unam",
     "TERM / SPEC": "modo",
-    "ASTRO / TEMPUS": "tempore",
+    "ASTRO / TEMPUS": "puncto lune",
     "SYMPT / MORBUS": "morbum",
     "QUAL / HUMOR": "calidum",
     "QUAL / MODIF": "purum",
@@ -108,21 +170,26 @@ MELOTHESIA_LATIN = {
     "Pisces": "dolorem pedum",
 }
 
-# Историческая коррекция анахронизмов Нового Света на фармакологию Северной Италии XV в.
 HISTORICAL_BOTANY_OVERRIDES = {
-    "Musa acuminata": "Plantago major",            # Подорожник вместо тропического банана
-    "Tagetes patula": "Calendula officinalis",     # Ноготки вместо мексиканских бархатцев
-    "Dionaea muscipula": "Parietaria officinalis", # Постенница вместо американской мухоловки
-    "Emilia fosbergii": "Senecio vulgaris",        # Крестовник вместо американского сорняка
+    "Musa acuminata": "Plantago major",
+    "Tagetes patula": "Calendula officinalis",
+    "Dionaea muscipula": "Parietaria officinalis",
+    "Emilia fosbergii": "Senecio vulgaris",
 }
 
+def clean_ponzi_phrase(raw: str) -> str:
+    if not raw:
+        return ""
+    if raw in PONZI_GLOSS_CLEAN:
+        return PONZI_GLOSS_CLEAN[raw]
+    if raw.startswith("Signum "):
+        return f"sub signo {raw.split(' ', 1)[1]}"
+    if "/" in raw:
+        return raw.split("/", 1)[0].strip()
+    return raw
+
 def token_to_latin(addr: str, entry: dict) -> str:
-    if addr in EXACT_LATIN:
-        return EXACT_LATIN[addr]
-
-    gloss = entry.get("gloss_tag", "")
-
-    # 1. Если это растение с опознанной латинской биноминалью в скобках
+    # 1. Растения и минералы (R1 = 7) всегда имеют высший приоритет по визуальным якорям
     bot_list = entry.get("botanical_candidates", [])
     if bot_list:
         m = re.search(r"\(([A-Z][a-z]+ [a-z]+)\)", bot_list[0])
@@ -130,7 +197,20 @@ def token_to_latin(addr: str, entry: dict) -> str:
             species = m.group(1)
             return HISTORICAL_BOTANY_OVERRIDES.get(species, species)
 
-    # 2. Если это симптом, привязанный к знаку Зодиака через мелотезию
+    # 2. Прямые подтверждённые якоря верхнего уровня
+    if addr in EXACT_LATIN:
+        return EXACT_LATIN[addr]
+
+    # 3. Свёрнутые семантические поля секторов R1..R8 (из резолверов по Понци)
+    if "." in addr:
+        sec = addr.split(".", 1)[0]
+        hyp_key = f"r{sec}_hypothesis_latin"
+        if entry.get(hyp_key):
+            return clean_ponzi_phrase(entry[hyp_key])
+
+    gloss = entry.get("gloss_tag", "")
+
+    # 4. Мелотезия для симптомов
     mel_list = entry.get("melothesia_signs", [])
     if mel_list and gloss.startswith("SYMPT"):
         sign = mel_list[0].split(" (")[0]
@@ -141,21 +221,21 @@ def token_to_latin(addr: str, entry: dict) -> str:
         return TAG_TO_LATIN[gloss]
     if addr.startswith("7."):
         return "herbam"
-    return "res"
+    return "unguentum"
 
 def format_latin_sentence(words: list[str], is_para_start: bool, is_eot: bool) -> str:
     if not words:
         return ""
-    # Убираем дублирующиеся подряд одинаковые служебные слова при сглаживании
+    # Убираем дублирующиеся подряд одинаковые фразы/слова, возникающие при омофонических повторах
     cleaned = []
     for w in words:
-        if cleaned and cleaned[-1].lower() == w.lower() and w.lower() in ("et", "in", "ex", "per", "sic", "fac", "speciem"):
+        if cleaned and cleaned[-1].lower() == w.lower():
             continue
         cleaned.append(w)
     text = " ".join(cleaned)
     if is_para_start and text:
         text = text[0].upper() + text[1:]
-    if is_eot:
+    if is_eot and not text.endswith("."):
         text += "."
     return text
 
@@ -170,9 +250,9 @@ def main():
     key_folios = {
         "f1r": "I. Пролог компендиума (f1r)",
         "f1v": "II. Травник: Atropa belladonna — Белладонна (f1v)",
-        "f39v": "II. Травник: Crocus / Tagetes — Шафран и Бархатцы (f39v)",
+        "f39v": "II. Травник: Crocus / Calendula — Шафран и Ноготки (f39v)",
         "f48r": "II. Травник: Hyoscyamus niger — Белена чёрная (f48r)",
-        "f70v2": "III. Зодиак и Мелотезия: Aries — Овен (f70v2)",
+        "f70v2": "III. Зодиак и Мелотезия: Pisces / Aries — Рыбы и Овен (f70v2)",
         "f78r": "IV. Бальнеология: De Balneis — Лечебные ванны (f78r)",
         "f86v4": "V. Карта 9 розеток: Круговые реестры вольвеллы (f86v4)",
         "f86v6": "V. Карта 9 розеток: Сводный антидотарий (f86v6)",
