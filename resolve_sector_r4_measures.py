@@ -31,14 +31,9 @@ CANDIDATE_LATIN = {
     ],
 }
 
-
-def sector_of(code: str) -> int | None:
-    if not code or "." not in code:
-        return None
-    raw_r1 = int(code.split(".", 1)[0])
-    return raw_r1 + 1 if raw_r1 <= 7 else raw_r1
-
 def main():
+    lex = json.loads(LEXICON_JSON.read_text(encoding="utf-8")) if LEXICON_JSON.exists() else {}
+
     stats = defaultdict(lambda: {
         "count": 0,
         "forms": Counter(),
@@ -47,50 +42,69 @@ def main():
         "r4_chain": 0,
         "end_pos": 0,
         "zodiac_or_rosette": 0,
+        "existing_gloss": "",
     })
 
-    with CORPUS_JSONL.open("r", encoding="utf-8") as f:
-        for line in f:
-            rec = json.loads(line)
-            folio = rec.get("folio", "")
-            tokens = [t for t in rec.get("tokens", []) if not t.get("is_control") and t.get("code")]
-            n = len(tokens)
-            for idx, tok in enumerate(tokens):
-                code = tok["code"]
-                sec = sector_of(code)
-                if sec != 4:
+    # Предзаполняем все ячейки сектора 4 из словаря
+    for addr, entry in lex.items():
+        if addr.startswith("4.") and isinstance(entry, dict):
+            st = stats[addr]
+            st["existing_gloss"] = entry.get("gloss_tag", "")
+            for item in entry.get("eva_forms", []):
+                st["forms"][item["form"]] += item["count"]
+
+    if CORPUS_JSONL.exists():
+        with CORPUS_JSONL.open("r", encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
                     continue
-                nom_code = f"4.{code.split('.', 1)[1]}"
-                st = stats[nom_code]
-                st["count"] += 1
-                st["forms"][tok.get("word", "")] += 1
-                if idx > 0:
-                    l_sec = sector_of(tokens[idx - 1]["code"])
-                    if l_sec:
+                rec = json.loads(line)
+                folio = rec.get("folio", "")
+                tokens = [
+                    t for t in rec.get("tokens", [])
+                    if isinstance(t, dict) and "." in str(t.get("addr", ""))
+                ]
+                n = len(tokens)
+                for idx, tok in enumerate(tokens):
+                    addr = str(tok["addr"])
+                    if not addr.startswith("4."):
+                        continue
+                    st = stats[addr]
+                    st["count"] += 1
+                    eva = tok.get("eva", "")
+                    if eva:
+                        st["forms"][eva] += 1
+                    if idx > 0:
+                        l_sec = int(str(tokens[idx - 1]["addr"]).split(".")[0])
                         st["left_r1"][l_sec] += 1
                         if l_sec == 4:
                             st["r4_chain"] += 1
-                if idx + 1 < n:
-                    r_sec = sector_of(tokens[idx + 1]["code"])
-                    if r_sec:
+                    if idx + 1 < n:
+                        r_sec = int(str(tokens[idx + 1]["addr"]).split(".")[0])
                         st["right_r1"][r_sec] += 1
                         if r_sec == 4:
                             st["r4_chain"] += 1
-                if idx >= max(1, n - 2):
-                    st["end_pos"] += 1
-                if any(tag in folio for tag in ("f70", "f71", "f72", "f73", "f85", "f86")):
-                    st["zodiac_or_rosette"] += 1
+                    if idx >= max(1, n - 2):
+                        st["end_pos"] += 1
+                    if any(tag in folio for tag in ("f70", "f71", "f72", "f73", "f85", "f86")):
+                        st["zodiac_or_rosette"] += 1
+
+    # Если jsonl не покрывал какие-то ячейки из словаря, берём их счётчик из словаря
+    for addr, st in stats.items():
+        if st["count"] == 0 and addr in lex:
+            st["count"] = lex[addr].get("total_occurrences", 1)
 
     ranked = sorted(stats.items(), key=lambda kv: (-kv[1]["count"], kv[0]))
     subtype_cursor = Counter()
     assignments = {}
 
-    for nom_code, st in ranked:
+    for addr, st in ranked:
         c = max(1, st["count"])
         end_ratio = st["end_pos"] / c
         if st["zodiac_or_rosette"] >= 2:
             subtype = "MODUS / GRADUS"
-        elif end_ratio >= 0.35:
+        elif end_ratio >= 0.35 or st["existing_gloss"] == "TEMPUS / REGIMEN":
             subtype = "TEMPUS / REGIMEN"
         elif st["r4_chain"] >= 1:
             subtype = "MENSURA / PARS_ANA"
@@ -103,26 +117,26 @@ def main():
         slot_idx = subtype_cursor[subtype]
         subtype_cursor[subtype] += 1
         gloss = pool[slot_idx] if slot_idx < len(pool) else f"{pool[slot_idx % len(pool)]}_{slot_idx + 1}"
-        assignments[nom_code] = {
+        top_form = st["forms"].most_common(1)[0][0] if st["forms"] else "—"
+        assignments[addr] = {
             "subtype": subtype,
             "hypothesis_latin": gloss,
             "count": st["count"],
-            "top_form": st["forms"].most_common(1)[0][0],
+            "top_form": top_form,
             "left_top": st["left_r1"].most_common(2),
             "right_top": st["right_r1"].most_common(2),
         }
 
+    updated = 0
+    for addr, info in assignments.items():
+        if addr in lex and isinstance(lex[addr], dict):
+            lex[addr]["r4_subtype"] = info["subtype"]
+            lex[addr]["r4_hypothesis_latin"] = info["hypothesis_latin"]
+            lex[addr]["r4_status"] = "hypothesis"
+            updated += 1
     if LEXICON_JSON.exists():
-        lex = json.loads(LEXICON_JSON.read_text(encoding="utf-8"))
-        updated = 0
-        for nom_code, info in assignments.items():
-            if nom_code in lex and isinstance(lex[nom_code], dict):
-                lex[nom_code]["r4_subtype"] = info["subtype"]
-                lex[nom_code]["r4_hypothesis_latin"] = info["hypothesis_latin"]
-                lex[nom_code]["r4_status"] = "hypothesis"
-                updated += 1
         LEXICON_JSON.write_text(json.dumps(lex, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"Обновлено гипотетических статей R1=4 в словаре: {updated}")
+    print(f"Обновлено гипотетических статей R1=4 в словаре: {updated}")
 
     lines_out = [
         "# Сектор R1 = 4: полная позиционная разметка мер, долей и режимов",
@@ -130,11 +144,11 @@ def main():
         "| Узел | Топ-форма | Частота | Подкласс | Рабочая латинская гипотеза | Левые R1 | Правые R1 |",
         "| :--- | :--- | :---: | :--- | :--- | :--- | :--- |",
     ]
-    for nom_code, info in assignments.items():
+    for addr, info in assignments.items():
         l_str = ", ".join(f"R{k}:{v}" for k, v in info["left_top"]) or "—"
         r_str = ", ".join(f"R{k}:{v}" for k, v in info["right_top"]) or "—"
         lines_out.append(
-            f"| `{nom_code}` | `{info['top_form']}` | {info['count']} | "
+            f"| `{addr}` | `{info['top_form']}` | {info['count']} | "
             f"`{info['subtype']}` | *{info['hypothesis_latin']}* | {l_str} | {r_str} |"
         )
     OUT_MD.write_text("\n".join(lines_out) + "\n", encoding="utf-8")
