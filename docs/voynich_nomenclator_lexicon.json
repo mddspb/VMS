@@ -4752,7 +4752,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f54r: Cabbage Thistle (Cirsium oleraceum)(3); f8v: Comfrey (Symphytum officinale)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: carduus; consolida maior; lapathum; herba paris | Линнеевские соответствия сохранены: f54r: Cabbage Thistle (Cirsium oleraceum)(3); f8v: Comfrey (Symphytum officinale)",
     "total_occurrences": 114,
     "paragraph_starts": 1,
     "paragraph_ends": 3,
@@ -4823,6 +4823,32 @@
       "f8v: Comfrey (Symphytum officinale)",
       "f9r: Curly Dock (Rumex crispus)",
       "f15v: Herb Paris (Paris quadrifolia)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Cirsium oleraceum",
+        "medieval_latin": "carduus",
+        "notes": "Бодяк",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Rumex crispus",
+        "medieval_latin": "lapathum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Paris quadrifolia",
+        "medieval_latin": "herba paris",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "2.6.1.5": {
@@ -5560,7 +5586,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f8r: Green Pea (Pisum sativum); f10r: Chicory, Endive (Cichorium pumilum)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: pisum; intuba; curcuma; cynara; isatis; prunella | Линнеевские соответствия сохранены: f8r: Green Pea (Pisum sativum); f10r: Chicory, Endive (Cichorium pumilum)",
     "total_occurrences": 105,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -5633,6 +5659,44 @@
       "f20v: Cardoon, Artichoke (Cynara cardunculus)(3)",
       "f25v: Woad (Isatis tinctoria)(3)",
       "f26r: Self-heal (Prunella vulgaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Pisum sativum",
+        "medieval_latin": "pisum",
+        "notes": "Горох",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Cichorium pumilum",
+        "medieval_latin": "intuba",
+        "notes": "Ближайший средневековый термин для цикория",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Curcuma longa",
+        "medieval_latin": "curcuma",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Cynara cardunculus",
+        "medieval_latin": "cynara",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Isatis tinctoria",
+        "medieval_latin": "isatis",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "1.7.3.7": {
@@ -5716,7 +5780,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f2r: Diffuse Knapweed (Centaurea diffusa); f6v: Castor (Ricinus communis)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: centaurea; cataputia maior; lactucella; fallopia | Линнеевские соответствия сохранены: f2r: Diffuse Knapweed (Centaurea diffusa); f6v: Castor (Ricinus communis)",
     "total_occurrences": 104,
     "paragraph_starts": 2,
     "paragraph_ends": 1,
@@ -5787,6 +5851,32 @@
       "f6v: Castor (Ricinus communis)",
       "f15r: Sow Thistles (Sonchus oleraceus)",
       "f17v: Wild Buckwheat, Black Buckwheat (Fallopia convolvulvus)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Centaurea diffusa",
+        "medieval_latin": "centaurea",
+        "notes": "Золототысячник / василёк",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Ricinus communis",
+        "medieval_latin": "cataputia maior",
+        "notes": "Аптекарское название клещевины",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Sonchus oleraceus",
+        "medieval_latin": "lactucella",
+        "notes": "Осот огородный",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Fallopia convolvulvus",
+        "medieval_latin": "fallopia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "2.2.3.7": {
@@ -6521,7 +6611,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f8r: Green Pea (Pisum sativum); f1r: Cloves (Syzygium aromaticum)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: pisum; gariofili; consolida maior; herba paris; parietaria | Линнеевские соответствия сохранены: f8r: Green Pea (Pisum sativum); f1r: Cloves (Syzygium aromaticum)",
     "total_occurrences": 99,
     "paragraph_starts": 1,
     "paragraph_ends": 2,
@@ -6597,6 +6687,38 @@
       "f15v: Herb Paris (Paris quadrifolia)",
       "f22v: Tulips (Tulipa gesneriana x suaveolens)(3)",
       "f99v: Venus Fly Trap (Dionaea muscipula)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Pisum sativum",
+        "medieval_latin": "pisum",
+        "notes": "Горох",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Syzygium aromaticum",
+        "medieval_latin": "gariofili",
+        "notes": "Аптекарское название гвоздики",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Paris quadrifolia",
+        "medieval_latin": "herba paris",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Dionaea muscipula",
+        "medieval_latin": "parietaria",
+        "notes": "Исторический омофонический сдвиг чревастника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "2.5.1.6": {
@@ -6964,7 +7086,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f8v: Comfrey (Symphytum officinale); f9r: Curly Dock (Rumex crispus)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: consolida maior; lapathum; pulsatilla; apium | Линнеевские соответствия сохранены: f8v: Comfrey (Symphytum officinale); f9r: Curly Dock (Rumex crispus)",
     "total_occurrences": 95,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -7036,6 +7158,32 @@
       "f9r: Curly Dock (Rumex crispus)",
       "f23r: Pasque flower (Pulsatilla vulgaris)(3)",
       "f44v: Celery (Apium graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Rumex crispus",
+        "medieval_latin": "lapathum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Pulsatilla vulgaris",
+        "medieval_latin": "pulsatilla",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Apium graveolens",
+        "medieval_latin": "apium",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "1.1.1.1": {
@@ -7337,7 +7485,7 @@
     "r1": 7,
     "confidence": "VERIFIED",
     "gloss_tag": "HERBA [f31r,f42v,f50r]",
-    "description": "Растительное сырьё (4 листа Травника, 41x в рецептах) | Ботаника: f6v: Castor (Ricinus communis); f30r: Healall (Prunella vulgaris)(3)",
+    "description": "Растительное сырьё (4 листа Травника, 41x в рецептах) | Ботаника XV века: cataputia maior; prunella; erigeron; aquilegia; stellaria | Линнеевские соответствия сохранены: f6v: Castor (Ricinus communis); f30r: Healall (Prunella vulgaris)(3)",
     "total_occurrences": 94,
     "paragraph_starts": 1,
     "paragraph_ends": 4,
@@ -7407,6 +7555,38 @@
       "f31r: Fleabane, Blue Fleabane (Erigeron acris)(3)",
       "f42v: European Columbine, Culverwort (Aquilegia vulgaris)(3)",
       "f43r: Chickweed (Stellaria media)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Ricinus communis",
+        "medieval_latin": "cataputia maior",
+        "notes": "Аптекарское название клещевины",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Erigeron acris",
+        "medieval_latin": "erigeron",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Aquilegia vulgaris",
+        "medieval_latin": "aquilegia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Stellaria media",
+        "medieval_latin": "stellaria",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "1.2.3.8": {
@@ -7931,7 +8111,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f1r: Cloves (Syzygium aromaticum); f4v: Rampion (Campanula rapunculus)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: gariofili; veronica; astrantia | Линнеевские соответствия сохранены: f1r: Cloves (Syzygium aromaticum); f4v: Rampion (Campanula rapunculus)",
     "total_occurrences": 92,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -8002,6 +8182,26 @@
       "f4v: Rampion (Campanula rapunculus)",
       "f32r: Speedwell, Veronica (Veronica triphyllos)(3)",
       "f50r: Masterwort (Astrantia major)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Syzygium aromaticum",
+        "medieval_latin": "gariofili",
+        "notes": "Аптекарское название гвоздики",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Veronica triphyllos",
+        "medieval_latin": "veronica",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Astrantia major",
+        "medieval_latin": "astrantia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "2.3.3.7": {
@@ -8681,7 +8881,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f2r: Diffuse Knapweed (Centaurea diffusa); f4r: Alpine Saxifrage (Saxifraga cespitosa)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: centaurea; saxifraga; viperina; catananche; anagallis; prunella | Линнеевские соответствия сохранены: f2r: Diffuse Knapweed (Centaurea diffusa); f4r: Alpine Saxifrage (Saxifraga cespitosa)",
     "total_occurrences": 88,
     "paragraph_starts": 2,
     "paragraph_ends": 3,
@@ -8749,6 +8949,44 @@
       "f17r: Cupid’s Dart (Catananche caerulea)",
       "f21r: Pimpernel (Anagallis arvensis)(3)",
       "f30r: Healall (Prunella vulgaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Centaurea diffusa",
+        "medieval_latin": "centaurea",
+        "notes": "Золототысячник / василёк",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Saxifraga cespitosa",
+        "medieval_latin": "saxifraga",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Scorzonera hispanica",
+        "medieval_latin": "viperina",
+        "notes": "Козелец в средневековой растительной терминологии",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Catananche caerulea",
+        "medieval_latin": "catananche",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Anagallis arvensis",
+        "medieval_latin": "anagallis",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "1.7.2.5": {
@@ -8984,7 +9222,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f1r: Cloves (Syzygium aromaticum); f2r: Diffuse Knapweed (Centaurea diffusa)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: gariofili; centaurea; canapis; senecio | Линнеевские соответствия сохранены: f1r: Cloves (Syzygium aromaticum); f2r: Diffuse Knapweed (Centaurea diffusa)",
     "total_occurrences": 86,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -9052,6 +9290,32 @@
       "f16r: Cannabis, Marijuana (Cannabis sativa)",
       "f24v: Kudzu (Pueraria lobata)(4)",
       "f37v: Tassel Flower (Emilia fosbergii)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Syzygium aromaticum",
+        "medieval_latin": "gariofili",
+        "notes": "Аптекарское название гвоздики",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Centaurea diffusa",
+        "medieval_latin": "centaurea",
+        "notes": "Золототысячник / василёк",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Cannabis sativa",
+        "medieval_latin": "canapis",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Emilia fosbergii",
+        "medieval_latin": "senecio",
+        "notes": "Родовое средневековое название крестовника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "1.9.2.3": {
@@ -9437,7 +9701,7 @@
     "r1": 7,
     "confidence": "VERIFIED",
     "gloss_tag": "HERBA [f1v,f6v]",
-    "description": "Растение с f1v (паслён/белладонна?) + банки f99v.8, f101v.11 | Ботаника: f1v: Deadly Nightshade, Belladonna (Atropa belladonna); f3r: Feathery Amaranth (Celosia argentea)",
+    "description": "Растение с f1v (паслён/белладонна?) + банки f99v.8, f101v.11 | Ботаника XV века: solatrum mortale; celosia; carduus arvensis; acus muscata; parietaria | Линнеевские соответствия сохранены: f1v: Deadly Nightshade, Belladonna (Atropa belladonna); f3r: Feathery Amaranth (Celosia argentea)",
     "total_occurrences": 83,
     "paragraph_starts": 0,
     "paragraph_ends": 3,
@@ -9510,6 +9774,38 @@
       "f34r: Canadian Thistle (Cirsium arvense)(4)",
       "f40r: Stork’s Bill, Filaree (Erodium malacoides)(3)",
       "f99v: Venus Fly Trap (Dionaea muscipula)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Atropa belladonna",
+        "medieval_latin": "solatrum mortale",
+        "notes": "Аптекарское название белладонны в итальянских травниках XV века",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Celosia argentea",
+        "medieval_latin": "celosia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Cirsium arvense",
+        "medieval_latin": "carduus arvensis",
+        "notes": "Бодяк полевой",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Erodium malacoides",
+        "medieval_latin": "acus muscata",
+        "notes": "Аистник / журавельник",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Dionaea muscipula",
+        "medieval_latin": "parietaria",
+        "notes": "Исторический омофонический сдвиг чревастника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "1.6.2.2": {
@@ -10583,7 +10879,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f51v: Sage (Salvia officinalis)(3); f9v: Violet, Pansy (Viola bertolonii)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: salvia; viola; linnea; carthamus; prunella; behen album | Линнеевские соответствия сохранены: f51v: Sage (Salvia officinalis)(3); f9v: Violet, Pansy (Viola bertolonii)",
     "total_occurrences": 76,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -10653,6 +10949,44 @@
       "f16v: Safflower Thistle (Carthamus lanatus)",
       "f26r: Self-heal (Prunella vulgaris)(3)",
       "f33r: Bladder Campion (Silene vulgaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Salvia officinalis",
+        "medieval_latin": "salvia",
+        "notes": "Шалфей",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Viola bertolonii",
+        "medieval_latin": "viola",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Linnaea borealis",
+        "medieval_latin": "linnea",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Carthamus lanatus",
+        "medieval_latin": "carthamus",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Silene vulgaris",
+        "medieval_latin": "behen album",
+        "notes": "Белый бехен в аптекарской терминологии XV века",
+        "review_status": "pending_review"
+      }
     ]
   },
   "3.6.3.4": {
@@ -14889,7 +15223,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f8v: Comfrey (Symphytum officinale); f9r: Curly Dock (Rumex crispus)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: consolida maior; lapathum; prunella; valeriana; senecio; acus muscata | Линнеевские соответствия сохранены: f8v: Comfrey (Symphytum officinale); f9r: Curly Dock (Rumex crispus)",
     "total_occurrences": 57,
     "paragraph_starts": 1,
     "paragraph_ends": 1,
@@ -14955,6 +15289,44 @@
       "f31v: Valerian (Valeriana officinalis)",
       "f37v: Tassel Flower (Emilia fosbergii)(3)",
       "f40r: Stork’s Bill, Filaree (Erodium malacoides)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Rumex crispus",
+        "medieval_latin": "lapathum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Valeriana officinalis",
+        "medieval_latin": "valeriana",
+        "notes": "Валериана",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Emilia fosbergii",
+        "medieval_latin": "senecio",
+        "notes": "Родовое средневековое название крестовника",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Erodium malacoides",
+        "medieval_latin": "acus muscata",
+        "notes": "Аистник / журавельник",
+        "review_status": "pending_review"
+      }
     ]
   },
   "2.1.1.8": {
@@ -18315,7 +18687,7 @@
     "r1": 7,
     "confidence": "VERIFIED",
     "gloss_tag": "HERBA [f30r,f31v,f43v]",
-    "description": "Растительное сырьё (3 листа Травника, 26x в рецептах) | Ботаника: f31v: Valerian (Valeriana officinalis); f43v: Buckwheat (Fagopyrum esculentum)(4)",
+    "description": "Растительное сырьё (3 листа Травника, 26x в рецептах) | Ботаника XV века: valeriana; frumentum saracenicum | Линнеевские соответствия сохранены: f31v: Valerian (Valeriana officinalis); f43v: Buckwheat (Fagopyrum esculentum)(4)",
     "total_occurrences": 45,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -18375,6 +18747,20 @@
     "botanical_candidates": [
       "f31v: Valerian (Valeriana officinalis)",
       "f43v: Buckwheat (Fagopyrum esculentum)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Valeriana officinalis",
+        "medieval_latin": "valeriana",
+        "notes": "Валериана",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Fagopyrum esculentum",
+        "medieval_latin": "frumentum saracenicum",
+        "notes": "Сарацинское зерно",
+        "review_status": "pending_review"
+      }
     ]
   },
   "8.6.3.4": {
@@ -18598,7 +18984,7 @@
     "r1": 7,
     "confidence": "VERIFIED",
     "gloss_tag": "HERBA [f39r-v]",
-    "description": "Растение с разворота f39r–f39v + банка f102v2.14 | Ботаника: f33r: Bladder Campion (Silene vulgaris)(3); f39r: Crocus, Saffron (Crocus sativus v. Aquila)(1,4)",
+    "description": "Растение с разворота f39r–f39v + банка f102v2.14 | Ботаника XV века: behen album; calendula | Линнеевские соответствия сохранены: f33r: Bladder Campion (Silene vulgaris)(3); f39r: Crocus, Saffron (Crocus sativus v. Aquila)(1,4)",
     "total_occurrences": 44,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -18666,6 +19052,20 @@
       "f39r: Crocus, Saffron (Crocus sativus v. Aquila)(1,4)",
       "f39v: French Marigold, Striped Marigold (Tagetes patula)(4)",
       "f46r: Oxeye Daisy (Leucanthemum vulgare)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Silene vulgaris",
+        "medieval_latin": "behen album",
+        "notes": "Белый бехен в аптекарской терминологии XV века",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Tagetes patula",
+        "medieval_latin": "calendula",
+        "notes": "Средневековое аптекарское соответствие для ноготкообразного растения",
+        "review_status": "pending_review"
+      }
     ]
   },
   "1.2.2.1": {
@@ -19825,7 +20225,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f8v, f39v, f58r]",
-    "description": "Узкий растительный якорь (Травник: f8v, f39v, f58r) | Ботаника: f8v: Comfrey (Symphytum officinale); f39v: French Marigold, Striped Marigold (Tagetes patula)(4)",
+    "description": "Узкий растительный якорь (Травник: f8v, f39v, f58r) | Ботаника XV века: consolida maior; calendula | Линнеевские соответствия сохранены: f8v: Comfrey (Symphytum officinale); f39v: French Marigold, Striped Marigold (Tagetes patula)(4)",
     "total_occurrences": 40,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -19889,6 +20289,20 @@
     "botanical_candidates": [
       "f8v: Comfrey (Symphytum officinale)",
       "f39v: French Marigold, Striped Marigold (Tagetes patula)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Tagetes patula",
+        "medieval_latin": "calendula",
+        "notes": "Средневековое аптекарское соответствие для ноготкообразного растения",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.7.3.8": {
@@ -19896,7 +20310,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f2v, f49v]",
-    "description": "Узкий растительный якорь (Травник: f2v, f49v; банки: f102v2.5,@Lf:sachy) | Ботаника: f2v: Nymphoides (Nymphoides aquatica); f49v: Gotu Kola (Centella asiatica)(4)",
+    "description": "Узкий растительный якорь (Травник: f2v, f49v; банки: f102v2.5,@Lf:sachy) | Ботаника XV века: nymphaea; centella | Линнеевские соответствия сохранены: f2v: Nymphoides (Nymphoides aquatica); f49v: Gotu Kola (Centella asiatica)(4)",
     "total_occurrences": 40,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -19955,6 +20369,20 @@
     "botanical_candidates": [
       "f2v: Nymphoides (Nymphoides aquatica)",
       "f49v: Gotu Kola (Centella asiatica)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Nymphoides aquatica",
+        "medieval_latin": "nymphaea",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Centella asiatica",
+        "medieval_latin": "centella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "1.3.1.1": {
@@ -22024,7 +22452,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f1v, f40r, f46v, f48v]",
-    "description": "Узкий растительный якорь (Травник: f1v, f40r, f46v, f48v) | Ботаника: f46v: Ploughman’s Spikenard (Inula conyza)(3); f1v: Deadly Nightshade, Belladonna (Atropa belladonna)",
+    "description": "Узкий растительный якорь (Травник: f1v, f40r, f46v, f48v) | Ботаника XV века: conyza; solatrum mortale; acus muscata; ruta | Линнеевские соответствия сохранены: f46v: Ploughman’s Spikenard (Inula conyza)(3); f1v: Deadly Nightshade, Belladonna (Atropa belladonna)",
     "total_occurrences": 35,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -22085,6 +22513,32 @@
       "f1v: Deadly Nightshade, Belladonna (Atropa belladonna)",
       "f40r: Stork’s Bill, Filaree (Erodium malacoides)(3)",
       "f48v: Rue, Herb of Grace (Ruta graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Inula conyza",
+        "medieval_latin": "conyza",
+        "notes": "Девясил",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Atropa belladonna",
+        "medieval_latin": "solatrum mortale",
+        "notes": "Аптекарское название белладонны в итальянских травниках XV века",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Erodium malacoides",
+        "medieval_latin": "acus muscata",
+        "notes": "Аистник / журавельник",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Ruta graveolens",
+        "medieval_latin": "ruta",
+        "notes": "Рута",
+        "review_status": "pending_review"
+      }
     ]
   },
   "1.1.3.8": {
@@ -22381,7 +22835,7 @@
     "r1": 7,
     "confidence": "VERIFIED",
     "gloss_tag": "HERBA [f55v-56v]",
-    "description": "Растение с листов f55v–f56v + банка f102v1.17 | Ботаника: f48v: Rue, Herb of Grace (Ruta graveolens)(3); f55v: Broccoli (Brassica oleracea)(3)",
+    "description": "Растение с листов f55v–f56v + банка f102v1.17 | Ботаника XV века: ruta; brassica | Линнеевские соответствия сохранены: f48v: Rue, Herb of Grace (Ruta graveolens)(3); f55v: Broccoli (Brassica oleracea)(3)",
     "total_occurrences": 34,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -22447,6 +22901,20 @@
       "f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
       "f55v: Broccoli (Brassica oleracea)(3)",
       "f56v: Sago Palm (Cycas revoluta)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Ruta graveolens",
+        "medieval_latin": "ruta",
+        "notes": "Рута",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Brassica oleracea",
+        "medieval_latin": "brassica",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.3.2.6": {
@@ -22454,7 +22922,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f30r, f50r]",
-    "description": "Узкий растительный якорь (Травник: f30r, f50r) | Ботаника: f30r: Healall (Prunella vulgaris)(3); f50r: Masterwort (Astrantia major)(3)",
+    "description": "Узкий растительный якорь (Травник: f30r, f50r) | Ботаника XV века: prunella; astrantia | Линнеевские соответствия сохранены: f30r: Healall (Prunella vulgaris)(3); f50r: Masterwort (Astrantia major)(3)",
     "total_occurrences": 34,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -22514,6 +22982,20 @@
     "botanical_candidates": [
       "f30r: Healall (Prunella vulgaris)(3)",
       "f50r: Masterwort (Astrantia major)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Astrantia major",
+        "medieval_latin": "astrantia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "1.1.3.4": {
@@ -22809,7 +23291,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f20r]",
-    "description": "Узкий растительный якорь (Травник: f20r) | Ботаника: f20r: Milk Vetch (Astragalus hypoglottis)(3)",
+    "description": "Узкий растительный якорь (Травник: f20r) | Ботаника XV века: astragalus | Линнеевские соответствия сохранены: f20r: Milk Vetch (Astragalus hypoglottis)(3)",
     "total_occurrences": 33,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -22863,6 +23345,14 @@
     },
     "botanical_candidates": [
       "f20r: Milk Vetch (Astragalus hypoglottis)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Astragalus hypoglottis",
+        "medieval_latin": "astragalus",
+        "notes": "Астрагал",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.5.1.3": {
@@ -22870,7 +23360,7 @@
     "r1": 7,
     "confidence": "VERIFIED",
     "gloss_tag": "HERBA [f45r]",
-    "description": "Растение с листа f45r | Ботаника: f45r: Orach, Saltbush (Atriplex hortensis)(3)",
+    "description": "Растение с листа f45r | Ботаника XV века: atriplex | Линнеевские соответствия сохранены: f45r: Orach, Saltbush (Atriplex hortensis)(3)",
     "total_occurrences": 33,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -22924,6 +23414,14 @@
     },
     "botanical_candidates": [
       "f45r: Orach, Saltbush (Atriplex hortensis)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Atriplex hortensis",
+        "medieval_latin": "atriplex",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "2.3.2.5": {
@@ -24792,7 +25290,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f7r, f35r, f42r]",
-    "description": "Узкий растительный якорь (Травник: f7r, f35r, f42r) | Ботаника: f7r: Starflower (Trientalis europaea); f35r: Radicchio (Cichorium intybus)(3)",
+    "description": "Узкий растительный якорь (Травник: f7r, f35r, f42r) | Ботаника XV века: herba stella; cichorea; rhus | Линнеевские соответствия сохранены: f7r: Starflower (Trientalis europaea); f35r: Radicchio (Cichorium intybus)(3)",
     "total_occurrences": 29,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -24852,6 +25350,26 @@
       "f7r: Starflower (Trientalis europaea)",
       "f35r: Radicchio (Cichorium intybus)(3)",
       "f42r: Rodent Tuber (Typhonium flagelliforme)(4); Fragrant Sumac (Rhus aromatica)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Trientalis europaea",
+        "medieval_latin": "herba stella",
+        "notes": "Седмичник",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Cichorium intybus",
+        "medieval_latin": "cichorea",
+        "notes": "Цикорий",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Rhus aromatica",
+        "medieval_latin": "rhus",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.6.1.5": {
@@ -24859,7 +25377,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f14r, f43v]",
-    "description": "Узкий растительный якорь (Травник: f14r, f43v) | Ботаника: f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica); f43v: Buckwheat (Fagopyrum esculentum)(4)",
+    "description": "Узкий растительный якорь (Травник: f14r, f43v) | Ботаника XV века: viperina; frumentum saracenicum | Линнеевские соответствия сохранены: f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica); f43v: Buckwheat (Fagopyrum esculentum)(4)",
     "total_occurrences": 29,
     "paragraph_starts": 1,
     "paragraph_ends": 0,
@@ -24919,6 +25437,20 @@
     "botanical_candidates": [
       "f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica)",
       "f43v: Buckwheat (Fagopyrum esculentum)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Scorzonera hispanica",
+        "medieval_latin": "viperina",
+        "notes": "Козелец в средневековой растительной терминологии",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Fagopyrum esculentum",
+        "medieval_latin": "frumentum saracenicum",
+        "notes": "Сарацинское зерно",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.7.2.1": {
@@ -24926,7 +25458,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f26r, f58v]",
-    "description": "Узкий растительный якорь (Травник: f26r, f58v; банки: f99r.5,@Lf:salo) | Ботаника: f26r: Self-heal (Prunella vulgaris)(3)",
+    "description": "Узкий растительный якорь (Травник: f26r, f58v; банки: f99r.5,@Lf:salo) | Ботаника XV века: prunella | Линнеевские соответствия сохранены: f26r: Self-heal (Prunella vulgaris)(3)",
     "total_occurrences": 29,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -24984,6 +25516,14 @@
     },
     "botanical_candidates": [
       "f26r: Self-heal (Prunella vulgaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "1.4.2.5": {
@@ -25341,7 +25881,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f25r, f36r, f48r, f66r]",
-    "description": "Узкий растительный якорь (Травник: f25r, f36r, f48r, f66r; банки: f99r.9,@Lf:ralol) | Ботаника: f25r: Wild Thyme (Thymus capitata)(3); f36r: Delphinium (Delphinium staphisagria)(3)",
+    "description": "Узкий растительный якорь (Травник: f25r, f36r, f48r, f66r; банки: f99r.9,@Lf:ralol) | Ботаника XV века: thymus; iusquiamus | Линнеевские соответствия сохранены: f25r: Wild Thyme (Thymus capitata)(3); f36r: Delphinium (Delphinium staphisagria)(3)",
     "total_occurrences": 28,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -25406,6 +25946,20 @@
       "f25r: Wild Thyme (Thymus capitata)(3)",
       "f36r: Delphinium (Delphinium staphisagria)(3)",
       "f48r: Henbane (Hyoscyamus niger)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Thymus capitata",
+        "medieval_latin": "thymus",
+        "notes": "Тимьян / чабрец",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Hyoscyamus niger",
+        "medieval_latin": "iusquiamus",
+        "notes": "Белена в средневековых рецептариях",
+        "review_status": "pending_review"
+      }
     ]
   },
   "1.4.2.4": {
@@ -26056,7 +26610,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f43v, f50v, f53r]",
-    "description": "Узкий растительный якорь (Травник: f43v, f50v, f53r) | Ботаника: f43v: Buckwheat (Fagopyrum esculentum)(4); f50v: Stiff Gentain (Gentiana frigida)(3)",
+    "description": "Узкий растительный якорь (Травник: f43v, f50v, f53r) | Ботаника XV века: frumentum saracenicum; gentiana | Линнеевские соответствия сохранены: f43v: Buckwheat (Fagopyrum esculentum)(4); f50v: Stiff Gentain (Gentiana frigida)(3)",
     "total_occurrences": 27,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -26116,6 +26670,20 @@
       "f43v: Buckwheat (Fagopyrum esculentum)(4)",
       "f50v: Stiff Gentain (Gentiana frigida)(3)",
       "f53r: Sneezewort (Achillea ptarmica)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Fagopyrum esculentum",
+        "medieval_latin": "frumentum saracenicum",
+        "notes": "Сарацинское зерно",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Gentiana frigida",
+        "medieval_latin": "gentiana",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "8.5.3.3": {
@@ -27392,7 +27960,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f15r: Sow Thistles (Sonchus oleraceus); f34r: Canadian Thistle (Cirsium arvense)(4)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: lactucella; carduus arvensis; crocus; aquilegia; centella; gentiana | Линнеевские соответствия сохранены: f15r: Sow Thistles (Sonchus oleraceus); f34r: Canadian Thistle (Cirsium arvense)(4)",
     "total_occurrences": 25,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -27456,6 +28024,44 @@
       "f42v: European Columbine, Culverwort (Aquilegia vulgaris)(3)",
       "f49v: Gotu Kola (Centella asiatica)(4)",
       "f50v: Stiff Gentain (Gentiana frigida)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Sonchus oleraceus",
+        "medieval_latin": "lactucella",
+        "notes": "Осот огородный",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Cirsium arvense",
+        "medieval_latin": "carduus arvensis",
+        "notes": "Бодяк полевой",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Crocus vernus",
+        "medieval_latin": "crocus",
+        "notes": "Шафранный/шафрановый родовой термин",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Aquilegia vulgaris",
+        "medieval_latin": "aquilegia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Centella asiatica",
+        "medieval_latin": "centella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Gentiana frigida",
+        "medieval_latin": "gentiana",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "1.3.3.1": {
@@ -28085,7 +28691,7 @@
     "r1": 7,
     "confidence": "VERIFIED",
     "gloss_tag": "HERBA [f39v]",
-    "description": "Растение / корень с листа f39v | Ботаника: f39v: French Marigold, Striped Marigold (Tagetes patula)(4); f55r: Fumitory (Fumaria officinalis)(3)",
+    "description": "Растение / корень с листа f39v | Ботаника XV века: calendula | Линнеевские соответствия сохранены: f39v: French Marigold, Striped Marigold (Tagetes patula)(4); f55r: Fumitory (Fumaria officinalis)(3)",
     "total_occurrences": 24,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -28144,6 +28750,14 @@
     "botanical_candidates": [
       "f39v: French Marigold, Striped Marigold (Tagetes patula)(4)",
       "f55r: Fumitory (Fumaria officinalis)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Tagetes patula",
+        "medieval_latin": "calendula",
+        "notes": "Средневековое аптекарское соответствие для ноготкообразного растения",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.6.3.5": {
@@ -28151,7 +28765,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f30r, f48v, f58r]",
-    "description": "Узкий растительный якорь (Травник: f30r, f48v, f58r) | Ботаника: f30r: Healall (Prunella vulgaris)(3); f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
+    "description": "Узкий растительный якорь (Травник: f30r, f48v, f58r) | Ботаника XV века: prunella; ruta | Линнеевские соответствия сохранены: f30r: Healall (Prunella vulgaris)(3); f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
     "total_occurrences": 24,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -28213,6 +28827,20 @@
     "botanical_candidates": [
       "f30r: Healall (Prunella vulgaris)(3)",
       "f48v: Rue, Herb of Grace (Ruta graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Ruta graveolens",
+        "medieval_latin": "ruta",
+        "notes": "Рута",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.9.3.3": {
@@ -28848,7 +29476,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f3r, f8v]",
-    "description": "Узкий растительный якорь (Травник: f3r, f8v) | Ботаника: f3r: Feathery Amaranth (Celosia argentea); f8v: Comfrey (Symphytum officinale)",
+    "description": "Узкий растительный якорь (Травник: f3r, f8v) | Ботаника XV века: celosia; consolida maior | Линнеевские соответствия сохранены: f3r: Feathery Amaranth (Celosia argentea); f8v: Comfrey (Symphytum officinale)",
     "total_occurrences": 23,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -28907,6 +29535,20 @@
     "botanical_candidates": [
       "f3r: Feathery Amaranth (Celosia argentea)",
       "f8v: Comfrey (Symphytum officinale)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Celosia argentea",
+        "medieval_latin": "celosia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "1.2.3.2": {
@@ -30303,7 +30945,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f41r, f48r]",
-    "description": "Узкий растительный якорь (Травник: f41r, f48r) | Ботаника: f41r: Wild Marjoram (Origanum vulgare)(3); f48r: Henbane (Hyoscyamus niger)(4)",
+    "description": "Узкий растительный якорь (Травник: f41r, f48r) | Ботаника XV века: origanum; iusquiamus | Линнеевские соответствия сохранены: f41r: Wild Marjoram (Origanum vulgare)(3); f48r: Henbane (Hyoscyamus niger)(4)",
     "total_occurrences": 21,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -30359,6 +31001,20 @@
     "botanical_candidates": [
       "f41r: Wild Marjoram (Origanum vulgare)(3)",
       "f48r: Henbane (Hyoscyamus niger)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Origanum vulgare",
+        "medieval_latin": "origanum",
+        "notes": "Душица",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Hyoscyamus niger",
+        "medieval_latin": "iusquiamus",
+        "notes": "Белена в средневековых рецептариях",
+        "review_status": "pending_review"
+      }
     ]
   },
   "8.8.1.1": {
@@ -31718,7 +32374,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f48r]",
-    "description": "Узкий растительный якорь (Травник: f48r) | Ботаника: f48r: Henbane (Hyoscyamus niger)(4)",
+    "description": "Узкий растительный якорь (Травник: f48r) | Ботаника XV века: iusquiamus | Линнеевские соответствия сохранены: f48r: Henbane (Hyoscyamus niger)(4)",
     "total_occurrences": 19,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -31771,6 +32427,14 @@
     },
     "botanical_candidates": [
       "f48r: Henbane (Hyoscyamus niger)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Hyoscyamus niger",
+        "medieval_latin": "iusquiamus",
+        "notes": "Белена в средневековых рецептариях",
+        "review_status": "pending_review"
+      }
     ]
   },
   "1.1.2.5": {
@@ -32598,7 +33262,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f34r, f48v]",
-    "description": "Узкий растительный якорь (Травник: f34r, f48v) | Ботаника: f34r: Canadian Thistle (Cirsium arvense)(4); f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
+    "description": "Узкий растительный якорь (Травник: f34r, f48v) | Ботаника XV века: carduus arvensis; ruta | Линнеевские соответствия сохранены: f34r: Canadian Thistle (Cirsium arvense)(4); f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
     "total_occurrences": 18,
     "paragraph_starts": 1,
     "paragraph_ends": 0,
@@ -32657,6 +33321,20 @@
     "botanical_candidates": [
       "f34r: Canadian Thistle (Cirsium arvense)(4)",
       "f48v: Rue, Herb of Grace (Ruta graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Cirsium arvense",
+        "medieval_latin": "carduus arvensis",
+        "notes": "Бодяк полевой",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Ruta graveolens",
+        "medieval_latin": "ruta",
+        "notes": "Рута",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.8.2.3": {
@@ -32723,7 +33401,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f16r, f51r, f55r, f58v]",
-    "description": "Узкий растительный якорь (Травник: f16r, f51r, f55r, f58v) | Ботаника: f16r: Cannabis, Marijuana (Cannabis sativa); f51r: European Searocket (Cakile maritima)(3)",
+    "description": "Узкий растительный якорь (Травник: f16r, f51r, f55r, f58v) | Ботаника XV века: canapis | Линнеевские соответствия сохранены: f16r: Cannabis, Marijuana (Cannabis sativa); f51r: European Searocket (Cakile maritima)(3)",
     "total_occurrences": 18,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -32783,6 +33461,14 @@
       "f16r: Cannabis, Marijuana (Cannabis sativa)",
       "f51r: European Searocket (Cakile maritima)(3)",
       "f55r: Fumitory (Fumaria officinalis)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Cannabis sativa",
+        "medieval_latin": "canapis",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.9.3.2": {
@@ -33960,7 +34646,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f50r]",
-    "description": "Узкий растительный якорь (Травник: f50r) | Ботаника: f50r: Masterwort (Astrantia major)(3)",
+    "description": "Узкий растительный якорь (Травник: f50r) | Ботаника XV века: astrantia | Линнеевские соответствия сохранены: f50r: Masterwort (Astrantia major)(3)",
     "total_occurrences": 17,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -34013,6 +34699,14 @@
     },
     "botanical_candidates": [
       "f50r: Masterwort (Astrantia major)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Astrantia major",
+        "medieval_latin": "astrantia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.4.1.3": {
@@ -34020,7 +34714,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f8r, f40v]",
-    "description": "Узкий растительный якорь (Травник: f8r, f40v) | Ботаника: f8r: Green Pea (Pisum sativum); f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
+    "description": "Узкий растительный якорь (Травник: f8r, f40v) | Ботаника XV века: pisum; crocus | Линнеевские соответствия сохранены: f8r: Green Pea (Pisum sativum); f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
     "total_occurrences": 17,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -34079,6 +34773,20 @@
     "botanical_candidates": [
       "f8r: Green Pea (Pisum sativum)",
       "f40v: Crocus, Giant Crocus (Crocus vernus)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Pisum sativum",
+        "medieval_latin": "pisum",
+        "notes": "Горох",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Crocus vernus",
+        "medieval_latin": "crocus",
+        "notes": "Шафранный/шафрановый родовой термин",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.7.1.8": {
@@ -34086,7 +34794,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f31v, f35r, f47v]",
-    "description": "Узкий растительный якорь (Травник: f31v, f35r, f47v; банки: f100r.2,@Lf:sochorcfhy) | Ботаника: f31v: Valerian (Valeriana officinalis); f35r: Radicchio (Cichorium intybus)(3)",
+    "description": "Узкий растительный якорь (Травник: f31v, f35r, f47v; банки: f100r.2,@Lf:sochorcfhy) | Ботаника XV века: valeriana; cichorea; pulmonaria | Линнеевские соответствия сохранены: f31v: Valerian (Valeriana officinalis); f35r: Radicchio (Cichorium intybus)(3)",
     "total_occurrences": 17,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -34146,6 +34854,26 @@
       "f31v: Valerian (Valeriana officinalis)",
       "f35r: Radicchio (Cichorium intybus)(3)",
       "f47v: Lungwort (Pulmonaria officinalis)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Valeriana officinalis",
+        "medieval_latin": "valeriana",
+        "notes": "Валериана",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Cichorium intybus",
+        "medieval_latin": "cichorea",
+        "notes": "Цикорий",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Pulmonaria officinalis",
+        "medieval_latin": "pulmonaria",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.7.3.6": {
@@ -35691,7 +36419,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f14r, f26v, f31r, f33r]",
-    "description": "Узкий растительный якорь (Травник: f14r, f26v, f31r, f33r) | Ботаника: f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica); f26v: Lentil (Lens culinaris)(3)",
+    "description": "Узкий растительный якорь (Травник: f14r, f26v, f31r, f33r) | Ботаника XV века: viperina; lens; erigeron; behen album | Линнеевские соответствия сохранены: f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica); f26v: Lentil (Lens culinaris)(3)",
     "total_occurrences": 15,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -35755,6 +36483,32 @@
       "f26v: Lentil (Lens culinaris)(3)",
       "f31r: Fleabane, Blue Fleabane (Erigeron acris)(3)",
       "f33r: Bladder Campion (Silene vulgaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Scorzonera hispanica",
+        "medieval_latin": "viperina",
+        "notes": "Козелец в средневековой растительной терминологии",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Lens culinaris",
+        "medieval_latin": "lens",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Erigeron acris",
+        "medieval_latin": "erigeron",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Silene vulgaris",
+        "medieval_latin": "behen album",
+        "notes": "Белый бехен в аптекарской терминологии XV века",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.5.1.5": {
@@ -35762,7 +36516,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f1r, f40v]",
-    "description": "Узкий растительный якорь (Травник: f1r, f40v) | Ботаника: f1r: Cloves (Syzygium aromaticum); f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
+    "description": "Узкий растительный якорь (Травник: f1r, f40v) | Ботаника XV века: gariofili; crocus | Линнеевские соответствия сохранены: f1r: Cloves (Syzygium aromaticum); f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
     "total_occurrences": 15,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -35819,6 +36573,20 @@
     "botanical_candidates": [
       "f1r: Cloves (Syzygium aromaticum)",
       "f40v: Crocus, Giant Crocus (Crocus vernus)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Syzygium aromaticum",
+        "medieval_latin": "gariofili",
+        "notes": "Аптекарское название гвоздики",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Crocus vernus",
+        "medieval_latin": "crocus",
+        "notes": "Шафранный/шафрановый родовой термин",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.7.2.7": {
@@ -35826,7 +36594,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f20r, f26r, f55v]",
-    "description": "Узкий растительный якорь (Травник: f20r, f26r, f55v) | Ботаника: f20r: Milk Vetch (Astragalus hypoglottis)(3); f26r: Self-heal (Prunella vulgaris)(3)",
+    "description": "Узкий растительный якорь (Травник: f20r, f26r, f55v) | Ботаника XV века: astragalus; prunella; brassica | Линнеевские соответствия сохранены: f20r: Milk Vetch (Astragalus hypoglottis)(3); f26r: Self-heal (Prunella vulgaris)(3)",
     "total_occurrences": 15,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -35887,6 +36655,26 @@
       "f20r: Milk Vetch (Astragalus hypoglottis)(3)",
       "f26r: Self-heal (Prunella vulgaris)(3)",
       "f55v: Broccoli (Brassica oleracea)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Astragalus hypoglottis",
+        "medieval_latin": "astragalus",
+        "notes": "Астрагал",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Brassica oleracea",
+        "medieval_latin": "brassica",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.8.2.6": {
@@ -38636,7 +39424,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f2r]",
-    "description": "Узкий растительный якорь (Травник: f2r) | Ботаника: f2r: Diffuse Knapweed (Centaurea diffusa)",
+    "description": "Узкий растительный якорь (Травник: f2r) | Ботаника XV века: centaurea | Линнеевские соответствия сохранены: f2r: Diffuse Knapweed (Centaurea diffusa)",
     "total_occurrences": 13,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -38691,6 +39479,14 @@
     },
     "botanical_candidates": [
       "f2r: Diffuse Knapweed (Centaurea diffusa)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Centaurea diffusa",
+        "medieval_latin": "centaurea",
+        "notes": "Золототысячник / василёк",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.4.1.1": {
@@ -38698,7 +39494,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f8v, f33v, f66r]",
-    "description": "Узкий растительный якорь (Травник: f8v, f33v, f66r) | Ботаника: f8v: Comfrey (Symphytum officinale); f33v: Feverfew (Tanacetum parthenium)(3)",
+    "description": "Узкий растительный якорь (Травник: f8v, f33v, f66r) | Ботаника XV века: consolida maior; tanacetum | Линнеевские соответствия сохранены: f8v: Comfrey (Symphytum officinale); f33v: Feverfew (Tanacetum parthenium)(3)",
     "total_occurrences": 13,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -38757,6 +39553,20 @@
     "botanical_candidates": [
       "f8v: Comfrey (Symphytum officinale)",
       "f33v: Feverfew (Tanacetum parthenium)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Tanacetum parthenium",
+        "medieval_latin": "tanacetum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.6.2.2": {
@@ -38764,7 +39574,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f2r]",
-    "description": "Узкий растительный якорь (Травник: f2r) | Ботаника: f2r: Diffuse Knapweed (Centaurea diffusa)",
+    "description": "Узкий растительный якорь (Травник: f2r) | Ботаника XV века: centaurea | Линнеевские соответствия сохранены: f2r: Diffuse Knapweed (Centaurea diffusa)",
     "total_occurrences": 13,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -38822,6 +39632,14 @@
     },
     "botanical_candidates": [
       "f2r: Diffuse Knapweed (Centaurea diffusa)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Centaurea diffusa",
+        "medieval_latin": "centaurea",
+        "notes": "Золототысячник / василёк",
+        "review_status": "pending_review"
+      }
     ]
   },
   "1.2.2.5": {
@@ -40748,7 +41566,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f41v]",
-    "description": "Узкий растительный якорь (Травник: f41v) | Ботаника: f41v: Coriander, Cilantro (Coriandrum sativum)(3)",
+    "description": "Узкий растительный якорь (Травник: f41v) | Ботаника XV века: coriandrum | Линнеевские соответствия сохранены: f41v: Coriander, Cilantro (Coriandrum sativum)(3)",
     "total_occurrences": 12,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -40802,6 +41620,14 @@
     },
     "botanical_candidates": [
       "f41v: Coriander, Cilantro (Coriandrum sativum)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Coriandrum sativum",
+        "medieval_latin": "coriandrum",
+        "notes": "Кориандр",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.8.1.2": {
@@ -42760,7 +43586,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f31v]",
-    "description": "Узкий растительный якорь (Травник: f31v) | Ботаника: f31v: Valerian (Valeriana officinalis)",
+    "description": "Узкий растительный якорь (Травник: f31v) | Ботаника XV века: valeriana | Линнеевские соответствия сохранены: f31v: Valerian (Valeriana officinalis)",
     "total_occurrences": 11,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -42809,6 +43635,14 @@
     },
     "botanical_candidates": [
       "f31v: Valerian (Valeriana officinalis)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Valeriana officinalis",
+        "medieval_latin": "valeriana",
+        "notes": "Валериана",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.2.3.4": {
@@ -42816,7 +43650,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f36v, f48r, f66r]",
-    "description": "Узкий растительный якорь (Травник: f36v, f48r, f66r) | Ботаника: f36v: Henbit, Deadnettle (Lamium amplexicaule)(3); f48r: Henbane (Hyoscyamus niger)(4)",
+    "description": "Узкий растительный якорь (Травник: f36v, f48r, f66r) | Ботаника XV века: urtica mortua; iusquiamus | Линнеевские соответствия сохранены: f36v: Henbit, Deadnettle (Lamium amplexicaule)(3); f48r: Henbane (Hyoscyamus niger)(4)",
     "total_occurrences": 11,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -42875,6 +43709,20 @@
     "botanical_candidates": [
       "f36v: Henbit, Deadnettle (Lamium amplexicaule)(3)",
       "f48r: Henbane (Hyoscyamus niger)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Lamium amplexicaule",
+        "medieval_latin": "urtica mortua",
+        "notes": "Глухая крапива",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Hyoscyamus niger",
+        "medieval_latin": "iusquiamus",
+        "notes": "Белена в средневековых рецептариях",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.9.1.1": {
@@ -42882,7 +43730,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f54r]",
-    "description": "Узкий растительный якорь (Травник: f54r; банки: f89r2.17,@Lf:sodar, f100r.9,@Lf:sosam) | Ботаника: f54r: Cabbage Thistle (Cirsium oleraceum)(3)",
+    "description": "Узкий растительный якорь (Травник: f54r; банки: f89r2.17,@Lf:sodar, f100r.9,@Lf:sosam) | Ботаника XV века: carduus | Линнеевские соответствия сохранены: f54r: Cabbage Thistle (Cirsium oleraceum)(3)",
     "total_occurrences": 11,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -42942,6 +43790,14 @@
     },
     "botanical_candidates": [
       "f54r: Cabbage Thistle (Cirsium oleraceum)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Cirsium oleraceum",
+        "medieval_latin": "carduus",
+        "notes": "Бодяк",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.9.1.3": {
@@ -42949,7 +43805,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f26r, f46r, f66r]",
-    "description": "Узкий растительный якорь (Травник: f26r, f46r, f66r) | Ботаника: f26r: Self-heal (Prunella vulgaris)(3); f46r: Oxeye Daisy (Leucanthemum vulgare)(3)",
+    "description": "Узкий растительный якорь (Травник: f26r, f46r, f66r) | Ботаника XV века: prunella | Линнеевские соответствия сохранены: f26r: Self-heal (Prunella vulgaris)(3); f46r: Oxeye Daisy (Leucanthemum vulgare)(3)",
     "total_occurrences": 11,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -43006,6 +43862,14 @@
     "botanical_candidates": [
       "f26r: Self-heal (Prunella vulgaris)(3)",
       "f46r: Oxeye Daisy (Leucanthemum vulgare)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.9.2.6": {
@@ -44194,7 +45058,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f48r, f52v, f66r]",
-    "description": "Узкий растительный якорь (Травник: f48r, f52v, f66r) | Ботаника: f48r: Henbane (Hyoscyamus niger)(4); f52v: Fern, Fiddle Head, Lady Fern (Anthyrium filix femina)(3)",
+    "description": "Узкий растительный якорь (Травник: f48r, f52v, f66r) | Ботаника XV века: iusquiamus | Линнеевские соответствия сохранены: f48r: Henbane (Hyoscyamus niger)(4); f52v: Fern, Fiddle Head, Lady Fern (Anthyrium filix femina)(3)",
     "total_occurrences": 10,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -44251,6 +45115,14 @@
     "botanical_candidates": [
       "f48r: Henbane (Hyoscyamus niger)(4)",
       "f52v: Fern, Fiddle Head, Lady Fern (Anthyrium filix femina)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Hyoscyamus niger",
+        "medieval_latin": "iusquiamus",
+        "notes": "Белена в средневековых рецептариях",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.3.1.2": {
@@ -44258,7 +45130,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f40v, f57v, f66r]",
-    "description": "Узкий растительный якорь (Травник: f40v, f57v, f66r) | Ботаника: f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
+    "description": "Узкий растительный якорь (Травник: f40v, f57v, f66r) | Ботаника XV века: crocus | Линнеевские соответствия сохранены: f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
     "total_occurrences": 10,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -44319,6 +45191,14 @@
     },
     "botanical_candidates": [
       "f40v: Crocus, Giant Crocus (Crocus vernus)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Crocus vernus",
+        "medieval_latin": "crocus",
+        "notes": "Шафранный/шафрановый родовой термин",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.5.1.4": {
@@ -44326,7 +45206,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f46v]",
-    "description": "Узкий растительный якорь (Травник: f46v; банки: f100r.11,@Lf:sofam) | Ботаника: f46v: Ploughman’s Spikenard (Inula conyza)(3)",
+    "description": "Узкий растительный якорь (Травник: f46v; банки: f100r.11,@Lf:sofam) | Ботаника XV века: conyza | Линнеевские соответствия сохранены: f46v: Ploughman’s Spikenard (Inula conyza)(3)",
     "total_occurrences": 10,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -44383,6 +45263,14 @@
     },
     "botanical_candidates": [
       "f46v: Ploughman’s Spikenard (Inula conyza)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Inula conyza",
+        "medieval_latin": "conyza",
+        "notes": "Девясил",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.8.2.8": {
@@ -46098,7 +46986,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f9v]",
-    "description": "Узкий растительный якорь (Травник: f9v; банки: f99r.21,@Lf:aloly) | Ботаника: f9v: Violet, Pansy (Viola bertolonii)",
+    "description": "Узкий растительный якорь (Травник: f9v; банки: f99r.21,@Lf:aloly) | Ботаника XV века: viola | Линнеевские соответствия сохранены: f9v: Violet, Pansy (Viola bertolonii)",
     "total_occurrences": 9,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -46158,6 +47046,14 @@
     },
     "botanical_candidates": [
       "f9v: Violet, Pansy (Viola bertolonii)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Viola bertolonii",
+        "medieval_latin": "viola",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.4.1.5": {
@@ -46165,7 +47061,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f40r, f48v, f57v]",
-    "description": "Узкий растительный якорь (Травник: f40r, f48v, f57v) | Ботаника: f40r: Stork’s Bill, Filaree (Erodium malacoides)(3); f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
+    "description": "Узкий растительный якорь (Травник: f40r, f48v, f57v) | Ботаника XV века: acus muscata; ruta | Линнеевские соответствия сохранены: f40r: Stork’s Bill, Filaree (Erodium malacoides)(3); f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
     "total_occurrences": 9,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -46222,6 +47118,20 @@
     "botanical_candidates": [
       "f40r: Stork’s Bill, Filaree (Erodium malacoides)(3)",
       "f48v: Rue, Herb of Grace (Ruta graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Erodium malacoides",
+        "medieval_latin": "acus muscata",
+        "notes": "Аистник / журавельник",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Ruta graveolens",
+        "medieval_latin": "ruta",
+        "notes": "Рута",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.5.1.7": {
@@ -46352,7 +47262,7 @@
     "r1": 7,
     "confidence": "STRUCTURAL",
     "gloss_tag": "SIMPLICIA",
-    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника: f8r: Green Pea (Pisum sativum); f8v: Comfrey (Symphytum officinale)",
+    "description": "Растительное сырьё / часть растения (трава, корень, лист) | Ботаника XV века: pisum; consolida maior; lunaria; apium; atriplex | Линнеевские соответствия сохранены: f8r: Green Pea (Pisum sativum); f8v: Comfrey (Symphytum officinale)",
     "total_occurrences": 9,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -46413,6 +47323,38 @@
       "f34v: Honesty, Money plant (Lunaria annua)(93)",
       "f44v: Celery (Apium graveolens)(3)",
       "f45r: Orach, Saltbush (Atriplex hortensis)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Pisum sativum",
+        "medieval_latin": "pisum",
+        "notes": "Горох",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Lunaria annua",
+        "medieval_latin": "lunaria",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Apium graveolens",
+        "medieval_latin": "apium",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Atriplex hortensis",
+        "medieval_latin": "atriplex",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.6.1.8": {
@@ -48543,7 +49485,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f21v]",
-    "description": "Узкий растительный якорь (Травник: f21v) | Ботаника: f21v: Burning Bush, White Dittany (Dictamnus albus)(3)",
+    "description": "Узкий растительный якорь (Травник: f21v) | Ботаника XV века: dictamnus | Линнеевские соответствия сохранены: f21v: Burning Bush, White Dittany (Dictamnus albus)(3)",
     "total_occurrences": 8,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -48596,6 +49538,14 @@
     },
     "botanical_candidates": [
       "f21v: Burning Bush, White Dittany (Dictamnus albus)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Dictamnus albus",
+        "medieval_latin": "dictamnus",
+        "notes": "Ясенец",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.6.1.7": {
@@ -48603,7 +49553,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f37r, f66r]",
-    "description": "Узкий растительный якорь (Травник: f37r, f66r; банки: f89r1.5,@Lf:ararchodaiin) | Ботаника: f37r: Mint, Peppermint (Mentha longifolia)(3)",
+    "description": "Узкий растительный якорь (Травник: f37r, f66r; банки: f89r1.5,@Lf:ararchodaiin) | Ботаника XV века: mentastrum | Линнеевские соответствия сохранены: f37r: Mint, Peppermint (Mentha longifolia)(3)",
     "total_occurrences": 8,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -48661,6 +49611,14 @@
     },
     "botanical_candidates": [
       "f37r: Mint, Peppermint (Mentha longifolia)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Mentha longifolia",
+        "medieval_latin": "mentastrum",
+        "notes": "Длиннолистная мята",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.6.2.3": {
@@ -48785,7 +49743,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f42v]",
-    "description": "Узкий растительный якорь (Травник: f42v) | Ботаника: f42v: European Columbine, Culverwort (Aquilegia vulgaris)(3)",
+    "description": "Узкий растительный якорь (Травник: f42v) | Ботаника XV века: aquilegia | Линнеевские соответствия сохранены: f42v: European Columbine, Culverwort (Aquilegia vulgaris)(3)",
     "total_occurrences": 8,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -48838,6 +49796,14 @@
     },
     "botanical_candidates": [
       "f42v: European Columbine, Culverwort (Aquilegia vulgaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Aquilegia vulgaris",
+        "medieval_latin": "aquilegia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.7.3.3": {
@@ -48845,7 +49811,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f16v, f43v]",
-    "description": "Узкий растительный якорь (Травник: f16v, f43v) | Ботаника: f16v: Safflower Thistle (Carthamus lanatus); f43v: Buckwheat (Fagopyrum esculentum)(4)",
+    "description": "Узкий растительный якорь (Травник: f16v, f43v) | Ботаника XV века: carthamus; frumentum saracenicum | Линнеевские соответствия сохранены: f16v: Safflower Thistle (Carthamus lanatus); f43v: Buckwheat (Fagopyrum esculentum)(4)",
     "total_occurrences": 8,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -48900,6 +49866,20 @@
     "botanical_candidates": [
       "f16v: Safflower Thistle (Carthamus lanatus)",
       "f43v: Buckwheat (Fagopyrum esculentum)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Carthamus lanatus",
+        "medieval_latin": "carthamus",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Fagopyrum esculentum",
+        "medieval_latin": "frumentum saracenicum",
+        "notes": "Сарацинское зерно",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.7.3.5": {
@@ -48907,7 +49887,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f35r]",
-    "description": "Узкий растительный якорь (Травник: f35r) | Ботаника: f35r: Radicchio (Cichorium intybus)(3)",
+    "description": "Узкий растительный якорь (Травник: f35r) | Ботаника XV века: cichorea | Линнеевские соответствия сохранены: f35r: Radicchio (Cichorium intybus)(3)",
     "total_occurrences": 8,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -48963,6 +49943,14 @@
     },
     "botanical_candidates": [
       "f35r: Radicchio (Cichorium intybus)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Cichorium intybus",
+        "medieval_latin": "cichorea",
+        "notes": "Цикорий",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.8.1.3": {
@@ -49081,7 +50069,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f37v, f58r]",
-    "description": "Узкий растительный якорь (Травник: f37v, f58r) | Ботаника: f37v: Tassel Flower (Emilia fosbergii)(3)",
+    "description": "Узкий растительный якорь (Травник: f37v, f58r) | Ботаника XV века: senecio | Линнеевские соответствия сохранены: f37v: Tassel Flower (Emilia fosbergii)(3)",
     "total_occurrences": 8,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -49137,6 +50125,14 @@
     },
     "botanical_candidates": [
       "f37v: Tassel Flower (Emilia fosbergii)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Emilia fosbergii",
+        "medieval_latin": "senecio",
+        "notes": "Родовое средневековое название крестовника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.9.2.7": {
@@ -51408,7 +52404,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f35v]",
-    "description": "Узкий растительный якорь (Травник: f35v) | Ботаника: f35v: Black Currant (Ribes nigrum)(3)",
+    "description": "Узкий растительный якорь (Травник: f35v) | Ботаника XV века: ribes | Линнеевские соответствия сохранены: f35v: Black Currant (Ribes nigrum)(3)",
     "total_occurrences": 7,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -51462,6 +52458,14 @@
     },
     "botanical_candidates": [
       "f35v: Black Currant (Ribes nigrum)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Ribes nigrum",
+        "medieval_latin": "ribes",
+        "notes": "Смородина",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.4.3.6": {
@@ -51469,7 +52473,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f33v]",
-    "description": "Узкий растительный якорь (Травник: f33v) | Ботаника: f33v: Feverfew (Tanacetum parthenium)(3)",
+    "description": "Узкий растительный якорь (Травник: f33v) | Ботаника XV века: tanacetum | Линнеевские соответствия сохранены: f33v: Feverfew (Tanacetum parthenium)(3)",
     "total_occurrences": 7,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -51525,6 +52529,14 @@
     },
     "botanical_candidates": [
       "f33v: Feverfew (Tanacetum parthenium)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Tanacetum parthenium",
+        "medieval_latin": "tanacetum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.5.2.6": {
@@ -51532,7 +52544,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f44v]",
-    "description": "Узкий растительный якорь (Травник: f44v) | Ботаника: f44v: Celery (Apium graveolens)(3)",
+    "description": "Узкий растительный якорь (Травник: f44v) | Ботаника XV века: apium | Линнеевские соответствия сохранены: f44v: Celery (Apium graveolens)(3)",
     "total_occurrences": 7,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -51587,6 +52599,14 @@
     },
     "botanical_candidates": [
       "f44v: Celery (Apium graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Apium graveolens",
+        "medieval_latin": "apium",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.6.3.1": {
@@ -51594,7 +52614,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f40v]",
-    "description": "Узкий растительный якорь (Травник: f40v) | Ботаника: f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
+    "description": "Узкий растительный якорь (Травник: f40v) | Ботаника XV века: crocus | Линнеевские соответствия сохранены: f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
     "total_occurrences": 7,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -51651,6 +52671,14 @@
     },
     "botanical_candidates": [
       "f40v: Crocus, Giant Crocus (Crocus vernus)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Crocus vernus",
+        "medieval_latin": "crocus",
+        "notes": "Шафранный/шафрановый родовой термин",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.8.1.7": {
@@ -51711,7 +52739,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f35v]",
-    "description": "Узкий растительный якорь (Травник: f35v) | Ботаника: f35v: Black Currant (Ribes nigrum)(3)",
+    "description": "Узкий растительный якорь (Травник: f35v) | Ботаника XV века: ribes | Линнеевские соответствия сохранены: f35v: Black Currant (Ribes nigrum)(3)",
     "total_occurrences": 7,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -51768,6 +52796,14 @@
     },
     "botanical_candidates": [
       "f35v: Black Currant (Ribes nigrum)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Ribes nigrum",
+        "medieval_latin": "ribes",
+        "notes": "Смородина",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.9.2.3": {
@@ -51775,7 +52811,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f1v]",
-    "description": "Узкий растительный якорь (Травник: f1v) | Ботаника: f1v: Deadly Nightshade, Belladonna (Atropa belladonna)",
+    "description": "Узкий растительный якорь (Травник: f1v) | Ботаника XV века: solatrum mortale | Линнеевские соответствия сохранены: f1v: Deadly Nightshade, Belladonna (Atropa belladonna)",
     "total_occurrences": 7,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -51827,6 +52863,14 @@
     },
     "botanical_candidates": [
       "f1v: Deadly Nightshade, Belladonna (Atropa belladonna)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Atropa belladonna",
+        "medieval_latin": "solatrum mortale",
+        "notes": "Аптекарское название белладонны в итальянских травниках XV века",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.9.3.5": {
@@ -53821,7 +54865,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f2v, f57v]",
-    "description": "Узкий растительный якорь (Травник: f2v, f57v) | Ботаника: f2v: Nymphoides (Nymphoides aquatica)",
+    "description": "Узкий растительный якорь (Травник: f2v, f57v) | Ботаника XV века: nymphaea | Линнеевские соответствия сохранены: f2v: Nymphoides (Nymphoides aquatica)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -53876,6 +54920,14 @@
     },
     "botanical_candidates": [
       "f2v: Nymphoides (Nymphoides aquatica)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Nymphoides aquatica",
+        "medieval_latin": "nymphaea",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.5.3.5": {
@@ -53883,7 +54935,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f22v, f40v]",
-    "description": "Узкий растительный якорь (Травник: f22v, f40v) | Ботаника: f22v: Tulips (Tulipa gesneriana x suaveolens)(3); f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
+    "description": "Узкий растительный якорь (Травник: f22v, f40v) | Ботаника XV века: crocus | Линнеевские соответствия сохранены: f22v: Tulips (Tulipa gesneriana x suaveolens)(3); f40v: Crocus, Giant Crocus (Crocus vernus)(3)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -53939,6 +54991,14 @@
     "botanical_candidates": [
       "f22v: Tulips (Tulipa gesneriana x suaveolens)(3)",
       "f40v: Crocus, Giant Crocus (Crocus vernus)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Crocus vernus",
+        "medieval_latin": "crocus",
+        "notes": "Шафранный/шафрановый родовой термин",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.5.3.6": {
@@ -53946,7 +55006,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f50v, f58r]",
-    "description": "Узкий растительный якорь (Травник: f50v, f58r) | Ботаника: f50v: Stiff Gentain (Gentiana frigida)(3)",
+    "description": "Узкий растительный якорь (Травник: f50v, f58r) | Ботаника XV века: gentiana | Линнеевские соответствия сохранены: f50v: Stiff Gentain (Gentiana frigida)(3)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -53997,6 +55057,14 @@
     },
     "botanical_candidates": [
       "f50v: Stiff Gentain (Gentiana frigida)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Gentiana frigida",
+        "medieval_latin": "gentiana",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.5.3.8": {
@@ -54004,7 +55072,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f44r]",
-    "description": "Узкий растительный якорь (Травник: f44r) | Ботаника: f44r: Mandrake (Mandragora officinarum)(3)",
+    "description": "Узкий растительный якорь (Травник: f44r) | Ботаника XV века: mandragora | Линнеевские соответствия сохранены: f44r: Mandrake (Mandragora officinarum)(3)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -54059,6 +55127,14 @@
     },
     "botanical_candidates": [
       "f44r: Mandrake (Mandragora officinarum)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Mandragora officinarum",
+        "medieval_latin": "mandragora",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.6.1.2": {
@@ -54066,7 +55142,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f7v, f66r]",
-    "description": "Узкий растительный якорь (Травник: f7v, f66r) | Ботаника: f7v: Bog Myrtle (Myrica gale)",
+    "description": "Узкий растительный якорь (Травник: f7v, f66r) | Ботаника XV века: mirica | Линнеевские соответствия сохранены: f7v: Bog Myrtle (Myrica gale)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -54117,6 +55193,14 @@
     },
     "botanical_candidates": [
       "f7v: Bog Myrtle (Myrica gale)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Myrica gale",
+        "medieval_latin": "mirica",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.6.3.8": {
@@ -54347,7 +55431,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f28r, f35r, f40r]",
-    "description": "Узкий растительный якорь (Травник: f28r, f35r, f40r) | Ботаника: f28r: Birthwort, Smearwort, Pipevine (Aristolochia species)(3); f35r: Radicchio (Cichorium intybus)(3)",
+    "description": "Узкий растительный якорь (Травник: f28r, f35r, f40r) | Ботаника XV века: aristolochia; cichorea; acus muscata | Линнеевские соответствия сохранены: f28r: Birthwort, Smearwort, Pipevine (Aristolochia species)(3); f35r: Radicchio (Cichorium intybus)(3)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -54400,6 +55484,26 @@
       "f28r: Birthwort, Smearwort, Pipevine (Aristolochia species)(3)",
       "f35r: Radicchio (Cichorium intybus)(3)",
       "f40r: Stork’s Bill, Filaree (Erodium malacoides)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Aristolochia species",
+        "medieval_latin": "aristolochia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Cichorium intybus",
+        "medieval_latin": "cichorea",
+        "notes": "Цикорий",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Erodium malacoides",
+        "medieval_latin": "acus muscata",
+        "notes": "Аистник / журавельник",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.8.3.6": {
@@ -54458,7 +55562,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f8v, f57v, f66r]",
-    "description": "Узкий растительный якорь (Травник: f8v, f57v, f66r) | Ботаника: f8v: Comfrey (Symphytum officinale)",
+    "description": "Узкий растительный якорь (Травник: f8v, f57v, f66r) | Ботаника XV века: consolida maior | Линнеевские соответствия сохранены: f8v: Comfrey (Symphytum officinale)",
     "total_occurrences": 6,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -54514,6 +55618,14 @@
     },
     "botanical_candidates": [
       "f8v: Comfrey (Symphytum officinale)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "8.1.1.8": {
@@ -56599,7 +57711,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f41r, f48v]",
-    "description": "Узкий растительный якорь (Травник: f41r, f48v) | Ботаника: f41r: Wild Marjoram (Origanum vulgare)(3); f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
+    "description": "Узкий растительный якорь (Травник: f41r, f48v) | Ботаника XV века: origanum; ruta | Линнеевские соответствия сохранены: f41r: Wild Marjoram (Origanum vulgare)(3); f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -56650,6 +57762,20 @@
     "botanical_candidates": [
       "f41r: Wild Marjoram (Origanum vulgare)(3)",
       "f48v: Rue, Herb of Grace (Ruta graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Origanum vulgare",
+        "medieval_latin": "origanum",
+        "notes": "Душица",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Ruta graveolens",
+        "medieval_latin": "ruta",
+        "notes": "Рута",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.1.3.2": {
@@ -56710,7 +57836,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f37v, f66r]",
-    "description": "Узкий растительный якорь (Травник: f37v, f66r) | Ботаника: f37v: Tassel Flower (Emilia fosbergii)(3)",
+    "description": "Узкий растительный якорь (Травник: f37v, f66r) | Ботаника XV века: senecio | Линнеевские соответствия сохранены: f37v: Tassel Flower (Emilia fosbergii)(3)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -56757,6 +57883,14 @@
     },
     "botanical_candidates": [
       "f37v: Tassel Flower (Emilia fosbergii)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Emilia fosbergii",
+        "medieval_latin": "senecio",
+        "notes": "Родовое средневековое название крестовника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.3.1.3": {
@@ -56920,7 +58054,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f30r, f34v]",
-    "description": "Узкий растительный якорь (Травник: f30r, f34v) | Ботаника: f30r: Healall (Prunella vulgaris)(3); f34v: Honesty, Money plant (Lunaria annua)(93)",
+    "description": "Узкий растительный якорь (Травник: f30r, f34v) | Ботаника XV века: prunella; lunaria | Линнеевские соответствия сохранены: f30r: Healall (Prunella vulgaris)(3); f34v: Honesty, Money plant (Lunaria annua)(93)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -56971,6 +58105,20 @@
     "botanical_candidates": [
       "f30r: Healall (Prunella vulgaris)(3)",
       "f34v: Honesty, Money plant (Lunaria annua)(93)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Prunella vulgaris",
+        "medieval_latin": "prunella",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Lunaria annua",
+        "medieval_latin": "lunaria",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.6.2.4": {
@@ -57073,7 +58221,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f44v]",
-    "description": "Узкий растительный якорь (Травник: f44v) | Ботаника: f44v: Celery (Apium graveolens)(3)",
+    "description": "Узкий растительный якорь (Травник: f44v) | Ботаника XV века: apium | Линнеевские соответствия сохранены: f44v: Celery (Apium graveolens)(3)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -57117,6 +58265,14 @@
     },
     "botanical_candidates": [
       "f44v: Celery (Apium graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Apium graveolens",
+        "medieval_latin": "apium",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.9.3.4": {
@@ -57124,7 +58280,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f9r, f14r, f38v]",
-    "description": "Узкий растительный якорь (Травник: f9r, f14r, f38v) | Ботаника: f9r: Curly Dock (Rumex crispus); f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica)",
+    "description": "Узкий растительный якорь (Травник: f9r, f14r, f38v) | Ботаника XV века: lapathum; viperina | Линнеевские соответствия сохранены: f9r: Curly Dock (Rumex crispus); f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -57177,6 +58333,20 @@
       "f9r: Curly Dock (Rumex crispus)",
       "f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica)",
       "f38v: Purple Loosestrife (Lythrum salicaria)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Rumex crispus",
+        "medieval_latin": "lapathum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Scorzonera hispanica",
+        "medieval_latin": "viperina",
+        "notes": "Козелец в средневековой растительной терминологии",
+        "review_status": "pending_review"
+      }
     ]
   },
   "8.1.1.4": {
@@ -60375,7 +61545,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f11r]",
-    "description": "Узкий растительный якорь (Травник: f11r) | Ботаника: f11r: Rosemary (Rosmarinus officinalis)",
+    "description": "Узкий растительный якорь (Травник: f11r) | Ботаника XV века: rosmarinus | Линнеевские соответствия сохранены: f11r: Rosemary (Rosmarinus officinalis)",
     "total_occurrences": 4,
     "paragraph_starts": 1,
     "paragraph_ends": 0,
@@ -60419,6 +61589,14 @@
     },
     "botanical_candidates": [
       "f11r: Rosemary (Rosmarinus officinalis)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Rosmarinus officinalis",
+        "medieval_latin": "rosmarinus",
+        "notes": "Розмарин",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.1.2.2": {
@@ -60426,7 +61604,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f23r, f66r]",
-    "description": "Узкий растительный якорь (Травник: f23r, f66r) | Ботаника: f23r: Pasque flower (Pulsatilla vulgaris)(3)",
+    "description": "Узкий растительный якорь (Травник: f23r, f66r) | Ботаника XV века: pulsatilla | Линнеевские соответствия сохранены: f23r: Pasque flower (Pulsatilla vulgaris)(3)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -60472,6 +61650,14 @@
     },
     "botanical_candidates": [
       "f23r: Pasque flower (Pulsatilla vulgaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Pulsatilla vulgaris",
+        "medieval_latin": "pulsatilla",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.1.2.5": {
@@ -60520,7 +61706,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f8v]",
-    "description": "Узкий растительный якорь (Травник: f8v) | Ботаника: f8v: Comfrey (Symphytum officinale)",
+    "description": "Узкий растительный якорь (Травник: f8v) | Ботаника XV века: consolida maior | Линнеевские соответствия сохранены: f8v: Comfrey (Symphytum officinale)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -60561,6 +61747,14 @@
     },
     "botanical_candidates": [
       "f8v: Comfrey (Symphytum officinale)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Symphytum officinale",
+        "medieval_latin": "consolida maior",
+        "notes": "Классический фармацевтический термин для окопника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.1.3.3": {
@@ -60847,7 +62041,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f34r]",
-    "description": "Узкий растительный якорь (Травник: f34r) | Ботаника: f34r: Canadian Thistle (Cirsium arvense)(4)",
+    "description": "Узкий растительный якорь (Травник: f34r) | Ботаника XV века: carduus arvensis | Линнеевские соответствия сохранены: f34r: Canadian Thistle (Cirsium arvense)(4)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -60895,6 +62089,14 @@
     },
     "botanical_candidates": [
       "f34r: Canadian Thistle (Cirsium arvense)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Cirsium arvense",
+        "medieval_latin": "carduus arvensis",
+        "notes": "Бодяк полевой",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.5.3.7": {
@@ -60902,7 +62104,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f48v]",
-    "description": "Узкий растительный якорь (Травник: f48v) | Ботаника: f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
+    "description": "Узкий растительный якорь (Травник: f48v) | Ботаника XV века: ruta | Линнеевские соответствия сохранены: f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -60941,6 +62143,14 @@
     },
     "botanical_candidates": [
       "f48v: Rue, Herb of Grace (Ruta graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Ruta graveolens",
+        "medieval_latin": "ruta",
+        "notes": "Рута",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.6.2.8": {
@@ -60996,7 +62206,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f2r, f33v]",
-    "description": "Узкий растительный якорь (Травник: f2r, f33v) | Ботаника: f2r: Diffuse Knapweed (Centaurea diffusa); f33v: Feverfew (Tanacetum parthenium)(3)",
+    "description": "Узкий растительный якорь (Травник: f2r, f33v) | Ботаника XV века: centaurea; tanacetum | Линнеевские соответствия сохранены: f2r: Diffuse Knapweed (Centaurea diffusa); f33v: Feverfew (Tanacetum parthenium)(3)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -61042,6 +62252,20 @@
     "botanical_candidates": [
       "f2r: Diffuse Knapweed (Centaurea diffusa)",
       "f33v: Feverfew (Tanacetum parthenium)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Centaurea diffusa",
+        "medieval_latin": "centaurea",
+        "notes": "Золототысячник / василёк",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Tanacetum parthenium",
+        "medieval_latin": "tanacetum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.7.1.1": {
@@ -61049,7 +62273,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f11v]",
-    "description": "Узкий растительный якорь (Травник: f11v) | Ботаника: f11v: Turmeric (Curcuma longa)",
+    "description": "Узкий растительный якорь (Травник: f11v) | Ботаника XV века: curcuma | Линнеевские соответствия сохранены: f11v: Turmeric (Curcuma longa)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -61096,6 +62320,14 @@
     },
     "botanical_candidates": [
       "f11v: Turmeric (Curcuma longa)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Curcuma longa",
+        "medieval_latin": "curcuma",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.7.1.2": {
@@ -61103,7 +62335,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f48v]",
-    "description": "Узкий растительный якорь (Травник: f48v) | Ботаника: f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
+    "description": "Узкий растительный якорь (Травник: f48v) | Ботаника XV века: ruta | Линнеевские соответствия сохранены: f48v: Rue, Herb of Grace (Ruta graveolens)(3)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -61143,6 +62375,14 @@
     },
     "botanical_candidates": [
       "f48v: Rue, Herb of Grace (Ruta graveolens)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Ruta graveolens",
+        "medieval_latin": "ruta",
+        "notes": "Рута",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.7.1.3": {
@@ -61150,7 +62390,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f26v, f31r]",
-    "description": "Узкий растительный якорь (Травник: f26v, f31r) | Ботаника: f26v: Lentil (Lens culinaris)(3); f31r: Fleabane, Blue Fleabane (Erigeron acris)(3)",
+    "description": "Узкий растительный якорь (Травник: f26v, f31r) | Ботаника XV века: lens; erigeron | Линнеевские соответствия сохранены: f26v: Lentil (Lens culinaris)(3); f31r: Fleabane, Blue Fleabane (Erigeron acris)(3)",
     "total_occurrences": 4,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -61196,6 +62436,20 @@
     "botanical_candidates": [
       "f26v: Lentil (Lens culinaris)(3)",
       "f31r: Fleabane, Blue Fleabane (Erigeron acris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Lens culinaris",
+        "medieval_latin": "lens",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Erigeron acris",
+        "medieval_latin": "erigeron",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.7.3.4": {
@@ -65749,7 +67003,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f18r, f58v]",
-    "description": "Узкий растительный якорь (Травник: f18r, f58v) | Ботаника: f18r: Aster (Aster alpinus)(1)",
+    "description": "Узкий растительный якорь (Травник: f18r, f58v) | Ботаника XV века: aster | Линнеевские соответствия сохранены: f18r: Aster (Aster alpinus)(1)",
     "total_occurrences": 3,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -65789,6 +67043,14 @@
     },
     "botanical_candidates": [
       "f18r: Aster (Aster alpinus)(1)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Aster alpinus",
+        "medieval_latin": "aster",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.3.2.1": {
@@ -65916,7 +67178,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f27r, f58r]",
-    "description": "Узкий растительный якорь (Травник: f27r, f58r; банки: f101v.1,@Lf:sairaly) | Ботаника: f27r: Spinach (Spinacia oleracea)(3)",
+    "description": "Узкий растительный якорь (Травник: f27r, f58r; банки: f101v.1,@Lf:sairaly) | Ботаника XV века: spinacia | Линнеевские соответствия сохранены: f27r: Spinach (Spinacia oleracea)(3)",
     "total_occurrences": 3,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -65958,6 +67220,14 @@
     },
     "botanical_candidates": [
       "f27r: Spinach (Spinacia oleracea)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Spinacia oleracea",
+        "medieval_latin": "spinacia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.5.2.8": {
@@ -66200,7 +67470,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f1r]",
-    "description": "Узкий растительный якорь (Травник: f1r) | Ботаника: f1r: Cloves (Syzygium aromaticum)",
+    "description": "Узкий растительный якорь (Травник: f1r) | Ботаника XV века: gariofili | Линнеевские соответствия сохранены: f1r: Cloves (Syzygium aromaticum)",
     "total_occurrences": 3,
     "paragraph_starts": 1,
     "paragraph_ends": 0,
@@ -66237,6 +67507,14 @@
     },
     "botanical_candidates": [
       "f1r: Cloves (Syzygium aromaticum)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Syzygium aromaticum",
+        "medieval_latin": "gariofili",
+        "notes": "Аптекарское название гвоздики",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.8.3.5": {
@@ -66244,7 +67522,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f58v]",
-    "description": "Узкий растительный якорь (Травник: f58v; банки: f99r.39,@Lf:sory, f99v.17,@Lf:sary) | Ботаника: f99v: Venus Fly Trap (Dionaea muscipula)(4)",
+    "description": "Узкий растительный якорь (Травник: f58v; банки: f99r.39,@Lf:sory, f99v.17,@Lf:sary) | Ботаника XV века: parietaria | Линнеевские соответствия сохранены: f99v: Venus Fly Trap (Dionaea muscipula)(4)",
     "total_occurrences": 3,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -66281,6 +67559,14 @@
     },
     "botanical_candidates": [
       "f99v: Venus Fly Trap (Dionaea muscipula)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Dionaea muscipula",
+        "medieval_latin": "parietaria",
+        "notes": "Исторический омофонический сдвиг чревастника",
+        "review_status": "pending_review"
+      }
     ]
   },
   "7.8.3.7": {
@@ -66288,7 +67574,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f13r, f47v]",
-    "description": "Узкий растительный якорь (Травник: f13r, f47v) | Ботаника: f13r: Banana (Musa acuminata)(3); f47v: Lungwort (Pulmonaria officinalis)(3)",
+    "description": "Узкий растительный якорь (Травник: f13r, f47v) | Ботаника XV века: plantago major; pulmonaria | Линнеевские соответствия сохранены: f13r: Banana (Musa acuminata)(3); f47v: Lungwort (Pulmonaria officinalis)(3)",
     "total_occurrences": 3,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -66328,6 +67614,20 @@
     "botanical_candidates": [
       "f13r: Banana (Musa acuminata)(3)",
       "f47v: Lungwort (Pulmonaria officinalis)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Musa acuminata",
+        "medieval_latin": "plantago major",
+        "notes": "Исторический сдвиг банановидного якоря",
+        "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Pulmonaria officinalis",
+        "medieval_latin": "pulmonaria",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.9.2.2": {
@@ -71343,7 +72643,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f26v]",
-    "description": "Узкий растительный якорь (Травник: f26v) | Ботаника: f26v: Lentil (Lens culinaris)(3)",
+    "description": "Узкий растительный якорь (Травник: f26v) | Ботаника XV века: lens | Линнеевские соответствия сохранены: f26v: Lentil (Lens culinaris)(3)",
     "total_occurrences": 2,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -71376,6 +72676,14 @@
     },
     "botanical_candidates": [
       "f26v: Lentil (Lens culinaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Lens culinaris",
+        "medieval_latin": "lens",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.8.1.6": {
@@ -71521,7 +72829,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f39v]",
-    "description": "Узкий растительный якорь (Травник: f39v) | Ботаника: f39v: French Marigold, Striped Marigold (Tagetes patula)(4)",
+    "description": "Узкий растительный якорь (Травник: f39v) | Ботаника XV века: calendula | Линнеевские соответствия сохранены: f39v: French Marigold, Striped Marigold (Tagetes patula)(4)",
     "total_occurrences": 2,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -71555,6 +72863,14 @@
     },
     "botanical_candidates": [
       "f39v: French Marigold, Striped Marigold (Tagetes patula)(4)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Tagetes patula",
+        "medieval_latin": "calendula",
+        "notes": "Средневековое аптекарское соответствие для ноготкообразного растения",
+        "review_status": "pending_review"
+      }
     ]
   },
   "8.1.1.5": {
@@ -77622,7 +78938,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f32r]",
-    "description": "Узкий растительный якорь (Травник: f32r) | Ботаника: f32r: Speedwell, Veronica (Veronica triphyllos)(3)",
+    "description": "Узкий растительный якорь (Травник: f32r) | Ботаника XV века: veronica | Линнеевские соответствия сохранены: f32r: Speedwell, Veronica (Veronica triphyllos)(3)",
     "total_occurrences": 1,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -77647,6 +78963,14 @@
     "right_neighbors": {},
     "botanical_candidates": [
       "f32r: Speedwell, Veronica (Veronica triphyllos)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Veronica triphyllos",
+        "medieval_latin": "veronica",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.3.2.2": {
@@ -77654,7 +78978,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f34v]",
-    "description": "Узкий растительный якорь (Травник: f34v) | Ботаника: f34v: Honesty, Money plant (Lunaria annua)(93)",
+    "description": "Узкий растительный якорь (Травник: f34v) | Ботаника XV века: lunaria | Линнеевские соответствия сохранены: f34v: Honesty, Money plant (Lunaria annua)(93)",
     "total_occurrences": 1,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -77681,6 +79005,14 @@
     },
     "botanical_candidates": [
       "f34v: Honesty, Money plant (Lunaria annua)(93)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Lunaria annua",
+        "medieval_latin": "lunaria",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.3.2.4": {
@@ -77688,7 +79020,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f42v]",
-    "description": "Узкий растительный якорь (Травник: f42v) | Ботаника: f42v: European Columbine, Culverwort (Aquilegia vulgaris)(3)",
+    "description": "Узкий растительный якорь (Травник: f42v) | Ботаника XV века: aquilegia | Линнеевские соответствия сохранены: f42v: European Columbine, Culverwort (Aquilegia vulgaris)(3)",
     "total_occurrences": 1,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -77715,6 +79047,14 @@
     },
     "botanical_candidates": [
       "f42v: European Columbine, Culverwort (Aquilegia vulgaris)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Aquilegia vulgaris",
+        "medieval_latin": "aquilegia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.4.1.6": {
@@ -77981,7 +79321,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f27v]",
-    "description": "Узкий растительный якорь (Травник: f27v) | Ботаника: f27v: Dianthus (Dianthus superbus)(3)",
+    "description": "Узкий растительный якорь (Травник: f27v) | Ботаника XV века: dianthus | Линнеевские соответствия сохранены: f27v: Dianthus (Dianthus superbus)(3)",
     "total_occurrences": 1,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -78008,6 +79348,14 @@
     },
     "botanical_candidates": [
       "f27v: Dianthus (Dianthus superbus)(3)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Dianthus superbus",
+        "medieval_latin": "dianthus",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "7.7.2.8": {
