@@ -1,6 +1,7 @@
 import json
 import re
 from pathlib import Path
+from medieval_botany import resolve_medieval_botany
 
 # Точные латинские эквиваленты для прямых структурных якорей верхнего уровня
 EXACT_LATIN = {
@@ -170,13 +171,6 @@ MELOTHESIA_LATIN = {
     "Pisces": "dolorem pedum",
 }
 
-HISTORICAL_BOTANY_OVERRIDES = {
-    "Musa acuminata": "Plantago major",
-    "Tagetes patula": "Calendula officinalis",
-    "Dionaea muscipula": "Parietaria officinalis",
-    "Emilia fosbergii": "Senecio vulgaris",
-}
-
 def clean_ponzi_phrase(raw: str) -> str:
     if not raw:
         return ""
@@ -195,7 +189,15 @@ def token_to_latin(addr: str, entry: dict) -> str:
         m = re.search(r"\(([A-Z][a-z]+ [a-z]+)\)", bot_list[0])
         if m:
             species = m.group(1)
-            return HISTORICAL_BOTANY_OVERRIDES.get(species, species)
+            medieval = entry.get("botanical_medieval", [])
+            for item in medieval:
+                if item.get("linnaean") == species:
+                    return item["medieval_latin"]
+            if medieval and isinstance(medieval[0], dict):
+                return medieval[0]["medieval_latin"]
+            resolved = resolve_medieval_botany(species)
+            if resolved:
+                return resolved["medieval_latin"]
 
     # 2. Прямые подтверждённые якоря верхнего уровня
     if addr in EXACT_LATIN:
@@ -249,9 +251,9 @@ def main():
 
     key_folios = {
         "f1r": "I. Пролог компендиума (f1r)",
-        "f1v": "II. Травник: Atropa belladonna — Белладонна (f1v)",
-        "f39v": "II. Травник: Crocus / Calendula — Шафран и Ноготки (f39v)",
-        "f48r": "II. Травник: Hyoscyamus niger — Белена чёрная (f48r)",
+        "f1v": "II. Травник: solatrum mortale — Белладонна (f1v)",
+        "f39v": "II. Травник: crocus / calendula — Шафран и Ноготки (f39v)",
+        "f48r": "II. Травник: iusquiamus — Белена чёрная (f48r)",
         "f70v2": "III. Зодиак и Мелотезия: Pisces / Aries — Рыбы и Овен (f70v2)",
         "f78r": "IV. Бальнеология: De Balneis — Лечебные ванны (f78r)",
         "f86v4": "V. Карта 9 розеток: Круговые реестры вольвеллы (f86v4)",

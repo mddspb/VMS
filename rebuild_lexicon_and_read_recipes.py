@@ -117,7 +117,13 @@ def main():
             for t in rec["tokens"]:
                 entry = lexicon.get(t["addr"], {})
                 bot = entry.get("botanical_candidates", [])
-                b_hint = f" ~ {bot[0].split(': ')[1].split(' (')[0]}" if bot else ""
+                medieval = entry.get("botanical_medieval", [])
+                if medieval:
+                    b_hint = f" ~ {medieval[0]['medieval_latin']} ({medieval[0]['linnaean']})"
+                elif bot:
+                    b_hint = f" ~ {bot[0].split(': ')[1].split(' (')[0]}"
+                else:
+                    b_hint = ""
                 parts.append(f"{t['eva']} [{t['addr']} | {t['gloss']}{b_hint}]")
             print("  " + "  ->  ".join(parts))
 
