@@ -85,6 +85,8 @@ def test_genus_updates_apply():
         "Taraxacum officinale": "dens leonis",
         "Veronica triphyllos": "betonica",
         "Pedicularis flammea": "crista galli",
+        "Leucanthemum vulgare": "buphthalmum",
+        "Lythrum salicaria": "lysimachia",
     }
     for species, medieval_latin in expected.items():
         resolved = resolve_medieval_botany(species)
