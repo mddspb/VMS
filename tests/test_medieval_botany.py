@@ -1,6 +1,9 @@
+import re
+
 from medieval_botany import (
     BOTANY_BY_FOLIO,
     MEDIEVAL_BOTANY,
+    extract_linnaean_names,
     resolve_medieval_botany,
 )
 
@@ -55,7 +58,54 @@ def test_unknown_name_uses_genus_fallback():
 
 
 def test_reviewer_mapping_is_nonempty():
-    assert len(MEDIEVAL_BOTANY) >= 32
+    expected = {
+        "Linnaea borealis": "serpyllum",
+        "Zantedeschia species": "arum",
+        "Telfairia pedata": "cucurbita",
+        "Pueraria lobata": "bryonia",
+        "Actaea rubra": "christophoriana",
+        "Conyza bonariensis": "conyza",
+        "Cycas revoluta": "palma",
+        "Perovskia atriplicifolia": "salvia",
+        "Anthyrium filix femina": "filix",
+        "Equesetum arvense": "cauda equina",
+    }
+    for species, medieval_latin in expected.items():
+        resolved = resolve_medieval_botany(species)
+        assert resolved is not None
+        assert resolved["medieval_latin"] == medieval_latin
+    assert len(MEDIEVAL_BOTANY) >= 42
+
+
+def test_genus_updates_apply():
+    expected = {
+        "Alchemilla vulgaris": "pes leonis",
+        "Aquilegia vulgaris": "aquilina",
+        "Prunella vulgaris": "consolida minor",
+        "Taraxacum officinale": "dens leonis",
+        "Veronica triphyllos": "betonica",
+        "Pedicularis flammea": "crista galli",
+    }
+    for species, medieval_latin in expected.items():
+        resolved = resolve_medieval_botany(species)
+        assert resolved is not None
+        assert resolved["medieval_latin"] == medieval_latin
+
+
+def test_botanical_labels_have_no_trailing_numeric_annotations():
+    assert all(
+        not re.search(r"\(\d+(?:,\d+)*\)", value)
+        for value in BOTANY_BY_FOLIO.values()
+    )
+
+
+def test_extract_linnaean_names_handles_multitoken_names():
+    assert extract_linnaean_names("Lady Fern (Anthyrium filix femina)") == [
+        "Anthyrium filix femina"
+    ]
+    assert extract_linnaean_names("Crocus (Crocus sativus v. Aquila)") == [
+        "Crocus sativus v. Aquila"
+    ]
 
 
 def test_folio_botany_index_is_canonical():
@@ -83,3 +133,15 @@ def test_full_latin_export_prefers_medieval_name():
     }
 
     assert token_to_latin("7.3.3.6", entry) == "solatrum mortale"
+
+
+def test_full_latin_export_matches_multitoken_species():
+    from export_latin_text import token_to_latin
+
+    species = "Anthyrium filix femina"
+    entry = {
+        "botanical_candidates": [f"f52v: Fern ({species})"],
+        "botanical_medieval": [resolve_medieval_botany(species)],
+    }
+
+    assert token_to_latin("7.1.1.1", entry) == "filix"

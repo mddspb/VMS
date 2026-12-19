@@ -2,7 +2,11 @@ import json
 import re
 from collections import Counter, defaultdict
 from pathlib import Path
-from medieval_botany import BOTANY_BY_FOLIO, resolve_medieval_botany
+from medieval_botany import (
+    BOTANY_BY_FOLIO,
+    extract_linnaean_names,
+    resolve_medieval_botany,
+)
 
 def main():
     out_dir = Path("docs") if Path("docs").exists() else Path(".")
@@ -31,7 +35,7 @@ def main():
             botanical_entries = []
             seen_species = set()
             for candidate in uniq:
-                for species in re.findall(r"\(([A-Z][a-z]+ [a-z]+)\)", candidate):
+                for species in extract_linnaean_names(candidate):
                     if species in seen_species:
                         continue
                     seen_species.add(species)

@@ -1,7 +1,7 @@
 import json
 import re
 from pathlib import Path
-from medieval_botany import resolve_medieval_botany
+from medieval_botany import extract_linnaean_names, resolve_medieval_botany
 
 # Точные латинские эквиваленты для прямых структурных якорей верхнего уровня
 EXACT_LATIN = {
@@ -186,9 +186,9 @@ def token_to_latin(addr: str, entry: dict) -> str:
     # 1. Растения и минералы (R1 = 7) всегда имеют высший приоритет по визуальным якорям
     bot_list = entry.get("botanical_candidates", [])
     if bot_list:
-        m = re.search(r"\(([A-Z][a-z]+ [a-z]+)\)", bot_list[0])
-        if m:
-            species = m.group(1)
+        species_names = extract_linnaean_names(bot_list[0])
+        if species_names:
+            species = species_names[0]
             medieval = entry.get("botanical_medieval", [])
             for item in medieval:
                 if item.get("linnaean") == species:
