@@ -337,7 +337,7 @@
   *EVA:* `saiin chey shs olshedy qokeey okeeody qoedy ol shedy`
 * **`<f103r.8,+P0>` [PARA]**: **Et cessabit dolor lac caprinum donec aquam rosaceam consolida maior mortarium collige herbam superpone emplastrum donec alembicum herbam et sanabitur vas vitreum consolida maior**  
   *EVA:* `daroal okey chedy okey rain okechy qoisal qotar adchey ofeeo lt dy olkechdy lo`
-* **`<f103r.9,+P0>`**: **aquam rosaceam et per lac caprinum et herbam et herbam ollam rudem vel acetum forte valet mirabiliter vas vitreum**  
+* **`<f103r.9,+P0>`**: **aquam rosaceam et per lac caprinum et bryonia et herbam ollam rudem vel acetum forte valet mirabiliter vas vitreum**  
   *EVA:* `oteeos ar cheal okeey shey lkaiin shey lkeor otaiin shedy otey dy okeedaram`
 * **`<f103r.10,+P0>`**: **et fiat unguentum in olla rudi lac caprinum mortarium vel ollam rudem et per oleum olivarum donec ollam rudem pisum donec**  
   *EVA:* `daiin ol oain okeol chol okam chety shedy otaiin shedy teolshy oteedy sor ain`
@@ -421,7 +421,7 @@
   *EVA:* `saiin ychear olsheey chetain chedy qokain okain al chan okalchey lkeeey`
 * **`<f111v.23,+P0>`**: **exprime succum et coque lento igne vel dictamnus ceram albam coque lento igne cum et fiat unguentum gariofili**  
   *EVA:* `qokaiin sheckhy qokar chalkain chckhedy lcheol okaiin qokain cheol daiin lam`
-* **`<f111v.24,+P0>`**: **cum instilla mortarium donec herbam et vel instilla vel instilla cum**  
+* **`<f111v.24,+P0>`**: **cum instilla mortarium donec bryonia et vel instilla vel instilla cum**  
   *EVA:* `cheodain qokar otain chedy lkain chey shckhy qokl chedy qokar chctham`
 * **`<f111v.25,+P0>` [EOT]**: **Nota: carduus arvensis vel per.**  
   *EVA:* `tair alchedar shykaiin chd`

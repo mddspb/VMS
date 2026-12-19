@@ -2210,9 +2210,9 @@
   EVA : qokchy daiin sor ytal
   MAP : qokchy[3.6.2.1:pista] daiin[5.4.2.8:et sanabitur] sor[7.3.2.3:pisum] ytal[6.2.3.3:sub signo Cancri]
 <f22v.11,+P0>
-  LAT : herbam ollam rudem valet mirabiliter
+  LAT : bryonia ollam rudem valet mirabiliter
   EVA : sokaiin oty dy
-  MAP : sokaiin[7.1.1.4:herbam] oty[2.7.2.1:ollam rudem] dy[5.1.1.5:valet mirabiliter]
+  MAP : sokaiin[7.1.1.4:bryonia] oty[2.7.2.1:ollam rudem] dy[5.1.1.5:valet mirabiliter]
 <f22v.12,+P0>
   LAT : morbum caducum et sanabitur cum
   EVA : ychky daiin cthy
@@ -2230,9 +2230,9 @@
   EVA : sho cthy chocthy qokchy dory
   MAP : sho[1.6.1.1:per] cthy[1.3.1.8:cum] chocthy[1.8.3.3:et] qokchy[3.6.3.4:ablue] dory[5.3.3.1:et cessabit dolor]
 <f22v.16,+Pc> [EOT]
-  LAT : herbam et fiat unguentum.
+  LAT : crocus et fiat unguentum.
   EVA : saiinchy daldalol
-  MAP : saiinchy[7.5.3.5:herbam] daldalol[5.7.3.7:et fiat unguentum]
+  MAP : saiinchy[7.5.3.5:crocus] daldalol[5.7.3.7:et fiat unguentum]
 
 ==================== FOLIO f23r ====================
 <f23r.1,@P0> [PARA]
@@ -2434,9 +2434,9 @@
   EVA : oeor oraiin tchar oro
   MAP : oeor[2.6.2.4:axungiam porcinam] oraiin[2.8.1.2:acetum forte] tchar[1.4.3.7:cum] oro[2.9.2.5:mortarium]
 <f24v.6,+P0> [PARA]
-  LAT : Clavis: per herbam
+  LAT : Clavis: per bryonia
   EVA : tochol chor arsa
-  MAP : tochol[8.6.3.2:Clavis:] chor[1.8.3.7:per] arsa[7.1.1.4:herbam]
+  MAP : tochol[8.6.3.2:Clavis:] chor[1.8.3.7:per] arsa[7.1.1.4:bryonia]
 <f24v.7,+P0>
   LAT : sub signo Libra valet mirabiliter et sanabitur mortarium
   EVA : ycheol daid dar olom
@@ -2560,17 +2560,17 @@
   EVA : saiin shedy eedy eedy chydaiin cthedyqokeedy qokedy cthey
   MAP : saiin[7.5.3.3:salvia] shedy[1.1.1.7:per] eedy[1.5.3.6:Contra morbum] eedy[1.7.1.1:Item ad idem] chydaiin[1.9.1.2:donec] cthedyqokeedy[1.6.1.7:et] qokedy[3.4.1.4:misce simul] cthey[1.3.3.8:et]
 <f26r.6,+P0> [EOT]
-  LAT : prunella distempera.
+  LAT : consolida minor distempera.
   EVA : rchedy qokedy
-  MAP : rchedy[7.7.2.1:prunella] qokedy[3.3.2.4:distempera]
+  MAP : rchedy[7.7.2.1:consolida minor] qokedy[3.3.2.4:distempera]
 <f26r.7,+P0> [PARA]
   LAT : Contra pulveriza valet mirabiliter donec puncto lune carduus et valet mirabiliter pisum
   EVA : pcho qokedy dar sheo ypchseds saiinsha chedyfchy dalchedy sar
   MAP : pcho[1.5.2.7:Contra] qokedy[3.6.3.5:pulveriza] dar[5.1.1.5:valet mirabiliter] sheo[1.7.1.4:donec] ypchseds[6.2.3.5:puncto lune] saiinsha[7.6.3.4:carduus] chedyfchy[1.8.3.3:et] dalchedy[5.5.3.3:valet mirabiliter] sar[7.3.2.3:pisum]
 <f26r.8,+P0>
-  LAT : et fiat unguentum vel pulveriza pone in sole prunella exprime succum bibe mane et sero
+  LAT : et fiat unguentum vel pulveriza pone in sole consolida minor exprime succum bibe mane et sero
   EVA : daiin shedy qokeedy qoteedar sokolytedy qokeedy qokedy
-  MAP : daiin[5.2.2.2:et fiat unguentum] shedy[1.9.1.4:vel] qokeedy[3.6.3.5:pulveriza] qoteedar[3.4.2.7:pone in sole] sokolytedy[7.9.1.3:prunella] qokeedy[3.6.2.2:exprime succum] qokedy[3.7.2.5:bibe mane et sero]
+  MAP : daiin[5.2.2.2:et fiat unguentum] shedy[1.9.1.4:vel] qokeedy[3.6.3.5:pulveriza] qoteedar[3.4.2.7:pone in sole] sokolytedy[7.9.1.3:consolida minor] qokeedy[3.6.2.2:exprime succum] qokedy[3.7.2.5:bibe mane et sero]
 <f26r.9,+P0>
   LAT : cum et fiat unguentum patellam ferream per et oleum olivarum et
   EVA : tcheoshy dchdy okedy chckhy chy okeedy cheky
@@ -2892,25 +2892,25 @@
   EVA : choko qokochy deeey dkeeor cheoldain chory
   MAP : choko[1.6.1.1:per] qokochy[3.4.3.6:dessicca in umbra] deeey[5.3.1.3:probatum est] dkeeor[5.9.1.6:et sanabitur] cheoldain[1.6.3.4:et] chory[1.7.2.3:cum]
 <f30r.6,+P0>
-  LAT : et fiat unguentum per cum cataputia maior prunella et liberabitur a morbo per et cessabit dolor
+  LAT : et fiat unguentum per cum cataputia maior consolida minor et liberabitur a morbo per et cessabit dolor
   EVA : dchorol sho chor cho ro raiin dor chseeor dy
-  MAP : dchorol[5.4.3.7:et fiat unguentum] sho[1.6.1.1:per] chor[1.7.3.4:cum] cho[1.8.1.7:cum] ro[7.6.1.4:cataputia maior] raiin[7.3.2.6:prunella] dor[5.2.1.8:et liberabitur a morbo] chseeor[1.8.3.7:per] dy[5.4.2.6:et cessabit dolor]
+  MAP : dchorol[5.4.3.7:et fiat unguentum] sho[1.6.1.1:per] chor[1.7.3.4:cum] cho[1.8.1.7:cum] ro[7.6.1.4:cataputia maior] raiin[7.3.2.6:consolida minor] dor[5.2.1.8:et liberabitur a morbo] chseeor[1.8.3.7:per] dy[5.4.2.6:et cessabit dolor]
 <f30r.7,+P0> [EOT]
   LAT : pulveriza donec Contra morbum.
   EVA : qor chain cthorchy
   MAP : qor[3.9.1.2:pulveriza] chain[1.9.1.2:donec] cthorchy[1.5.3.6:Contra morbum]
 <f30r.8,+P0> [PARA]
-  LAT : Lac caprinum in vase vitreo cum donec per oleum olivarum per prunella
+  LAT : Lac caprinum in vase vitreo cum donec per oleum olivarum per consolida minor
   EVA : opchol ol chesey scheo chey okeald cheo rchey
-  MAP : opchol[2.7.1.3:lac caprinum] ol[2.1.1.5:in vase vitreo] chesey[1.6.2.5:cum] scheo[1.7.1.4:donec] chey[1.8.2.3:per] okeald[2.2.3.1:oleum olivarum] cheo[1.7.2.4:per] rchey[7.6.3.5:prunella]
+  MAP : opchol[2.7.1.3:lac caprinum] ol[2.1.1.5:in vase vitreo] chesey[1.6.2.5:cum] scheo[1.7.1.4:donec] chey[1.8.2.3:per] okeald[2.2.3.1:oleum olivarum] cheo[1.7.2.4:per] rchey[7.6.3.5:consolida minor]
 <f30r.9,+P0>
   LAT : et liberabitur a morbo collige herbam donec cum per et
   EVA : dchey qochar chol keeaiin chctheychor cheky
   MAP : dchey[5.2.2.1:et liberabitur a morbo] qochar[3.1.1.2:collige herbam] chol[1.8.3.8:donec] keeaiin[1.5.1.5:cum] chctheychor[1.2.2.1:per] cheky[1.7.3.8:et]
 <f30r.10,+P0>
-  LAT : donec et liberabitur a morbo per misce simul prunella
+  LAT : donec et liberabitur a morbo per misce simul consolida minor
   EVA : chokchaiin dchor chkchean qot rchody
-  MAP : chokchaiin[1.9.2.5:donec] dchor[5.2.1.5:et liberabitur a morbo] chkchean[1.2.1.6:per] qot[3.8.1.8:misce simul] rchody[7.5.2.3:prunella]
+  MAP : chokchaiin[1.9.2.5:donec] dchor[5.2.1.5:et liberabitur a morbo] chkchean[1.2.1.6:per] qot[3.8.1.8:misce simul] rchody[7.5.2.3:consolida minor]
 <f30r.11,+P0>
   LAT : unge locum dolentem donec et vel in olla rudi et sanabitur
   EVA : qotchor cheor chey cheor chey or daiin
@@ -3144,9 +3144,9 @@
   EVA : qokchy qotol doiir ol
   MAP : qokchy[3.3.2.3:ablue] qotol[3.6.1.3:unge locum dolentem] doiir[5.3.2.3:et sanabitur] ol[2.1.1.5:in vase vitreo]
 <f32r.16,+P0>
-  LAT : alembicum per veronica
+  LAT : alembicum per betonica
   EVA : otchol chey soty
-  MAP : otchol[2.4.1.8:alembicum] chey[1.8.2.3:per] soty[7.3.1.8:veronica]
+  MAP : otchol[2.4.1.8:alembicum] chey[1.8.2.3:per] soty[7.3.1.8:betonica]
 <f32r.17,+P0>
   LAT : et et sanabitur
   EVA : chokeol dchoty
@@ -3378,9 +3378,9 @@
   EVA : ysheos otar ar choraiin cheky olchdaiin or oldar chdar okam
   MAP : ysheos[6.3.1.7:puncto lune] otar[2.4.1.7:acetum forte] ar[1.7.1.7:et] choraiin[1.9.2.5:donec] cheky[1.6.2.5:cum] olchdaiin[2.3.1.2:vas vitreum] or[2.9.1.2:in olla rudi] oldar[2.5.1.5:patellam ferream] chdar[1.9.3.1:per] okam[2.3.2.7:vas vitreum]
 <f34v.9,+P0>
-  LAT : prunella vel ablue vel cum vel pulveriza cum vel donec trementinam
+  LAT : consolida minor vel ablue vel cum vel pulveriza cum vel donec trementinam
   EVA : lsheody cphy qokeey keedy kchdy chedy qokedy chdy kal shs oldaiin
-  MAP : lsheody[7.5.2.3:prunella] cphy[1.6.1.3:vel] qokeey[3.6.3.4:ablue] keedy[1.1.3.6:vel] kchdy[1.3.1.1:cum] chedy[1.8.2.4:vel] qokedy[3.6.3.5:pulveriza] chdy[1.9.1.5:cum] kal[1.2.1.5:vel] shs[1.8.2.6:donec] oldaiin[2.5.1.8:trementinam]
+  MAP : lsheody[7.5.2.3:consolida minor] cphy[1.6.1.3:vel] qokeey[3.6.3.4:ablue] keedy[1.1.3.6:vel] kchdy[1.3.1.1:cum] chedy[1.8.2.4:vel] qokedy[3.6.3.5:pulveriza] chdy[1.9.1.5:cum] kal[1.2.1.5:vel] shs[1.8.2.6:donec] oldaiin[2.5.1.8:trementinam]
 <f34v.10,+P0>
   LAT : probatum est vel per Recipe vas vitreum et vel donec per alembicum pannum lineum aquam rosaceam
   EVA : daiin chdy tedy kchdy okeedy checkhy chdy kain chear or okedy okam
@@ -4066,9 +4066,9 @@
   EVA : qokchey qody or aiiin kaiin ckhysheod faimy
   MAP : qokchey[3.6.3.4:ablue] qody[3.2.2.3:pone in sole] or[2.7.3.7:per alembicum] aiiin[1.8.1.2:et] kaiin[1.5.1.5:cum] ckhysheod[1.1.3.6:vel] faimy[1.5.3.8:Item ad idem]
 <f40v.16,+P0>
-  LAT : cum vel solatrum mortale et alembicum unge locum dolentem cum herbam instilla
+  LAT : cum vel solatrum mortale et alembicum unge locum dolentem cum crocus instilla
   EVA : shol kedy lor ar okar qoky kedy ryteey qokam
-  MAP : shol[1.9.2.3:cum] kedy[1.1.1.6:vel] lor[7.3.3.6:solatrum mortale] ar[1.7.1.7:et] okar[2.6.1.5:alembicum] qoky[3.4.1.3:unge locum dolentem] kedy[1.3.1.1:cum] ryteey[7.5.3.5:herbam] qokam[3.6.2.8:instilla]
+  MAP : shol[1.9.2.3:cum] kedy[1.1.1.6:vel] lor[7.3.3.6:solatrum mortale] ar[1.7.1.7:et] okar[2.6.1.5:alembicum] qoky[3.4.1.3:unge locum dolentem] kedy[1.3.1.1:cum] ryteey[7.5.3.5:crocus] qokam[3.6.2.8:instilla]
 <f40v.17,+P0>
   LAT : Clavis: Accipe coque lento igne lac caprinum unge locum dolentem et pannum lineum
   EVA : tochey qokeedy qokaiin okeos qokarokees ar oky
@@ -4274,9 +4274,9 @@
   EVA : qotchy chkchy sar chy kol dg
   MAP : qotchy[3.6.1.6:superpone emplastrum] chkchy[1.4.1.3:vel] sar[7.6.3.4:carduus] chy[1.9.1.3:et] kol[1.5.1.3:donec] dg[5.1.1.5:valet mirabiliter]
 <f42v.5,+P0>
-  LAT : donec per et aquilegia vel
+  LAT : donec per et aquilina vel
   EVA : chokeeo chey chetans aryokol chetaiin
-  MAP : chokeeo[1.7.1.4:donec] chey[1.8.2.3:per] chetans[1.1.1.1:et] aryokol[7.3.2.4:aquilegia] chetaiin[1.7.2.7:vel]
+  MAP : chokeeo[1.7.1.4:donec] chey[1.8.2.3:per] chetans[1.1.1.1:et] aryokol[7.3.2.4:aquilina] chetaiin[1.7.2.7:vel]
 <f42v.6,+P0>
   LAT : pannum lineum et donec cum vel
   EVA : okeokear cheot charsysaiin cthar am
@@ -4286,9 +4286,9 @@
   EVA : chok sheo key keeeyd chekeesshy
   MAP : chok[1.7.2.3:cum] sheo[1.8.1.7:cum] key[1.4.2.6:vel] keeeyd[1.2.3.1:vel] chekeesshy[1.9.1.3:et]
 <f42v.8,+P0> [EOT]
-  LAT : aquilegia centaurea.
+  LAT : aquilina centaurea.
   EVA : sodal saiin
-  MAP : sodal[7.7.2.4:aquilegia] saiin[7.4.2.8:centaurea]
+  MAP : sodal[7.7.2.4:aquilina] saiin[7.4.2.8:centaurea]
 <f42v.9,+P0> [PARA]
   LAT : De virtute: et donec per bibe mane et sero cum lactucella
   EVA : posheor sho char chekchey qokodsho cpheo rchy
@@ -4696,9 +4696,9 @@
   EVA : otchealkar sholkshy qokar cheol okal dam chdam qokam
   MAP : otchealkar[2.4.1.7:acetum forte] sholkshy[1.8.3.3:et] qokar[3.6.2.8:instilla] cheol[1.6.3.2:cum] okal[2.3.1.8:mel despumatum] dam[5.2.3.3:et liberabitur a morbo] chdam[1.2.1.7:cum] qokam[3.5.3.5:bibe mane et sero]
 <f46r.15,+P0> [EOT]
-  LAT : gargariza cum prunella.
+  LAT : gargariza cum consolida minor.
   EVA : qokar shol kal alkeody
-  MAP : qokar[3.6.1.5:gargariza] shol[1.9.2.3:cum] kal[1.1.1.2:cum] alkeody[7.9.1.3:prunella]
+  MAP : qokar[3.6.1.5:gargariza] shol[1.9.2.3:cum] kal[1.1.1.2:cum] alkeody[7.9.1.3:consolida minor]
 
 ==================== FOLIO f46v ====================
 <f46v.1,@P0> [PARA]
@@ -4906,9 +4906,9 @@
   EVA : chey tedy otchody ykeedy otar yotedy cthdyokain chety choolkeey
   MAP : chey[1.6.3.5:cum] tedy[1.3.2.1:Contra morbum] otchody[2.5.2.7:pannum lineum] ykeedy[6.5.3.6:sub signo Sagittarius] otar[2.3.3.4:vas vitreum] yotedy[6.9.2.8:hydropisis et opilatio splenis] cthdyokain[1.5.1.1:cum] chety[1.1.1.6:vel] choolkeey[1.6.3.5:cum]
 <f48v.3,+P0>
-  LAT : prunella et per lac caprinum donec per et sanabitur et mortarium donec vel
+  LAT : consolida minor et per lac caprinum donec per et sanabitur et mortarium donec vel
   EVA : alchey kor keody olkeeey chody chedy dalyokeeor aiin otar air am
-  MAP : alchey[7.6.3.5:prunella] kor[1.4.2.2:et] keody[1.2.2.1:per] olkeeey[2.4.3.6:lac caprinum] chody[1.9.3.7:donec] chedy[1.6.3.6:per] dalyokeeor[5.3.2.8:et sanabitur] aiin[1.8.1.2:et] otar[2.7.1.5:mortarium] air[1.5.3.1:donec] am[1.6.1.4:vel]
+  MAP : alchey[7.6.3.5:consolida minor] kor[1.4.2.2:et] keody[1.2.2.1:per] olkeeey[2.4.3.6:lac caprinum] chody[1.9.3.7:donec] chedy[1.6.3.6:per] dalyokeeor[5.3.2.8:et sanabitur] aiin[1.8.1.2:et] otar[2.7.1.5:mortarium] air[1.5.3.1:donec] am[1.6.1.4:vel]
 <f48v.4,+P0>
   LAT : probatum est per mortarium vinum vermegium et vas vitreum origanum aquam rosaceam et
   EVA : dchedy tchddy otsh okeey ty otar alchdyyteedy oteed kedy
@@ -5136,9 +5136,9 @@
 
 ==================== FOLIO f50r ====================
 <f50r.1,@P0> [PARA]
-  LAT : Contra aquam rosaceam pannum lineum pulveriza pannum lineum et cessabit dolor prunella et
+  LAT : Contra aquam rosaceam pannum lineum pulveriza pannum lineum et cessabit dolor consolida minor et
   EVA : psheor olkair olfchedy qopeeedar opchey dair laiin chefchdy
-  MAP : psheor[1.5.2.7:Contra] olkair[2.5.2.5:aquam rosaceam] olfchedy[2.6.1.1:pannum lineum] qopeeedar[3.7.1.2:pulveriza] opchey[2.7.1.6:pannum lineum] dair[5.4.2.6:et cessabit dolor] laiin[7.3.2.6:prunella] chefchdy[1.7.3.1:et]
+  MAP : psheor[1.5.2.7:Contra] olkair[2.5.2.5:aquam rosaceam] olfchedy[2.6.1.1:pannum lineum] qopeeedar[3.7.1.2:pulveriza] opchey[2.7.1.6:pannum lineum] dair[5.4.2.6:et cessabit dolor] laiin[7.3.2.6:consolida minor] chefchdy[1.7.3.1:et]
 <f50r.2,+P0>
   LAT : carduus alembicum vas vitreum et cataputia maior valet mirabiliter vel vas vitreum et sanabitur pannum lineum vel mortarium
   EVA : sor orsheckhy ockhody shos alol dy kar oky daiiin okar ar okam
@@ -5626,9 +5626,9 @@
   EVA : chol okal yckhey
   MAP : chol[1.7.3.5:vel] okal[2.4.2.3:lixivium] yckhey[6.1.3.5:sub signo Sagittarius]
 <f54v.14,+P0>
-  LAT : Nota: vel cum herbam
+  LAT : Nota: vel cum salvia
   EVA : tar cphey tam aldam
-  MAP : tar[8.5.3.1:Nota:] cphey[1.6.1.3:vel] tam[1.5.2.2:cum] aldam[7.1.2.4:herbam]
+  MAP : tar[8.5.3.1:Nota:] cphey[1.6.1.3:vel] tam[1.5.2.2:cum] aldam[7.1.2.4:salvia]
 <f54v.15,+P0>
   LAT : in vase vitreo lactucella sub signo Cancri et sanabitur per
   EVA : or alchy ytal dol chodoldy
@@ -6148,9 +6148,9 @@
   EVA : yroleeey ar airaly pchody tshaly alols ykaly kar aram
   MAP : yroleeey[6.5.3.7:vulnera et fistulae antiquae] ar[1.7.1.7:et] airaly[1.8.2.8:vel] pchody[1.3.1.6:per] tshaly[1.3.2.2:per] alols[7.5.1.7:herbam] ykaly[6.5.1.7:sub signo Libra] kar[1.1.3.1:Contra morbum] aram[7.3.3.6:solatrum mortale]
 <f58r.41,+P0> [EOT]
-  LAT : valet mirabiliter per gariofili valet mirabiliter vas vitreum prunella.
+  LAT : valet mirabiliter per gariofili valet mirabiliter vas vitreum consolida minor.
   EVA : dchol chokal saiin dal okal alchey
-  MAP : dchol[5.3.2.1:valet mirabiliter] chokal[1.8.1.8:per] saiin[7.6.3.6:gariofili] dal[5.1.1.5:valet mirabiliter] okal[2.3.3.8:vas vitreum] alchey[7.6.3.5:prunella]
+  MAP : dchol[5.3.2.1:valet mirabiliter] chokal[1.8.1.8:per] saiin[7.6.3.6:gariofili] dal[5.1.1.5:valet mirabiliter] okal[2.3.3.8:vas vitreum] alchey[7.6.3.5:consolida minor]
 
 ==================== FOLIO f58v ====================
 <f58v.1,@P0> [PARA]
@@ -6178,9 +6178,9 @@
   EVA : qokair ar aly shor daiin choly dal ykaiin org fchey okaly oky
   MAP : qokair[3.6.1.5:gargariza] ar[1.8.2.2:cum] aly[7.3.2.3:pisum] shor[1.7.3.4:cum] daiin[5.3.2.5:probatum est] choly[1.9.2.8:per] dal[5.1.1.5:valet mirabiliter] ykaiin[6.3.2.6:puncto lune] org[2.9.1.2:in olla rudi] fchey[1.8.1.6:et] okaly[2.2.2.2:alembicum] oky[2.4.1.3:alembicum]
 <f58v.7,+P0>
-  LAT : probatum est distilla per alembicum gargariza prunella instilla et vas vitreum cum
+  LAT : probatum est distilla per alembicum gargariza consolida minor instilla et vas vitreum cum
   EVA : daiin qokeey qokar lchedy qokalor sheols oteor aiin cheky
-  MAP : daiin[5.1.1.7:probatum est] qokeey[3.5.1.6:distilla per alembicum] qokar[3.6.1.5:gargariza] lchedy[7.7.2.1:prunella] qokalor[3.3.2.7:instilla] sheols[1.7.3.2:et] oteor[2.6.1.2:vas vitreum] aiin[1.9.1.5:cum] cheky[1.6.2.5:cum]
+  MAP : daiin[5.1.1.7:probatum est] qokeey[3.5.1.6:distilla per alembicum] qokar[3.6.1.5:gargariza] lchedy[7.7.2.1:consolida minor] qokalor[3.3.2.7:instilla] sheols[1.7.3.2:et] oteor[2.6.1.2:vas vitreum] aiin[1.9.1.5:cum] cheky[1.6.2.5:cum]
 <f58v.8,+P0>
   LAT : Clavis: vel valet mirabiliter exprime succum solatrum mortale puncto lune cum mortarium puncto lune sub signo Cancer et cessabit dolor
   EVA : taiin ckhey daldy qokair alar ytal aiin otaiin ykaiin ykaly dam
@@ -6520,9 +6520,9 @@
   EVA : ydaiin shedy otchedy oteochey tolchedy lsheody qoky daiin otam
   MAP : ydaiin[6.6.3.6:scabies et pruritus cutis] shedy[1.9.1.4:vel] otchedy[2.6.3.2:alembicum] oteochey[2.3.1.8:mel despumatum] tolchedy[8.6.1.6:Capitulum:] lsheody[7.6.1.6:herbam] qoky[3.6.3.4:ablue] daiin[5.1.1.7:probatum est] otam[2.4.1.7:acetum forte]
 <f66r.75,+P0>
-  LAT : Contra morbum per acetum forte pulsatilla per alembicum et ruta vas vitreum herbam et in vase vitreo
+  LAT : Contra morbum per acetum forte pulsatilla per alembicum et ruta vas vitreum bryonia et in vase vitreo
   EVA : tcheo sheor oteody lpchees ol ar alkey otey ltsholy shecthy ol
-  MAP : tcheo[1.3.1.4:Contra morbum] sheor[1.8.3.7:per] oteody[2.7.1.2:acetum forte] lpchees[7.1.2.2:pulsatilla] ol[2.7.3.7:per alembicum] ar[1.7.1.7:et] alkey[7.2.3.8:ruta] otey[2.3.3.8:vas vitreum] ltsholy[7.1.1.4:herbam] shecthy[1.9.1.3:et] ol[2.1.1.5:in vase vitreo]
+  MAP : tcheo[1.3.1.4:Contra morbum] sheor[1.8.3.7:per] oteody[2.7.1.2:acetum forte] lpchees[7.1.2.2:pulsatilla] ol[2.7.3.7:per alembicum] ar[1.7.1.7:et] alkey[7.2.3.8:ruta] otey[2.3.3.8:vas vitreum] ltsholy[7.1.1.4:bryonia] shecthy[1.9.1.3:et] ol[2.1.1.5:in vase vitreo]
 <f66r.76,+P0>
   LAT : probatum est et unge locum dolentem bibe mane et sero thymus dessicca in umbra donec superpone emplastrum pulverem
   EVA : daiin sheol qocthedy qokedy lchey qokaly shcthy qotal otchdy
@@ -6544,9 +6544,9 @@
   EVA : daiin shey qoteoly raiin sheedy shcthy lkeol qokol dkar
   MAP : daiin[5.4.2.8:et sanabitur] shey[1.6.3.5:cum] qoteoly[3.5.3.8:instilla] raiin[7.5.3.4:behen album] sheedy[1.1.1.7:per] shcthy[1.2.1.5:vel] lkeol[7.9.1.7:consolida maior] qokol[3.6.1.6:superpone emplastrum] dkar[5.9.2.6:et sanabitur]
 <f66r.81,+P0> [EOT]
-  LAT : lactucella prunella et per et.
+  LAT : lactucella consolida minor et per et.
   EVA : lchey lkeedy chety shekaly shckhar
-  MAP : lchey[7.4.2.7:lactucella] lkeedy[7.9.1.3:prunella] chety[1.9.1.3:et] shekaly[1.9.3.8:per] shckhar[1.1.1.1:et]
+  MAP : lchey[7.4.2.7:lactucella] lkeedy[7.9.1.3:consolida minor] chety[1.9.1.3:et] shekaly[1.9.3.8:per] shckhar[1.1.1.1:et]
 <f66r.82,@Lx>
   LAT : mel despumatum probatum est per sub signo Sagittarius cum
   EVA : otcheo daiin chty ykees cheg
@@ -6624,9 +6624,9 @@
   EVA : cheodaiin chekeey ar air ar cheey dair cthey
   MAP : cheodaiin[1.7.1.7:et] chekeey[1.8.3.3:et] ar[1.8.2.2:cum] air[1.5.3.1:donec] ar[1.6.1.4:vel] cheey[1.9.1.3:et] dair[5.4.2.6:et cessabit dolor] cthey[1.2.3.5:cum]
 <f67r1.5,@Cc>
-  LAT : prunella per donec puncto lune in vase vitreo oleum olivarum et ollam rudem donec acetum forte cum donec cum et sanabitur crocus vas vitreum et vel vinum vermegium pisum cum probatum est et per et sanabitur valet mirabiliter et liberabitur a morbo et ollam rudem sub signo Pisces
+  LAT : consolida minor per donec puncto lune in vase vitreo oleum olivarum et ollam rudem donec acetum forte cum donec cum et sanabitur crocus vas vitreum et vel vinum vermegium pisum cum probatum est et per et sanabitur valet mirabiliter et liberabitur a morbo et ollam rudem sub signo Pisces
   EVA : soairol shdy chokeody ykeedal ol oteodaiin choedy ot chteokaiin choteedy otor epchy chpar ar sheees deedy soeteed octheey eokeot choteoky chockhy okees sor aiin daram schdes chdar dar dchschdy dar dar ar otardar ykaros
-  MAP : soairol[7.6.3.5:prunella] shdy[1.9.3.5:per] chokeody[1.7.2.1:donec] ykeedal[6.4.1.7:puncto lune] ol[2.1.1.5:in vase vitreo] oteodaiin[2.3.1.7:oleum olivarum] choedy[1.7.3.1:et] ot[2.5.2.2:ollam rudem] chteokaiin[1.5.2.5:donec] choteedy[1.6.2.6:donec] otor[2.4.1.7:acetum forte] epchy[1.7.3.3:cum] chpar[1.7.1.2:donec] ar[1.5.1.1:cum] sheees[1.7.3.3:cum] deedy[5.3.2.8:et sanabitur] soeteed[7.6.3.1:crocus] octheey[2.3.3.8:vas vitreum] eokeot[1.6.2.3:et] choteoky[1.9.2.6:et] chockhy[1.6.1.5:vel] okees[2.4.1.6:vinum vermegium] sor[7.5.3.1:pisum] aiin[1.9.1.5:cum] daram[5.3.2.5:probatum est] schdes[1.6.1.8:et] chdar[1.1.3.4:per] dar[5.3.2.3:et sanabitur] dchschdy[5.5.3.3:valet mirabiliter] dar[5.1.1.5:valet mirabiliter] dar[5.2.1.8:et liberabitur a morbo] ar[1.7.1.7:et] otardar[2.6.2.5:ollam rudem] ykaros[6.1.3.7:sub signo Pisces]
+  MAP : soairol[7.6.3.5:consolida minor] shdy[1.9.3.5:per] chokeody[1.7.2.1:donec] ykeedal[6.4.1.7:puncto lune] ol[2.1.1.5:in vase vitreo] oteodaiin[2.3.1.7:oleum olivarum] choedy[1.7.3.1:et] ot[2.5.2.2:ollam rudem] chteokaiin[1.5.2.5:donec] choteedy[1.6.2.6:donec] otor[2.4.1.7:acetum forte] epchy[1.7.3.3:cum] chpar[1.7.1.2:donec] ar[1.5.1.1:cum] sheees[1.7.3.3:cum] deedy[5.3.2.8:et sanabitur] soeteed[7.6.3.1:crocus] octheey[2.3.3.8:vas vitreum] eokeot[1.6.2.3:et] choteoky[1.9.2.6:et] chockhy[1.6.1.5:vel] okees[2.4.1.6:vinum vermegium] sor[7.5.3.1:pisum] aiin[1.9.1.5:cum] daram[5.3.2.5:probatum est] schdes[1.6.1.8:et] chdar[1.1.3.4:per] dar[5.3.2.3:et sanabitur] dchschdy[5.5.3.3:valet mirabiliter] dar[5.1.1.5:valet mirabiliter] dar[5.2.1.8:et liberabitur a morbo] ar[1.7.1.7:et] otardar[2.6.2.5:ollam rudem] ykaros[6.1.3.7:sub signo Pisces]
 <f67r1.6,+Cc>
   LAT : et liberabitur a morbo et per valet mirabiliter pannum lineum pisum et sanabitur Primum centaurea sub signo Pisces et vas vitreum et ollam rudem et cessabit dolor cum per mel despumatum alembicum sub signo Libra per ollam rudem et cessabit dolor cum per ollam rudem alembicum cum centaurea mortarium cum ollam rudem et donec et cessabit dolor probatum est donec et sanabitur viperina
   EVA : dair al cheol dal oekaiin sol daiin eetees saiin ykeos chy otodaiin chetejy otar dair ar chedar okeedy oteodaiin ychsy chekeey ot dol al cheor okeo oiin cheeky ary okeo keds oshey shchey chol dair dain cho dar aldy
@@ -7012,9 +7012,9 @@
   EVA : taol daig sakar dam
   MAP : taol[8.5.1.1:Clavis:] daig[5.3.3.2:et fiat unguentum] sakar[7.2.3.4:urtica mortua] dam[5.9.2.5:probatum est]
 <f67v2.8,+Pb> [EOT]
-  LAT : prunella et ruta et fiat unguentum.
+  LAT : consolida minor et ruta et fiat unguentum.
   EVA : solair cphey solal daly
-  MAP : solair[7.5.2.3:prunella] cphey[1.4.1.8:et] solal[7.7.1.2:ruta] daly[5.6.3.2:et fiat unguentum]
+  MAP : solair[7.5.2.3:consolida minor] cphey[1.4.1.8:et] solal[7.7.1.2:ruta] daly[5.6.3.2:et fiat unguentum]
 <f67v2.9,@Pb> [PARA]
   LAT : Ollam rudem per alembicum et aquam rosaceam
   EVA : okeal ol ar okaldam
@@ -7916,9 +7916,9 @@
   EVA : dkochy cthody dy
   MAP : dkochy[5.5.3.1:et liberabitur a morbo] cthody[1.3.2.1:Contra morbum] dy[5.3.2.3:et sanabitur]
 <f69r.43,@Cc>
-  LAT : pannum lineum valet mirabiliter oleum olivarum vel sub signo Sagittarius acetum forte per patellam ferream prunella
+  LAT : pannum lineum valet mirabiliter oleum olivarum vel sub signo Sagittarius acetum forte per patellam ferream consolida minor
   EVA : okoeese daiikey oees chear yteey oteeodar chy okeeos alaiin
-  MAP : okoeese[2.2.2.4:pannum lineum] daiikey[5.2.2.4:valet mirabiliter] oees[2.8.3.2:oleum olivarum] chear[1.9.3.2:vel] yteey[6.1.3.8:sub signo Sagittarius] oteeodar[2.4.1.7:acetum forte] chy[1.8.2.3:per] okeeos[2.6.1.4:patellam ferream] alaiin[7.3.2.6:prunella]
+  MAP : okoeese[2.2.2.4:pannum lineum] daiikey[5.2.2.4:valet mirabiliter] oees[2.8.3.2:oleum olivarum] chear[1.9.3.2:vel] yteey[6.1.3.8:sub signo Sagittarius] oteeodar[2.4.1.7:acetum forte] chy[1.8.2.3:per] okeeos[2.6.1.4:patellam ferream] alaiin[7.3.2.6:consolida minor]
 <f69r.49,@L0>
   LAT : cum
   EVA : ed
@@ -8080,9 +8080,9 @@
   EVA : opar ykchy
   MAP : opar[2.7.1.2:acetum forte] ykchy[6.6.3.5:puncto lune]
 <f70r1.8,@Ri>
-  LAT : herbam et cessabit dolor
+  LAT : crocus et cessabit dolor
   EVA : saikchy dam
-  MAP : saikchy[7.5.3.5:herbam] dam[5.3.3.6:et cessabit dolor]
+  MAP : saikchy[7.5.3.5:crocus] dam[5.3.3.6:et cessabit dolor]
 <f70r1.9,@Ri>
   LAT : patellam ferream aquam rosaceam
   EVA : otair oroldy
@@ -9798,9 +9798,9 @@
   EVA : qokchdy qokal dal ol chety lchdyshedy ched otedy qotedy otar
   MAP : qokchdy[3.4.2.7:pone in sole] qokal[3.6.1.6:superpone emplastrum] dal[5.4.2.6:et cessabit dolor] ol[2.6.3.4:in mortario] chety[1.7.2.8:per] lchdyshedy[7.9.3.6:herbam] ched[1.1.1.7:per] otedy[2.3.2.1:aquam rosaceam] qotedy[3.6.1.7:distilla per alembicum] otar[2.6.1.2:vas vitreum]
 <f75v.10,*P0>
-  LAT : pulveriza per et pannum lineum prunella valet mirabiliter patellam ferream et sanabitur alembicum aquam rosaceam distilla per alembicum
+  LAT : pulveriza per et pannum lineum consolida minor valet mirabiliter patellam ferream et sanabitur alembicum aquam rosaceam distilla per alembicum
   EVA : qokeed chedy ky okedy lchedy dar odydchedy dar olchedy otedy qoky
-  MAP : qokeed[3.6.3.5:pulveriza] chedy[1.6.1.6:per] ky[1.2.1.8:et] okedy[2.5.1.7:pannum lineum] lchedy[7.7.2.1:prunella] dar[5.1.1.5:valet mirabiliter] odydchedy[2.3.1.4:patellam ferream] dar[5.3.2.3:et sanabitur] olchedy[2.2.2.2:alembicum] otedy[2.3.2.1:aquam rosaceam] qoky[3.5.1.6:distilla per alembicum]
+  MAP : qokeed[3.6.3.5:pulveriza] chedy[1.6.1.6:per] ky[1.2.1.8:et] okedy[2.5.1.7:pannum lineum] lchedy[7.7.2.1:consolida minor] dar[5.1.1.5:valet mirabiliter] odydchedy[2.3.1.4:patellam ferream] dar[5.3.2.3:et sanabitur] olchedy[2.2.2.2:alembicum] otedy[2.3.2.1:aquam rosaceam] qoky[3.5.1.6:distilla per alembicum]
 <f75v.12,*P0>
   LAT : pulveriza thymus pulveriza et in vase vitreo cum vel et cessabit dolor vel instilla et sanabitur in vase vitreo
   EVA : qokedy rshey qol chey ol chey keedsol key dy kedy qokal dar oly
@@ -9926,9 +9926,9 @@
   EVA : sheey qolshey qokain okaiin charor
   MAP : sheey[1.9.2.6:et] qolshey[3.9.1.3:collige herbam] qokain[3.4.2.5:ablue] okaiin[2.5.1.5:patellam ferream] charor[1.9.3.2:vel]
 <f75v.43,+P0> [PARA]
-  LAT : Clavis: alembicum in mortario per prunella ablue instilla pannum lineum per Experimentum: valet mirabiliter pulveriza
+  LAT : Clavis: alembicum in mortario per consolida minor ablue instilla pannum lineum per Experimentum: valet mirabiliter pulveriza
   EVA : pokain okeedy or chesy solshey qokeey qotedy olkedy chey tal dy qol
-  MAP : pokain[8.2.1.7:Clavis:] okeedy[2.6.2.2:alembicum] or[2.6.3.4:in mortario] chesy[1.7.2.8:per] solshey[7.6.3.5:prunella] qokeey[3.6.3.4:ablue] qotedy[3.5.1.4:instilla] olkedy[2.4.1.4:pannum lineum] chey[1.8.2.3:per] tal[8.7.3.7:Experimentum:] dy[5.1.1.5:valet mirabiliter] qol[3.9.1.2:pulveriza]
+  MAP : pokain[8.2.1.7:Clavis:] okeedy[2.6.2.2:alembicum] or[2.6.3.4:in mortario] chesy[1.7.2.8:per] solshey[7.6.3.5:consolida minor] qokeey[3.6.3.4:ablue] qotedy[3.5.1.4:instilla] olkedy[2.4.1.4:pannum lineum] chey[1.8.2.3:per] tal[8.7.3.7:Experimentum:] dy[5.1.1.5:valet mirabiliter] qol[3.9.1.2:pulveriza]
 <f75v.44,+P0>
   LAT : mel despumatum in vase vitreo cum ablue in olla rudi per distempera vel misce simul cum gargariza cum
   EVA : olshees ol sheckhy qokain ol chedy qol chedy qol keey qolchedy chealy
@@ -10088,9 +10088,9 @@
   EVA : qotes chedy shckhy qokeey okeey kain checkhy qokeedy qotey qotain chekair
   MAP : qotes[3.6.3.4:ablue] chedy[1.9.2.7:donec] shckhy[1.1.1.5:vel] qokeey[3.5.1.6:distilla per alembicum] okeey[2.5.1.6:vas vitreum] kain[1.5.1.5:cum] checkhy[1.6.3.5:cum] qokeedy[3.4.2.7:pone in sole] qotey[3.7.2.1:bibe mane et sero] qotain[3.8.2.3:instilla] chekair[1.6.3.1:donec]
 <f76r.17,+P0>
-  LAT : et per et unum quartum vel herbam donec distempera ollam rudem vel patellam ferream exprime succum
+  LAT : et per et unum quartum vel bryonia donec distempera ollam rudem vel patellam ferream exprime succum
   EVA : chey chckh shey qeeey chol lkain shedy qokeedy okain chedy okeed qokaloro
-  MAP : chey[1.7.3.8:et] chckh[1.3.1.7:per] shey[1.9.2.6:et] qeeey[4.8.3.2:unum quartum] chol[1.7.3.5:vel] lkain[7.1.1.4:herbam] shedy[1.9.2.7:donec] qokeedy[3.3.2.4:distempera] okain[2.4.1.2:ollam rudem] chedy[1.8.2.4:vel] okeed[2.5.3.2:patellam ferream] qokaloro[3.3.1.7:exprime succum]
+  MAP : chey[1.7.3.8:et] chckh[1.3.1.7:per] shey[1.9.2.6:et] qeeey[4.8.3.2:unum quartum] chol[1.7.3.5:vel] lkain[7.1.1.4:bryonia] shedy[1.9.2.7:donec] qokeedy[3.3.2.4:distempera] okain[2.4.1.2:ollam rudem] chedy[1.8.2.4:vel] okeed[2.5.3.2:patellam ferream] qokaloro[3.3.1.7:exprime succum]
 <f76r.19,=P0>
   LAT : et sanabitur distempera ablue distilla per alembicum vel instilla per vel gariofili Accipe vas vitreum
   EVA : dcheedy qolchey qokeey qokeey chedy qokar shedy shedy lshedy qolchedy otedyl
@@ -10112,9 +10112,9 @@
   EVA : dalshedy qol sheedy qokaldy chepy dain alolor olain chedy shecthy qokey lor
   MAP : dalshedy[5.1.3.2:et fiat unguentum] qol[3.9.1.2:pulveriza] sheedy[1.9.1.4:vel] qokaldy[3.6.3.6:gargariza] chepy[1.6.3.5:cum] dain[5.2.2.2:et fiat unguentum] alolor[7.5.1.1:gariofili] olain[2.1.1.8:lac caprinum] chedy[1.6.3.6:per] shecthy[1.7.2.8:per] qokey[3.5.3.1:pulveriza] lor[7.6.1.4:cataputia maior]
 <f76r.25,+P0>
-  LAT : collige herbam et pulveriza prunella vel et pista herbam vel carduus arvensis
+  LAT : collige herbam et pulveriza consolida minor vel et pista herbam vel carduus arvensis
   EVA : qoloin chey qokeey lchedy chckhy chey ky chey qolal lklchey lchedy chey llaiir
-  MAP : qoloin[3.8.1.2:collige herbam] chey[1.7.3.8:et] qokeey[3.5.3.1:pulveriza] lchedy[7.7.2.1:prunella] chckhy[1.1.1.5:vel] chey[1.7.1.8:et] ky[1.3.2.3:et] chey[1.9.2.6:et] qolal[3.7.1.7:pista] lklchey[7.9.3.2:herbam] lchedy[7.6.1.6:herbam] chey[1.1.1.6:vel] llaiir[7.4.3.3:carduus arvensis]
+  MAP : qoloin[3.8.1.2:collige herbam] chey[1.7.3.8:et] qokeey[3.5.3.1:pulveriza] lchedy[7.7.2.1:consolida minor] chckhy[1.1.1.5:vel] chey[1.7.1.8:et] ky[1.3.2.3:et] chey[1.9.2.6:et] qolal[3.7.1.7:pista] lklchey[7.9.3.2:herbam] lchedy[7.6.1.6:herbam] chey[1.1.1.6:vel] llaiir[7.4.3.3:carduus arvensis]
 <f76r.26,+P0>
   LAT : donec cum misce simul distilla per alembicum pone in sole cum et unge locum dolentem mortarium per origanum in olla rudi et cessabit dolor
   EVA : shedal shey qokey qolchedy qolain ain chey qokaiin okain cheedy lchey oly dy
@@ -10468,9 +10468,9 @@
   EVA : daiin cheedy lshey qo or chees sheckhedy qol cheedy qotaiin
   MAP : daiin[5.4.2.8:et sanabitur] cheedy[1.6.3.6:per] lshey[7.5.3.2:origanum] qo[4.1.2.8:per spatium XXX dierum] or[2.1.1.5:in vase vitreo] chees[1.6.2.8:vel] sheckhedy[1.7.3.1:et] qol[3.1.1.5:misce simul] cheedy[1.1.1.7:per] qotaiin[3.4.2.2:instilla]
 <f77r.19,+P0>
-  LAT : pista viperina nymphaea distempera pista gargariza coque lento igne prunella et
+  LAT : pista viperina nymphaea distempera pista gargariza coque lento igne consolida minor et
   EVA : qokeedy lchey lsheey qokeedy qokeedy qokar qokeey laiin chey
-  MAP : qokeedy[3.5.1.7:pista] lchey[7.6.1.5:viperina] lsheey[7.7.3.8:nymphaea] qokeedy[3.3.2.4:distempera] qokeedy[3.5.1.7:pista] qokar[3.6.1.5:gargariza] qokeey[3.7.2.4:coque lento igne] laiin[7.3.2.6:prunella] chey[1.7.3.8:et]
+  MAP : qokeedy[3.5.1.7:pista] lchey[7.6.1.5:viperina] lsheey[7.7.3.8:nymphaea] qokeedy[3.3.2.4:distempera] qokeedy[3.5.1.7:pista] qokar[3.6.1.5:gargariza] qokeey[3.7.2.4:coque lento igne] laiin[7.3.2.6:consolida minor] chey[1.7.3.8:et]
 <f77r.20,+P0>
   LAT : ablue cum pone in sole bibe mane et sero coque lento igne vel ablue probatum est
   EVA : qotain sheal qokeedy qoteey qokain sheey qotedy dalchedy
@@ -10488,9 +10488,9 @@
   EVA : sheoky qokaiin chedy lchedy olshedy qokeedy chedy qokal
   MAP : sheoky[1.9.3.6:vel] qokaiin[3.3.2.2:gargariza] chedy[1.7.2.1:donec] lchedy[7.6.3.6:gariofili] olshedy[2.2.2.2:alembicum] qokeedy[3.3.2.4:distempera] chedy[1.7.2.1:donec] qokal[3.5.2.6:bibe mane et sero]
 <f77r.24,+P0> [EOT]
-  LAT : et sanabitur valet mirabiliter cum vel herbam donec ablue.
+  LAT : et sanabitur valet mirabiliter cum vel crocus donec ablue.
   EVA : daiin dol shor cphey lfcheal shear qolchy
-  MAP : daiin[5.4.2.8:et sanabitur] dol[5.1.1.5:valet mirabiliter] shor[1.7.3.4:cum] cphey[1.6.1.3:vel] lfcheal[7.5.3.5:herbam] shear[1.6.3.1:donec] qolchy[3.1.1.6:ablue]
+  MAP : daiin[5.4.2.8:et sanabitur] dol[5.1.1.5:valet mirabiliter] shor[1.7.3.4:cum] cphey[1.6.1.3:vel] lfcheal[7.5.3.5:crocus] shear[1.6.3.1:donec] qolchy[3.1.1.6:ablue]
 <f77r.25,+P0> [PARA]
   LAT : Vinum vermegium gargariza donec bibe mane et sero cum et sanabitur per probatum est
   EVA : otedy qokar shedy qokal shedar dal chedy daror
@@ -10548,9 +10548,9 @@
   EVA : pol shedy qoeedy qokaiin chcphey qol ltaiin shedy qol
   MAP : pol[8.6.3.4:De virtute:] shedy[1.1.1.7:per] qoeedy[3.8.1.4:bibe mane et sero] qokaiin[3.5.1.5:distilla per alembicum] chcphey[1.5.2.3:Item ad idem] qol[3.2.1.8:collige herbam] ltaiin[7.9.2.6:herbam] shedy[1.7.2.1:donec] qol[3.1.1.5:misce simul]
 <f77r.39,+P0>
-  LAT : lac caprinum cum per prunella unum quartum per valeriana
+  LAT : lac caprinum cum per consolida minor unum quartum per valeriana
   EVA : olaiin cheey sheckhey lsheey qykaiin sheedy laiin
-  MAP : olaiin[2.1.1.8:lac caprinum] cheey[1.6.3.5:cum] sheckhey[1.7.2.8:per] lsheey[7.6.3.5:prunella] qykaiin[4.3.2.6:unum quartum] sheedy[1.6.3.6:per] laiin[7.4.3.1:valeriana]
+  MAP : olaiin[2.1.1.8:lac caprinum] cheey[1.6.3.5:cum] sheckhey[1.7.2.8:per] lsheey[7.6.3.5:consolida minor] qykaiin[4.3.2.6:unum quartum] sheedy[1.6.3.6:per] laiin[7.4.3.1:valeriana]
 <f77r.40,+P0>
   LAT : probatum est in vase vitreo per ollam rudem donec ablue donec bibe mane et sero
   EVA : daiiin ol eeedy okaiin sheeol qotaiin shody qoty
@@ -10564,9 +10564,9 @@
   EVA : qokeedy qotedy qokeedy qokeedy qokeey aiin al
   MAP : qokeedy[3.7.2.5:bibe mane et sero] qotedy[3.5.1.4:instilla] qokeedy[3.5.1.7:pista] qokeedy[3.6.2.2:exprime succum] qokeey[3.7.2.4:coque lento igne] aiin[1.5.3.4:cum] al[1.6.1.4:vel]
 <f77r.43,+P0>
-  LAT : et in vase vitreo per coque lento igne gargariza bibe mane et sero prunella
+  LAT : et in vase vitreo per coque lento igne gargariza bibe mane et sero consolida minor
   EVA : chee ol cheedy qotaiin qoteedy qotedy raiin
-  MAP : chee[1.8.2.7:et] ol[2.1.1.5:in vase vitreo] cheedy[1.6.3.6:per] qotaiin[3.5.2.5:coque lento igne] qoteedy[3.7.2.2:gargariza] qotedy[3.8.2.5:bibe mane et sero] raiin[7.3.2.6:prunella]
+  MAP : chee[1.8.2.7:et] ol[2.1.1.5:in vase vitreo] cheedy[1.6.3.6:per] qotaiin[3.5.2.5:coque lento igne] qoteedy[3.7.2.2:gargariza] qotedy[3.8.2.5:bibe mane et sero] raiin[7.3.2.6:consolida minor]
 <f77r.44,+P0>
   LAT : et onzias decem collige herbam per pista per centaurea valet mirabiliter
   EVA : sheey qepchedy qol cheedy qokear cheey loly dy
@@ -10580,9 +10580,9 @@
   EVA : daiin chlchpsheey tal cheol dag as otey daiin
   MAP : daiin[5.2.2.2:et fiat unguentum] chlchpsheey[1.9.1.3:et] tal[8.7.3.7:Experimentum:] cheol[1.6.2.2:donec] dag[5.2.1.8:et liberabitur a morbo] as[1.7.2.6:donec] otey[2.7.2.1:ollam rudem] daiin[5.1.1.7:probatum est]
 <f77r.47,+P0>
-  LAT : puncto lune et sanabitur prunella pisum et sanabitur Nota: valet mirabiliter
+  LAT : puncto lune et sanabitur consolida minor pisum et sanabitur Nota: valet mirabiliter
   EVA : ysheey dal saiisol sal dalo tain dary dalo
-  MAP : ysheey[6.4.2.7:puncto lune] dal[5.3.2.3:et sanabitur] saiisol[7.6.3.5:prunella] sal[7.3.2.3:pisum] dalo[5.3.2.8:et sanabitur] tain[8.6.3.6:Nota:] dary[5.7.3.2:valet mirabiliter] dalo[5.2.2.5:valet mirabiliter]
+  MAP : ysheey[6.4.2.7:puncto lune] dal[5.3.2.3:et sanabitur] saiisol[7.6.3.5:consolida minor] sal[7.3.2.3:pisum] dalo[5.3.2.8:et sanabitur] tain[8.6.3.6:Nota:] dary[5.7.3.2:valet mirabiliter] dalo[5.2.2.5:valet mirabiliter]
 <f77r.48,+P0> [EOT]
   LAT : carduus lac caprinum.
   EVA : sodar oloky
@@ -10626,9 +10626,9 @@
   EVA : olshedy qolsheedy qy rr ycheedy okedy lshedy chs shdal chedy qolky
   MAP : olshedy[2.9.2.7:mel despumatum] qolsheedy[3.3.2.5:Accipe] qy[4.9.1.2:cuiuslibet rei] rr[7.4.2.6:centaurea] ycheedy[6.5.3.3:puncto lune] okedy[2.5.3.2:patellam ferream] lshedy[7.3.3.8:astragalus] chs[1.8.1.3:et] shdal[1.2.3.8:per] chedy[1.1.1.7:per] qolky[3.3.2.3:ablue]
 <f77v.8,+P0>
-  LAT : serva in vase vitreo donec distempera unge locum dolentem Accipe prunella Clavis: et per tussis et dolor pectoris
+  LAT : serva in vase vitreo donec distempera unge locum dolentem Accipe consolida minor Clavis: et per tussis et dolor pectoris
   EVA : qokeeey shedy qokeedy qodykey qokedy rsheedy taiiin sheol teedy yry
-  MAP : qokeeey[3.6.1.1:serva in vase vitreo] shedy[1.9.2.7:donec] qokeedy[3.3.2.4:distempera] qodykey[3.3.2.6:unge locum dolentem] qokedy[3.5.3.2:Accipe] rsheedy[7.7.2.1:prunella] taiiin[8.4.2.8:Clavis:] sheol[1.7.2.5:et] teedy[1.4.2.4:per] yry[6.8.1.5:tussis et dolor pectoris]
+  MAP : qokeeey[3.6.1.1:serva in vase vitreo] shedy[1.9.2.7:donec] qokeedy[3.3.2.4:distempera] qodykey[3.3.2.6:unge locum dolentem] qokedy[3.5.3.2:Accipe] rsheedy[7.7.2.1:consolida minor] taiiin[8.4.2.8:Clavis:] sheol[1.7.2.5:et] teedy[1.4.2.4:per] yry[6.8.1.5:tussis et dolor pectoris]
 <f77v.9,+P0>
   LAT : valet mirabiliter et coque lento igne donec lixivium in olla rudi cum in mortario vel Accipe donec
   EVA : dcheol kshey qolchshy cheol olchedy ol chs ol sheedy qokedy chedy
@@ -10650,9 +10650,9 @@
   EVA : sor sheol chdy qokeedy dar shedy chedy qokal chedy qokey lshedy dal
   MAP : sor[7.5.3.1:pisum] sheol[1.9.3.3:per] chdy[1.9.3.5:per] qokeedy[3.4.2.7:pone in sole] dar[5.3.2.3:et sanabitur] shedy[1.1.1.7:per] chedy[1.6.3.6:per] qokal[3.4.2.3:superpone emplastrum] chedy[1.8.2.4:vel] qokey[3.6.3.4:ablue] lshedy[7.3.3.8:astragalus] dal[5.2.1.8:et liberabitur a morbo]
 <f77v.14,+P0>
-  LAT : valet mirabiliter mediam libram onzias decem patellam ferream prunella per spatium XXX dierum in mortario et misce simul cataputia maior cum
+  LAT : valet mirabiliter mediam libram onzias decem patellam ferream consolida minor per spatium XXX dierum in mortario et misce simul cataputia maior cum
   EVA : darcheedal qeedy qeedeey olchey lchey qedy or cheey qol rar ar
-  MAP : darcheedal[5.4.1.4:valet mirabiliter] qeedy[4.3.2.8:mediam libram] qeedeey[4.8.3.6:onzias decem] olchey[2.9.1.3:patellam ferream] lchey[7.6.3.5:prunella] qedy[4.7.2.7:per spatium XXX dierum] or[2.6.3.4:in mortario] cheey[1.7.3.8:et] qol[3.1.1.5:misce simul] rar[7.6.1.4:cataputia maior] ar[1.5.1.1:cum]
+  MAP : darcheedal[5.4.1.4:valet mirabiliter] qeedy[4.3.2.8:mediam libram] qeedeey[4.8.3.6:onzias decem] olchey[2.9.1.3:patellam ferream] lchey[7.6.3.5:consolida minor] qedy[4.7.2.7:per spatium XXX dierum] or[2.6.3.4:in mortario] cheey[1.7.3.8:et] qol[3.1.1.5:misce simul] rar[7.6.1.4:cataputia maior] ar[1.5.1.1:cum]
 <f77v.15,+P0> [EOT]
   LAT : pulveriza per et.
   EVA : qol kaiin shey
@@ -10920,9 +10920,9 @@
   EVA : sain checkhy qokain cheeky daiin daiin tees ol
   MAP : sain[7.3.2.5:consolida maior] checkhy[1.7.2.8:per] qokain[3.5.2.8:unge locum dolentem] cheeky[1.1.1.6:vel] daiin[5.1.1.7:probatum est] daiin[5.2.2.2:et fiat unguentum] tees[1.6.1.1:per] ol[2.6.3.4:in mortario]
 <f78r.36,+P0>
-  LAT : bibe mane et sero astragalus prunella exprime succum vel in mortario
+  LAT : bibe mane et sero astragalus consolida minor exprime succum vel in mortario
   EVA : qotchedy lchedy lchedykedy qolsaiin ckhain or
-  MAP : qotchedy[3.8.2.5:bibe mane et sero] lchedy[7.3.3.8:astragalus] lchedykedy[7.5.2.3:prunella] qolsaiin[3.5.1.8:exprime succum] ckhain[1.4.2.5:vel] or[2.6.3.4:in mortario]
+  MAP : qotchedy[3.8.2.5:bibe mane et sero] lchedy[7.3.3.8:astragalus] lchedykedy[7.5.2.3:consolida minor] qolsaiin[3.5.1.8:exprime succum] ckhain[1.4.2.5:vel] or[2.6.3.4:in mortario]
 <f78r.37,+P0>
   LAT : lac caprinum in olla rudi cum et donec in olla rudi
   EVA : osal ol aiin shee aiin oly
@@ -10948,9 +10948,9 @@
   EVA : dain chfaiin opaly kotaly
   MAP : dain[5.3.2.5:probatum est] chfaiin[1.8.1.5:et] opaly[2.4.3.2:ollam rudem] kotaly[1.2.3.2:cum]
 <f78r.43,+P0> [EOT]
-  LAT : prunella per ablue et sanabitur.
+  LAT : consolida minor per ablue et sanabitur.
   EVA : lchedy pchedy qokaiin dar
-  MAP : lchedy[7.7.2.1:prunella] pchedy[1.3.3.6:per] qokaiin[3.4.2.5:ablue] dar[5.3.2.3:et sanabitur]
+  MAP : lchedy[7.7.2.1:consolida minor] pchedy[1.3.3.6:per] qokaiin[3.4.2.5:ablue] dar[5.3.2.3:et sanabitur]
 <f78r.44,@Lt>
   LAT : valet mirabiliter herbam
   EVA : dar aloy
@@ -11030,9 +11030,9 @@
   EVA : cheey qolchedy qokey or cheef chckhey tedy qokedy ls
   MAP : cheey[1.8.2.3:per] qolchedy[3.3.2.5:Accipe] qokey[3.3.2.3:ablue] or[2.7.3.7:per alembicum] cheef[1.8.3.6:et] chckhey[1.4.2.6:vel] tedy[1.2.3.6:vel] qokedy[3.5.1.7:pista] ls[7.5.3.1:pisum]
 <f78v.16,+P0>
-  LAT : nymphaea per pone in sole vas vitreum prunella distempera et fiat unguentum in olla rudi
+  LAT : nymphaea per pone in sole vas vitreum consolida minor distempera et fiat unguentum in olla rudi
   EVA : lshey shedy qokedy okey lchedy qokdy daiin oly
-  MAP : lshey[7.7.3.8:nymphaea] shedy[1.6.1.6:per] qokedy[3.4.2.7:pone in sole] okey[2.5.1.6:vas vitreum] lchedy[7.7.2.1:prunella] qokdy[3.3.2.4:distempera] daiin[5.2.2.2:et fiat unguentum] oly[2.9.1.2:in olla rudi]
+  MAP : lshey[7.7.3.8:nymphaea] shedy[1.6.1.6:per] qokedy[3.4.2.7:pone in sole] okey[2.5.1.6:vas vitreum] lchedy[7.7.2.1:consolida minor] qokdy[3.3.2.4:distempera] daiin[5.2.2.2:et fiat unguentum] oly[2.9.1.2:in olla rudi]
 <f78v.17,+P0>
   LAT : distempera vel misce simul herbam astragalus et liberabitur a morbo ieiuno stomacho ollam rudem et liberabitur a morbo
   EVA : qol sheedy qol lcheol lchdy dchdy da qar olkal dy
@@ -11156,17 +11156,17 @@
   EVA : saral qokain checkhy qotal qol cheey chey dain chedy qol
   MAP : saral[7.9.1.5:senecio] qokain[3.3.2.2:gargariza] checkhy[1.7.3.8:et] qotal[3.6.2.6:gargariza] qol[3.2.1.8:collige herbam] cheey[1.6.3.5:cum] chey[1.7.3.8:et] dain[5.3.2.5:probatum est] chedy[1.1.1.7:per] qol[3.7.3.7:distempera]
 <f79r.15,+P0>
-  LAT : instilla per superpone emplastrum per mel despumatum valet mirabiliter cum in mortario et prunella
+  LAT : instilla per superpone emplastrum per mel despumatum valet mirabiliter cum in mortario et consolida minor
   EVA : qokl shey qokal chedy okol dyty aiin ol sheol lchey
-  MAP : qokl[3.5.1.3:instilla] shey[1.8.2.3:per] qokal[3.6.3.1:superpone emplastrum] chedy[1.6.1.6:per] okol[2.3.1.8:mel despumatum] dyty[5.9.2.7:valet mirabiliter] aiin[1.9.1.5:cum] ol[2.6.3.4:in mortario] sheol[1.7.2.5:et] lchey[7.6.3.5:prunella]
+  MAP : qokl[3.5.1.3:instilla] shey[1.8.2.3:per] qokal[3.6.3.1:superpone emplastrum] chedy[1.6.1.6:per] okol[2.3.1.8:mel despumatum] dyty[5.9.2.7:valet mirabiliter] aiin[1.9.1.5:cum] ol[2.6.3.4:in mortario] sheol[1.7.2.5:et] lchey[7.6.3.5:consolida minor]
 <f79r.16,+P0>
   LAT : et misce simul Recipe vas vitreum et unge locum dolentem et instilla
   EVA : shain shckhy qoly kshedy otal sheey qokain shey qokam
   MAP : shain[1.6.3.4:et] shckhy[1.2.1.8:et] qoly[3.1.1.5:misce simul] kshedy[1.5.1.7:Recipe] otal[2.3.3.5:vas vitreum] sheey[1.7.1.8:et] qokain[3.5.2.8:unge locum dolentem] shey[1.9.2.6:et] qokam[3.3.2.7:instilla]
 <f79r.17,+P0>
-  LAT : exprime succum et prunella carduus donec per alembicum gariofili ollam rudem et patellam ferream in olla rudi
+  LAT : exprime succum et consolida minor carduus donec per alembicum gariofili ollam rudem et patellam ferream in olla rudi
   EVA : qokaiin shy lsheey ls air or aror otaiin ches olol ol
-  MAP : qokaiin[3.4.1.2:exprime succum] shy[1.7.1.8:et] lsheey[7.6.3.5:prunella] ls[7.6.3.4:carduus] air[1.5.3.1:donec] or[2.7.3.7:per alembicum] aror[7.5.1.1:gariofili] otaiin[2.7.1.8:ollam rudem] ches[1.6.1.8:et] olol[2.7.1.7:patellam ferream] ol[2.9.1.2:in olla rudi]
+  MAP : qokaiin[3.4.1.2:exprime succum] shy[1.7.1.8:et] lsheey[7.6.3.5:consolida minor] ls[7.6.3.4:carduus] air[1.5.3.1:donec] or[2.7.3.7:per alembicum] aror[7.5.1.1:gariofili] otaiin[2.7.1.8:ollam rudem] ches[1.6.1.8:et] olol[2.7.1.7:patellam ferream] ol[2.9.1.2:in olla rudi]
 <f79r.18,+P0>
   LAT : herbam ollam rudem ablue per unge locum dolentem mortarium ollam rudem patellam ferream in vase vitreo probatum est
   EVA : solor olshey qokaiin chey qokain otain otain otal ol dam
@@ -11294,9 +11294,9 @@
   EVA : qokeedy qokeedy qotain sol chedy rchey qoky lchedy
   MAP : qokeedy[3.7.2.5:bibe mane et sero] qokeedy[3.4.1.4:misce simul] qotain[3.6.1.5:gargariza] sol[7.5.3.1:pisum] chedy[1.1.1.7:per] rchey[7.4.2.7:lactucella] qoky[3.4.2.6:misce simul] lchedy[7.6.1.6:herbam]
 <f79v.5,+P0>
-  LAT : distempera pista superpone emplastrum gariofili in mortario pista mortarium aquilegia
+  LAT : distempera pista superpone emplastrum gariofili in mortario pista mortarium aquilina
   EVA : qolkeedy qokedy qotal saiin ory qokedy oteedy lcheam
-  MAP : qolkeedy[3.3.2.4:distempera] qokedy[3.5.1.7:pista] qotal[3.7.1.6:superpone emplastrum] saiin[7.6.3.6:gariofili] ory[2.6.3.4:in mortario] qokedy[3.5.1.7:pista] oteedy[2.6.1.7:mortarium] lcheam[7.7.2.4:aquilegia]
+  MAP : qolkeedy[3.3.2.4:distempera] qokedy[3.5.1.7:pista] qotal[3.7.1.6:superpone emplastrum] saiin[7.6.3.6:gariofili] ory[2.6.3.4:in mortario] qokedy[3.5.1.7:pista] oteedy[2.6.1.7:mortarium] lcheam[7.7.2.4:aquilina]
 <f79v.6,+P0>
   LAT : apostemata et tumores donec vel unge locum dolentem per per alembicum vel et cessabit dolor puncto lune
   EVA : ycheckhey ain chedy qokain chedy ol shedy dar ytam
@@ -11354,9 +11354,9 @@
   EVA : ykail shy qolar shey qokedy qokedy qokedy dar olkain cham
   MAP : ykail[6.2.2.1:dolor capitis et vertigines] shy[1.7.3.8:et] qolar[3.9.2.5:unge locum dolentem] shey[1.1.1.6:vel] qokedy[3.3.2.4:distempera] qokedy[3.5.1.7:pista] qokedy[3.6.2.2:exprime succum] dar[5.4.2.6:et cessabit dolor] olkain[2.2.3.7:mortarium] cham[1.7.2.4:per]
 <f79v.20,+P0>
-  LAT : probatum est prunella onzias tres per oleum olivarum sub signo Tauri pannum lineum vas vitreum et misce simul
+  LAT : probatum est consolida minor onzias tres per oleum olivarum sub signo Tauri pannum lineum vas vitreum et misce simul
   EVA : dchedy lchey qety shedy okain ykees olkey oty shey qoly
-  MAP : dchedy[5.3.2.5:probatum est] lchey[7.6.3.5:prunella] qety[4.8.3.7:onzias tres] shedy[1.6.1.6:per] okain[2.3.2.2:oleum olivarum] ykees[6.4.1.6:sub signo Tauri] olkey[2.6.2.1:pannum lineum] oty[2.3.3.8:vas vitreum] shey[1.7.1.8:et] qoly[3.1.1.5:misce simul]
+  MAP : dchedy[5.3.2.5:probatum est] lchey[7.6.3.5:consolida minor] qety[4.8.3.7:onzias tres] shedy[1.6.1.6:per] okain[2.3.2.2:oleum olivarum] ykees[6.4.1.6:sub signo Tauri] olkey[2.6.2.1:pannum lineum] oty[2.3.3.8:vas vitreum] shey[1.7.1.8:et] qoly[3.1.1.5:misce simul]
 <f79v.21,+P0>
   LAT : et liberabitur a morbo superpone emplastrum vel pannum lineum alembicum probatum est donec consolida maior
   EVA : dshey qokal sheedy sheky orain otshdy dain cther aror
@@ -11438,9 +11438,9 @@
   EVA : qokees aiin okain ol oiin qokoin sheky qokeedy qokar ol
   MAP : qokees[3.7.1.7:pista] aiin[1.5.3.4:cum] okain[2.4.1.2:ollam rudem] ol[2.9.1.2:in olla rudi] oiin[2.1.1.7:alembicum] qokoin[3.4.1.2:exprime succum] sheky[1.7.3.8:et] qokeedy[3.5.3.2:Accipe] qokar[3.7.1.8:distempera] ol[2.6.3.4:in mortario]
 <f79v.41,+P0>
-  LAT : puncto lune pulveriza mortarium in mortario per et fiat unguentum per prunella acetum forte
+  LAT : puncto lune pulveriza mortarium in mortario per et fiat unguentum per consolida minor acetum forte
   EVA : yshedy qokeey okain ol keey daldy chedy raiin orain
-  MAP : yshedy[6.3.3.8:puncto lune] qokeey[3.5.3.1:pulveriza] okain[2.6.1.8:mortarium] ol[2.6.3.4:in mortario] keey[1.2.3.8:per] daldy[5.6.3.7:et fiat unguentum] chedy[1.1.1.7:per] raiin[7.3.2.6:prunella] orain[2.8.1.2:acetum forte]
+  MAP : yshedy[6.3.3.8:puncto lune] qokeey[3.5.3.1:pulveriza] okain[2.6.1.8:mortarium] ol[2.6.3.4:in mortario] keey[1.2.3.8:per] daldy[5.6.3.7:et fiat unguentum] chedy[1.1.1.7:per] raiin[7.3.2.6:consolida minor] orain[2.8.1.2:acetum forte]
 <f79v.42,+P0> [EOT]
   LAT : vas vitreum distilla per alembicum et per in mortario donec et sanabitur.
   EVA : okchedy qokain sheky chedy ol ain daral
@@ -11556,9 +11556,9 @@
   EVA : lol shar otaiin olkaiin ol olkain oraiin olor checthy olor
   MAP : lol[7.2.3.3:consolida maior] shar[1.7.3.4:cum] otaiin[2.5.2.5:aquam rosaceam] olkaiin[2.6.1.8:mortarium] ol[2.6.3.4:in mortario] olkain[2.4.1.2:ollam rudem] oraiin[2.9.1.5:ollam rudem] olor[2.9.2.5:mortarium] checthy[1.6.2.5:cum] olor[2.7.1.7:patellam ferream]
 <f80r.28,+P0> [PARA]
-  LAT : Primum et cessabit dolor vel superpone emplastrum bibe mane et sero prunella bibe mane et sero mortarium donec
+  LAT : Primum et cessabit dolor vel superpone emplastrum bibe mane et sero consolida minor bibe mane et sero mortarium donec
   EVA : pcheolkal dal korchy qotey qoty rchedy qokal olkolshedy chty
-  MAP : pcheolkal[1.5.2.8:Primum] dal[5.4.2.6:et cessabit dolor] korchy[1.1.1.5:vel] qotey[3.6.1.6:superpone emplastrum] qoty[3.7.2.1:bibe mane et sero] rchedy[7.7.2.1:prunella] qokal[3.3.1.8:bibe mane et sero] olkolshedy[2.3.2.4:mortarium] chty[1.5.1.3:donec]
+  MAP : pcheolkal[1.5.2.8:Primum] dal[5.4.2.6:et cessabit dolor] korchy[1.1.1.5:vel] qotey[3.6.1.6:superpone emplastrum] qoty[3.7.2.1:bibe mane et sero] rchedy[7.7.2.1:consolida minor] qokal[3.3.1.8:bibe mane et sero] olkolshedy[2.3.2.4:mortarium] chty[1.5.1.3:donec]
 <f80r.29,+P0>
   LAT : vinum vermegium distilla per alembicum vel unge locum dolentem per pulveriza et superpone emplastrum valet mirabiliter centaurea
   EVA : okchey qoky chedy qokain shedy qol sheey qokal dar ary
@@ -12046,9 +12046,9 @@
   EVA : qocthey chekal chedy qokedy lshety qoldy ltedy qotain
   MAP : qocthey[3.6.1.6:superpone emplastrum] chekal[1.8.3.8:donec] chedy[1.1.1.7:per] qokedy[3.3.2.4:distempera] lshety[7.5.3.2:origanum] qoldy[3.5.2.1:pone in sole] ltedy[7.3.2.1:herbam] qotain[3.5.1.2:pista]
 <f81v.21,+P0>
-  LAT : herbam pulveriza prunella centaurea vel pulveriza cichorea distempera patellam ferream
+  LAT : herbam pulveriza consolida minor centaurea vel pulveriza cichorea distempera patellam ferream
   EVA : lsho qokey lshedy lshedy chedy qolky lchedal qol otar
-  MAP : lsho[7.5.1.6:herbam] qokey[3.5.3.1:pulveriza] lshedy[7.7.2.1:prunella] lshedy[7.4.2.8:centaurea] chedy[1.8.1.1:vel] qolky[3.5.3.1:pulveriza] lchedal[7.7.3.5:cichorea] qol[3.7.3.7:distempera] otar[2.4.3.7:patellam ferream]
+  MAP : lsho[7.5.1.6:herbam] qokey[3.5.3.1:pulveriza] lshedy[7.7.2.1:consolida minor] lshedy[7.4.2.8:centaurea] chedy[1.8.1.1:vel] qolky[3.5.3.1:pulveriza] lchedal[7.7.3.5:cichorea] qol[3.7.3.7:distempera] otar[2.4.3.7:patellam ferream]
 <f81v.22,+P0>
   LAT : superpone emplastrum collige herbam aquam rosaceam et et sanabitur conyza per pisum donec
   EVA : qokal qol oiin cheey dal lchedy chedy sal chtedytar
@@ -12168,9 +12168,9 @@
   EVA : qokaiin cheor sheey qokaiin shckhey qol keeedy qokeeey rasy
   MAP : qokaiin[3.6.1.8:pone in sole] cheor[1.1.1.2:cum] sheey[1.6.3.5:cum] qokaiin[3.4.2.5:ablue] shckhey[1.4.1.3:vel] qol[3.2.1.8:collige herbam] keeedy[1.1.2.6:per] qokeeey[3.4.3.6:dessicca in umbra] rasy[7.5.1.5:gariofili]
 <f82r.23,+P0>
-  LAT : cum onzias decem pista valeriana probatum est et exprime succum prunella consolida maior
+  LAT : cum onzias decem pista valeriana probatum est et exprime succum consolida minor consolida maior
   EVA : cheey qcthey qokeey lcheey daiin chey qokeeedy lchedy lar
-  MAP : cheey[1.6.3.5:cum] qcthey[4.6.3.1:onzias decem] qokeey[3.6.2.1:pista] lcheey[7.7.1.8:valeriana] daiin[5.1.1.7:probatum est] chey[1.7.3.8:et] qokeeedy[3.6.2.2:exprime succum] lchedy[7.7.2.1:prunella] lar[7.2.3.3:consolida maior]
+  MAP : cheey[1.6.3.5:cum] qcthey[4.6.3.1:onzias decem] qokeey[3.6.2.1:pista] lcheey[7.7.1.8:valeriana] daiin[5.1.1.7:probatum est] chey[1.7.3.8:et] qokeeedy[3.6.2.2:exprime succum] lchedy[7.7.2.1:consolida minor] lar[7.2.3.3:consolida maior]
 <f82r.24,+P0>
   LAT : pone in sole herbam dessicca in umbra pisum valeriana pista ruta unge locum dolentem valeriana dolor capitis et vertigines
   EVA : qokeedy lcheedy qokeoy sal raiin qokeey lkeey qokeey raiin ydy
@@ -12196,9 +12196,9 @@
   EVA : cheey lchedy qokeedy lchedy rchedy oky qotedy qoty qoty
   MAP : cheey[1.7.3.8:et] lchedy[7.6.3.6:gariofili] qokeedy[3.6.3.5:pulveriza] lchedy[7.3.3.8:astragalus] rchedy[7.5.3.3:salvia] oky[2.4.2.6:aquam rosaceam] qotedy[3.8.2.5:bibe mane et sero] qoty[3.5.1.3:instilla] qoty[3.6.1.6:superpone emplastrum]
 <f82r.30,+P0>
-  LAT : gargariza prunella et superpone emplastrum donec ablue atriplex Accipe herbam
+  LAT : gargariza consolida minor et superpone emplastrum donec ablue atriplex Accipe herbam
   EVA : qoteey raiin cheol qoteey shedy qokeey lshedy qokeedy rag
-  MAP : qoteey[3.8.2.4:gargariza] raiin[7.3.2.6:prunella] cheol[1.7.2.5:et] qoteey[3.6.3.1:superpone emplastrum] shedy[1.9.2.7:donec] qokeey[3.3.2.3:ablue] lshedy[7.5.1.3:atriplex] qokeedy[3.5.3.2:Accipe] rag[7.6.2.3:herbam]
+  MAP : qoteey[3.8.2.4:gargariza] raiin[7.3.2.6:consolida minor] cheol[1.7.2.5:et] qoteey[3.6.3.1:superpone emplastrum] shedy[1.9.2.7:donec] qokeey[3.3.2.3:ablue] lshedy[7.5.1.3:atriplex] qokeedy[3.5.3.2:Accipe] rag[7.6.2.3:herbam]
 <f82r.31,+P0>
   LAT : donec per alembicum gariofili conyza superpone emplastrum apium unge locum dolentem donec centaurea
   EVA : cheol ol rsheedy lchedy qoty lcheeor qokain cheedy lched
@@ -12318,9 +12318,9 @@
   EVA : dalchedy lchey rol rol cheey ain shey
   MAP : dalchedy[5.3.3.8:probatum est] lchey[7.7.3.8:nymphaea] rol[7.2.3.3:consolida maior] rol[7.3.3.6:solatrum mortale] cheey[1.9.1.3:et] ain[1.9.1.5:cum] shey[1.6.3.5:cum]
 <f82v.15,+P0> [PARA]
-  LAT : Nota: et superpone emplastrum exprime succum vel per prunella per herbam et sanabitur
+  LAT : Nota: et superpone emplastrum exprime succum vel per consolida minor per herbam et sanabitur
   EVA : tar sheckhy qokal qokain cheol tedy rchedy pchedy rsheol dal
-  MAP : tar[8.5.3.1:Nota:] sheckhy[1.8.3.3:et] qokal[3.6.3.1:superpone emplastrum] qokain[3.4.1.2:exprime succum] cheol[1.7.3.5:vel] tedy[1.4.2.4:per] rchedy[7.7.2.1:prunella] pchedy[1.3.3.6:per] rsheol[7.5.1.7:herbam] dal[5.3.2.3:et sanabitur]
+  MAP : tar[8.5.3.1:Nota:] sheckhy[1.8.3.3:et] qokal[3.6.3.1:superpone emplastrum] qokain[3.4.1.2:exprime succum] cheol[1.7.3.5:vel] tedy[1.4.2.4:per] rchedy[7.7.2.1:consolida minor] pchedy[1.3.3.6:per] rsheol[7.5.1.7:herbam] dal[5.3.2.3:et sanabitur]
 <f82v.16,+P0>
   LAT : pulveriza thymus et behen album cum ablue distilla per alembicum pannum lineum et cessabit dolor pisum
   EVA : qokedy lchey cheey raiin shes qokchey qokain okal dy lchedam
@@ -12402,9 +12402,9 @@
   EVA : cthor chey qsain qokeey qokain otain otal okeedy qokal dym
   MAP : cthor[1.3.3.4:Virtus herbe] chey[1.8.2.3:per] qsain[4.7.2.6:mediam unziam] qokeey[3.3.2.3:ablue] qokain[3.5.1.5:distilla per alembicum] otain[2.6.1.5:alembicum] otal[2.7.1.6:pannum lineum] okeedy[2.3.1.1:vas vitreum] qokal[3.5.1.3:instilla] dym[5.3.2.3:et sanabitur]
 <f82v.36,+P0>
-  LAT : salvia vel distempera pista et unge locum dolentem probatum est prunella
+  LAT : salvia vel distempera pista et unge locum dolentem probatum est consolida minor
   EVA : saiin shey qokeedy qokar sheecthey qokaiin daltedy rcheald
-  MAP : saiin[7.5.3.3:salvia] shey[1.1.1.6:vel] qokeedy[3.3.2.4:distempera] qokar[3.5.1.2:pista] sheecthey[1.9.1.3:et] qokaiin[3.6.3.3:unge locum dolentem] daltedy[5.7.2.2:probatum est] rcheald[7.5.2.3:prunella]
+  MAP : saiin[7.5.3.3:salvia] shey[1.1.1.6:vel] qokeedy[3.3.2.4:distempera] qokar[3.5.1.2:pista] sheecthey[1.9.1.3:et] qokaiin[3.6.3.3:unge locum dolentem] daltedy[5.7.2.2:probatum est] rcheald[7.5.2.3:consolida minor]
 <f82v.37,+P0>
   LAT : carduus cum celosia donec vinum vermegium per et sanabitur ceram albam mortarium
   EVA : sol chey alchey chol olkol chckhy dalchckhy olkain olkeeyr
@@ -12460,9 +12460,9 @@
   EVA : tchedy lpchedy opedy chepol pchedar shedy qopchedy
   MAP : tchedy[1.4.1.1:Item ad idem] lpchedy[7.3.3.6:solatrum mortale] opedy[2.8.2.2:alembicum] chepol[1.6.2.2:donec] pchedar[1.4.2.4:per] shedy[1.9.1.4:vel] qopchedy[3.9.2.5:unge locum dolentem]
 <f83r.2,+P0>
-  LAT : centaurea et unge locum dolentem donec herbam et pulveriza herbam vel et cessabit dolor
+  LAT : centaurea et unge locum dolentem donec crocus et pulveriza herbam vel et cessabit dolor
   EVA : sol cheey qokaiin shol lchs shey qoteedy rches ar chedy dor
-  MAP : sol[7.4.2.6:centaurea] cheey[1.9.1.3:et] qokaiin[3.6.3.3:unge locum dolentem] shol[1.6.1.2:donec] lchs[7.5.3.5:herbam] shey[1.9.1.3:et] qoteedy[3.7.3.5:pulveriza] rches[7.4.1.2:herbam] ar[1.6.1.4:vel] chedy[1.9.1.4:vel] dor[5.4.2.6:et cessabit dolor]
+  MAP : sol[7.4.2.6:centaurea] cheey[1.9.1.3:et] qokaiin[3.6.3.3:unge locum dolentem] shol[1.6.1.2:donec] lchs[7.5.3.5:crocus] shey[1.9.1.3:et] qoteedy[3.7.3.5:pulveriza] rches[7.4.1.2:herbam] ar[1.6.1.4:vel] chedy[1.9.1.4:vel] dor[5.4.2.6:et cessabit dolor]
 <f83r.3,+P0>
   LAT : oleum olivarum unge locum dolentem et probatum est et gariofili unge locum dolentem dessicca in umbra et liberabitur a morbo
   EVA : olkeedy qotal chkeedy chey daiin chey lchedy qokaiin qotal dar
@@ -12472,9 +12472,9 @@
   EVA : qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy
   MAP : qokshedy[3.5.3.2:Accipe] chedy[1.9.2.7:donec] qokedy[3.3.2.4:distempera] chkedy[1.3.1.1:cum] daiin[5.3.2.5:probatum est] shetar[1.9.3.2:vel] shedy[1.6.3.6:per] qekaiin[4.5.2.8:per spatium III dierum] chedy[1.8.2.4:vel]
 <f83r.5,+P0>
-  LAT : et liberabitur a morbo gargariza et instilla vel pulveriza prunella bibe mane et sero solatrum mortale
+  LAT : et liberabitur a morbo gargariza et instilla vel pulveriza consolida minor bibe mane et sero solatrum mortale
   EVA : deey qotaiin checkhy qoty cheg shedy qokeey rchedy qoteedy lo
-  MAP : deey[5.9.3.5:et liberabitur a morbo] qotaiin[3.6.1.5:gargariza] checkhy[1.9.1.3:et] qoty[3.7.3.4:instilla] cheg[1.6.3.8:vel] shedy[1.8.1.1:vel] qokeey[3.5.3.1:pulveriza] rchedy[7.7.2.1:prunella] qoteedy[3.4.2.4:bibe mane et sero] lo[7.3.3.6:solatrum mortale]
+  MAP : deey[5.9.3.5:et liberabitur a morbo] qotaiin[3.6.1.5:gargariza] checkhy[1.9.1.3:et] qoty[3.7.3.4:instilla] cheg[1.6.3.8:vel] shedy[1.8.1.1:vel] qokeey[3.5.3.1:pulveriza] rchedy[7.7.2.1:consolida minor] qoteedy[3.4.2.4:bibe mane et sero] lo[7.3.3.6:solatrum mortale]
 <f83r.6,+P0>
   LAT : per donec superpone emplastrum mel despumatum unge locum dolentem per pone in sole herbam ablue
   EVA : schedy chedchy qokal olchedy qokaiin chedy qokeedy lchedy qoky
@@ -12730,9 +12730,9 @@
   EVA : qol chey qo lched qolky qokal chedy chedy daiin chckhy cheor ol lal
   MAP : qol[3.1.1.5:misce simul] chey[1.1.1.6:vel] qo[4.8.2.2:per spatium XV dierum] lched[7.5.3.3:salvia] qolky[3.5.3.1:pulveriza] qokal[3.7.2.1:bibe mane et sero] chedy[1.6.1.6:per] chedy[1.8.1.1:vel] daiin[5.3.2.5:probatum est] chckhy[1.5.1.6:cum] cheor[1.6.3.1:donec] ol[2.7.3.7:per alembicum] lal[7.5.1.1:gariofili]
 <f83v.14,+P0>
-  LAT : prunella distempera vel distempera pulveriza distempera salvia vel distempera et
+  LAT : consolida minor distempera vel distempera pulveriza distempera salvia vel distempera et
   EVA : salched qol shedy qolchedy qolchdy qol rchedy cheol qokeor sholdy
-  MAP : salched[7.7.2.1:prunella] qol[3.7.3.7:distempera] shedy[1.8.1.1:vel] qolchedy[3.2.2.2:distempera] qolchdy[3.6.2.4:pulveriza] qol[3.7.3.7:distempera] rchedy[7.5.3.3:salvia] cheol[1.8.2.8:vel] qokeor[3.7.1.8:distempera] sholdy[1.6.1.7:et]
+  MAP : salched[7.7.2.1:consolida minor] qol[3.7.3.7:distempera] shedy[1.8.1.1:vel] qolchedy[3.2.2.2:distempera] qolchdy[3.6.2.4:pulveriza] qol[3.7.3.7:distempera] rchedy[7.5.3.3:salvia] cheol[1.8.2.8:vel] qokeor[3.7.1.8:distempera] sholdy[1.6.1.7:et]
 <f83v.15,+P0>
   LAT : unge locum dolentem donec cum misce simul donec et cessabit dolor cum mortarium superpone emplastrum per
   EVA : qokaiin cheol shey qokeey cheol dal cheeaiin olkeedy qokal chaloly
@@ -12936,9 +12936,9 @@
   EVA : qokeedy okeey dar olchedy qsolkeedy rar checkhy otar chedy olchcthy lor
   MAP : qokeedy[3.4.1.4:misce simul] okeey[2.4.1.3:alembicum] dar[5.3.2.3:et sanabitur] olchedy[2.2.2.2:alembicum] qsolkeedy[4.3.2.7:uno bochali] rar[7.3.3.6:solatrum mortale] checkhy[1.8.3.3:et] otar[2.6.2.5:ollam rudem] chedy[1.6.1.6:per] olchcthy[2.4.2.3:lixivium] lor[7.5.1.1:gariofili]
 <f84r.30,+P0>
-  LAT : et cessabit dolor distempera per alembicum vel pannum lineum pisum per alembicum puncto lune vel prunella vel et
+  LAT : et cessabit dolor distempera per alembicum vel pannum lineum pisum per alembicum puncto lune vel consolida minor vel et
   EVA : dchdy qokedy ol chckhy olchdy sar or ykeedy chetey rain shedy shekam
-  MAP : dchdy[5.8.3.2:et cessabit dolor] qokedy[3.3.2.4:distempera] ol[2.7.3.7:per alembicum] chckhy[1.4.1.3:vel] olchdy[2.4.3.1:pannum lineum] sar[7.3.2.3:pisum] or[2.7.3.7:per alembicum] ykeedy[6.4.3.3:puncto lune] chetey[1.9.3.6:vel] rain[7.3.2.6:prunella] shedy[1.8.1.1:vel] shekam[1.8.2.7:et]
+  MAP : dchdy[5.8.3.2:et cessabit dolor] qokedy[3.3.2.4:distempera] ol[2.7.3.7:per alembicum] chckhy[1.4.1.3:vel] olchdy[2.4.3.1:pannum lineum] sar[7.3.2.3:pisum] or[2.7.3.7:per alembicum] ykeedy[6.4.3.3:puncto lune] chetey[1.9.3.6:vel] rain[7.3.2.6:consolida minor] shedy[1.8.1.1:vel] shekam[1.8.2.7:et]
 <f84r.31,+P0>
   LAT : apostemata et tumores per alembicum gariofili per bibe mane et sero et fiat unguentum vel patellam ferream misce simul distilla per alembicum vel et sanabitur
   EVA : ykchdar or arar shedy qokal daiin shedy olkedy qokedy qoky chedy daiin
@@ -13142,9 +13142,9 @@
   EVA : shedy qokey qokedy chey dar okey okeshy olchy
   MAP : shedy[1.8.2.4:vel] qokey[3.6.3.4:ablue] qokedy[3.4.1.4:misce simul] chey[1.7.1.8:et] dar[5.3.2.3:et sanabitur] okey[2.6.2.1:pannum lineum] okeshy[2.2.2.8:mortarium] olchy[2.8.2.3:vinum vermegium]
 <f84v.34,+P0>
-  LAT : unge locum dolentem in mortario vel prunella cum in mortario vel et sanabitur acetum forte thymus
+  LAT : unge locum dolentem in mortario vel consolida minor cum in mortario vel et sanabitur acetum forte thymus
   EVA : qokain ol chedy alchey al or chdy dchey okey lchy
-  MAP : qokain[3.6.3.3:unge locum dolentem] ol[2.6.3.4:in mortario] chedy[1.8.1.1:vel] alchey[7.6.3.5:prunella] al[1.8.2.2:cum] or[2.6.3.4:in mortario] chdy[1.1.3.8:vel] dchey[5.4.2.7:et sanabitur] okey[2.5.3.1:acetum forte] lchy[7.3.3.7:thymus]
+  MAP : qokain[3.6.3.3:unge locum dolentem] ol[2.6.3.4:in mortario] chedy[1.8.1.1:vel] alchey[7.6.3.5:consolida minor] al[1.8.2.2:cum] or[2.6.3.4:in mortario] chdy[1.1.3.8:vel] dchey[5.4.2.7:et sanabitur] okey[2.5.3.1:acetum forte] lchy[7.3.3.7:thymus]
 <f84v.35,+P0>
   LAT : per in vase vitreo mortarium donec alembicum Experimentum: vas vitreum donec mel despumatum cataputia maior
   EVA : shor ol okain shedy olshedy tol okeedy chedy okedy lol
@@ -13162,9 +13162,9 @@
   EVA : qokchey qokeedy okedy dolor ol chedy oteol olol
   MAP : qokchey[3.5.1.6:distilla per alembicum] qokeedy[3.6.2.2:exprime succum] okedy[2.6.2.2:alembicum] dolor[5.2.2.5:valet mirabiliter] ol[2.7.3.7:per alembicum] chedy[1.9.1.4:vel] oteol[2.7.1.6:pannum lineum] olol[2.6.1.4:patellam ferream]
 <f84v.39,+P0>
-  LAT : atriplex misce simul cum vinum vermegium prunella alembicum vel mirica
+  LAT : atriplex misce simul cum vinum vermegium consolida minor alembicum vel mirica
   EVA : lshedy qol aiin okey olchey lchey olshedy shckhy soly
-  MAP : lshedy[7.5.1.3:atriplex] qol[3.1.1.5:misce simul] aiin[1.9.1.5:cum] okey[2.2.3.8:vinum vermegium] olchey[2.8.2.3:vinum vermegium] lchey[7.6.3.5:prunella] olshedy[2.2.2.2:alembicum] shckhy[1.1.1.5:vel] soly[7.6.1.2:mirica]
+  MAP : lshedy[7.5.1.3:atriplex] qol[3.1.1.5:misce simul] aiin[1.9.1.5:cum] okey[2.2.3.8:vinum vermegium] olchey[2.8.2.3:vinum vermegium] lchey[7.6.3.5:consolida minor] olshedy[2.2.2.2:alembicum] shckhy[1.1.1.5:vel] soly[7.6.1.2:mirica]
 <f84v.40,+P0>
   LAT : sub signo Scorpionis vas vitreum patellam ferream ablue herbam probatum est alembicum puncto lune
   EVA : yteedar olkeey olchey qokey lkeoldy daiin olkedy ykaiin
@@ -13240,9 +13240,9 @@
   EVA : roraiin shey pchey qokeey chor ol shedy
   MAP : roraiin[7.5.1.4:conyza] shey[1.1.1.6:vel] pchey[1.3.3.5:Virtus herbe] qokeey[3.4.2.6:misce simul] chor[1.8.1.7:cum] ol[2.1.1.5:in vase vitreo] shedy[1.6.3.6:per]
 <f85r1.7,+P0> [PARA]
-  LAT : Vel lac caprinum donec pulveriza vel pulveriza instilla vel apostemata et tumores herbam
+  LAT : Vel lac caprinum donec pulveriza vel pulveriza instilla vel apostemata et tumores salvia
   EVA : pchedy oraiin shefchdy qopar sheedy qokedy qotchedy kchdar ypchdy ldo
-  MAP : pchedy[1.6.1.4:vel] oraiin[2.1.1.8:lac caprinum] shefchdy[1.6.2.6:donec] qopar[3.7.1.2:pulveriza] sheedy[1.9.1.4:vel] qokedy[3.6.3.5:pulveriza] qotchedy[3.5.1.4:instilla] kchdar[1.2.3.4:vel] ypchdy[6.2.1.3:apostemata et tumores] ldo[7.1.2.4:herbam]
+  MAP : pchedy[1.6.1.4:vel] oraiin[2.1.1.8:lac caprinum] shefchdy[1.6.2.6:donec] qopar[3.7.1.2:pulveriza] sheedy[1.9.1.4:vel] qokedy[3.6.3.5:pulveriza] qotchedy[3.5.1.4:instilla] kchdar[1.2.3.4:vel] ypchdy[6.2.1.3:apostemata et tumores] ldo[7.1.2.4:salvia]
 <f85r1.8,+P0>
   LAT : et fiat unguentum et bibe mane et sero patellam ferream pone in sole patellam ferream pulveriza probatum est et liberabitur a morbo vel mortarium
   EVA : daiin chckhdy qotchdy opchsd qokchdy otchy qodal daiin dal shdar oram
@@ -13256,9 +13256,9 @@
   EVA : dair chotaiin cheod cheolkeedy
   MAP : dair[5.1.1.5:valet mirabiliter] chotaiin[1.7.1.7:et] cheod[1.8.2.4:vel] cheolkeedy[1.9.3.7:donec]
 <f85r1.11,+P0> [PARA]
-  LAT : Item in vase vitreo per gargariza et sanabitur vel donec et prunella et sanabitur et acetum forte
+  LAT : Item in vase vitreo per gargariza et sanabitur vel donec et consolida minor et sanabitur et acetum forte
   EVA : pdar ol shdair qopcheedy dal chdal chor shef shoro raiin dolor aiin opakam
-  MAP : pdar[1.5.3.7:Item] ol[2.1.1.5:in vase vitreo] shdair[1.9.3.1:per] qopcheedy[3.6.2.7:gargariza] dal[5.3.2.3:et sanabitur] chdal[1.4.1.3:vel] chor[1.6.3.1:donec] shef[1.8.3.6:et] shoro[1.9.2.2:et] raiin[7.3.2.6:prunella] dolor[5.4.1.8:et sanabitur] aiin[1.8.1.2:et] opakam[2.7.2.5:acetum forte]
+  MAP : pdar[1.5.3.7:Item] ol[2.1.1.5:in vase vitreo] shdair[1.9.3.1:per] qopcheedy[3.6.2.7:gargariza] dal[5.3.2.3:et sanabitur] chdal[1.4.1.3:vel] chor[1.6.3.1:donec] shef[1.8.3.6:et] shoro[1.9.2.2:et] raiin[7.3.2.6:consolida minor] dolor[5.4.1.8:et sanabitur] aiin[1.8.1.2:et] opakam[2.7.2.5:acetum forte]
 <f85r1.12,+P0>
   LAT : donec mel despumatum iusquiamus carthamus farinam hordei et sanabitur per mortarium et fiat unguentum valet mirabiliter cum
   EVA : tdain okeody lchdy lkor oeeseary dar shedaiin oto daiin dlar am
@@ -13348,9 +13348,9 @@
   EVA : raraiiin shey osaiin otar ytar otedy or aiin otar olar olkeedy
   MAP : raraiiin[7.2.3.6:ribes] shey[1.7.3.8:et] osaiin[2.4.1.5:mel despumatum] otar[2.6.2.5:ollam rudem] ytar[6.1.2.8:puncto lune] otedy[2.5.1.4:alembicum] or[2.9.1.2:in olla rudi] aiin[1.9.1.5:cum] otar[2.3.3.4:vas vitreum] olar[2.7.1.7:patellam ferream] olkeedy[2.5.1.7:pannum lineum]
 <f85r1.34,+P0>
-  LAT : puncto lune et gargariza in vase vitreo per prunella unge locum dolentem distempera cum acetum forte
+  LAT : puncto lune et gargariza in vase vitreo per consolida minor unge locum dolentem distempera cum acetum forte
   EVA : ysheedy ksheey qokor or chod lkchedy qotody qokar shty otarar
-  MAP : ysheedy[6.2.3.5:puncto lune] ksheey[1.2.1.8:et] qokor[3.6.1.5:gargariza] or[2.1.1.5:in vase vitreo] chod[1.6.1.6:per] lkchedy[7.9.1.3:prunella] qotody[3.6.3.2:unge locum dolentem] qokar[3.7.1.8:distempera] shty[1.2.3.5:cum] otarar[2.4.1.7:acetum forte]
+  MAP : ysheedy[6.2.3.5:puncto lune] ksheey[1.2.1.8:et] qokor[3.6.1.5:gargariza] or[2.1.1.5:in vase vitreo] chod[1.6.1.6:per] lkchedy[7.9.1.3:consolida minor] qotody[3.6.3.2:unge locum dolentem] qokar[3.7.1.8:distempera] shty[1.2.3.5:cum] otarar[2.4.1.7:acetum forte]
 <f85r1.35,+Pc> [EOT]
   LAT : et vel patellam ferream pannum lineum mortarium.
   EVA : ar chedar olpchdy otol otchedy
@@ -13634,9 +13634,9 @@
   EVA : sar aiin otar cheody qotaiin qokaiin ol tey qokaiin okar ol
   MAP : sar[7.3.2.3:pisum] aiin[1.6.3.7:donec] otar[2.6.1.2:vas vitreum] cheody[1.9.3.7:donec] qotaiin[3.4.2.2:instilla] qokaiin[3.5.1.5:distilla per alembicum] ol[2.9.1.2:in olla rudi] tey[1.6.1.6:per] qokaiin[3.4.1.2:exprime succum] okar[2.3.3.7:mortarium] ol[2.9.1.2:in olla rudi]
 <f86v6.36,+P0>
-  LAT : et sanabitur probatum est pista per Experimentum: vel distilla per alembicum frumentum saracenicum mortarium prunella
+  LAT : et sanabitur probatum est pista per Experimentum: vel distilla per alembicum frumentum saracenicum mortarium consolida minor
   EVA : dairal daiin qokar chol tal cthdy qokeey lkaiin olkaiin araiin
-  MAP : dairal[5.4.2.7:et sanabitur] daiin[5.1.1.7:probatum est] qokar[3.5.1.2:pista] chol[1.8.1.8:per] tal[8.7.3.7:Experimentum:] cthdy[1.2.3.6:vel] qokeey[3.5.1.6:distilla per alembicum] lkaiin[7.1.3.4:frumentum saracenicum] olkaiin[2.6.1.8:mortarium] araiin[7.3.2.6:prunella]
+  MAP : dairal[5.4.2.7:et sanabitur] daiin[5.1.1.7:probatum est] qokar[3.5.1.2:pista] chol[1.8.1.8:per] tal[8.7.3.7:Experimentum:] cthdy[1.2.3.6:vel] qokeey[3.5.1.6:distilla per alembicum] lkaiin[7.1.3.4:frumentum saracenicum] olkaiin[2.6.1.8:mortarium] araiin[7.3.2.6:consolida minor]
 <f86v6.37,+P0>
   LAT : apium mortarium dessicca in umbra pone in sole pannum lineum vas vitreum bibe mane et sero in mortario vel patellam ferream cataputia maior
   EVA : lshar okar qoeedy qotar otal olky qokal ol kaiin octhear lo
@@ -13688,17 +13688,17 @@
   EVA : shedy chdy qokar okeeey sheokaiin cheoky oteeodail otaiin otain
   MAP : shedy[1.7.2.1:donec] chdy[1.3.1.3:et] qokar[3.6.2.8:instilla] okeeey[2.2.2.8:mortarium] sheokaiin[1.7.2.7:vel] cheoky[1.8.2.3:per] oteeodail[2.6.3.6:aquam rosaceam] otaiin[2.3.3.7:mortarium] otain[2.5.1.2:ollam rudem]
 <f86v5.4,+P0>
-  LAT : scabies et pruritus cutis acetum forte cum bibe mane et sero distempera prunella cum rosmarinus et sanabitur alembicum cum
+  LAT : scabies et pruritus cutis acetum forte cum bibe mane et sero distempera consolida minor cum rosmarinus et sanabitur alembicum cum
   EVA : ypchesy oky sheeey qoty qotaiin sail chepy ltedy dar olkar am
-  MAP : ypchesy[6.2.2.2:scabies et pruritus cutis] oky[2.5.3.1:acetum forte] sheeey[1.6.3.5:cum] qoty[3.5.2.6:bibe mane et sero] qotaiin[3.7.1.8:distempera] sail[7.6.3.5:prunella] chepy[1.6.2.5:cum] ltedy[7.1.1.3:rosmarinus] dar[5.3.2.3:et sanabitur] olkar[2.6.1.5:alembicum] am[1.5.1.1:cum]
+  MAP : ypchesy[6.2.2.2:scabies et pruritus cutis] oky[2.5.3.1:acetum forte] sheeey[1.6.3.5:cum] qoty[3.5.2.6:bibe mane et sero] qotaiin[3.7.1.8:distempera] sail[7.6.3.5:consolida minor] chepy[1.6.2.5:cum] ltedy[7.1.1.3:rosmarinus] dar[5.3.2.3:et sanabitur] olkar[2.6.1.5:alembicum] am[1.5.1.1:cum]
 <f86v5.5,+P0>
   LAT : probatum est per alembicum patellam ferream ollam rudem vas vitreum alembicum per sub signo Arietis valet mirabiliter vel pannum lineum
   EVA : daiin or otol otshey otal olkey chcthody ytar dal ar okary
   MAP : daiin[5.1.1.7:probatum est] or[2.7.3.7:per alembicum] otol[2.6.1.3:patellam ferream] otshey[2.7.2.1:ollam rudem] otal[2.3.3.5:vas vitreum] olkey[2.4.1.3:alembicum] chcthody[1.4.2.4:per] ytar[6.5.1.1:sub signo Arietis] dal[5.1.1.5:valet mirabiliter] ar[1.6.1.4:vel] okary[2.4.3.1:pannum lineum]
 <f86v5.6,+P0> [EOT]
-  LAT : vas vitreum et puncto lune et prunella puncto lune.
+  LAT : vas vitreum et puncto lune et consolida minor puncto lune.
   EVA : olkeedy shety ytar ytaiin shdam araiiin ytaiin
-  MAP : olkeedy[2.3.1.1:vas vitreum] shety[1.7.3.8:et] ytar[6.3.3.6:puncto lune] ytaiin[6.5.3.4:puncto lune] shdam[1.9.1.1:et] araiiin[7.3.2.6:prunella] ytaiin[6.3.2.6:puncto lune]
+  MAP : olkeedy[2.3.1.1:vas vitreum] shety[1.7.3.8:et] ytar[6.3.3.6:puncto lune] ytaiin[6.5.3.4:puncto lune] shdam[1.9.1.1:et] araiiin[7.3.2.6:consolida minor] ytaiin[6.3.2.6:puncto lune]
 <f86v5.7,+P0> [PARA]
   LAT : Donec bibe mane et sero pannum lineum pulveriza patellam ferream Recipe ablue et
   EVA : pdaiin qoteedy opchey qopor otol kshdy qopcheey shdar
@@ -13838,9 +13838,9 @@
   EVA : tchedy qokeedy qoedy qopchy raiin olpchey qokaiin
   MAP : tchedy[1.4.1.1:Item ad idem] qokeedy[3.6.2.2:exprime succum] qoedy[3.2.2.5:dessicca in umbra] qopchy[3.6.1.3:unge locum dolentem] raiin[7.4.3.1:valeriana] olpchey[2.7.1.6:pannum lineum] qokaiin[3.6.3.3:unge locum dolentem]
 <f86v3.2,+Pb>
-  LAT : prunella puncto lune distilla per alembicum mortarium donec puncto lune onzam unam cum
+  LAT : consolida minor puncto lune distilla per alembicum mortarium donec puncto lune onzam unam cum
   EVA : rain ychedy qoeeey otair cheody ytain qy kaiin
-  MAP : rain[7.3.2.6:prunella] ychedy[6.4.2.8:puncto lune] qoeeey[3.1.1.1:distilla per alembicum] otair[2.7.1.5:mortarium] cheody[1.6.2.6:donec] ytain[6.3.2.6:puncto lune] qy[4.2.1.8:onzam unam] kaiin[1.5.1.5:cum]
+  MAP : rain[7.3.2.6:consolida minor] ychedy[6.4.2.8:puncto lune] qoeeey[3.1.1.1:distilla per alembicum] otair[2.7.1.5:mortarium] cheody[1.6.2.6:donec] ytain[6.3.2.6:puncto lune] qy[4.2.1.8:onzam unam] kaiin[1.5.1.5:cum]
 <f86v3.3,+Pb>
   LAT : Clavis: puncto lune per alembicum et dolor stomachi et ventris cum
   EVA : taiin ytaiin ytaiin ytaiin or ar ytas am
@@ -14270,9 +14270,9 @@
   EVA : qoaiin cheoy olcheody qoekeol cho chckhy qoeey key cheokam
   MAP : qoaiin[3.8.1.2:collige herbam] cheoy[1.7.1.8:et] olcheody[2.9.2.7:mel despumatum] qoekeol[3.2.1.1:exprime succum] cho[1.6.1.1:per] chckhy[1.2.1.8:et] qoeey[3.9.3.5:ablue] key[1.5.1.6:cum] cheokam[1.6.2.1:et]
 <f88v.9,+P0>
-  LAT : vel cum per ollam rudem viperina prunella
+  LAT : vel cum per ollam rudem viperina consolida minor
   EVA : choeey keeod aiin chody okearcheol archeey sairal
-  MAP : choeey[1.6.1.5:vel] keeod[1.2.3.1:vel] aiin[1.9.1.5:cum] chody[1.6.1.6:per] okearcheol[2.3.2.8:ollam rudem] archeey[7.6.1.5:viperina] sairal[7.6.3.5:prunella]
+  MAP : choeey[1.6.1.5:vel] keeod[1.2.3.1:vel] aiin[1.9.1.5:cum] chody[1.6.1.6:per] okearcheol[2.3.2.8:ollam rudem] archeey[7.6.1.5:viperina] sairal[7.6.3.5:consolida minor]
 <f88v.10,+P0> [EOT]
   LAT : valet mirabiliter et vel et fiat unguentum.
   EVA : dar cheorol chekol daraly
@@ -14570,9 +14570,9 @@
   EVA : daiin dal sheol aiin qocheey daiiin qokeeyl qokeody chol cheol ykeo qo qol cheo loiiin doigom
   MAP : daiin[5.2.2.2:et fiat unguentum] dal[5.3.2.3:et sanabitur] sheol[1.9.3.3:per] aiin[1.5.3.4:cum] qocheey[3.1.1.6:ablue] daiiin[5.3.2.5:probatum est] qokeeyl[3.7.1.1:unge locum dolentem] qokeody[3.3.2.4:distempera] chol[1.7.1.5:vel] cheol[1.8.2.8:vel] ykeo[6.5.1.1:sub signo Arietis] qo[4.8.2.2:per spatium XV dierum] qol[3.9.1.2:pulveriza] cheo[1.8.1.7:cum] loiiin[7.6.1.6:herbam] doigom[5.1.1.5:valet mirabiliter]
 <f89r2.26,+P0>
-  LAT : et vel prunella et cessabit dolor et coque lento igne probatum est morsus serpentis et venenosi aquam rosaceam vel cum et fiat unguentum et sanabitur
+  LAT : et vel consolida minor et cessabit dolor et coque lento igne probatum est morsus serpentis et venenosi aquam rosaceam vel cum et fiat unguentum et sanabitur
   EVA : scheor sy sorcheey dol cheor cheey keey qokeey daiin ycheary okeey keeokechy cthey daiin dy
-  MAP : scheor[1.6.2.1:et] sy[1.1.3.8:vel] sorcheey[7.6.3.5:prunella] dol[5.4.2.6:et cessabit dolor] cheor[1.6.2.1:et] cheey[1.7.3.8:et] keey[1.3.2.3:et] qokeey[3.7.2.4:coque lento igne] daiin[5.1.1.7:probatum est] ycheary[6.4.1.2:morsus serpentis et venenosi] okeey[2.4.2.6:aquam rosaceam] keeokechy[1.4.2.6:vel] cthey[1.2.3.5:cum] daiin[5.2.2.2:et fiat unguentum] dy[5.3.2.3:et sanabitur]
+  MAP : scheor[1.6.2.1:et] sy[1.1.3.8:vel] sorcheey[7.6.3.5:consolida minor] dol[5.4.2.6:et cessabit dolor] cheor[1.6.2.1:et] cheey[1.7.3.8:et] keey[1.3.2.3:et] qokeey[3.7.2.4:coque lento igne] daiin[5.1.1.7:probatum est] ycheary[6.4.1.2:morsus serpentis et venenosi] okeey[2.4.2.6:aquam rosaceam] keeokechy[1.4.2.6:vel] cthey[1.2.3.5:cum] daiin[5.2.2.2:et fiat unguentum] dy[5.3.2.3:et sanabitur]
 <f89r2.27,+P0>
   LAT : gargariza cum ceram albam acetum forte ablue per et bibe mane et sero cum donec lixivium gariofili valet mirabiliter et probatum est
   EVA : qokol cheor okoiin okeoy qoeey cheor cheey qokeol cheal aiin ocheol soiiin dair chey daiin
@@ -14708,9 +14708,9 @@
   EVA : chtchy
   MAP : chtchy[1.3.3.8:et]
 <f89v2.27,@Lf>
-  LAT : herbam
+  LAT : salvia
   EVA : sada
-  MAP : sada[7.1.2.4:herbam]
+  MAP : sada[7.1.2.4:salvia]
 <f89v2.28,@Lf>
   LAT : valet mirabiliter
   EVA : daseky
@@ -15106,9 +15106,9 @@
   EVA : sol shol shdchy qokchol qokchody chol cholykchy dar
   MAP : sol[7.5.3.1:pisum] shol[1.1.1.3:donec] shdchy[1.9.3.5:per] qokchol[3.4.2.3:superpone emplastrum] qokchody[3.5.3.2:Accipe] chol[1.6.1.2:donec] cholykchy[1.7.1.8:et] dar[5.3.2.3:et sanabitur]
 <f93v.5,+P0>
-  LAT : cum per superpone emplastrum donec et sanabitur prunella patellam ferream donec
+  LAT : cum per superpone emplastrum donec et sanabitur consolida minor patellam ferream donec
   EVA : tshoky cthody qotchol ckhol dchog solo oteo chodaiindy
-  MAP : tshoky[1.3.1.8:cum] cthody[1.4.2.4:per] qotchol[3.8.2.1:superpone emplastrum] ckhol[1.1.3.2:donec] dchog[5.3.1.7:et sanabitur] solo[7.7.2.1:prunella] oteo[2.6.3.5:patellam ferream] chodaiindy[1.6.2.6:donec]
+  MAP : tshoky[1.3.1.8:cum] cthody[1.4.2.4:per] qotchol[3.8.2.1:superpone emplastrum] ckhol[1.1.3.2:donec] dchog[5.3.1.7:et sanabitur] solo[7.7.2.1:consolida minor] oteo[2.6.3.5:patellam ferream] chodaiindy[1.6.2.6:donec]
 <f93v.6,+P0>
   LAT : vulnera et fistulae antiquae cum pone in sole per et
   EVA : ytch ckhol qochocthy ctho chkeey cthody sdar sheyokam
@@ -15156,9 +15156,9 @@
   EVA : saiin choky qotchdy otaly chedy dal dy chckhaiin chk qof
   MAP : saiin[7.6.3.6:gariofili] choky[1.6.1.5:vel] qotchdy[3.5.2.7:ablue] otaly[2.5.2.8:vas vitreum] chedy[1.9.2.7:donec] dal[5.1.1.5:valet mirabiliter] dy[5.2.1.8:et liberabitur a morbo] chckhaiin[1.4.1.2:per] chk[1.5.1.2:et] qof[3.6.3.7:bibe mane et sero]
 <f94r.7,+P0>
-  LAT : Item lac caprinum et cum in olla rudi herbam cum ollam rudem et
+  LAT : Item lac caprinum et cum in olla rudi bryonia cum ollam rudem et
   EVA : pchedar oraiin cheor kas or also xoy olkain am
-  MAP : pchedar[1.5.3.7:Item] oraiin[2.1.1.8:lac caprinum] cheor[1.6.2.1:et] kas[1.2.3.3:cum] or[2.9.1.2:in olla rudi] also[7.1.1.4:herbam] xoy[1.5.1.5:cum] olkain[2.4.1.2:ollam rudem] am[1.7.1.7:et]
+  MAP : pchedar[1.5.3.7:Item] oraiin[2.1.1.8:lac caprinum] cheor[1.6.2.1:et] kas[1.2.3.3:cum] or[2.9.1.2:in olla rudi] also[7.1.1.4:bryonia] xoy[1.5.1.5:cum] olkain[2.4.1.2:ollam rudem] am[1.7.1.7:et]
 <f94r.8,+P0>
   LAT : vulnera et fistulae antiquae pone in sole sub signo Arietis per ablue vel et cessabit dolor
   EVA : yty qokaiin ykal chdy qokyosain chykaidy dam
@@ -15240,9 +15240,9 @@
   EVA : atar chedy todaiin qoky shdaly
   MAP : atar[1.6.1.4:vel] chedy[1.9.1.4:vel] todaiin[8.3.1.2:De virtute:] qoky[3.3.2.3:ablue] shdaly[1.1.3.2:donec]
 <f95r1.6,+P0> [PARA]
-  LAT : Contra morbum in olla rudi donec exprime succum et gargariza prunella ablue unge locum dolentem et sanabitur
+  LAT : Contra morbum in olla rudi donec exprime succum et gargariza consolida minor ablue unge locum dolentem et sanabitur
   EVA : tchdor or chekchdy qokar chcthy qotchdy lshedy qoky qofain dy
-  MAP : tchdor[1.3.1.4:Contra morbum] or[2.9.1.2:in olla rudi] chekchdy[1.9.3.7:donec] qokar[3.3.1.7:exprime succum] chcthy[1.3.3.8:et] qotchdy[3.7.2.2:gargariza] lshedy[7.7.2.1:prunella] qoky[3.3.2.3:ablue] qofain[3.8.1.5:unge locum dolentem] dy[5.3.2.3:et sanabitur]
+  MAP : tchdor[1.3.1.4:Contra morbum] or[2.9.1.2:in olla rudi] chekchdy[1.9.3.7:donec] qokar[3.3.1.7:exprime succum] chcthy[1.3.3.8:et] qotchdy[3.7.2.2:gargariza] lshedy[7.7.2.1:consolida minor] qoky[3.3.2.3:ablue] qofain[3.8.1.5:unge locum dolentem] dy[5.3.2.3:et sanabitur]
 <f95r1.7,+P0>
   LAT : dolor et caligo oculorum per et vel oleum olivarum vel per cum
   EVA : ykchedy sheky chekar chdain chdaiin okar chetchdy chdy chkam
@@ -15512,9 +15512,9 @@
   EVA : oky
   MAP : oky[2.2.3.8:vinum vermegium]
 <f99r.5,@Lf>
-  LAT : prunella
+  LAT : consolida minor
   EVA : salo
-  MAP : salo[7.7.2.1:prunella]
+  MAP : salo[7.7.2.1:consolida minor]
 <f99r.6,@Lf>
   LAT : consolida maior
   EVA : aro
@@ -16382,9 +16382,9 @@
   EVA : qokeod okeal okeo cheo ckhey qody qokey ody keeody chody
   MAP : qokeod[3.4.2.7:pone in sole] okeal[2.4.3.3:patellam ferream] okeo[2.5.2.5:aquam rosaceam] cheo[1.7.2.4:per] ckhey[1.3.2.3:et] qody[3.5.3.4:bibe mane et sero] qokey[3.3.2.3:ablue] ody[2.2.2.3:lac caprinum] keeody[1.3.3.4:Virtus herbe] chody[1.9.3.7:donec]
 <f102r2.20,+P0> [EOT]
-  LAT : sub signo Sagittarius et febris quartana et tertiana per sub signo Scorpionis prunella.
+  LAT : sub signo Sagittarius et febris quartana et tertiana per sub signo Scorpionis consolida minor.
   EVA : ykeey keeol cheos ydeeal cheody ykeea lchey
-  MAP : ykeey[6.1.3.8:sub signo Sagittarius] keeol[1.2.2.5:et] cheos[1.8.3.6:et] ydeeal[6.9.2.2:febris quartana et tertiana] cheody[1.6.1.6:per] ykeea[6.3.1.3:sub signo Scorpionis] lchey[7.6.3.5:prunella]
+  MAP : ykeey[6.1.3.8:sub signo Sagittarius] keeol[1.2.2.5:et] cheos[1.8.3.6:et] ydeeal[6.9.2.2:febris quartana et tertiana] cheody[1.6.1.6:per] ykeea[6.3.1.3:sub signo Scorpionis] lchey[7.6.3.5:consolida minor]
 <f102r2.21,@Lf>
   LAT : per
   EVA : koldarod
@@ -16544,9 +16544,9 @@
   EVA : tchor ar chey kor or cthey qoeeey qokeey okeoroly sar
   MAP : tchor[1.3.3.4:Virtus herbe] ar[1.7.1.7:et] chey[1.1.1.6:vel] kor[1.1.1.1:et] or[2.7.3.7:per alembicum] cthey[1.5.1.3:donec] qoeeey[3.2.1.4:exprime succum] qokeey[3.4.1.3:unge locum dolentem] okeoroly[2.3.3.5:vas vitreum] sar[7.5.3.1:pisum]
 <f102v2.38,+P0>
-  LAT : et cessabit dolor cum et bibe mane et sero pannum lineum vel donec sub signo Tauri aquam rosaceam prunella
+  LAT : et cessabit dolor cum et bibe mane et sero pannum lineum vel donec sub signo Tauri aquam rosaceam consolida minor
   EVA : dar cheey ckheey qokeor okey chos sho ykeey okeeo rain
-  MAP : dar[5.4.2.6:et cessabit dolor] cheey[1.6.3.5:cum] ckheey[1.2.1.8:et] qokeor[3.5.3.5:bibe mane et sero] okey[2.6.2.1:pannum lineum] chos[1.6.2.8:vel] sho[1.7.1.4:donec] ykeey[6.4.1.6:sub signo Tauri] okeeo[2.5.2.5:aquam rosaceam] rain[7.3.2.6:prunella]
+  MAP : dar[5.4.2.6:et cessabit dolor] cheey[1.6.3.5:cum] ckheey[1.2.1.8:et] qokeor[3.5.3.5:bibe mane et sero] okey[2.6.2.1:pannum lineum] chos[1.6.2.8:vel] sho[1.7.1.4:donec] ykeey[6.4.1.6:sub signo Tauri] okeeo[2.5.2.5:aquam rosaceam] rain[7.3.2.6:consolida minor]
 <f102v2.39,+P0> [EOT]
   LAT : hydropisis et opilatio splenis per vel pannum lineum.
   EVA : yotaiin cheor cheekey orain
@@ -16684,9 +16684,9 @@
   EVA : daroal okey chedy okey rain okechy qoisal qotar adchey ofeeo lt dy olkechdy lo
   MAP : daroal[5.7.1.7:et cessabit dolor] okey[2.2.1.8:lac caprinum] chedy[1.7.2.1:donec] okey[2.4.2.6:aquam rosaceam] rain[7.6.3.7:consolida maior] okechy[2.2.2.8:mortarium] qoisal[3.9.1.3:collige herbam] qotar[3.7.1.5:superpone emplastrum] adchey[1.8.2.6:donec] ofeeo[2.5.1.4:alembicum] lt[7.9.3.6:herbam] dy[5.3.2.3:et sanabitur] olkechdy[2.6.1.2:vas vitreum] lo[7.2.3.3:consolida maior]
 <f103r.9,+P0>
-  LAT : aquam rosaceam et per lac caprinum et herbam et herbam ollam rudem vel acetum forte valet mirabiliter vas vitreum
+  LAT : aquam rosaceam et per lac caprinum et bryonia et herbam ollam rudem vel acetum forte valet mirabiliter vas vitreum
   EVA : oteeos ar cheal okeey shey lkaiin shey lkeor otaiin shedy otey dy okeedaram
-  MAP : oteeos[2.4.2.6:aquam rosaceam] ar[1.7.1.7:et] cheal[1.9.3.3:per] okeey[2.2.1.8:lac caprinum] shey[1.7.1.8:et] lkaiin[7.1.1.4:herbam] shey[1.9.2.6:et] lkeor[7.8.2.3:herbam] otaiin[2.5.1.2:ollam rudem] shedy[1.8.2.4:vel] otey[2.6.3.1:acetum forte] dy[5.1.1.5:valet mirabiliter] okeedaram[2.3.2.7:vas vitreum]
+  MAP : oteeos[2.4.2.6:aquam rosaceam] ar[1.7.1.7:et] cheal[1.9.3.3:per] okeey[2.2.1.8:lac caprinum] shey[1.7.1.8:et] lkaiin[7.1.1.4:bryonia] shey[1.9.2.6:et] lkeor[7.8.2.3:herbam] otaiin[2.5.1.2:ollam rudem] shedy[1.8.2.4:vel] otey[2.6.3.1:acetum forte] dy[5.1.1.5:valet mirabiliter] okeedaram[2.3.2.7:vas vitreum]
 <f103r.10,+P0>
   LAT : et fiat unguentum in olla rudi lac caprinum mortarium vel ollam rudem et per oleum olivarum donec ollam rudem pisum donec
   EVA : daiin ol oain okeol chol okam chety shedy otaiin shedy teolshy oteedy sor ain
@@ -16840,9 +16840,9 @@
   EVA : ssheey okeeo lchey qokaly lcheedy oloraiin
   MAP : ssheey[1.7.3.8:et] okeeo[2.4.3.2:ollam rudem] lchey[7.7.1.8:valeriana] qokaly[3.3.3.5:ablue] lcheedy[7.5.1.3:atriplex] oloraiin[2.8.2.5:lixivium]
 <f103r.48,+P0> [PARA]
-  LAT : De virtute: prunella superpone emplastrum distilla per alembicum pista cum ceram albam et per
+  LAT : De virtute: consolida minor superpone emplastrum distilla per alembicum pista cum ceram albam et per
   EVA : polarar lshedy qotolaiin qokeey qokeey shkchy opchealol kchy sam
-  MAP : polarar[8.8.1.4:De virtute:] lshedy[7.7.2.1:prunella] qotolaiin[3.4.3.2:superpone emplastrum] qokeey[3.5.1.6:distilla per alembicum] qokeey[3.6.2.1:pista] shkchy[1.5.1.6:cum] opchealol[2.4.2.5:ceram albam] kchy[1.2.1.8:et] sam[1.2.2.7:per]
+  MAP : polarar[8.8.1.4:De virtute:] lshedy[7.7.2.1:consolida minor] qotolaiin[3.4.3.2:superpone emplastrum] qokeey[3.5.1.6:distilla per alembicum] qokeey[3.6.2.1:pista] shkchy[1.5.1.6:cum] opchealol[2.4.2.5:ceram albam] kchy[1.2.1.8:et] sam[1.2.2.7:per]
 <f103r.49,+P0>
   LAT : lac caprinum centaurea et in vase vitreo per misce simul donec pulveriza per misce simul herbam cum
   EVA : okeey lr ain ol sheed qokeey sheol qokeedy shedy qoky leeesain am
@@ -16856,9 +16856,9 @@
   EVA : saiin cheteey shey cheosaiin
   MAP : saiin[7.4.2.8:centaurea] cheteey[1.8.3.3:et] shey[1.1.1.6:vel] cheosaiin[1.6.1.4:vel]
 <f103r.52,+P0> [PARA]
-  LAT : Primum ollam rudem distempera cum pista gargariza cum superpone emplastrum herbam acetum forte
+  LAT : Primum ollam rudem distempera cum pista gargariza cum superpone emplastrum bryonia acetum forte
   EVA : pchedal oteey qol keedy qokeey qoty chepchy qopchey lkaiin otalsy
-  MAP : pchedal[1.5.2.8:Primum] oteey[2.7.2.1:ollam rudem] qol[3.7.3.7:distempera] keedy[1.3.1.1:cum] qokeey[3.6.2.1:pista] qoty[3.8.2.4:gargariza] chepchy[1.6.3.5:cum] qopchey[3.7.1.6:superpone emplastrum] lkaiin[7.1.1.4:herbam] otalsy[2.6.3.1:acetum forte]
+  MAP : pchedal[1.5.2.8:Primum] oteey[2.7.2.1:ollam rudem] qol[3.7.3.7:distempera] keedy[1.3.1.1:cum] qokeey[3.6.2.1:pista] qoty[3.8.2.4:gargariza] chepchy[1.6.3.5:cum] qopchey[3.7.1.6:superpone emplastrum] lkaiin[7.1.1.4:bryonia] otalsy[2.6.3.1:acetum forte]
 <f103r.53,+P0>
   LAT : et Accipe coque lento igne cum misce simul vel ablue unge locum dolentem atriplex gariofili
   EVA : sshey qokedy qokaiin shdy qokeey chedy qokeey qokeey lchedy loty
@@ -16974,17 +16974,17 @@
   EVA : yteey qokeey sheety oteey lshedy oteaiin
   MAP : yteey[6.3.1.3:sub signo Scorpionis] qokeey[3.6.2.1:pista] sheety[1.1.1.6:vel] oteey[2.3.1.8:mel despumatum] lshedy[7.5.1.3:atriplex] oteaiin[2.6.1.5:alembicum]
 <f103v.27,+P0> [PARA]
-  LAT : Donec consolida maior alembicum vas vitreum prunella vas vitreum herbam mortarium misce simul oleum olivarum
+  LAT : Donec consolida maior alembicum vas vitreum consolida minor vas vitreum herbam mortarium misce simul oleum olivarum
   EVA : fcheody arar okeey okeey lchedy oteal lpar otedy qotar otaryly
-  MAP : fcheody[1.7.3.7:donec] arar[7.2.3.3:consolida maior] okeey[2.4.1.3:alembicum] okeey[2.5.1.6:vas vitreum] lchedy[7.7.2.1:prunella] oteal[2.3.3.5:vas vitreum] lpar[7.2.2.6:herbam] otedy[2.6.1.7:mortarium] qotar[3.8.1.8:misce simul] otaryly[2.3.2.2:oleum olivarum]
+  MAP : fcheody[1.7.3.7:donec] arar[7.2.3.3:consolida maior] okeey[2.4.1.3:alembicum] okeey[2.5.1.6:vas vitreum] lchedy[7.7.2.1:consolida minor] oteal[2.3.3.5:vas vitreum] lpar[7.2.2.6:herbam] otedy[2.6.1.7:mortarium] qotar[3.8.1.8:misce simul] otaryly[2.3.2.2:oleum olivarum]
 <f103v.28,+P0>
   LAT : probatum est vel sub signo Sagittarius per vinum vermegium mortarium vel vinum vermegium De virtute: cum
   EVA : daiin checkhy ykeey shckhy otealshey okain chey oteedy por aiin
   MAP : daiin[5.3.2.5:probatum est] checkhy[1.9.3.6:vel] ykeey[6.1.3.8:sub signo Sagittarius] shckhy[1.2.3.8:per] otealshey[2.5.2.6:vinum vermegium] okain[2.6.1.8:mortarium] chey[1.6.1.5:vel] oteedy[2.4.2.4:vinum vermegium] por[8.6.3.4:De virtute:] aiin[1.9.1.5:cum]
 <f103v.29,+P0> [EOT]
-  LAT : oleum olivarum vel nymphaea per carduus prunella distilla per alembicum.
+  LAT : oleum olivarum vel nymphaea per carduus consolida minor distilla per alembicum.
   EVA : olcheeey chey lkchdy sho chcthy sal araiin qokeey
-  MAP : olcheeey[2.9.3.6:oleum olivarum] chey[1.1.1.6:vel] lkchdy[7.7.3.8:nymphaea] sho[1.7.2.4:per] chcthy[1.4.2.3:per] sal[7.6.3.4:carduus] araiin[7.3.2.6:prunella] qokeey[3.5.1.6:distilla per alembicum]
+  MAP : olcheeey[2.9.3.6:oleum olivarum] chey[1.1.1.6:vel] lkchdy[7.7.3.8:nymphaea] sho[1.7.2.4:per] chcthy[1.4.2.3:per] sal[7.6.3.4:carduus] araiin[7.3.2.6:consolida minor] qokeey[3.5.1.6:distilla per alembicum]
 <f103v.30,+P0> [PARA]
   LAT : Item vas vitreum patellam ferream per cum alembicum Clavis: atriplex cum cataputia maior
   EVA : pchear okain opchedy pchol fchedy otedy poly lchedy fchedey rar
@@ -17030,17 +17030,17 @@
   EVA : yteey sheal shey qoain ol keey qokaiin shckhy lchedy rain
   MAP : yteey[6.3.1.3:sub signo Scorpionis] sheal[1.8.2.8:vel] shey[1.1.1.6:vel] qoain[3.8.1.2:collige herbam] ol[2.7.3.7:per alembicum] keey[1.4.1.3:vel] qokaiin[3.7.2.3:coque lento igne] shckhy[1.1.3.5:per] lchedy[7.5.1.3:atriplex] rain[7.5.3.4:behen album]
 <f103v.41,+P0>
-  LAT : et sanabitur cum et prunella instilla et vel vas vitreum donec aristolochia gariofili
+  LAT : et sanabitur cum et consolida minor instilla et vel vas vitreum donec aristolochia gariofili
   EVA : daiin shey shey lshey qoar shas al otar shedy lchdy rar
-  MAP : daiin[5.4.2.8:et sanabitur] shey[1.6.3.5:cum] shey[1.7.1.8:et] lshey[7.6.3.5:prunella] qoar[3.1.2.8:instilla] shas[1.6.1.8:et] al[1.6.1.4:vel] otar[2.6.1.2:vas vitreum] shedy[1.9.2.7:donec] lchdy[7.8.3.2:aristolochia] rar[7.5.1.1:gariofili]
+  MAP : daiin[5.4.2.8:et sanabitur] shey[1.6.3.5:cum] shey[1.7.1.8:et] lshey[7.6.3.5:consolida minor] qoar[3.1.2.8:instilla] shas[1.6.1.8:et] al[1.6.1.4:vel] otar[2.6.1.2:vas vitreum] shedy[1.9.2.7:donec] lchdy[7.8.3.2:aristolochia] rar[7.5.1.1:gariofili]
 <f103v.42,+P0> [EOT]
   LAT : hydropisis et opilatio splenis et gariofili cataputia maior donec.
   EVA : yshey sheykain chey rar arol chsaly
   MAP : yshey[6.6.1.5:hydropisis et opilatio splenis] sheykain[1.6.2.3:et] chey[1.7.3.8:et] rar[7.5.1.1:gariofili] arol[7.6.1.4:cataputia maior] chsaly[1.6.3.7:donec]
 <f103v.43,+P0> [PARA]
-  LAT : Lac caprinum per distilla per alembicum vel pannum lineum prunella per conyza
+  LAT : Lac caprinum per distilla per alembicum vel pannum lineum consolida minor per conyza
   EVA : orain chckhey qokaiin shckhy shtal opchy lkeedy chdy lchedy
-  MAP : orain[2.1.1.8:lac caprinum] chckhey[1.1.3.5:per] qokaiin[3.5.1.5:distilla per alembicum] shckhy[1.4.1.3:vel] shtal[1.6.1.3:vel] opchy[2.4.3.8:pannum lineum] lkeedy[7.9.1.3:prunella] chdy[1.2.2.3:per] lchedy[7.8.1.1:conyza]
+  MAP : orain[2.1.1.8:lac caprinum] chckhey[1.1.3.5:per] qokaiin[3.5.1.5:distilla per alembicum] shckhy[1.4.1.3:vel] shtal[1.6.1.3:vel] opchy[2.4.3.8:pannum lineum] lkeedy[7.9.1.3:consolida minor] chdy[1.2.2.3:per] lchedy[7.8.1.1:conyza]
 <f103v.44,+P0>
   LAT : per tres vices et cum vinum vermegium valeriana vel donec distempera herbam gariofili
   EVA : qkain shey ar ar oky rain chckhy shedy qokeory lteedy ro
@@ -17152,9 +17152,9 @@
   EVA : daiin char qotal okechol olkeeor olkeeodal lkaiin chal keeedy qokam
   MAP : daiin[5.2.2.2:et fiat unguentum] char[1.8.3.7:per] qotal[3.7.3.1:collige herbam] okechol[2.2.2.5:mortarium] olkeeor[2.3.2.7:vas vitreum] olkeeodal[2.4.2.3:lixivium] lkaiin[7.2.3.7:herba stella] chal[1.6.1.2:donec] keeedy[1.3.1.1:cum] qokam[3.5.2.5:coque lento igne]
 <f104r.25,+P0>
-  LAT : pisum alembicum per Accipe et per prunella ollam rudem et cum
+  LAT : pisum alembicum per Accipe et per consolida minor ollam rudem et cum
   EVA : sar okair chckhey qodaiin chckhy checkhd raiin otain ar airam
-  MAP : sar[7.5.3.1:pisum] okair[2.6.1.5:alembicum] chckhey[1.1.3.5:per] qodaiin[3.3.2.5:Accipe] chckhy[1.3.2.3:et] checkhd[1.1.1.7:per] raiin[7.3.2.6:prunella] otain[2.5.1.2:ollam rudem] ar[1.7.1.7:et] airam[1.8.2.2:cum]
+  MAP : sar[7.5.3.1:pisum] okair[2.6.1.5:alembicum] chckhey[1.1.3.5:per] qodaiin[3.3.2.5:Accipe] chckhy[1.3.2.3:et] checkhd[1.1.1.7:per] raiin[7.3.2.6:consolida minor] otain[2.5.1.2:ollam rudem] ar[1.7.1.7:et] airam[1.8.2.2:cum]
 <f104r.26,+P0> [EOT]
   LAT : cum donec per.
   EVA : shar sheey kar sheody
@@ -17176,13 +17176,13 @@
   EVA : okeeo keeo dain lkeodaiin qokeeo lkeeeey okeody otechdy opcheof qopaiin
   MAP : okeeo[2.2.1.4:vas vitreum] keeo[1.2.2.4:per] dain[5.3.2.5:probatum est] lkeodaiin[7.2.1.7:herbam] qokeeo[3.3.1.7:exprime succum] lkeeeey[7.9.2.2:herbam] okeody[2.4.2.7:mel despumatum] otechdy[2.7.1.2:acetum forte] opcheof[2.4.2.3:lixivium] qopaiin[3.7.1.5:superpone emplastrum]
 <f104r.31,+P0>
-  LAT : bibe mane et sero cum vinum vermegium lixivium prunella acetum forte herbam distilla per alembicum per et
+  LAT : bibe mane et sero cum vinum vermegium lixivium consolida minor acetum forte herbam distilla per alembicum per et
   EVA : qokeeo aiin okeey okolchey lcheeey oteey lkechedy qokaiin chedar cholcham
-  MAP : qokeeo[3.5.3.5:bibe mane et sero] aiin[1.9.1.5:cum] okeey[2.2.3.8:vinum vermegium] okolchey[2.3.2.3:lixivium] lcheeey[7.6.3.5:prunella] oteey[2.6.3.1:acetum forte] lkechedy[7.8.1.8:herbam] qokaiin[3.5.1.5:distilla per alembicum] chedar[1.8.3.7:per] cholcham[1.9.2.2:et]
+  MAP : qokeeo[3.5.3.5:bibe mane et sero] aiin[1.9.1.5:cum] okeey[2.2.3.8:vinum vermegium] okolchey[2.3.2.3:lixivium] lcheeey[7.6.3.5:consolida minor] oteey[2.6.3.1:acetum forte] lkechedy[7.8.1.8:herbam] qokaiin[3.5.1.5:distilla per alembicum] chedar[1.8.3.7:per] cholcham[1.9.2.2:et]
 <f104r.32,+P0>
-  LAT : vulnera et fistulae antiquae coque lento igne alembicum mortarium donec et per herbam per exprime succum herbam
+  LAT : vulnera et fistulae antiquae coque lento igne alembicum mortarium donec et per bryonia per exprime succum herbam
   EVA : ysheeody qocth okshey otechshy cheol kaiin shoda lkaiin cheodain qokar alchd
-  MAP : ysheeody[6.6.1.6:vulnera et fistulae antiquae] qocth[3.4.1.7:coque lento igne] okshey[2.4.1.3:alembicum] otechshy[2.5.3.6:mortarium] cheol[1.1.1.3:donec] kaiin[1.1.1.4:et] shoda[1.7.2.4:per] lkaiin[7.1.1.4:herbam] cheodain[1.9.3.5:per] qokar[3.3.1.7:exprime succum] alchd[7.7.3.6:herbam]
+  MAP : ysheeody[6.6.1.6:vulnera et fistulae antiquae] qocth[3.4.1.7:coque lento igne] okshey[2.4.1.3:alembicum] otechshy[2.5.3.6:mortarium] cheol[1.1.1.3:donec] kaiin[1.1.1.4:et] shoda[1.7.2.4:per] lkaiin[7.1.1.4:bryonia] cheodain[1.9.3.5:per] qokar[3.3.1.7:exprime succum] alchd[7.7.3.6:herbam]
 <f104r.33,+P0> [EOT]
   LAT : vinum vermegium pista pannum lineum bibe mane et sero per alembicum acetum forte herbam vel viola.
   EVA : okchechy qokcheedy okchdal qokal char olkeeey olcheo lkaiin chey raly
@@ -17270,9 +17270,9 @@
   EVA : tchodls cheeody cheeool ls air ykeedy chotedy qotchedy chedy qoeky qoteeo lo
   MAP : tchodls[1.3.3.2:cum] cheeody[1.8.3.4:per] cheeool[1.9.2.3:cum] ls[7.3.2.3:pisum] air[1.6.3.4:et] ykeedy[6.4.3.3:puncto lune] chotedy[1.9.2.7:donec] qotchedy[3.4.2.4:bibe mane et sero] chedy[1.7.2.1:donec] qoeky[3.1.1.1:distilla per alembicum] qoteeo[3.7.2.8:unge locum dolentem] lo[7.2.3.3:consolida maior]
 <f104v.9,+P0>
-  LAT : puncto lune prunella oleum olivarum pista pone in sole cum in mortario vel gargariza donec superpone emplastrum et liberabitur a morbo
+  LAT : puncto lune consolida minor oleum olivarum pista pone in sole cum in mortario vel gargariza donec superpone emplastrum et liberabitur a morbo
   EVA : ycheo lcheod otaiin qokeedy qokaiin cheor ol chedaiin qotar chedy qoty dal
-  MAP : ycheo[6.4.3.6:puncto lune] lcheod[7.7.2.1:prunella] otaiin[2.3.1.7:oleum olivarum] qokeedy[3.5.1.7:pista] qokaiin[3.6.1.8:pone in sole] cheor[1.1.1.2:cum] ol[2.6.3.4:in mortario] chedaiin[1.7.2.7:vel] qotar[3.6.2.5:gargariza] chedy[1.9.2.7:donec] qoty[3.4.2.3:superpone emplastrum] dal[5.2.1.8:et liberabitur a morbo]
+  MAP : ycheo[6.4.3.6:puncto lune] lcheod[7.7.2.1:consolida minor] otaiin[2.3.1.7:oleum olivarum] qokeedy[3.5.1.7:pista] qokaiin[3.6.1.8:pone in sole] cheor[1.1.1.2:cum] ol[2.6.3.4:in mortario] chedaiin[1.7.2.7:vel] qotar[3.6.2.5:gargariza] chedy[1.9.2.7:donec] qoty[3.4.2.3:superpone emplastrum] dal[5.2.1.8:et liberabitur a morbo]
 <f104v.10,+P0>
   LAT : per gargariza distilla per alembicum alembicum ollam rudem pone in sole ollam rudem et lactucella
   EVA : shol cheedy qokaiin qoteedy otaiin oteedy qotedor okain cheos cheeo lchey
@@ -17420,9 +17420,9 @@
   EVA : aiin dar chcphy qokeey qopaiin ypcheeey saraisl aiin cheedy aiin arody
   MAP : aiin[1.6.3.7:donec] dar[5.3.2.3:et sanabitur] chcphy[1.7.1.6:cum] qokeey[3.3.2.3:ablue] qopaiin[3.6.2.5:gargariza] ypcheeey[6.2.2.2:scabies et pruritus cutis] saraisl[7.9.1.5:senecio] aiin[1.5.3.4:cum] cheedy[1.8.1.1:vel] aiin[1.8.1.2:et] arody[7.6.2.1:carduus arvensis]
 <f105r.2,+P0>
-  LAT : et sanabitur sub signo Tauri vel prunella alembicum ablue cum in mortario et alembicum ceram albam per instilla
+  LAT : et sanabitur sub signo Tauri vel consolida minor alembicum ablue cum in mortario et alembicum ceram albam per instilla
   EVA : dshees yey cheey raiin otchdy qodor ches or cheey okees odar cheody qody
-  MAP : dshees[5.3.1.7:et sanabitur] yey[6.4.1.6:sub signo Tauri] cheey[1.1.1.6:vel] raiin[7.3.2.6:prunella] otchdy[2.5.1.4:alembicum] qodor[3.4.2.5:ablue] ches[1.1.2.1:cum] or[2.6.3.4:in mortario] cheey[1.7.3.8:et] okees[2.5.2.1:alembicum] odar[2.4.2.5:ceram albam] cheody[1.6.1.6:per] qody[3.4.1.6:instilla]
+  MAP : dshees[5.3.1.7:et sanabitur] yey[6.4.1.6:sub signo Tauri] cheey[1.1.1.6:vel] raiin[7.3.2.6:consolida minor] otchdy[2.5.1.4:alembicum] qodor[3.4.2.5:ablue] ches[1.1.2.1:cum] or[2.6.3.4:in mortario] cheey[1.7.3.8:et] okees[2.5.2.1:alembicum] odar[2.4.2.5:ceram albam] cheody[1.6.1.6:per] qody[3.4.1.6:instilla]
 <f105r.3,+P0>
   LAT : oleum olivarum serva in vase vitreo mel despumatum Virtus herbe vel cum sub signo Scorpionis morsus serpentis et venenosi alembicum misce simul distilla per alembicum gariofili
   EVA : olshey qoden odeey kcheody cheeo ar yteey ytchy otedy qokeedy qokeey rol
@@ -17524,9 +17524,9 @@
   EVA : dair cho al lal cheesy cphedy
   MAP : dair[5.4.2.6:et cessabit dolor] cho[1.6.1.1:per] al[1.6.1.4:vel] lal[7.5.1.1:gariofili] cheesy[1.9.3.6:vel] cphedy[1.3.3.6:per]
 <f105r.28,+P0> [PARA]
-  LAT : Vel pannum lineum distilla per alembicum ablue bibe mane et sero prunella vas vitreum donec lixivium vel
+  LAT : Vel pannum lineum distilla per alembicum ablue bibe mane et sero consolida minor vas vitreum donec lixivium vel
   EVA : pchsed sheefy opchey qoteedy qoeey qokeedy laiiin odaiin aiir opair kechedy
-  MAP : pchsed[1.6.1.4:vel] sheefy[1.9.3.6:vel] opchey[2.4.3.8:pannum lineum] qoteedy[3.6.1.7:distilla per alembicum] qoeey[3.9.3.5:ablue] qokeedy[3.7.2.5:bibe mane et sero] laiiin[7.3.2.6:prunella] odaiin[2.3.1.2:vas vitreum] aiir[1.7.3.7:donec] opair[2.8.1.5:lixivium] kechedy[1.1.3.6:vel]
+  MAP : pchsed[1.6.1.4:vel] sheefy[1.9.3.6:vel] opchey[2.4.3.8:pannum lineum] qoteedy[3.6.1.7:distilla per alembicum] qoeey[3.9.3.5:ablue] qokeedy[3.7.2.5:bibe mane et sero] laiiin[7.3.2.6:consolida minor] odaiin[2.3.1.2:vas vitreum] aiir[1.7.3.7:donec] opair[2.8.1.5:lixivium] kechedy[1.1.3.6:vel]
 <f105r.29,+P0>
   LAT : oleum olivarum alembicum unge locum dolentem donec aquam rosaceam pulverem pista patellam ferream dolor dentium et gingivarum puncto lune
   EVA : oees olkeedy qockhy aiin chol okair oteedy qopchedy odaiin ypchedy ytam
@@ -17658,9 +17658,9 @@
   EVA : tcholkaiin odal kl chees aiiin shees qopdaiin chods alkeey paradam
   MAP : tcholkaiin[1.3.2.7:Contra morbum] odal[2.3.2.3:lixivium] kl[1.4.2.3:per] chees[1.6.3.8:vel] aiiin[1.6.3.7:donec] shees[1.8.3.6:et] qopdaiin[3.9.2.3:coque lento igne] chods[1.6.1.8:et] alkeey[7.9.1.2:herbam] paradam[1.5.2.7:Contra]
 <f105v.24,+P0> [EOT]
-  LAT : prunella vas vitreum acetum forte probatum est vel herbam Contra.
+  LAT : consolida minor vas vitreum acetum forte probatum est vel herbam Contra.
   EVA : alcheey okaiin otar oto daiin ckheol lkol fchedypaiin
-  MAP : alcheey[7.6.3.5:prunella] okaiin[2.5.2.8:vas vitreum] otar[2.3.3.4:vas vitreum] oto[2.4.1.7:acetum forte] daiin[5.3.2.5:probatum est] ckheol[1.4.3.3:vel] lkol[7.8.2.4:herbam] fchedypaiin[1.5.2.7:Contra]
+  MAP : alcheey[7.6.3.5:consolida minor] okaiin[2.5.2.8:vas vitreum] otar[2.3.3.4:vas vitreum] oto[2.4.1.7:acetum forte] daiin[5.3.2.5:probatum est] ckheol[1.4.3.3:vel] lkol[7.8.2.4:herbam] fchedypaiin[1.5.2.7:Contra]
 <f105v.25,+P0> [PARA]
   LAT : Virtus herbe ribes tanacetum ollam rudem alembicum et gargariza vinum vermegium instilla et sanabitur
   EVA : kchdaldy alfo lfcheedy ofoiir opchey fchedy qotor oeeeodr qopar dl
@@ -17728,9 +17728,9 @@
   EVA : shedchy ytchedy chees otshes okcho chdy qokeedy ched chedy chedy qotar rod
   MAP : shedchy[1.8.3.4:per] ytchedy[6.6.3.6:scabies et pruritus cutis] chees[1.6.2.8:vel] otshes[2.4.2.6:aquam rosaceam] okcho[2.4.2.2:mortarium] chdy[1.3.2.6:cum] qokeedy[3.3.2.4:distempera] ched[1.7.2.1:donec] chedy[1.9.1.4:vel] chedy[1.1.1.7:per] qotar[3.4.1.7:coque lento igne] rod[7.3.3.6:solatrum mortale]
 <f106r.3,+P0> [EOT]
-  LAT : et fiat unguentum centaurea prunella morsus serpentis et venenosi in vase vitreo et.
+  LAT : et fiat unguentum centaurea consolida minor morsus serpentis et venenosi in vase vitreo et.
   EVA : dshes lchedy lkchedy ytchdy or cheos
-  MAP : dshes[5.5.3.5:et fiat unguentum] lchedy[7.4.2.8:centaurea] lkchedy[7.9.1.3:prunella] ytchdy[6.8.1.2:morsus serpentis et venenosi] or[2.1.1.5:in vase vitreo] cheos[1.6.1.8:et]
+  MAP : dshes[5.5.3.5:et fiat unguentum] lchedy[7.4.2.8:centaurea] lkchedy[7.9.1.3:consolida minor] ytchdy[6.8.1.2:morsus serpentis et venenosi] or[2.1.1.5:in vase vitreo] cheos[1.6.1.8:et]
 <f106r.4,+P0> [PARA]
   LAT : Contra patellam ferream oleum olivarum per alembicum gariofili unge locum dolentem per gariofili serva in vase vitreo
   EVA : pcheodair okchedy olkeeedy or arojy qopchdy sholfchdy cheeky lchedy qokam
@@ -17756,9 +17756,9 @@
   EVA : ychor chol qokain chocphol lchedy qocheo qokar
   MAP : ychor[6.2.2.8:febris quartana et tertiana] chol[1.7.3.5:vel] qokain[3.5.2.8:unge locum dolentem] chocphol[1.9.3.3:per] lchedy[7.4.2.8:centaurea] qocheo[3.9.2.2:dessicca in umbra] qokar[3.5.2.5:coque lento igne]
 <f106r.10,+P0> [PARA]
-  LAT : Recipe calendula exprime succum et Accipe prunella distempera alembicum superpone emplastrum
+  LAT : Recipe calendula exprime succum et Accipe consolida minor distempera alembicum superpone emplastrum
   EVA : pshoair lkeeshedy qokain cheoly qokedy lchedy qokedy otedy qotoky
-  MAP : pshoair[1.5.1.7:Recipe] lkeeshedy[7.3.1.1:calendula] qokain[3.4.1.2:exprime succum] cheoly[1.7.3.2:et] qokedy[3.5.3.2:Accipe] lchedy[7.7.2.1:prunella] qokedy[3.3.2.4:distempera] otedy[2.5.1.4:alembicum] qotoky[3.6.3.1:superpone emplastrum]
+  MAP : pshoair[1.5.1.7:Recipe] lkeeshedy[7.3.1.1:calendula] qokain[3.4.1.2:exprime succum] cheoly[1.7.3.2:et] qokedy[3.5.3.2:Accipe] lchedy[7.7.2.1:consolida minor] qokedy[3.3.2.4:distempera] otedy[2.5.1.4:alembicum] qotoky[3.6.3.1:superpone emplastrum]
 <f106r.11,+P0>
   LAT : pisum donec vel cum vel valeriana cum et mel despumatum donec vas vitreum herbam
   EVA : sar aiin cheol aiin cheokey raiin chokar cholky okeees aiin okeey lchg
@@ -17816,9 +17816,9 @@
   EVA : podshedy qokchedy lkechor otchodar cho lky chedar otaiin chk chedaram
   MAP : podshedy[8.2.1.1:Nota:] qokchedy[3.6.3.5:pulveriza] lkechor[7.8.1.3:herbam] otchodar[2.4.1.7:acetum forte] cho[1.8.2.7:et] lky[7.2.1.8:astrantia] chedar[1.6.3.1:donec] otaiin[2.4.2.2:mortarium] chk[1.3.3.7:donec] chedaram[1.1.1.2:cum]
 <f106r.25,+P0>
-  LAT : consolida maior et solatrum mortale prunella unge locum dolentem per oleum olivarum per unge locum dolentem vel sub signo Libra
+  LAT : consolida maior et solatrum mortale consolida minor unge locum dolentem per oleum olivarum per unge locum dolentem vel sub signo Libra
   EVA : soraiin cheeo lo lchey qokaiin shedy okain shear qokain chees ykarain
-  MAP : soraiin[7.9.1.7:consolida maior] cheeo[1.6.2.1:et] lo[7.3.3.6:solatrum mortale] lchey[7.6.3.5:prunella] qokaiin[3.6.3.3:unge locum dolentem] shedy[1.6.1.6:per] okain[2.3.2.2:oleum olivarum] shear[1.8.3.7:per] qokain[3.6.3.3:unge locum dolentem] chees[1.6.3.8:vel] ykarain[6.2.3.6:sub signo Libra]
+  MAP : soraiin[7.9.1.7:consolida maior] cheeo[1.6.2.1:et] lo[7.3.3.6:solatrum mortale] lchey[7.6.3.5:consolida minor] qokaiin[3.6.3.3:unge locum dolentem] shedy[1.6.1.6:per] okain[2.3.2.2:oleum olivarum] shear[1.8.3.7:per] qokain[3.6.3.3:unge locum dolentem] chees[1.6.3.8:vel] ykarain[6.2.3.6:sub signo Libra]
 <f106r.26,+P0> [EOT]
   LAT : puncto lune astrantia.
   EVA : ycheeo lkeey
@@ -17828,9 +17828,9 @@
   EVA : tcheoky lkshedy qokaiin lky raiin chy rody chlar cheeorfor cheoly
   MAP : tcheoky[1.3.1.8:cum] lkshedy[7.1.3.6:valeriana] qokaiin[3.7.2.3:coque lento igne] lky[7.8.2.7:canapis] raiin[7.4.3.1:valeriana] chy[1.9.1.3:et] rody[7.6.2.1:carduus arvensis] chlar[1.6.3.1:donec] cheeorfor[1.7.2.4:per] cheoly[1.8.2.5:vel]
 <f106r.28,+P0>
-  LAT : vas vitreum per alembicum pisum herbam prunella distilla per alembicum per donec et vel in olla rudi viperina
+  LAT : vas vitreum per alembicum pisum herbam consolida minor distilla per alembicum per donec et vel in olla rudi viperina
   EVA : okaiin ol lcho rcheo raiin qokaiin chey chokaiin chear ar ol raralchl
-  MAP : okaiin[2.2.1.7:vas vitreum] ol[2.7.3.7:per alembicum] lcho[7.6.1.1:pisum] rcheo[7.7.1.4:herbam] raiin[7.3.2.6:prunella] qokaiin[3.5.1.5:distilla per alembicum] chey[1.8.2.3:per] chokaiin[1.9.2.5:donec] chear[1.6.2.1:et] ar[1.6.1.4:vel] ol[2.9.1.2:in olla rudi] raralchl[7.6.1.5:viperina]
+  MAP : okaiin[2.2.1.7:vas vitreum] ol[2.7.3.7:per alembicum] lcho[7.6.1.1:pisum] rcheo[7.7.1.4:herbam] raiin[7.3.2.6:consolida minor] qokaiin[3.5.1.5:distilla per alembicum] chey[1.8.2.3:per] chokaiin[1.9.2.5:donec] chear[1.6.2.1:et] ar[1.6.1.4:vel] ol[2.9.1.2:in olla rudi] raralchl[7.6.1.5:viperina]
 <f106r.29,+P0>
   LAT : consolida maior vel donec vinum vermegium sub signo Pisces ollam rudem pone in sole cum mortarium donec et
   EVA : saiin chal chlal okal ykalaiin okain qokain ar okaiin char aiiny
@@ -18002,9 +18002,9 @@
   EVA : ol kalol shar chor okal chdy chol chedy qotaiin or aiin okeedy qokain
   MAP : ol[2.7.3.7:per alembicum] kalol[1.3.1.8:cum] shar[1.9.2.2:et] chor[1.6.3.1:donec] okal[2.3.1.8:mel despumatum] chdy[1.2.2.3:per] chol[1.1.1.3:donec] chedy[1.6.3.6:per] qotaiin[3.5.2.5:coque lento igne] or[2.9.1.2:in olla rudi] aiin[1.9.1.5:cum] okeedy[2.3.1.1:vas vitreum] qokain[3.5.1.5:distilla per alembicum]
 <f106v.24,+P0>
-  LAT : herbam prunella distempera instilla cum vel donec vinum vermegium cum pannum lineum
+  LAT : herbam consolida minor distempera instilla cum vel donec vinum vermegium cum pannum lineum
   EVA : soraiin solshedy qokchdy qokol chdaiin chdal air odl charain okay
-  MAP : soraiin[7.8.1.4:herbam] solshedy[7.7.2.1:prunella] qokchdy[3.3.2.4:distempera] qokol[3.5.1.3:instilla] chdaiin[1.2.2.2:cum] chdal[1.4.1.3:vel] air[1.5.3.1:donec] odl[2.2.3.8:vinum vermegium] charain[1.8.2.2:cum] okay[2.6.1.1:pannum lineum]
+  MAP : soraiin[7.8.1.4:herbam] solshedy[7.7.2.1:consolida minor] qokchdy[3.3.2.4:distempera] qokol[3.5.1.3:instilla] chdaiin[1.2.2.2:cum] chdal[1.4.1.3:vel] air[1.5.3.1:donec] odl[2.2.3.8:vinum vermegium] charain[1.8.2.2:cum] okay[2.6.1.1:pannum lineum]
 <f106v.25,+P0> [EOT]
   LAT : centaurea vel donec vel patellam ferream.
   EVA : sar sheol chol shar chol okarol
@@ -18058,9 +18058,9 @@
   EVA : pyoaly cheo aiir al kcheodar qodaiin shcphoor shedy otedar opol fchedy odr
   MAP : pyoaly[1.6.1.5:vel] cheo[1.9.2.2:et] aiir[1.5.3.1:donec] al[1.6.1.4:vel] kcheodar[1.3.1.7:per] qodaiin[3.5.3.3:ablue] shcphoor[1.3.2.1:Contra morbum] shedy[1.8.1.1:vel] otedar[2.6.1.2:vas vitreum] opol[2.8.1.6:aquam rosaceam] fchedy[1.4.1.6:per] odr[2.2.1.7:vas vitreum]
 <f106v.38,+P0>
-  LAT : oleum olivarum distilla per alembicum patellam ferream coque lento igne pista superpone emplastrum misce simul carduus arvensis prunella pannum lineum
+  LAT : oleum olivarum distilla per alembicum patellam ferream coque lento igne pista superpone emplastrum misce simul carduus arvensis consolida minor pannum lineum
   EVA : okcheody qokeey otchey qokeey qokeedal qotchkeey qol rody raiin oty
-  MAP : okcheody[2.2.2.1:oleum olivarum] qokeey[3.5.1.6:distilla per alembicum] otchey[2.6.1.6:patellam ferream] qokeey[3.7.2.4:coque lento igne] qokeedal[3.3.2.8:pista] qotchkeey[3.6.1.6:superpone emplastrum] qol[3.1.1.5:misce simul] rody[7.6.2.1:carduus arvensis] raiin[7.3.2.6:prunella] oty[2.5.1.3:pannum lineum]
+  MAP : okcheody[2.2.2.1:oleum olivarum] qokeey[3.5.1.6:distilla per alembicum] otchey[2.6.1.6:patellam ferream] qokeey[3.7.2.4:coque lento igne] qokeedal[3.3.2.8:pista] qotchkeey[3.6.1.6:superpone emplastrum] qol[3.1.1.5:misce simul] rody[7.6.2.1:carduus arvensis] raiin[7.3.2.6:consolida minor] oty[2.5.1.3:pannum lineum]
 <f106v.39,+P0> [EOT]
   LAT : coque lento igne vel donec butyrum recens.
   EVA : qokaiin chey kar oteol
@@ -18108,9 +18108,9 @@
   EVA : dchey qoteos aiin shedy oteed qor aiin cheockhy olkeey qotain chey qeeey lor
   MAP : dchey[5.2.2.1:et liberabitur a morbo] qoteos[3.6.1.1:serva in vase vitreo] aiin[1.8.1.2:et] shedy[1.1.1.7:per] oteed[2.3.2.1:aquam rosaceam] qor[3.9.1.2:pulveriza] aiin[1.8.1.2:et] cheockhy[1.9.2.6:et] olkeey[2.2.1.8:lac caprinum] qotain[3.6.1.5:gargariza] chey[1.8.2.3:per] qeeey[4.3.1.3:mediam unziam] lor[7.2.3.3:consolida maior]
 <f107r.3,+P0> [EOT]
-  LAT : patellam ferream donec coque lento igne puncto lune coque lento igne puncto lune pannum lineum prunella.
+  LAT : patellam ferream donec coque lento igne puncto lune coque lento igne puncto lune pannum lineum consolida minor.
   EVA : olcheey cheos qokeeey ycheedy qotain ykain okeey raiin
-  MAP : olcheey[2.9.1.3:patellam ferream] cheos[1.8.2.6:donec] qokeeey[3.7.2.4:coque lento igne] ycheedy[6.2.3.5:puncto lune] qotain[3.5.2.5:coque lento igne] ykain[6.4.3.1:puncto lune] okeey[2.6.2.1:pannum lineum] raiin[7.3.2.6:prunella]
+  MAP : olcheey[2.9.1.3:patellam ferream] cheos[1.8.2.6:donec] qokeeey[3.7.2.4:coque lento igne] ycheedy[6.2.3.5:puncto lune] qotain[3.5.2.5:coque lento igne] ykain[6.4.3.1:puncto lune] okeey[2.6.2.1:pannum lineum] raiin[7.3.2.6:consolida minor]
 <f107r.4,+P0> [PARA]
   LAT : Contra morbum donec instilla unge locum dolentem et liberabitur a morbo vas vitreum cum per mel despumatum exprime succum alembicum
   EVA : teeody chedain qoteey qokar deeoltedy otar ain chady otokcho qoked okchedy
@@ -18192,9 +18192,9 @@
   EVA : chodaiin shar chodaiin
   MAP : chodaiin[1.9.2.5:donec] shar[1.6.3.1:donec] chodaiin[1.7.1.7:et]
 <f107r.24,+P0> [PARA]
-  LAT : Item ad idem astrantia ollam rudem vel per herba stella exprime succum vel et sanabitur Item ad idem donec herbam acetum forte
+  LAT : Item ad idem astrantia ollam rudem vel per herba stella exprime succum vel et sanabitur Item ad idem donec bryonia acetum forte
   EVA : pal alchky okil cheol kair lkain qokeeo kair dar aiinp chod lkaiiin olfy
-  MAP : pal[1.5.3.8:Item ad idem] alchky[7.2.1.8:astrantia] okil[2.2.3.5:ollam rudem] cheol[1.7.3.5:vel] kair[1.3.1.7:per] lkain[7.2.3.7:herba stella] qokeeo[3.3.1.7:exprime succum] kair[1.2.3.4:vel] dar[5.3.2.3:et sanabitur] aiinp[1.5.3.8:Item ad idem] chod[1.7.2.1:donec] lkaiiin[7.1.1.4:herbam] olfy[2.9.2.1:acetum forte]
+  MAP : pal[1.5.3.8:Item ad idem] alchky[7.2.1.8:astrantia] okil[2.2.3.5:ollam rudem] cheol[1.7.3.5:vel] kair[1.3.1.7:per] lkain[7.2.3.7:herba stella] qokeeo[3.3.1.7:exprime succum] kair[1.2.3.4:vel] dar[5.3.2.3:et sanabitur] aiinp[1.5.3.8:Item ad idem] chod[1.7.2.1:donec] lkaiiin[7.1.1.4:bryonia] olfy[2.9.2.1:acetum forte]
 <f107r.25,+P0>
   LAT : sub signo Pisces donec per ablue per pulveriza gargariza donec et cum
   EVA : ycheain chal kal chedy qokaiin chody qokchdy qokal char chdalal om
@@ -18236,9 +18236,9 @@
   EVA : pairar al oro lkeey qotal cheotain dar okaiin otaiin otar opaim
   MAP : pairar[1.5.3.7:Item] al[1.8.2.2:cum] oro[2.6.1.4:patellam ferream] lkeey[7.9.3.2:herbam] qotal[3.7.1.6:superpone emplastrum] cheotain[1.9.3.4:vel] dar[5.1.1.5:valet mirabiliter] okaiin[2.4.1.2:ollam rudem] otaiin[2.6.1.5:alembicum] otar[2.7.1.5:mortarium] opaim[2.4.3.4:lixivium]
 <f107r.35,+P0>
-  LAT : probatum est vel herbam prunella exprime succum herbam vel ablue cum per alembicum per
+  LAT : probatum est vel herbam consolida minor exprime succum herbam vel ablue cum per alembicum per
   EVA : daiin shl lkeeol lchedy qokor lkaiin chedy qotaiin al ol kaldaim
-  MAP : daiin[5.1.1.7:probatum est] shl[1.7.3.5:vel] lkeeol[7.1.3.2:herbam] lchedy[7.7.2.1:prunella] qokor[3.3.1.7:exprime succum] lkaiin[7.9.3.1:herbam] chedy[1.8.2.4:vel] qotaiin[3.7.3.3:ablue] al[1.5.1.1:cum] ol[2.7.3.7:per alembicum] kaldaim[1.3.1.7:per]
+  MAP : daiin[5.1.1.7:probatum est] shl[1.7.3.5:vel] lkeeol[7.1.3.2:herbam] lchedy[7.7.2.1:consolida minor] qokor[3.3.1.7:exprime succum] lkaiin[7.9.3.1:herbam] chedy[1.8.2.4:vel] qotaiin[3.7.3.3:ablue] al[1.5.1.1:cum] ol[2.7.3.7:per alembicum] kaldaim[1.3.1.7:per]
 <f107r.36,+P0>
   LAT : et sanabitur herbam cum herbam cum valet mirabiliter distilla per alembicum superpone emplastrum et herbam
   EVA : dar alchor kcheo rkeey chaiin al dal qokchey qokl chey lkaiin lkar
@@ -18314,9 +18314,9 @@
   EVA : daiin dckhy ol daiin chkal qokedy otal chedy oteos aiin otar alkain ol
   MAP : daiin[5.1.1.7:probatum est] dckhy[5.7.2.4:et fiat unguentum] ol[2.9.1.2:in olla rudi] daiin[5.4.2.8:et sanabitur] chkal[1.1.3.2:donec] qokedy[3.5.1.7:pista] otal[2.6.1.3:patellam ferream] chedy[1.9.2.7:donec] oteos[2.3.3.3:oleum olivarum] aiin[1.6.3.7:donec] otar[2.6.1.2:vas vitreum] alkain[7.2.3.7:herba stella] ol[2.6.3.4:in mortario]
 <f107v.3,+P0>
-  LAT : centaurea et cum exprime succum vel cum distempera cum lixivium herbam pannum lineum pisum
+  LAT : centaurea et cum exprime succum vel cum distempera cum lixivium bryonia pannum lineum pisum
   EVA : sain ain aiiin qokaiin shol kal qokar al ochedy lkaiin otal olkiir alody
-  MAP : sain[7.4.2.8:centaurea] ain[1.8.1.2:et] aiiin[1.9.1.5:cum] qokaiin[3.4.1.2:exprime succum] shol[1.7.1.5:vel] kal[1.3.1.8:cum] qokar[3.7.1.8:distempera] al[1.5.1.1:cum] ochedy[2.9.1.4:lixivium] lkaiin[7.1.1.4:herbam] otal[2.7.1.6:pannum lineum] olkiir[2.2.3.4:pannum lineum] alody[7.4.1.3:pisum]
+  MAP : sain[7.4.2.8:centaurea] ain[1.8.1.2:et] aiiin[1.9.1.5:cum] qokaiin[3.4.1.2:exprime succum] shol[1.7.1.5:vel] kal[1.3.1.8:cum] qokar[3.7.1.8:distempera] al[1.5.1.1:cum] ochedy[2.9.1.4:lixivium] lkaiin[7.1.1.4:bryonia] otal[2.7.1.6:pannum lineum] olkiir[2.2.3.4:pannum lineum] alody[7.4.1.3:pisum]
 <f107v.4,+P0> [EOT]
   LAT : et sanabitur cum alembicum pone in sole vel oleum olivarum herbam.
   EVA : dain cheky okechy qokain shocthy otaiin alkaiin
@@ -18394,9 +18394,9 @@
   EVA : dar alol olaiin olkal chol chdar
   MAP : dar[5.2.1.8:et liberabitur a morbo] alol[7.5.1.1:gariofili] olaiin[2.1.1.8:lac caprinum] olkal[2.2.3.5:ollam rudem] chol[1.7.1.5:vel] chdar[1.2.3.7:vel]
 <f107v.23,+P0> [PARA]
-  LAT : Recipe cum herbam aquam rosaceam pannum lineum vas vitreum ruta
+  LAT : Recipe cum crocus aquam rosaceam pannum lineum vas vitreum ruta
   EVA : palchar ar akaiiky char raikchy opchain opalkar otal otar alky
-  MAP : palchar[1.5.1.7:Recipe] ar[1.8.2.2:cum] akaiiky[1.5.1.5:cum] char[1.7.3.4:cum] raikchy[7.5.3.5:herbam] opchain[2.8.1.8:aquam rosaceam] opalkar[2.4.1.4:pannum lineum] otal[2.4.3.8:pannum lineum] otar[2.6.1.2:vas vitreum] alky[7.2.3.8:ruta]
+  MAP : palchar[1.5.1.7:Recipe] ar[1.8.2.2:cum] akaiiky[1.5.1.5:cum] char[1.7.3.4:cum] raikchy[7.5.3.5:crocus] opchain[2.8.1.8:aquam rosaceam] opalkar[2.4.1.4:pannum lineum] otal[2.4.3.8:pannum lineum] otar[2.6.1.2:vas vitreum] alky[7.2.3.8:ruta]
 <f107v.24,+P0> [EOT]
   LAT : et fiat unguentum ollam rudem donec vas vitreum herbam.
   EVA : dain olaiin chol olkain lkaiin
@@ -18422,21 +18422,21 @@
   EVA : tolkeeedy okeol cheody qokeey qokchedy qotyshey qy lty ltam
   MAP : tolkeeedy[8.1.2.6:De virtute:] okeol[2.4.3.3:patellam ferream] cheody[1.9.3.7:donec] qokeey[3.3.2.3:ablue] qokchedy[3.5.1.7:pista] qotyshey[3.7.2.1:bibe mane et sero] qy[4.3.2.3:ieiuno stomacho] lty[7.9.2.7:herbam] ltam[7.9.3.6:herbam]
 <f107v.30,+P0>
-  LAT : mortarium per alembicum patellam ferream herbam mortarium vel herbam exprime succum et pulveriza
+  LAT : mortarium per alembicum patellam ferream herbam mortarium vel bryonia herbam exprime succum et pulveriza
   EVA : okain ol okaiin lkeody otaiin chol lkaiin lkeeey qokaiin chey qoky
-  MAP : okain[2.2.3.7:mortarium] ol[2.7.3.7:per alembicum] okaiin[2.5.1.5:patellam ferream] lkeody[7.2.2.1:herbam] otaiin[2.3.3.7:mortarium] chol[1.7.1.5:vel] lkaiin[7.1.1.4:herbam] lkeeey[7.2.2.8:herbam] qokaiin[3.4.1.2:exprime succum] chey[1.7.1.8:et] qoky[3.5.3.1:pulveriza]
+  MAP : okain[2.2.3.7:mortarium] ol[2.7.3.7:per alembicum] okaiin[2.5.1.5:patellam ferream] lkeody[7.2.2.1:herbam] otaiin[2.3.3.7:mortarium] chol[1.7.1.5:vel] lkaiin[7.1.1.4:bryonia] lkeeey[7.2.2.8:herbam] qokaiin[3.4.1.2:exprime succum] chey[1.7.1.8:et] qoky[3.5.3.1:pulveriza]
 <f107v.31,+P0> [EOT]
-  LAT : nymphaea et herbam donec unum quartum mortarium exprime succum herbam.
+  LAT : nymphaea et bryonia donec unum quartum mortarium exprime succum herbam.
   EVA : sokod chey lkaiin chedy qe okeody qokeedy rary
-  MAP : sokod[7.7.3.8:nymphaea] chey[1.7.1.8:et] lkaiin[7.1.1.4:herbam] chedy[1.9.2.7:donec] qe[4.8.3.2:unum quartum] okeody[2.3.2.4:mortarium] qokeedy[3.6.2.2:exprime succum] rary[7.6.2.3:herbam]
+  MAP : sokod[7.7.3.8:nymphaea] chey[1.7.1.8:et] lkaiin[7.1.1.4:bryonia] chedy[1.9.2.7:donec] qe[4.8.3.2:unum quartum] okeody[2.3.2.4:mortarium] qokeedy[3.6.2.2:exprime succum] rary[7.6.2.3:herbam]
 <f107v.32,+P0> [PARA]
   LAT : Nota: ollam rudem patellam ferream mortarium ollam rudem patellam ferream coque lento igne pulverem instilla
   EVA : tay oaiin okeeody okaiin otaiin otchey qokaiin otedy qokam
   MAP : tay[8.5.3.1:Nota:] oaiin[2.9.1.5:ollam rudem] okeeody[2.5.3.2:patellam ferream] okaiin[2.2.3.7:mortarium] otaiin[2.5.1.2:ollam rudem] otchey[2.6.1.6:patellam ferream] qokaiin[3.7.2.3:coque lento igne] otedy[2.4.1.1:pulverem] qokam[3.4.2.2:instilla]
 <f107v.33,+P0>
-  LAT : acetum forte donec gargariza vas vitreum donec patellam ferream donec prunella per iusquiamus
+  LAT : acetum forte donec gargariza vas vitreum donec patellam ferream donec consolida minor per iusquiamus
   EVA : orain chol qodaiin odain aiin okain chkaly raiin kaiin aldy
-  MAP : orain[2.8.1.2:acetum forte] chol[1.8.3.8:donec] qodaiin[3.6.2.3:gargariza] odain[2.1.3.7:vas vitreum] aiin[1.6.3.7:donec] okain[2.5.1.5:patellam ferream] chkaly[1.4.2.8:donec] raiin[7.3.2.6:prunella] kaiin[1.4.1.2:per] aldy[7.1.1.8:iusquiamus]
+  MAP : orain[2.8.1.2:acetum forte] chol[1.8.3.8:donec] qodaiin[3.6.2.3:gargariza] odain[2.1.3.7:vas vitreum] aiin[1.6.3.7:donec] okain[2.5.1.5:patellam ferream] chkaly[1.4.2.8:donec] raiin[7.3.2.6:consolida minor] kaiin[1.4.1.2:per] aldy[7.1.1.8:iusquiamus]
 <f107v.34,+P0> [EOT]
   LAT : et liberabitur a morbo et astrantia astragalus valeriana et.
   EVA : dyair chey lkchy lchedy raiin sheey
@@ -18446,9 +18446,9 @@
   EVA : polchedy olkeey lkey chcthy lkar shedy qokaiin chedy qokeedy lol
   MAP : polchedy[8.8.1.1:De virtute:] olkeey[2.5.3.1:acetum forte] lkey[7.8.2.7:canapis] chcthy[1.3.3.8:et] lkar[7.1.3.1:herbam] shedy[1.9.2.7:donec] qokaiin[3.3.2.2:gargariza] chedy[1.7.2.1:donec] qokeedy[3.5.3.2:Accipe] lol[7.6.1.4:cataputia maior]
 <f107v.36,+P0> [EOT]
-  LAT : Nota: et aquilegia donec ablue pannum lineum alembicum cum ollam rudem patellam ferream.
+  LAT : Nota: et aquilina donec ablue pannum lineum alembicum cum ollam rudem patellam ferream.
   EVA : tol chey lcheor sheol qokaiin olkeedy okar ar olkain odain
-  MAP : tol[8.5.3.1:Nota:] chey[1.9.1.3:et] lcheor[7.7.2.4:aquilegia] sheol[1.6.2.2:donec] qokaiin[3.4.2.5:ablue] olkeedy[2.5.1.7:pannum lineum] okar[2.6.1.5:alembicum] ar[1.5.1.1:cum] olkain[2.4.1.2:ollam rudem] odain[2.3.2.5:patellam ferream]
+  MAP : tol[8.5.3.1:Nota:] chey[1.9.1.3:et] lcheor[7.7.2.4:aquilina] sheol[1.6.2.2:donec] qokaiin[3.4.2.5:ablue] olkeedy[2.5.1.7:pannum lineum] okar[2.6.1.5:alembicum] ar[1.5.1.1:cum] olkain[2.4.1.2:ollam rudem] odain[2.3.2.5:patellam ferream]
 <f107v.37,+P0> [PARA]
   LAT : Capitulum: donec per misce simul herbam superpone emplastrum consolida maior cum patellam ferream in mortario
   EVA : poraiin kal chedy qolkeey lpcheedy qokol rol keedy okaiin otary
@@ -18548,9 +18548,9 @@
   EVA : teodeey ar aiin okeey qetchdy oteeody okaiin ykeeo dain otalaiin oly
   MAP : teodeey[1.3.2.8:donec] ar[1.7.1.7:et] aiin[1.9.1.5:cum] okeey[2.2.3.8:vinum vermegium] qetchdy[4.7.2.2:onzias tres] oteeody[2.5.2.7:pannum lineum] okaiin[2.6.1.8:mortarium] ykeeo[6.1.2.8:puncto lune] dain[5.2.2.2:et fiat unguentum] otalaiin[2.5.2.5:aquam rosaceam] oly[2.1.1.5:in vase vitreo]
 <f108r.12,+P0>
-  LAT : et vas vitreum et sanabitur prunella patellam ferream unge locum dolentem et vas vitreum ollam rudem vel gariofili
+  LAT : et vas vitreum et sanabitur consolida minor patellam ferream unge locum dolentem et vas vitreum ollam rudem vel gariofili
   EVA : tshey okchey dain aloiin ocheey qokaiin chlam okaiin okal kain alam
-  MAP : tshey[1.3.3.8:et] okchey[2.5.1.6:vas vitreum] dain[5.4.2.8:et sanabitur] aloiin[7.3.2.6:prunella] ocheey[2.9.1.3:patellam ferream] qokaiin[3.5.2.8:unge locum dolentem] chlam[1.9.2.2:et] okaiin[2.5.2.8:vas vitreum] okal[2.2.3.5:ollam rudem] kain[1.2.3.7:vel] alam[7.5.1.1:gariofili]
+  MAP : tshey[1.3.3.8:et] okchey[2.5.1.6:vas vitreum] dain[5.4.2.8:et sanabitur] aloiin[7.3.2.6:consolida minor] ocheey[2.9.1.3:patellam ferream] qokaiin[3.5.2.8:unge locum dolentem] chlam[1.9.2.2:et] okaiin[2.5.2.8:vas vitreum] okal[2.2.3.5:ollam rudem] kain[1.2.3.7:vel] alam[7.5.1.1:gariofili]
 <f108r.13,+P0> [EOT]
   LAT : sub signo Sagittarius valeriana et vas vitreum.
   EVA : ykeey raiin ar ail odaiin
@@ -18680,9 +18680,9 @@
   EVA : ychey chey okar charam otam cheody
   MAP : ychey[6.4.2.7:puncto lune] chey[1.9.1.3:et] okar[2.5.2.5:aquam rosaceam] charam[1.6.2.1:et] otam[2.3.2.4:mortarium] cheody[1.6.2.6:donec]
 <f108r.45,+P0> [PARA]
-  LAT : Et sanabitur cum lixivium vel prunella lac caprinum pista vel valet mirabiliter misce simul et liberabitur a morbo
+  LAT : Et sanabitur cum lixivium vel consolida minor lac caprinum pista vel valet mirabiliter misce simul et liberabitur a morbo
   EVA : dain sheckhy okeey keey lchedy okeey qokedy chedy dalkedy qokedy dal
-  MAP : dain[5.4.2.8:et sanabitur] sheckhy[1.6.2.5:cum] okeey[2.3.2.3:lixivium] keey[1.4.1.3:vel] lchedy[7.7.2.1:prunella] okeey[2.2.1.8:lac caprinum] qokedy[3.5.1.7:pista] chedy[1.8.2.4:vel] dalkedy[5.9.1.3:valet mirabiliter] qokedy[3.4.1.4:misce simul] dal[5.2.1.8:et liberabitur a morbo]
+  MAP : dain[5.4.2.8:et sanabitur] sheckhy[1.6.2.5:cum] okeey[2.3.2.3:lixivium] keey[1.4.1.3:vel] lchedy[7.7.2.1:consolida minor] okeey[2.2.1.8:lac caprinum] qokedy[3.5.1.7:pista] chedy[1.8.2.4:vel] dalkedy[5.9.1.3:valet mirabiliter] qokedy[3.4.1.4:misce simul] dal[5.2.1.8:et liberabitur a morbo]
 <f108r.46,+P0>
   LAT : sub signo Virginis exprime succum unge locum dolentem alembicum pannum lineum coque lento igne et Accipe cum
   EVA : yteedy qokeed qokey otedy okedy qokaiin cheodar cheey qokedy al
@@ -18700,9 +18700,9 @@
   EVA : oteedy lchedy qokeedy qokeedy qokeo lchedy qokey qokeey lkedy lkedy
   MAP : oteedy[2.4.2.4:vinum vermegium] lchedy[7.6.1.6:herbam] qokeedy[3.6.3.5:pulveriza] qokeedy[3.4.1.4:misce simul] qokeo[3.4.2.2:instilla] lchedy[7.6.1.6:herbam] qokey[3.6.3.4:ablue] qokeey[3.4.1.3:unge locum dolentem] lkedy[7.9.3.3:herbam] lkedy[7.1.3.6:valeriana]
 <f108r.50,+P0> [EOT]
-  LAT : misce simul atriplex herbam cum ablue pannum lineum mortarium cum vas vitreum.
+  LAT : misce simul atriplex bryonia cum ablue pannum lineum mortarium cum vas vitreum.
   EVA : qokeedy lchedy lkaiin chdy qokey okedy okaram chdar ar okam
-  MAP : qokeedy[3.4.1.4:misce simul] lchedy[7.5.1.3:atriplex] lkaiin[7.1.1.4:herbam] chdy[1.3.2.6:cum] qokey[3.3.2.3:ablue] okedy[2.4.1.4:pannum lineum] okaram[2.4.2.2:mortarium] chdar[1.2.1.7:cum] ar[1.8.2.2:cum] okam[2.2.1.4:vas vitreum]
+  MAP : qokeedy[3.4.1.4:misce simul] lchedy[7.5.1.3:atriplex] lkaiin[7.1.1.4:bryonia] chdy[1.3.2.6:cum] qokey[3.3.2.3:ablue] okedy[2.4.1.4:pannum lineum] okaram[2.4.2.2:mortarium] chdar[1.2.1.7:cum] ar[1.8.2.2:cum] okam[2.2.1.4:vas vitreum]
 
 ==================== FOLIO f108v ====================
 <f108v.1,@P0> [PARA]
@@ -18806,9 +18806,9 @@
   EVA : sheeol okeey kaiin okaiin ol lchey ctheo aiin cheey qokeey qokeeaiin al
   MAP : sheeol[1.9.3.3:per] okeey[2.2.1.8:lac caprinum] kaiin[1.2.3.7:vel] okaiin[2.5.1.5:patellam ferream] ol[2.1.1.5:in vase vitreo] lchey[7.4.2.7:lactucella] ctheo[1.3.2.4:donec] aiin[1.8.1.2:et] cheey[1.1.1.6:vel] qokeey[3.3.2.3:ablue] qokeeaiin[3.4.3.5:superpone emplastrum] al[1.7.1.7:et]
 <f108v.26,+P0>
-  LAT : carduus lixivium vel coque lento igne et cessabit dolor vel in olla rudi urtica mortua per donec pannum lineum herbam pisum
+  LAT : carduus lixivium vel coque lento igne et cessabit dolor vel in olla rudi urtica mortua per donec pannum lineum bryonia pisum
   EVA : sair okeaiin cheol shedy qokeeey dlaiin ar or lkar char aiin okal ldyr ls
-  MAP : sair[7.6.3.4:carduus] okeaiin[2.2.2.7:lixivium] cheol[1.7.3.5:vel] shedy[1.9.1.4:vel] qokeeey[3.7.2.4:coque lento igne] dlaiin[5.2.2.8:et cessabit dolor] ar[1.6.1.4:vel] or[2.9.1.2:in olla rudi] lkar[7.2.3.4:urtica mortua] char[1.6.1.1:per] aiin[1.6.3.7:donec] okal[2.5.1.3:pannum lineum] ldyr[7.1.1.4:herbam] ls[7.3.2.3:pisum]
+  MAP : sair[7.6.3.4:carduus] okeaiin[2.2.2.7:lixivium] cheol[1.7.3.5:vel] shedy[1.9.1.4:vel] qokeeey[3.7.2.4:coque lento igne] dlaiin[5.2.2.8:et cessabit dolor] ar[1.6.1.4:vel] or[2.9.1.2:in olla rudi] lkar[7.2.3.4:urtica mortua] char[1.6.1.1:per] aiin[1.6.3.7:donec] okal[2.5.1.3:pannum lineum] ldyr[7.1.1.4:bryonia] ls[7.3.2.3:pisum]
 <f108v.27,+P0>
   LAT : centaurea ruta pannum lineum vel et vas vitreum in mortario et ceram albam sub signo Arietis cum oleum olivarum
   EVA : sal lcheal lkeeey okar ar ain olcheees ol cheal okaiin ykar al okalam
@@ -19076,9 +19076,9 @@
   EVA : saiin chckhedy okain oteain shok qokechdy okechedy chedy qokeey cheamar
   MAP : saiin[7.3.2.5:consolida maior] chckhedy[1.3.1.1:cum] okain[2.5.1.5:patellam ferream] oteain[2.6.3.8:lixivium] shok[1.6.2.8:vel] qokechdy[3.5.1.7:pista] okechedy[2.4.3.7:patellam ferream] chedy[1.9.2.7:donec] qokeey[3.3.2.3:ablue] cheamar[1.7.2.4:per]
 <f111r.40,+P0>
-  LAT : salvia cum per oleum olivarum mortarium pulveriza misce simul patellam ferream mortarium prunella
+  LAT : salvia cum per oleum olivarum mortarium pulveriza misce simul patellam ferream mortarium consolida minor
   EVA : saiin al keey okedain otedy qokeokedy qokeedy oteeolkeey okeeo lainal
-  MAP : saiin[7.5.3.3:salvia] al[1.8.2.2:cum] keey[1.1.3.5:per] okedain[2.3.3.2:oleum olivarum] otedy[2.6.1.7:mortarium] qokeokedy[3.6.3.5:pulveriza] qokeedy[3.4.1.4:misce simul] oteeolkeey[2.4.3.3:patellam ferream] okeeo[2.4.2.2:mortarium] lainal[7.6.3.5:prunella]
+  MAP : saiin[7.5.3.3:salvia] al[1.8.2.2:cum] keey[1.1.3.5:per] okedain[2.3.3.2:oleum olivarum] otedy[2.6.1.7:mortarium] qokeokedy[3.6.3.5:pulveriza] qokeedy[3.4.1.4:misce simul] oteeolkeey[2.4.3.3:patellam ferream] okeeo[2.4.2.2:mortarium] lainal[7.6.3.5:consolida minor]
 <f111r.41,+P0>
   LAT : sub signo Libra valeriana vel coque lento igne unge locum dolentem pannum lineum herbam bibe mane et sero probatum est alembicum
   EVA : ycheey raiin cheody qokechy qokeey okedy lchedy qokeeal daiin otaral
@@ -19230,9 +19230,9 @@
   EVA : qokaiin sheckhy qokar chalkain chckhedy lcheol okaiin qokain cheol daiin lam
   MAP : qokaiin[3.4.1.2:exprime succum] sheckhy[1.7.3.8:et] qokar[3.5.2.5:coque lento igne] chalkain[1.9.3.4:vel] chckhedy[1.1.1.6:vel] lcheol[7.5.2.7:dictamnus] okaiin[2.4.2.5:ceram albam] qokain[3.7.2.3:coque lento igne] cheol[1.6.3.2:cum] daiin[5.2.2.2:et fiat unguentum] lam[7.5.1.1:gariofili]
 <f111v.24,+P0>
-  LAT : cum instilla mortarium donec herbam et vel instilla vel instilla cum
+  LAT : cum instilla mortarium donec bryonia et vel instilla vel instilla cum
   EVA : cheodain qokar otain chedy lkain chey shckhy qokl chedy qokar chctham
-  MAP : cheodain[1.8.2.2:cum] qokar[3.6.2.8:instilla] otain[2.3.3.7:mortarium] chedy[1.7.2.1:donec] lkain[7.1.1.4:herbam] chey[1.9.2.6:et] shckhy[1.1.1.5:vel] qokl[3.5.1.3:instilla] chedy[1.8.2.4:vel] qokar[3.6.2.8:instilla] chctham[1.2.1.1:cum]
+  MAP : cheodain[1.8.2.2:cum] qokar[3.6.2.8:instilla] otain[2.3.3.7:mortarium] chedy[1.7.2.1:donec] lkain[7.1.1.4:bryonia] chey[1.9.2.6:et] shckhy[1.1.1.5:vel] qokl[3.5.1.3:instilla] chedy[1.8.2.4:vel] qokar[3.6.2.8:instilla] chctham[1.2.1.1:cum]
 <f111v.25,+P0> [EOT]
   LAT : Nota: carduus arvensis vel per.
   EVA : tair alchedar shykaiin chd
@@ -19246,9 +19246,9 @@
   EVA : ol sheey tsheey alkar sheey otain ches shy qokl chey qoklcheor ldar llo
   MAP : ol[2.7.3.7:per alembicum] sheey[1.9.1.3:et] tsheey[1.5.2.6:per] alkar[7.8.2.3:herbam] sheey[1.7.1.8:et] otain[2.5.2.5:aquam rosaceam] ches[1.9.3.1:per] shy[1.6.3.5:cum] qokl[3.4.2.3:superpone emplastrum] chey[1.8.2.3:per] qoklcheor[3.6.2.8:instilla] ldar[7.6.3.3:herbam] llo[7.6.1.6:herbam]
 <f111v.28,+P0> [EOT]
-  LAT : Accipe vas vitreum cum herbam.
+  LAT : Accipe vas vitreum cum bryonia.
   EVA : qorchain okain chear lkain
-  MAP : qorchain[3.2.3.3:Accipe] okain[2.2.1.7:vas vitreum] chear[1.7.3.4:cum] lkain[7.1.1.4:herbam]
+  MAP : qorchain[3.2.3.3:Accipe] okain[2.2.1.7:vas vitreum] chear[1.7.3.4:cum] lkain[7.1.1.4:bryonia]
 <f111v.29,+P0> [PARA]
   LAT : Nota: per oleum olivarum donec vel alembicum gargariza Item ad idem vinum vermegium iusquiamus
   EVA : polkiin cheopaiin otain shedy pchedy opcheedy qokain chcfhey otchey lldy
@@ -19258,9 +19258,9 @@
   EVA : shokar okeokain sheekain qokain chechey qokeey qetain otain ar lkain lky
   MAP : shokar[1.7.1.4:donec] okeokain[2.4.3.4:lixivium] sheekain[1.1.1.4:et] qokain[3.3.2.2:gargariza] chechey[1.7.3.8:et] qokeey[3.5.3.1:pulveriza] qetain[4.9.2.6:cuiuslibet rei] otain[2.3.3.7:mortarium] ar[1.6.1.4:vel] lkain[7.1.3.4:frumentum saracenicum] lky[7.2.3.8:ruta]
 <f111v.31,+P0> [PARA]
-  LAT : Capitulum: ollam rudem donec et behen album vel gargariza et herbam cum astragalus centaurea
+  LAT : Capitulum: ollam rudem donec et behen album vel gargariza et bryonia cum astragalus centaurea
   EVA : pochey oteain chekain cheal lain chey qokain chey lkain chal ldy llm
-  MAP : pochey[8.7.1.8:Capitulum:] oteain[2.7.1.8:ollam rudem] chekain[1.6.3.3:donec] cheal[1.7.2.5:et] lain[7.5.3.4:behen album] chey[1.1.1.6:vel] qokain[3.3.2.2:gargariza] chey[1.7.1.8:et] lkain[7.1.1.4:herbam] chal[1.9.2.3:cum] ldy[7.7.2.7:astragalus] llm[7.4.2.6:centaurea]
+  MAP : pochey[8.7.1.8:Capitulum:] oteain[2.7.1.8:ollam rudem] chekain[1.6.3.3:donec] cheal[1.7.2.5:et] lain[7.5.3.4:behen album] chey[1.1.1.6:vel] qokain[3.3.2.2:gargariza] chey[1.7.1.8:et] lkain[7.1.1.4:bryonia] chal[1.9.2.3:cum] ldy[7.7.2.7:astragalus] llm[7.4.2.6:centaurea]
 <f111v.32,+P0>
   LAT : Nota: et De virtute: Contra morbum herbam per collige herbam per oleum olivarum per et vel
   EVA : tar chey tain chkar alkar chey qol chedy okain chey cheey charan
@@ -19282,9 +19282,9 @@
   EVA : shain okaiin chey qokar ar ar ain olr ar olor
   MAP : shain[1.7.1.7:et] okaiin[2.4.2.5:ceram albam] chey[1.9.2.6:et] qokar[3.3.1.7:exprime succum] ar[1.6.1.4:vel] ar[1.7.1.7:et] ain[1.9.1.5:cum] olr[2.6.3.4:in mortario] ar[1.6.1.4:vel] olor[2.8.2.2:alembicum]
 <f111v.37,+P0> [PARA]
-  LAT : Capitulum: herbam puncto lune distilla per alembicum et et cessabit dolor Capitulum: et donec consolida maior aquilegia
+  LAT : Capitulum: herbam puncto lune distilla per alembicum et et cessabit dolor Capitulum: et donec consolida maior aquilina
   EVA : polchey lkarshar ykain qokain shalky dy tor chey keedy lteedy aldl
-  MAP : polchey[8.7.1.8:Capitulum:] lkarshar[7.2.2.4:herbam] ykain[6.2.2.3:puncto lune] qokain[3.5.1.5:distilla per alembicum] shalky[1.8.3.3:et] dy[5.4.2.6:et cessabit dolor] tor[8.4.2.6:Capitulum:] chey[1.7.3.8:et] keedy[1.3.2.4:donec] lteedy[7.4.1.1:consolida maior] aldl[7.7.2.4:aquilegia]
+  MAP : polchey[8.7.1.8:Capitulum:] lkarshar[7.2.2.4:herbam] ykain[6.2.2.3:puncto lune] qokain[3.5.1.5:distilla per alembicum] shalky[1.8.3.3:et] dy[5.4.2.6:et cessabit dolor] tor[8.4.2.6:Capitulum:] chey[1.7.3.8:et] keedy[1.3.2.4:donec] lteedy[7.4.1.1:consolida maior] aldl[7.7.2.4:aquilina]
 <f111v.38,+P0>
   LAT : sub signo Cancer et vel oleum olivarum unge locum dolentem per ablue pannum lineum herbam
   EVA : ycheey aiin checkhey otain qotl chear chedy qokeey okeedy lkeey
@@ -19318,9 +19318,9 @@
   EVA : pollaiin okain sheal pchedain opchey polshy okshey opchedy qopchair alky
   MAP : pollaiin[8.8.3.7:De virtute:] okain[2.5.2.8:vas vitreum] sheal[1.6.3.2:cum] pchedain[1.4.2.7:vel] opchey[2.7.1.6:pannum lineum] polshy[8.9.1.3:Capitulum:] okshey[2.2.1.8:lac caprinum] opchedy[2.5.2.4:mel despumatum] qopchair[3.8.1.5:unge locum dolentem] alky[7.2.1.8:astrantia]
 <f111v.46,+P0>
-  LAT : centaurea et astrantia herba stella per lac caprinum prunella herbam et unge locum dolentem
+  LAT : centaurea et astrantia herba stella per lac caprinum consolida minor herbam et unge locum dolentem
   EVA : sol chey lkeey rolkeey chckhy okeeey lchedy lkeain checthy qotainaly
-  MAP : sol[7.4.2.6:centaurea] chey[1.9.1.3:et] lkeey[7.2.1.8:astrantia] rolkeey[7.2.3.7:herba stella] chckhy[1.2.3.8:per] okeeey[2.4.3.6:lac caprinum] lchedy[7.7.2.1:prunella] lkeain[7.8.2.6:herbam] checthy[1.7.3.8:et] qotainaly[3.6.3.3:unge locum dolentem]
+  MAP : sol[7.4.2.6:centaurea] chey[1.9.1.3:et] lkeey[7.2.1.8:astrantia] rolkeey[7.2.3.7:herba stella] chckhy[1.2.3.8:per] okeeey[2.4.3.6:lac caprinum] lchedy[7.7.2.1:consolida minor] lkeain[7.8.2.6:herbam] checthy[1.7.3.8:et] qotainaly[3.6.3.3:unge locum dolentem]
 <f111v.47,+P0> [EOT]
   LAT : consolida maior et pulveriza et pannum lineum apostemata et tumores donec vel herbam.
   EVA : sain cheey qokeey cheytain olain ykeeedy chekain chckhey lchar
@@ -19476,9 +19476,9 @@
   EVA : sarol okcheey cphedy shckhey okeeor chedy shdal
   MAP : sarol[7.6.2.4:herbam] okcheey[2.3.2.3:lixivium] cphedy[1.5.2.4:Deinde] shckhey[1.4.2.6:vel] okeeor[2.2.2.4:pannum lineum] chedy[1.7.2.1:donec] shdal[1.2.3.8:per]
 <f112r.34,+P0> [PARA]
-  LAT : Recipe cum et pannum lineum gargariza cataputia maior bibe mane et sero prunella pista vas vitreum
+  LAT : Recipe cum et pannum lineum gargariza cataputia maior bibe mane et sero consolida minor pista vas vitreum
   EVA : pair ar shdar okechedy qokar aram qotedy araiin qokchdy opary
-  MAP : pair[1.5.1.7:Recipe] ar[1.8.2.2:cum] shdar[1.9.1.1:et] okechedy[2.4.1.4:pannum lineum] qokar[3.6.1.5:gargariza] aram[7.6.1.4:cataputia maior] qotedy[3.8.2.5:bibe mane et sero] araiin[7.3.2.6:prunella] qokchdy[3.5.1.7:pista] opary[2.7.1.1:vas vitreum]
+  MAP : pair[1.5.1.7:Recipe] ar[1.8.2.2:cum] shdar[1.9.1.1:et] okechedy[2.4.1.4:pannum lineum] qokar[3.6.1.5:gargariza] aram[7.6.1.4:cataputia maior] qotedy[3.8.2.5:bibe mane et sero] araiin[7.3.2.6:consolida minor] qokchdy[3.5.1.7:pista] opary[2.7.1.1:vas vitreum]
 <f112r.35,+P0>
   LAT : consolida maior acetum forte distilla per alembicum ablue mortarium donec aquam rosaceam ollam rudem cum vel pannum lineum
   EVA : sain olaiin qopchdy qoky okeal chedy okeey otedy ar ar okeedy
@@ -19558,9 +19558,9 @@
   EVA : ocheor okar aiiin otaiin okal okar otal kedy chekaiiin
   MAP : ocheor[2.1.3.5:mel despumatum] okar[2.2.1.4:vas vitreum] aiiin[1.6.3.7:donec] otaiin[2.6.1.5:alembicum] okal[2.6.1.6:patellam ferream] okar[2.2.3.4:pannum lineum] otal[2.4.3.8:pannum lineum] kedy[1.4.1.4:et] chekaiiin[1.1.1.5:vel]
 <f112v.9,+P0>
-  LAT : prunella vel et mortarium et mel despumatum bibe mane et sero
+  LAT : consolida minor vel et mortarium et mel despumatum bibe mane et sero
   EVA : soaiin ar aiin okaiin otaiin cheekain okchedy qokchdy
-  MAP : soaiin[7.3.2.6:prunella] ar[1.6.1.4:vel] aiin[1.8.1.2:et] okaiin[2.6.1.8:mortarium] otaiin[2.3.3.7:mortarium] cheekain[1.7.3.6:et] okchedy[2.4.2.7:mel despumatum] qokchdy[3.7.2.5:bibe mane et sero]
+  MAP : soaiin[7.3.2.6:consolida minor] ar[1.6.1.4:vel] aiin[1.8.1.2:et] okaiin[2.6.1.8:mortarium] otaiin[2.3.3.7:mortarium] cheekain[1.7.3.6:et] okchedy[2.4.2.7:mel despumatum] qokchdy[3.7.2.5:bibe mane et sero]
 <f112v.10,+P0> [EOT]
   LAT : et fiat unguentum et patellam ferream.
   EVA : dain sheey okchedy oror
@@ -19578,9 +19578,9 @@
   EVA : dcheoty oy otchedy chedy daiin chedal chedy qokaiin otam
   MAP : dcheoty[5.4.1.7:et sanabitur] oy[2.1.1.5:in vase vitreo] otchedy[2.4.1.1:pulverem] chedy[1.7.2.1:donec] daiin[5.3.2.5:probatum est] chedal[1.9.3.3:per] chedy[1.6.3.6:per] qokaiin[3.4.2.5:ablue] otam[2.5.2.2:ollam rudem]
 <f112v.14,+P0> [EOT]
-  LAT : salvia donec cum dolor dentium et gingivarum exprime succum vel prunella.
+  LAT : salvia donec cum dolor dentium et gingivarum exprime succum vel consolida minor.
   EVA : sain air a ykeedain qokeedy chedaiin aloin
-  MAP : sain[7.5.3.3:salvia] air[1.9.1.2:donec] a[1.5.1.1:cum] ykeedain[6.3.1.6:dolor dentium et gingivarum] qokeedy[3.6.2.2:exprime succum] chedaiin[1.1.1.5:vel] aloin[7.3.2.6:prunella]
+  MAP : sain[7.5.3.3:salvia] air[1.9.1.2:donec] a[1.5.1.1:cum] ykeedain[6.3.1.6:dolor dentium et gingivarum] qokeedy[3.6.2.2:exprime succum] chedaiin[1.1.1.5:vel] aloin[7.3.2.6:consolida minor]
 <f112v.15,+P0> [PARA]
   LAT : Cum patellam ferream misce simul pannum lineum pone in sole et unge locum dolentem donec et
   EVA : pchodain okeedy qokeedy olkeedy qokain sheey qokedar aiin am
@@ -19658,9 +19658,9 @@
   EVA : or cheeor okeedy qokedy qokeedy chedaiin okeeedy otaiin cheekey chol
   MAP : or[2.6.3.4:in mortario] cheeor[1.7.2.4:per] okeedy[2.4.2.7:mel despumatum] qokedy[3.7.2.5:bibe mane et sero] qokeedy[3.4.1.4:misce simul] chedaiin[1.7.3.7:donec] okeeedy[2.5.1.7:pannum lineum] otaiin[2.7.1.8:ollam rudem] cheekey[1.6.3.5:cum] chol[1.7.3.5:vel]
 <f112v.34,+P0>
-  LAT : salvia per cum prunella exprime succum cum et
+  LAT : salvia per cum consolida minor exprime succum cum et
   EVA : saiin chedaiin checkhy lkeedy qokeedy chkaiin checkhol chdam
-  MAP : saiin[7.5.3.3:salvia] chedaiin[1.9.3.5:per] checkhy[1.6.2.5:cum] lkeedy[7.9.1.3:prunella] qokeedy[3.6.2.2:exprime succum] chkaiin[1.5.1.5:cum] checkhol[1.6.3.2:cum] chdam[1.1.1.4:et]
+  MAP : saiin[7.5.3.3:salvia] chedaiin[1.9.3.5:per] checkhy[1.6.2.5:cum] lkeedy[7.9.1.3:consolida minor] qokeedy[3.6.2.2:exprime succum] chkaiin[1.5.1.5:cum] checkhol[1.6.3.2:cum] chdam[1.1.1.4:et]
 <f112v.35,+P0> [EOT]
   LAT : Deinde per gargariza lac caprinum vel.
   EVA : pched shedain qokaiin okees chedy checkhy
@@ -19784,9 +19784,9 @@
   EVA : dor shar shol qokeey qok chol chedaiin qoky chokain chotar chokar char alom
   MAP : dor[5.2.1.8:et liberabitur a morbo] shar[1.8.3.7:per] shol[1.1.1.3:donec] qokeey[3.3.2.3:ablue] qok[3.5.1.2:pista] chol[1.8.1.8:per] chedaiin[1.9.3.5:per] qoky[3.3.2.3:ablue] chokain[1.7.2.6:donec] chotar[1.8.1.7:cum] chokar[1.9.2.2:et] char[1.6.3.1:donec] alom[7.3.3.6:solatrum mortale]
 <f113r.18,+P0>
-  LAT : puncto lune cum donec vas vitreum vel et herbam cum pannum lineum pista prunella
+  LAT : puncto lune cum donec vas vitreum vel et herbam cum pannum lineum pista consolida minor
   EVA : ycheod cheoaiin chal olkaiin chkaiin cheeey lkeeo aiiin okeedy qokcheey rchedy
-  MAP : ycheod[6.3.3.8:puncto lune] cheoaiin[1.8.2.2:cum] chal[1.1.1.3:donec] olkaiin[2.2.1.7:vas vitreum] chkaiin[1.2.3.7:vel] cheeey[1.9.1.3:et] lkeeo[7.2.2.4:herbam] aiiin[1.5.3.4:cum] okeedy[2.4.1.4:pannum lineum] qokcheey[3.6.2.1:pista] rchedy[7.7.2.1:prunella]
+  MAP : ycheod[6.3.3.8:puncto lune] cheoaiin[1.8.2.2:cum] chal[1.1.1.3:donec] olkaiin[2.2.1.7:vas vitreum] chkaiin[1.2.3.7:vel] cheeey[1.9.1.3:et] lkeeo[7.2.2.4:herbam] aiiin[1.5.3.4:cum] okeedy[2.4.1.4:pannum lineum] qokcheey[3.6.2.1:pista] rchedy[7.7.2.1:consolida minor]
 <f113r.19,+P0> [EOT]
   LAT : cum herbam vel.
   EVA : cheeo rlaiin chckhey cheol
@@ -19824,9 +19824,9 @@
   EVA : tchol chol lsheol shor kcheey raiin sheol tcheody tchey sheoky lpchedy qokam
   MAP : tchol[1.3.3.5:Virtus herbe] chol[1.8.1.8:per] lsheol[7.7.2.5:herbam] shor[1.6.3.1:donec] kcheey[1.2.1.8:et] raiin[7.6.3.7:consolida maior] sheol[1.6.2.2:donec] tcheody[1.3.3.1:et] tchey[1.5.1.3:donec] sheoky[1.9.3.6:vel] lpchedy[7.1.2.8:herbam] qokam[3.4.3.2:superpone emplastrum]
 <f113r.28,+P0>
-  LAT : centaurea et donec in mortario et probatum est vel prunella ollam rudem per herbam per acus muscata
+  LAT : centaurea et donec in mortario et probatum est vel consolida minor ollam rudem per herbam per acus muscata
   EVA : sar al chal os akchy daiin cheeeo rain otain chol lcholkaiin cheokedy lodas
-  MAP : sar[7.4.2.6:centaurea] al[1.7.1.7:et] chal[1.1.1.3:donec] os[2.6.3.4:in mortario] akchy[1.6.1.8:et] daiin[5.3.2.5:probatum est] cheeeo[1.9.3.2:vel] rain[7.3.2.6:prunella] otain[2.5.1.2:ollam rudem] chol[1.8.1.8:per] lcholkaiin[7.7.1.7:herbam] cheokedy[1.6.1.6:per] lodas[7.4.1.5:acus muscata]
+  MAP : sar[7.4.2.6:centaurea] al[1.7.1.7:et] chal[1.1.1.3:donec] os[2.6.3.4:in mortario] akchy[1.6.1.8:et] daiin[5.3.2.5:probatum est] cheeeo[1.9.3.2:vel] rain[7.3.2.6:consolida minor] otain[2.5.1.2:ollam rudem] chol[1.8.1.8:per] lcholkaiin[7.7.1.7:herbam] cheokedy[1.6.1.6:per] lodas[7.4.1.5:acus muscata]
 <f113r.29,+P0> [EOT]
   LAT : donec ollam rudem Virtus herbe donec calendula mortarium vel Nota: ollam rudem.
   EVA : sheeoaiin olkeeol chtchol kcheody lkchedy okaiin chal taiin oteedy
@@ -19888,9 +19888,9 @@
   EVA : ykcheor sheeod lkar ar al aiin cheeey ol chedy lchey lkar am chedam
   MAP : ykcheor[6.2.3.8:sub signo Tauri] sheeod[1.7.2.1:donec] lkar[7.1.1.1:centaurea] ar[1.8.2.2:cum] al[1.5.1.1:cum] aiin[1.6.3.7:donec] cheeey[1.8.3.3:et] ol[2.1.1.5:in vase vitreo] chedy[1.6.3.6:per] lchey[7.5.3.2:origanum] lkar[7.1.1.1:centaurea] am[1.8.2.2:cum] chedam[1.9.3.2:vel]
 <f113r.44,+P0> [EOT]
-  LAT : vel nymphaea donec herbam.
+  LAT : vel nymphaea donec bryonia.
   EVA : cheeky lkedy chedy lkaiin
-  MAP : cheeky[1.9.3.6:vel] lkedy[7.7.3.8:nymphaea] chedy[1.7.2.1:donec] lkaiin[7.1.1.4:herbam]
+  MAP : cheeky[1.9.3.6:vel] lkedy[7.7.3.8:nymphaea] chedy[1.7.2.1:donec] lkaiin[7.1.1.4:bryonia]
 <f113r.45,+P0> [PARA]
   LAT : Et in olla rudi vel instilla patellam ferream cum donec coque lento igne vel pulveriza et
   EVA : tchodairos or chey qotaiin opchey chtaiir shedy qotor sheol qotody tedy
@@ -19908,9 +19908,9 @@
   EVA : tcho arorshy qokaiin shey chy sheolkchy qokeol kaiin checkhy ralchs
   MAP : tcho[1.3.1.4:Contra morbum] arorshy[7.5.1.5:gariofili] qokaiin[3.7.2.3:coque lento igne] shey[1.6.1.5:vel] chy[1.7.3.8:et] sheolkchy[1.8.3.3:et] qokeol[3.7.2.1:bibe mane et sero] kaiin[1.1.3.4:per] checkhy[1.7.3.8:et] ralchs[7.5.1.8:herbam]
 <f113r.49,+P0>
-  LAT : gariofili cum donec et coque lento igne herbam oleum olivarum herbam aquilegia cum ollam rudem et
+  LAT : gariofili cum donec et coque lento igne herbam oleum olivarum herbam aquilina cum ollam rudem et
   EVA : sain cheeey cheo kcheey qokeey lkeeey okeeey lkchey lcho aiin otain al
-  MAP : sain[7.6.3.6:gariofili] cheeey[1.6.2.5:cum] cheo[1.7.1.4:donec] kcheey[1.3.2.3:et] qokeey[3.7.2.4:coque lento igne] lkeeey[7.8.1.7:herbam] okeeey[2.3.3.3:oleum olivarum] lkchey[7.1.3.5:herbam] lcho[7.7.2.4:aquilegia] aiin[1.5.3.4:cum] otain[2.5.1.2:ollam rudem] al[1.7.1.7:et]
+  MAP : sain[7.6.3.6:gariofili] cheeey[1.6.2.5:cum] cheo[1.7.1.4:donec] kcheey[1.3.2.3:et] qokeey[3.7.2.4:coque lento igne] lkeeey[7.8.1.7:herbam] okeeey[2.3.3.3:oleum olivarum] lkchey[7.1.3.5:herbam] lcho[7.7.2.4:aquilina] aiin[1.5.3.4:cum] otain[2.5.1.2:ollam rudem] al[1.7.1.7:et]
 <f113r.50,+P0>
   LAT : Contra morbum vas vitreum et herbam et aquam rosaceam donec gargariza ollam rudem mortarium
   EVA : tchedy okeey cheeos lkaiin chey otain cheeody qokeeody okaiin oteedy
@@ -19946,9 +19946,9 @@
   EVA : tcheolchy lcheol chockhy cheoda daiin
   MAP : tcheolchy[1.3.2.8:donec] lcheol[7.6.3.2:centaurea] chockhy[1.9.2.6:et] cheoda[1.6.1.1:per] daiin[5.2.2.2:et fiat unguentum]
 <f113v.7,+P0> [PARA]
-  LAT : Donec vel prunella mortarium aquilegia cum patellam ferream gargariza vas vitreum cum mel despumatum
+  LAT : Donec vel consolida minor mortarium aquilina cum patellam ferream gargariza vas vitreum cum mel despumatum
   EVA : fcheshd teody lkeeody oteedy lchealaim shockhol opchedy qotaiin otar ar al oteal
-  MAP : fcheshd[1.7.3.7:donec] teody[1.2.2.6:vel] lkeeody[7.9.1.3:prunella] oteedy[2.6.1.7:mortarium] lchealaim[7.7.2.4:aquilegia] shockhol[1.9.2.3:cum] opchedy[2.5.1.1:patellam ferream] qotaiin[3.6.1.5:gargariza] otar[2.6.1.2:vas vitreum] ar[1.8.2.2:cum] al[1.5.1.1:cum] oteal[2.4.2.8:mel despumatum]
+  MAP : fcheshd[1.7.3.7:donec] teody[1.2.2.6:vel] lkeeody[7.9.1.3:consolida minor] oteedy[2.6.1.7:mortarium] lchealaim[7.7.2.4:aquilina] shockhol[1.9.2.3:cum] opchedy[2.5.1.1:patellam ferream] qotaiin[3.6.1.5:gargariza] otar[2.6.1.2:vas vitreum] ar[1.8.2.2:cum] al[1.5.1.1:cum] oteal[2.4.2.8:mel despumatum]
 <f113v.8,+P0>
   LAT : hydropisis et opilatio splenis distempera et vas vitreum per vinum vermegium et pulveriza vas vitreum patellam ferream Clavis:
   EVA : ycheody qokeeor choltar olkam chokam odal sheckhy qokchedy otor otar toky
@@ -19986,9 +19986,9 @@
   EVA : daiin chl keey lkaiin chdain qokain eor okalchedy qokar olkam ar
   MAP : daiin[5.3.2.5:probatum est] chl[1.1.1.3:donec] keey[1.1.1.5:vel] lkaiin[7.9.3.1:herbam] chdain[1.2.2.2:cum] qokain[3.6.3.3:unge locum dolentem] eor[1.5.2.1:et] okalchedy[2.3.2.4:mortarium] qokar[3.6.1.5:gargariza] olkam[2.5.2.5:aquam rosaceam] ar[1.8.2.2:cum]
 <f113v.17,+P0> [EOT]
-  LAT : herbam donec prunella aquam rosaceam mortarium per sub signo Tauri.
+  LAT : herbam donec consolida minor aquam rosaceam mortarium per sub signo Tauri.
   EVA : saraiin shedy lcheey olkar okaiin cthororaiin yteeeor
-  MAP : saraiin[7.6.2.6:herbam] shedy[1.7.2.1:donec] lcheey[7.6.3.5:prunella] olkar[2.5.2.5:aquam rosaceam] okaiin[2.2.3.7:mortarium] cthororaiin[1.3.1.7:per] yteeeor[6.4.1.6:sub signo Tauri]
+  MAP : saraiin[7.6.2.6:herbam] shedy[1.7.2.1:donec] lcheey[7.6.3.5:consolida minor] olkar[2.5.2.5:aquam rosaceam] okaiin[2.2.3.7:mortarium] cthororaiin[1.3.1.7:per] yteeeor[6.4.1.6:sub signo Tauri]
 <f113v.18,+P0> [PARA]
   LAT : Recipe vel pulverem donec herbam distempera solatrum mortale et aquam rosaceam
   EVA : pychdar chckhedy otshedy tcheepchey lky lkches qokody lkeshdy fchocthor opam
@@ -20026,9 +20026,9 @@
   EVA : okiin al keechy qoteeol otar ar otchey otaiin al otaiin otol qotody loty
   MAP : okiin[2.2.3.6:vinum vermegium] al[1.6.1.4:vel] keechy[1.3.3.3:cum] qoteeol[3.8.1.1:pulveriza] otar[2.3.3.4:vas vitreum] ar[1.6.1.4:vel] otchey[2.6.1.6:patellam ferream] otaiin[2.7.1.8:ollam rudem] al[1.5.1.1:cum] otaiin[2.5.1.2:ollam rudem] otol[2.6.1.3:patellam ferream] qotody[3.7.3.5:pulveriza] loty[7.2.3.7:herba stella]
 <f113v.27,+P0> [EOT]
-  LAT : et prunella.
+  LAT : et consolida minor.
   EVA : cheeo cheeo alkeedy
-  MAP : cheeo[1.9.2.2:et] cheeo[1.6.2.1:et] alkeedy[7.9.1.3:prunella]
+  MAP : cheeo[1.9.2.2:et] cheeo[1.6.2.1:et] alkeedy[7.9.1.3:consolida minor]
 <f113v.28,+P0> [PARA]
   LAT : Recipe ollam rudem et vinum vermegium gariofili donec per mel despumatum patellam ferream superpone emplastrum vinum vermegium
   EVA : paiir oteey kaiin oox arash eey cphedy opcheody okalchdy qotol oky
@@ -20418,9 +20418,9 @@
   EVA : pchdair sho qopchey otcheed chedy qopcheo ocpheody opchdy qopairam
   MAP : pchdair[1.5.3.7:Item] sho[1.9.2.2:et] qopchey[3.6.1.3:unge locum dolentem] otcheed[2.5.1.4:alembicum] chedy[1.8.2.4:vel] qopcheo[3.8.2.8:coque lento igne] ocpheody[2.4.3.1:pannum lineum] opchdy[2.6.1.4:patellam ferream] qopairam[3.7.2.5:bibe mane et sero]
 <f114v.30,+P0>
-  LAT : vel coque lento igne ablue superpone emplastrum instilla vas vitreum ollam rudem per prunella
+  LAT : vel coque lento igne ablue superpone emplastrum instilla vas vitreum ollam rudem per consolida minor
   EVA : cheey qooeey qolcheey qoteey qotaiin otal otaiin oteeo teey rain
-  MAP : cheey[1.1.1.6:vel] qooeey[3.7.2.3:coque lento igne] qolcheey[3.1.1.6:ablue] qoteey[3.6.3.1:superpone emplastrum] qotaiin[3.8.2.3:instilla] otal[2.3.3.5:vas vitreum] otaiin[2.5.1.2:ollam rudem] oteeo[2.5.2.2:ollam rudem] teey[1.6.1.6:per] rain[7.3.2.6:prunella]
+  MAP : cheey[1.1.1.6:vel] qooeey[3.7.2.3:coque lento igne] qolcheey[3.1.1.6:ablue] qoteey[3.6.3.1:superpone emplastrum] qotaiin[3.8.2.3:instilla] otal[2.3.3.5:vas vitreum] otaiin[2.5.1.2:ollam rudem] oteeo[2.5.2.2:ollam rudem] teey[1.6.1.6:per] rain[7.3.2.6:consolida minor]
 <f114v.31,+P0>
   LAT : acetum forte cum acetum forte herbam vas vitreum patellam ferream ollam rudem vas vitreum ablue
   EVA : olaiin cheo otcheody lkchedy okol okaiin otaiin otal qotar
@@ -20544,9 +20544,9 @@
   EVA : pcheodain qokchey qotchedy darailchedy polchedy chol pchody qotchedy qofchedy ram
   MAP : pcheodain[1.5.2.2:cum] qokchey[3.6.3.4:ablue] qotchedy[3.5.1.4:instilla] darailchedy[5.4.3.5:probatum est] polchedy[8.7.2.1:Capitulum:] chol[1.1.1.3:donec] pchody[1.3.1.6:per] qotchedy[3.6.1.7:distilla per alembicum] qofchedy[3.8.3.2:Accipe] ram[7.6.1.4:cataputia maior]
 <f115r.20,+P0>
-  LAT : prunella nymphaea per vel pulveriza unge locum dolentem donec et cataputia maior cum pulveriza per et
+  LAT : consolida minor nymphaea per vel pulveriza unge locum dolentem donec et cataputia maior cum pulveriza per et
   EVA : lcheod lkchedy chockhy chedy qokchedy qoky chor al alor cheey qol keo shey
-  MAP : lcheod[7.7.2.1:prunella] lkchedy[7.7.3.8:nymphaea] chockhy[1.7.2.8:per] chedy[1.9.1.4:vel] qokchedy[3.6.3.5:pulveriza] qoky[3.4.1.3:unge locum dolentem] chor[1.7.1.4:donec] al[1.7.1.7:et] alor[7.6.1.4:cataputia maior] cheey[1.6.3.5:cum] qol[3.9.1.2:pulveriza] keo[1.3.1.7:per] shey[1.9.2.6:et]
+  MAP : lcheod[7.7.2.1:consolida minor] lkchedy[7.7.3.8:nymphaea] chockhy[1.7.2.8:per] chedy[1.9.1.4:vel] qokchedy[3.6.3.5:pulveriza] qoky[3.4.1.3:unge locum dolentem] chor[1.7.1.4:donec] al[1.7.1.7:et] alor[7.6.1.4:cataputia maior] cheey[1.6.3.5:cum] qol[3.9.1.2:pulveriza] keo[1.3.1.7:per] shey[1.9.2.6:et]
 <f115r.21,+P0> [EOT]
   LAT : sub signo Sagittarius ollam rudem in vase vitreo cum et vel mentastrum vel mel despumatum.
   EVA : yches oaiin or al chy cheody rodaiin cheockhy oeeody
@@ -20584,17 +20584,17 @@
   EVA : fshedy shdalky cheedar qopchedy qopchedyd lksho ror pchodar ol chedyo
   MAP : fshedy[1.7.2.7:vel] shdalky[1.9.2.5:donec] cheedar[1.7.2.4:per] qopchedy[3.8.2.2:distilla per alembicum] qopchedyd[3.9.1.5:coque lento igne] lksho[7.8.1.3:herbam] ror[7.3.3.6:solatrum mortale] pchodar[1.5.1.7:Recipe] ol[2.1.1.5:in vase vitreo] chedyo[1.6.2.1:et]
 <f115r.30,+P0>
-  LAT : valet mirabiliter et instilla cum instilla prunella superpone emplastrum
+  LAT : valet mirabiliter et instilla cum instilla consolida minor superpone emplastrum
   EVA : dsheodar sheo qokecheos cheos char qokchar qolcheey lkedy qotal
-  MAP : dsheodar[5.3.3.3:valet mirabiliter] sheo[1.9.2.2:et] qokecheos[3.4.1.6:instilla] cheos[1.7.3.3:cum] char[1.8.1.7:cum] qokchar[3.6.2.8:instilla] qolcheey[3.8.2.3:instilla] lkedy[7.9.1.3:prunella] qotal[3.7.1.6:superpone emplastrum]
+  MAP : dsheodar[5.3.3.3:valet mirabiliter] sheo[1.9.2.2:et] qokecheos[3.4.1.6:instilla] cheos[1.7.3.3:cum] char[1.8.1.7:cum] qokchar[3.6.2.8:instilla] qolcheey[3.8.2.3:instilla] lkedy[7.9.1.3:consolida minor] qotal[3.7.1.6:superpone emplastrum]
 <f115r.31,+P0>
-  LAT : donec puncto lune vel unge locum dolentem et fiat unguentum probatum est gargariza coque lento igne aquilegia prunella probatum est
+  LAT : donec puncto lune vel unge locum dolentem et fiat unguentum probatum est gargariza coque lento igne aquilina consolida minor probatum est
   EVA : shod ykaiin chdy qotchedy dchol daiin qopol qokairor lchea raiin dlchd
-  MAP : shod[1.9.2.7:donec] ykaiin[6.2.2.3:puncto lune] chdy[1.1.3.8:vel] qotchedy[3.6.3.2:unge locum dolentem] dchol[5.4.3.7:et fiat unguentum] daiin[5.1.1.7:probatum est] qopol[3.7.1.3:gargariza] qokairor[3.5.2.5:coque lento igne] lchea[7.7.2.4:aquilegia] raiin[7.3.2.6:prunella] dlchd[5.3.2.5:probatum est]
+  MAP : shod[1.9.2.7:donec] ykaiin[6.2.2.3:puncto lune] chdy[1.1.3.8:vel] qotchedy[3.6.3.2:unge locum dolentem] dchol[5.4.3.7:et fiat unguentum] daiin[5.1.1.7:probatum est] qopol[3.7.1.3:gargariza] qokairor[3.5.2.5:coque lento igne] lchea[7.7.2.4:aquilina] raiin[7.3.2.6:consolida minor] dlchd[5.3.2.5:probatum est]
 <f115r.32,+P0>
-  LAT : carduus cum oleum olivarum pista bibe mane et sero collige herbam vel instilla vel prunella vel
+  LAT : carduus cum oleum olivarum pista bibe mane et sero collige herbam vel instilla vel consolida minor vel
   EVA : sor chey okaiin qokeey qokeedy qoaiin chedy qotaiin chety laiin chedy
-  MAP : sor[7.6.3.4:carduus] chey[1.6.3.5:cum] okaiin[2.3.2.2:oleum olivarum] qokeey[3.6.2.1:pista] qokeedy[3.7.2.5:bibe mane et sero] qoaiin[3.8.1.2:collige herbam] chedy[1.8.1.1:vel] qotaiin[3.6.2.8:instilla] chety[1.1.1.6:vel] laiin[7.3.2.6:prunella] chedy[1.8.1.1:vel]
+  MAP : sor[7.6.3.4:carduus] chey[1.6.3.5:cum] okaiin[2.3.2.2:oleum olivarum] qokeey[3.6.2.1:pista] qokeedy[3.7.2.5:bibe mane et sero] qoaiin[3.8.1.2:collige herbam] chedy[1.8.1.1:vel] qotaiin[3.6.2.8:instilla] chety[1.1.1.6:vel] laiin[7.3.2.6:consolida minor] chedy[1.8.1.1:vel]
 <f115r.33,+P0>
   LAT : cum coque lento igne et vel unge locum dolentem donec et herbam vinum vermegium vel
   EVA : cheey qotaiin chokeeey chckhey qoky aiin cheey lkeedy oky chokchaiin
@@ -20612,13 +20612,13 @@
   EVA : daiin cheey qoek chody qodain sheey dar oranol
   MAP : daiin[5.4.2.8:et sanabitur] cheey[1.6.3.5:cum] qoek[3.9.1.1:misce simul] chody[1.8.2.4:vel] qodain[3.6.2.3:gargariza] sheey[1.6.3.5:cum] dar[5.2.1.8:et liberabitur a morbo] oranol[2.8.2.3:vinum vermegium]
 <f115r.37,+P0> [PARA]
-  LAT : Carduus arvensis cum herbam instilla prunella per misce simul cum vinum vermegium et
+  LAT : Carduus arvensis cum herbam instilla consolida minor per misce simul cum vinum vermegium et
   EVA : sorols cheos lkshey qokcho raiin chkshy qos aiin okchey pchar
-  MAP : sorols[7.6.2.1:carduus arvensis] cheos[1.7.3.3:cum] lkshey[7.1.1.5:herbam] qokcho[3.6.2.8:instilla] raiin[7.3.2.6:prunella] chkshy[1.2.3.8:per] qos[3.1.1.5:misce simul] aiin[1.9.1.5:cum] okchey[2.2.3.8:vinum vermegium] pchar[1.4.1.4:et]
+  MAP : sorols[7.6.2.1:carduus arvensis] cheos[1.7.3.3:cum] lkshey[7.1.1.5:herbam] qokcho[3.6.2.8:instilla] raiin[7.3.2.6:consolida minor] chkshy[1.2.3.8:per] qos[3.1.1.5:misce simul] aiin[1.9.1.5:cum] okchey[2.2.3.8:vinum vermegium] pchar[1.4.1.4:et]
 <f115r.38,+P0>
-  LAT : et sanabitur per et bibe mane et sero pista carduus prunella et donec et sanabitur per bibe mane et sero
+  LAT : et sanabitur per et bibe mane et sero pista carduus consolida minor et donec et sanabitur per bibe mane et sero
   EVA : dor cheol chot qotchy qokchy sol raiin shey kchedy daiin shedy qoty
-  MAP : dor[5.3.2.3:et sanabitur] cheol[1.9.3.3:per] chot[1.6.1.8:et] qotchy[3.5.2.6:bibe mane et sero] qokchy[3.6.2.1:pista] sol[7.6.3.4:carduus] raiin[7.3.2.6:prunella] shey[1.7.3.8:et] kchedy[1.3.2.4:donec] daiin[5.4.2.8:et sanabitur] shedy[1.6.3.6:per] qoty[3.5.2.6:bibe mane et sero]
+  MAP : dor[5.3.2.3:et sanabitur] cheol[1.9.3.3:per] chot[1.6.1.8:et] qotchy[3.5.2.6:bibe mane et sero] qokchy[3.6.2.1:pista] sol[7.6.3.4:carduus] raiin[7.3.2.6:consolida minor] shey[1.7.3.8:et] kchedy[1.3.2.4:donec] daiin[5.4.2.8:et sanabitur] shedy[1.6.3.6:per] qoty[3.5.2.6:bibe mane et sero]
 <f115r.39,+P0> [EOT]
   LAT : vel et superpone emplastrum donec exprime succum.
   EVA : chey keey qodain cheody qokor
@@ -20662,9 +20662,9 @@
   EVA : dsheol qokchedy qokshedy qotchey otaiin qotedy lkedain dalchdy okchedam
   MAP : dsheol[5.3.2.1:valet mirabiliter] qokchedy[3.5.3.2:Accipe] qokshedy[3.7.2.5:bibe mane et sero] qotchey[3.5.1.3:instilla] otaiin[2.5.1.2:ollam rudem] qotedy[3.7.2.2:gargariza] lkedain[7.2.2.7:herbam] dalchdy[5.1.3.2:et fiat unguentum] okchedam[2.3.3.7:mortarium]
 <f115v.4,+P0>
-  LAT : sub signo Scorpionis prunella lac caprinum misce simul in mortario vel puncto lune conyza aquam rosaceam et
+  LAT : sub signo Scorpionis consolida minor lac caprinum misce simul in mortario vel puncto lune conyza aquam rosaceam et
   EVA : ykcheodain lkchedy otechdy qotar or al ytchedy lched otchd chokeedy
-  MAP : ykcheodain[6.3.1.3:sub signo Scorpionis] lkchedy[7.9.1.3:prunella] otechdy[2.5.3.7:lac caprinum] qotar[3.8.1.8:misce simul] or[2.6.3.4:in mortario] al[1.6.1.4:vel] ytchedy[6.5.3.3:puncto lune] lched[7.8.1.1:conyza] otchd[2.3.2.1:aquam rosaceam] chokeedy[1.7.3.1:et]
+  MAP : ykcheodain[6.3.1.3:sub signo Scorpionis] lkchedy[7.9.1.3:consolida minor] otechdy[2.5.3.7:lac caprinum] qotar[3.8.1.8:misce simul] or[2.6.3.4:in mortario] al[1.6.1.4:vel] ytchedy[6.5.3.3:puncto lune] lched[7.8.1.1:conyza] otchd[2.3.2.1:aquam rosaceam] chokeedy[1.7.3.1:et]
 <f115v.5,+P0> [EOT]
   LAT : et cessabit dolor cum bibe mane et sero vas vitreum cum axungiam porcinam.
   EVA : dair cheky qoteey otar chl oleed
@@ -20714,9 +20714,9 @@
   EVA : dain ar oteey qoteol kar sheo lkechdy qokar qokey lko rokeedy ld
   MAP : dain[5.1.1.7:probatum est] ar[1.6.1.4:vel] oteey[2.6.1.6:patellam ferream] qoteol[3.8.1.1:pulveriza] kar[1.1.3.1:Contra morbum] sheo[1.8.2.7:et] lkechdy[7.3.1.1:calendula] qokar[3.3.3.7:unge locum dolentem] qokey[3.5.1.6:distilla per alembicum] lko[7.1.1.1:centaurea] rokeedy[7.6.2.1:carduus arvensis] ld[7.3.2.3:pisum]
 <f115v.17,+P0> [EOT]
-  LAT : pannum lineum et aquilegia herba stella.
+  LAT : pannum lineum et aquilina herba stella.
   EVA : okai chey keey lcho racthy
-  MAP : okai[2.2.3.4:pannum lineum] chey[1.7.1.8:et] keey[1.3.2.3:et] lcho[7.7.2.4:aquilegia] racthy[7.2.3.7:herba stella]
+  MAP : okai[2.2.3.4:pannum lineum] chey[1.7.1.8:et] keey[1.3.2.3:et] lcho[7.7.2.4:aquilina] racthy[7.2.3.7:herba stella]
 <f115v.18,+P0> [PARA]
   LAT : Cum vel pisum herbam valet mirabiliter ablue pista
   EVA : pchodain chotain choky lchain lpchdain dalchedy qotolchedy qopchedy
@@ -20840,9 +20840,9 @@
   EVA : shain cheor ain okeey okeey shy lar ar aiiin oky char ar okain ykanam
   MAP : shain[1.9.1.2:donec] cheor[1.9.3.2:vel] ain[1.5.3.4:cum] okeey[2.4.1.3:alembicum] okeey[2.5.1.6:vas vitreum] shy[1.9.2.6:et] lar[7.2.3.3:consolida maior] ar[1.6.1.4:vel] aiiin[1.8.1.2:et] oky[2.6.2.1:pannum lineum] char[1.6.1.1:per] ar[1.6.1.4:vel] okain[2.5.1.5:patellam ferream] ykanam[6.5.1.1:sub signo Arietis]
 <f116r.3,+P0> [EOT]
-  LAT : et sanabitur cum origanum per prunella vas vitreum et per spatium XXX dierum herbam.
+  LAT : et sanabitur cum origanum per consolida minor vas vitreum et per spatium XXX dierum herbam.
   EVA : dain chl lshey cthy lshedy oteor shey qo saly
-  MAP : dain[5.4.2.8:et sanabitur] chl[1.6.3.2:cum] lshey[7.5.3.2:origanum] cthy[1.4.2.3:per] lshedy[7.7.2.1:prunella] oteor[2.3.3.4:vas vitreum] shey[1.7.1.8:et] qo[4.1.2.8:per spatium XXX dierum] saly[7.8.3.8:herbam]
+  MAP : dain[5.4.2.8:et sanabitur] chl[1.6.3.2:cum] lshey[7.5.3.2:origanum] cthy[1.4.2.3:per] lshedy[7.7.2.1:consolida minor] oteor[2.3.3.4:vas vitreum] shey[1.7.1.8:et] qo[4.1.2.8:per spatium XXX dierum] saly[7.8.3.8:herbam]
 <f116r.4,+P0> [PARA]
   LAT : Contra vel alembicum pulveriza behen album cum vas vitreum per vinum vermegium superpone emplastrum cataputia maior
   EVA : padar shey osheeky qol laiin chckhy okam chedy oteedy qotar aralar
@@ -20940,13 +20940,13 @@
   EVA : daiin chey qokey lshedy orain chckhy lkain chy pshedy lshedy qoky ram
   MAP : daiin[5.3.2.5:probatum est] chey[1.1.1.6:vel] qokey[3.3.2.3:ablue] lshedy[7.5.1.3:atriplex] orain[2.9.1.5:ollam rudem] chckhy[1.5.1.6:cum] lkain[7.8.2.6:herbam] chy[1.7.1.8:et] pshedy[1.6.1.4:vel] lshedy[7.8.1.1:conyza] qoky[3.3.2.3:ablue] ram[7.3.3.6:solatrum mortale]
 <f116r.28,+P0>
-  LAT : et prunella astrantia cum celosia unge locum dolentem et vel donec pannum lineum prunella
+  LAT : et consolida minor astrantia cum celosia unge locum dolentem et vel donec pannum lineum consolida minor
   EVA : cheol lchey lkeey sheal lshalshy qotalshy cthedy ky chedy oteedy lched
-  MAP : cheol[1.7.2.5:et] lchey[7.6.3.5:prunella] lkeey[7.2.1.8:astrantia] sheal[1.6.3.2:cum] lshalshy[7.5.1.2:celosia] qotalshy[3.7.1.1:unge locum dolentem] cthedy[1.6.1.7:et] ky[1.1.1.5:vel] chedy[1.7.2.1:donec] oteedy[2.5.2.7:pannum lineum] lched[7.7.2.1:prunella]
+  MAP : cheol[1.7.2.5:et] lchey[7.6.3.5:consolida minor] lkeey[7.2.1.8:astrantia] sheal[1.6.3.2:cum] lshalshy[7.5.1.2:celosia] qotalshy[3.7.1.1:unge locum dolentem] cthedy[1.6.1.7:et] ky[1.1.1.5:vel] chedy[1.7.2.1:donec] oteedy[2.5.2.7:pannum lineum] lched[7.7.2.1:consolida minor]
 <f116r.29,+P0>
-  LAT : per coriandrum thymus vel herbam cum vel donec mentastrum in mortario
+  LAT : per coriandrum thymus vel bryonia cum vel donec mentastrum in mortario
   EVA : cthan cheey lkeeal lshey chl lkain chear aiin chl keedy raraiin ory
-  MAP : cthan[1.3.3.6:per] cheey[1.8.2.3:per] lkeeal[7.2.3.5:coriandrum] lshey[7.3.3.7:thymus] chl[1.7.3.5:vel] lkain[7.1.1.4:herbam] chear[1.1.1.2:cum] aiin[1.5.3.4:cum] chl[1.7.3.5:vel] keedy[1.3.2.4:donec] raraiin[7.6.1.7:mentastrum] ory[2.6.3.4:in mortario]
+  MAP : cthan[1.3.3.6:per] cheey[1.8.2.3:per] lkeeal[7.2.3.5:coriandrum] lshey[7.3.3.7:thymus] chl[1.7.3.5:vel] lkain[7.1.1.4:bryonia] chear[1.1.1.2:cum] aiin[1.5.3.4:cum] chl[1.7.3.5:vel] keedy[1.3.2.4:donec] raraiin[7.6.1.7:mentastrum] ory[2.6.3.4:in mortario]
 <f116r.30,+P0> [EOT]
   LAT : herbam et gargariza et ollam rudem donec oleum olivarum vas vitreum.
   EVA : saraiin shey qokain chcthy okar air ollaiin okaly
@@ -20960,25 +20960,25 @@
   EVA : olkeey rain shey qor aiin shey ol lchedy rshey qokeedy chtain oly
   MAP : olkeey[2.3.2.3:lixivium] rain[7.5.3.4:behen album] shey[1.1.1.6:vel] qor[3.7.3.7:distempera] aiin[1.6.3.7:donec] shey[1.9.1.3:et] ol[2.1.1.5:in vase vitreo] lchedy[7.4.2.8:centaurea] rshey[7.5.3.2:origanum] qokeedy[3.5.3.2:Accipe] chtain[1.6.1.5:vel] oly[2.6.3.4:in mortario]
 <f116r.33,+P0>
-  LAT : herbam sub signo Pisces prunella per unge locum dolentem et distempera cum et herbam
+  LAT : herbam sub signo Pisces consolida minor per unge locum dolentem et distempera cum et herbam
   EVA : soraiin ykeey arain sheeky qokain sheey qol cheds ar rsheg
-  MAP : soraiin[7.8.3.4:herbam] ykeey[6.5.2.1:sub signo Pisces] arain[7.3.2.6:prunella] sheeky[1.7.2.8:per] qokain[3.5.2.8:unge locum dolentem] sheey[1.9.2.6:et] qol[3.7.3.7:distempera] cheds[1.7.3.3:cum] ar[1.7.1.7:et] rsheg[7.8.1.3:herbam]
+  MAP : soraiin[7.8.3.4:herbam] ykeey[6.5.2.1:sub signo Pisces] arain[7.3.2.6:consolida minor] sheeky[1.7.2.8:per] qokain[3.5.2.8:unge locum dolentem] sheey[1.9.2.6:et] qol[3.7.3.7:distempera] cheds[1.7.3.3:cum] ar[1.7.1.7:et] rsheg[7.8.1.3:herbam]
 <f116r.34,+P0>
   LAT : gargariza vel behen album et vas vitreum per distempera vas vitreum per coque lento igne
   EVA : qokain ar raiin shek okain shey qolchey okaiin shckhy qokam
   MAP : qokain[3.3.2.2:gargariza] ar[1.6.1.4:vel] raiin[7.5.3.4:behen album] shek[1.1.1.1:et] okain[2.2.1.7:vas vitreum] shey[1.8.2.3:per] qolchey[3.3.2.4:distempera] okaiin[2.2.1.7:vas vitreum] shckhy[1.2.3.8:per] qokam[3.5.2.5:coque lento igne]
 <f116r.35,+P0>
-  LAT : vel ablue exprime succum distilla per alembicum viperina acetum forte prunella Virtus herbe vel instilla
+  LAT : vel ablue exprime succum distilla per alembicum viperina acetum forte consolida minor Virtus herbe vel instilla
   EVA : shedy qokeey qokain qokeey lchey olkey raiin cthar shckhy qorar
-  MAP : shedy[1.8.2.4:vel] qokeey[3.6.3.4:ablue] qokain[3.4.1.2:exprime succum] qokeey[3.5.1.6:distilla per alembicum] lchey[7.6.1.5:viperina] olkey[2.5.3.1:acetum forte] raiin[7.3.2.6:prunella] cthar[1.3.3.4:Virtus herbe] shckhy[1.4.1.3:vel] qorar[3.1.2.8:instilla]
+  MAP : shedy[1.8.2.4:vel] qokeey[3.6.3.4:ablue] qokain[3.4.1.2:exprime succum] qokeey[3.5.1.6:distilla per alembicum] lchey[7.6.1.5:viperina] olkey[2.5.3.1:acetum forte] raiin[7.3.2.6:consolida minor] cthar[1.3.3.4:Virtus herbe] shckhy[1.4.1.3:vel] qorar[3.1.2.8:instilla]
 <f116r.36,+P0>
   LAT : ablue valeriana et acetum forte herbam et fiat unguentum et vel cuiuslibet rei instilla et
   EVA : qokeey rain shey okeey lkain dain chey sheckhy qy qokl ain
   MAP : qokeey[3.3.2.3:ablue] rain[7.4.3.1:valeriana] shey[1.9.1.3:et] okeey[2.5.3.1:acetum forte] lkain[7.8.2.6:herbam] dain[5.2.2.2:et fiat unguentum] chey[1.9.1.3:et] sheckhy[1.9.3.6:vel] qy[4.9.1.2:cuiuslibet rei] qokl[3.5.1.3:instilla] ain[1.8.1.2:et]
 <f116r.37,+P0>
-  LAT : donec et pannum lineum et astrantia vinum vermegium celosia pulveriza prunella per
+  LAT : donec et pannum lineum et astrantia vinum vermegium celosia pulveriza consolida minor per
   EVA : pairain sheek oiin cheey lkeey olkeey lchey qoky lshedy cheam sham
-  MAP : pairain[1.6.1.2:donec] sheek[1.1.1.1:et] oiin[2.8.1.1:pannum lineum] cheey[1.9.1.3:et] lkeey[7.2.1.8:astrantia] olkeey[2.2.3.8:vinum vermegium] lchey[7.5.1.2:celosia] qoky[3.5.3.1:pulveriza] lshedy[7.7.2.1:prunella] cheam[1.6.1.1:per] sham[1.6.1.1:per]
+  MAP : pairain[1.6.1.2:donec] sheek[1.1.1.1:et] oiin[2.8.1.1:pannum lineum] cheey[1.9.1.3:et] lkeey[7.2.1.8:astrantia] olkeey[2.2.3.8:vinum vermegium] lchey[7.5.1.2:celosia] qoky[3.5.3.1:pulveriza] lshedy[7.7.2.1:consolida minor] cheam[1.6.1.1:per] sham[1.6.1.1:per]
 <f116r.38,+P0>
   LAT : probatum est distilla per alembicum viperina unge locum dolentem Contra morbum et ceram albam donec distempera valeriana et
   EVA : daiin qokeey lshey qokaiin chkar shey okaiin chedy qokeedy raiin shy
@@ -21000,9 +21000,9 @@
   EVA : qo qokain sheckhy qokain shekain shkain shedy shey qokan cham
   MAP : qo[4.9.2.5:onzias decem] qokain[3.6.1.8:pone in sole] sheckhy[1.1.1.6:vel] qokain[3.3.2.2:gargariza] shekain[1.7.3.6:et] shkain[1.3.2.2:per] shedy[1.9.2.7:donec] shey[1.6.3.5:cum] qokan[3.4.2.4:bibe mane et sero] cham[1.8.2.7:et]
 <f116r.43,+P0>
-  LAT : donec cum per cum prunella donec morsus serpentis et venenosi acetum forte vel superpone emplastrum
+  LAT : donec cum per cum consolida minor donec morsus serpentis et venenosi acetum forte vel superpone emplastrum
   EVA : as ar al shear teey chcphy rain cphan ydar oty shey qokam
-  MAP : as[1.7.2.6:donec] ar[1.8.2.2:cum] al[1.5.1.1:cum] shear[1.7.2.4:per] teey[1.4.2.3:per] chcphy[1.7.1.6:cum] rain[7.3.2.6:prunella] cphan[1.4.3.6:donec] ydar[6.7.3.6:morsus serpentis et venenosi] oty[2.6.3.1:acetum forte] shey[1.6.1.5:vel] qokam[3.4.3.2:superpone emplastrum]
+  MAP : as[1.7.2.6:donec] ar[1.8.2.2:cum] al[1.5.1.1:cum] shear[1.7.2.4:per] teey[1.4.2.3:per] chcphy[1.7.1.6:cum] rain[7.3.2.6:consolida minor] cphan[1.4.3.6:donec] ydar[6.7.3.6:morsus serpentis et venenosi] oty[2.6.3.1:acetum forte] shey[1.6.1.5:vel] qokam[3.4.3.2:superpone emplastrum]
 <f116r.44,+P0>
   LAT : oleum olivarum distilla per alembicum vel in vase vitreo pisum et behen album vel distempera oleum olivarum
   EVA : okeedy qokain shckhy ol lcheor chky raiin chey qol okam
