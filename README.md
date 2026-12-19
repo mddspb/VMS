@@ -194,8 +194,22 @@
 
 ## 6. Локальный запуск
 
-bash curl -fL "https://voynich.nu" -o voynich_corpus.txt python build_nomenclator_lexicon.py python export_decoded_corpus_and_test_f1.py python enrich_lexicon_and_verbs.py python cluster_verbs_by_valency.py python cluster_qualities_and_symptoms.py python map_zodiac_melothesia.py python analyze_r4_and_r8_measures.py python rebuild_lexicon_and_read_recipes.py           python resolve_sector_r4_measures.py | tee -a docs/last_experiment.txt
-          python resolve_sector_r6_zodiac_pathologies.py
-          python resolve_sector_r2_vessels_substrates.py
-          python resolve_sector_r3_verbs.py
-          python resolve_grammar_frame_r1_r5_r8.py          python export_latin_text.py 
+```bash
+curl -fL "https://www.voynich.nu/data/ZL3b-n.txt" -o voynich_corpus.txt
+mkdir -p docs
+
+python build_nomenclator_lexicon.py | tee docs/last_experiment.txt
+python export_decoded_corpus_and_test_f1.py | tee -a docs/last_experiment.txt
+python enrich_lexicon_and_verbs.py | tee -a docs/last_experiment.txt
+python cluster_verbs_by_valency.py | tee -a docs/last_experiment.txt
+python cluster_qualities_and_symptoms.py | tee -a docs/last_experiment.txt
+python map_zodiac_melothesia.py | tee -a docs/last_experiment.txt
+python analyze_r4_and_r8_measures.py | tee -a docs/last_experiment.txt
+python rebuild_lexicon_and_read_recipes.py | tee -a docs/last_experiment.txt
+python resolve_sector_r4_measures.py | tee -a docs/last_experiment.txt
+python resolve_sector_r6_zodiac_pathologies.py | tee -a docs/last_experiment.txt
+python resolve_sector_r2_vessels_substrates.py | tee -a docs/last_experiment.txt
+python resolve_sector_r3_verbs.py | tee -a docs/last_experiment.txt
+python resolve_grammar_frame_r1_r5_r8.py | tee -a docs/last_experiment.txt
+python export_latin_text.py | tee -a docs/last_experiment.txt
+```

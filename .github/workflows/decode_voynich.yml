@@ -27,6 +27,7 @@ jobs:
 
       - name: Run Voynich Oracle Pipeline
         run: |
+          mkdir -p docs
           python build_nomenclator_lexicon.py | tee docs/last_experiment.txt
           python export_decoded_corpus_and_test_f1.py | tee -a docs/last_experiment.txt
           python enrich_lexicon_and_verbs.py | tee -a docs/last_experiment.txt
