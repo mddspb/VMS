@@ -4680,9 +4680,9 @@
   EVA : tchey shy chkal chd qokdy shdy adoldy olaiir sheol
   MAP : tchey[1.3.1.8:cum] shy[1.8.2.3:per] chkal[1.4.2.3:per] chd[1.9.1.1:et] qokdy[3.4.2.7:pone in sole] shdy[1.2.2.3:per] adoldy[1.8.2.8:vel] olaiir[2.6.3.4:in mortario] sheol[1.7.2.5:et]
 <f46r.11,+P0> [PARA]
-  LAT : Item per vel et fiat unguentum et oleum olivarum bibe mane et sero herbam et alembicum dolor dentium et gingivarum
+  LAT : Item per vel et fiat unguentum et oleum olivarum bibe mane et sero buphthalmum et alembicum dolor dentium et gingivarum
   EVA : pchdair shd shep daiin shdy oedy qopchdy ldy shear opdarshdy yfchedy
-  MAP : pchdair[1.5.3.7:Item] shd[1.3.2.2:per] shep[1.6.2.8:vel] daiin[5.2.2.2:et fiat unguentum] shdy[1.3.1.3:et] oedy[2.1.2.2:oleum olivarum] qopchdy[3.6.1.4:bibe mane et sero] ldy[7.8.1.2:herbam] shear[1.8.2.7:et] opdarshdy[2.8.2.2:alembicum] yfchedy[6.9.3.5:dolor dentium et gingivarum]
+  MAP : pchdair[1.5.3.7:Item] shd[1.3.2.2:per] shep[1.6.2.8:vel] daiin[5.2.2.2:et fiat unguentum] shdy[1.3.1.3:et] oedy[2.1.2.2:oleum olivarum] qopchdy[3.6.1.4:bibe mane et sero] ldy[7.8.1.2:buphthalmum] shear[1.8.2.7:et] opdarshdy[2.8.2.2:alembicum] yfchedy[6.9.3.5:dolor dentium et gingivarum]
 <f46r.12,+P0>
   LAT : et probatum est et vel donec vel et cum
   EVA : techy daiin sheockhy choky aiin ches shey kar sheckhy chdy chckham
@@ -7086,9 +7086,9 @@
   EVA : dar echkalal
   MAP : dar[5.4.2.6:et cessabit dolor] echkalal[1.5.2.2:cum]
 <f67v1.5,&L0>
-  LAT : vinum vermegium herbam
+  LAT : vinum vermegium buphthalmum
   EVA : okol aldy
-  MAP : okol[2.2.1.5:vinum vermegium] aldy[7.8.1.2:herbam]
+  MAP : okol[2.2.1.5:vinum vermegium] aldy[7.8.1.2:buphthalmum]
 <f67v1.6,&L0>
   LAT : valet mirabiliter
   EVA : dchesykchy
@@ -7998,9 +7998,9 @@
   EVA : okeod
   MAP : okeod[2.2.2.1:oleum olivarum]
 <f69v.19,@Ri>
-  LAT : herbam
+  LAT : buphthalmum
   EVA : saral
-  MAP : saral[7.8.1.2:herbam]
+  MAP : saral[7.8.1.2:buphthalmum]
 <f69v.20,@Ri>
   LAT : carduus
   EVA : saiir
@@ -9030,9 +9030,9 @@
   EVA : otaly yty
   MAP : otaly[2.4.2.5:ceram albam] yty[6.4.2.6:sub signo Pisces]
 <f72v3.33,@Cc>
-  LAT : aquam rosaceam vel donec vas vitreum donec sub signo Cancri acetum forte per carduus arvensis herbam vas vitreum cum
+  LAT : aquam rosaceam vel donec vas vitreum donec sub signo Cancri acetum forte per carduus arvensis buphthalmum vas vitreum cum
   EVA : okesees ar chkeeol okeolaiin chalal ykeeodarar oleeody shedy solar aldy oteor cheor
-  MAP : okesees[2.2.3.3:aquam rosaceam] ar[1.6.1.4:vel] chkeeol[1.3.2.8:donec] okeolaiin[2.5.2.8:vas vitreum] chalal[1.6.2.2:donec] ykeeodarar[6.2.3.3:sub signo Cancri] oleeody[2.8.2.7:acetum forte] shedy[1.1.1.7:per] solar[7.4.3.3:carduus arvensis] aldy[7.8.1.2:herbam] oteor[2.6.1.2:vas vitreum] cheor[1.1.1.2:cum]
+  MAP : okesees[2.2.3.3:aquam rosaceam] ar[1.6.1.4:vel] chkeeol[1.3.2.8:donec] okeolaiin[2.5.2.8:vas vitreum] chalal[1.6.2.2:donec] ykeeodarar[6.2.3.3:sub signo Cancri] oleeody[2.8.2.7:acetum forte] shedy[1.1.1.7:per] solar[7.4.3.3:carduus arvensis] aldy[7.8.1.2:buphthalmum] oteor[2.6.1.2:vas vitreum] cheor[1.1.1.2:cum]
 
 ==================== FOLIO f72v2 ====================
 <f72v2.1,@Cc>
@@ -9250,9 +9250,9 @@
   EVA : ykeedy
   MAP : ykeedy[6.2.2.5:sub signo Libra]
 <f72v1.22,@Cc>
-  LAT : patellam ferream et pannum lineum Capitulum: mortarium vinum vermegium alembicum mel despumatum herbam Recipe cum alembicum oleum olivarum sub signo Libra lac caprinum lixivium et mortarium per cum lixivium donec
+  LAT : patellam ferream et pannum lineum Capitulum: mortarium vinum vermegium alembicum mel despumatum buphthalmum Recipe cum alembicum oleum olivarum sub signo Libra lac caprinum lixivium et mortarium per cum lixivium donec
   EVA : otar ar otol topar oteolaiin ofaral otshedy ofalar alshdy chpar aiin okaly oka yaly opcheolfy opar cheoey otolopaiin shaldy chepchy otey tean
-  MAP : otar[2.4.3.7:patellam ferream] ar[1.7.1.7:et] otol[2.7.1.6:pannum lineum] topar[8.2.2.6:Capitulum:] oteolaiin[2.4.2.2:mortarium] ofaral[2.7.3.3:vinum vermegium] otshedy[2.6.3.2:alembicum] ofalar[2.5.2.4:mel despumatum] alshdy[7.8.1.2:herbam] chpar[1.5.1.7:Recipe] aiin[1.9.1.5:cum] okaly[2.2.2.2:alembicum] oka[2.3.1.7:oleum olivarum] yaly[6.6.1.2:sub signo Libra] opcheolfy[2.8.2.1:lac caprinum] opar[2.4.3.4:lixivium] cheoey[1.7.1.8:et] otolopaiin[2.5.3.5:mortarium] shaldy[1.9.2.8:per] chepchy[1.6.2.5:cum] otey[2.4.2.3:lixivium] tean[1.4.3.1:donec]
+  MAP : otar[2.4.3.7:patellam ferream] ar[1.7.1.7:et] otol[2.7.1.6:pannum lineum] topar[8.2.2.6:Capitulum:] oteolaiin[2.4.2.2:mortarium] ofaral[2.7.3.3:vinum vermegium] otshedy[2.6.3.2:alembicum] ofalar[2.5.2.4:mel despumatum] alshdy[7.8.1.2:buphthalmum] chpar[1.5.1.7:Recipe] aiin[1.9.1.5:cum] okaly[2.2.2.2:alembicum] oka[2.3.1.7:oleum olivarum] yaly[6.6.1.2:sub signo Libra] opcheolfy[2.8.2.1:lac caprinum] opar[2.4.3.4:lixivium] cheoey[1.7.1.8:et] otolopaiin[2.5.3.5:mortarium] shaldy[1.9.2.8:per] chepchy[1.6.2.5:cum] otey[2.4.2.3:lixivium] tean[1.4.3.1:donec]
 <f72v1.23,@Lz>
   LAT : lixivium
   EVA : oeeoly
@@ -9830,9 +9830,9 @@
   EVA : okshy
   MAP : okshy[2.2.1.8:lac caprinum]
 <f75v.19,+Ln>
-  LAT : herbam
+  LAT : buphthalmum
   EVA : saral
-  MAP : saral[7.8.1.2:herbam]
+  MAP : saral[7.8.1.2:buphthalmum]
 <f75v.20,@Ln>
   LAT : et liberabitur a morbo
   EVA : dokal
@@ -9998,9 +9998,9 @@
   EVA : kolkedy qokedy qoky lpchdy qotchdy lol
   MAP : kolkedy[1.1.1.6:vel] qokedy[3.5.1.7:pista] qoky[3.6.2.1:pista] lpchdy[7.4.2.1:herbam] qotchdy[3.5.1.4:instilla] lol[7.3.3.6:solatrum mortale]
 <f75v.61,+P1>
-  LAT : vinum vermegium herbam salvia in vase vitreo pulverem
+  LAT : vinum vermegium buphthalmum salvia in vase vitreo pulverem
   EVA : oksheyqolkeey lchdy soiin ol otchdy
-  MAP : oksheyqolkeey[2.2.3.8:vinum vermegium] lchdy[7.8.1.2:herbam] soiin[7.5.3.3:salvia] ol[2.1.1.5:in vase vitreo] otchdy[2.4.1.1:pulverem]
+  MAP : oksheyqolkeey[2.2.3.8:vinum vermegium] lchdy[7.8.1.2:buphthalmum] soiin[7.5.3.3:salvia] ol[2.1.1.5:in vase vitreo] otchdy[2.4.1.1:pulverem]
 <f75v.62,+P1>
   LAT : puncto lune pista probatum est in vase vitreo ollam rudem pulveriza
   EVA : ykeechy qokeedy daiin ol olsheey qoly
@@ -10026,9 +10026,9 @@
   EVA : ykeedy qokain otain shety
   MAP : ykeedy[6.2.2.5:sub signo Libra] qokain[3.5.1.5:distilla per alembicum] otain[2.6.1.5:alembicum] shety[1.1.1.6:vel]
 <f75v.68,+P1>
-  LAT : et vel vinum vermegium per herbam
+  LAT : et vel vinum vermegium per buphthalmum
   EVA : cthey shedy otol chckhey ldy
-  MAP : cthey[1.3.3.8:et] shedy[1.8.2.4:vel] otol[2.6.2.6:vinum vermegium] chckhey[1.1.3.5:per] ldy[7.8.1.2:herbam]
+  MAP : cthey[1.3.3.8:et] shedy[1.8.2.4:vel] otol[2.6.2.6:vinum vermegium] chckhey[1.1.3.5:per] ldy[7.8.1.2:buphthalmum]
 <f75v.69,+P1>
   LAT : vinum vermegium pannum lineum collige herbam cum
   EVA : okeshey olkedy olkedy qol chey
@@ -14322,9 +14322,9 @@
   EVA : toairy oteeody cpheody ykchey dam cheor chaly korain
   MAP : toairy[8.5.3.8:Nota:] oteeody[2.5.2.7:pannum lineum] cpheody[1.6.2.7:vel] ykchey[6.3.2.4:sub signo Cancer] dam[5.1.2.8:valet mirabiliter] cheor[1.7.2.4:per] chaly[1.8.2.5:vel] korain[1.4.3.5:per]
 <f88v.22,+P0>
-  LAT : probatum est sub signo Libra probatum est per pone in sole herbam bibe mane et sero cum
+  LAT : probatum est sub signo Libra probatum est per pone in sole buphthalmum bibe mane et sero cum
   EVA : dairodain ykeodain dain shedy qoteo lchdy qokeo ain
-  MAP : dairodain[5.1.1.8:probatum est] ykeodain[6.2.3.6:sub signo Libra] dain[5.3.2.5:probatum est] shedy[1.1.1.7:per] qoteo[3.4.2.7:pone in sole] lchdy[7.8.1.2:herbam] qokeo[3.5.3.5:bibe mane et sero] ain[1.9.1.5:cum]
+  MAP : dairodain[5.1.1.8:probatum est] ykeodain[6.2.3.6:sub signo Libra] dain[5.3.2.5:probatum est] shedy[1.1.1.7:per] qoteo[3.4.2.7:pone in sole] lchdy[7.8.1.2:buphthalmum] qokeo[3.5.3.5:bibe mane et sero] ain[1.9.1.5:cum]
 <f88v.23,+P0>
   LAT : Nota: per coque lento igne cum et fiat unguentum et cum per valet mirabiliter
   EVA : tol keeodaiin qoky sheol daiin chees aiin chokar daimd
@@ -18184,9 +18184,9 @@
   EVA : taror olal okain okaiin qotal shaiin qokeol lkaiin okeeo lkaiin aiin
   MAP : taror[8.8.1.1:De virtute:] olal[2.8.2.2:alembicum] okain[2.6.1.8:mortarium] okaiin[2.2.3.7:mortarium] qotal[3.6.1.3:unge locum dolentem] shaiin[1.8.2.2:cum] qokeol[3.7.2.1:bibe mane et sero] lkaiin[7.8.2.6:herbam] okeeo[2.3.1.7:oleum olivarum] lkaiin[7.1.3.4:frumentum saracenicum] aiin[1.9.1.5:cum]
 <f107r.22,+P0>
-  LAT : sub signo Libra oleum olivarum et et sanabitur bibe mane et sero atriplex bibe mane et sero cum pannum lineum herbam
+  LAT : sub signo Libra oleum olivarum et et sanabitur bibe mane et sero atriplex bibe mane et sero cum pannum lineum buphthalmum
   EVA : yksheol okaiiin shoy daiin qotalal lshedy qokal aiiin okair lldy
-  MAP : yksheol[6.3.1.1:sub signo Libra] okaiiin[2.3.2.2:oleum olivarum] shoy[1.8.3.3:et] daiin[5.4.2.8:et sanabitur] qotalal[3.4.1.8:bibe mane et sero] lshedy[7.5.1.3:atriplex] qokal[3.5.2.6:bibe mane et sero] aiiin[1.9.1.5:cum] okair[2.2.3.4:pannum lineum] lldy[7.8.1.2:herbam]
+  MAP : yksheol[6.3.1.1:sub signo Libra] okaiiin[2.3.2.2:oleum olivarum] shoy[1.8.3.3:et] daiin[5.4.2.8:et sanabitur] qotalal[3.4.1.8:bibe mane et sero] lshedy[7.5.1.3:atriplex] qokal[3.5.2.6:bibe mane et sero] aiiin[1.9.1.5:cum] okair[2.2.3.4:pannum lineum] lldy[7.8.1.2:buphthalmum]
 <f107r.23,+P0> [EOT]
   LAT : donec et.
   EVA : chodaiin shar chodaiin
@@ -20632,9 +20632,9 @@
   EVA : dar olchy olchey qolcheor okchor
   MAP : dar[5.1.1.5:valet mirabiliter] olchy[2.9.1.3:patellam ferream] olchey[2.1.1.6:vinum vermegium] qolcheor[3.2.3.8:gargariza] okchor[2.2.1.4:vas vitreum]
 <f115r.42,+P0> [PARA]
-  LAT : Et behen album et gargariza herbam serva in vase vitreo unge locum dolentem exprime succum et vel
+  LAT : Et behen album et gargariza buphthalmum serva in vase vitreo unge locum dolentem exprime succum et vel
   EVA : tcheodl raiin chkar qokol lchdy qorshy qokain qokain chep chotchdy
-  MAP : tcheodl[1.3.1.5:et] raiin[7.5.3.4:behen album] chkar[1.5.1.2:et] qokol[3.3.3.8:gargariza] lchdy[7.8.1.2:herbam] qorshy[3.2.2.1:serva in vase vitreo] qokain[3.6.3.3:unge locum dolentem] qokain[3.4.1.2:exprime succum] chep[1.8.1.3:et] chotchdy[1.8.2.4:vel]
+  MAP : tcheodl[1.3.1.5:et] raiin[7.5.3.4:behen album] chkar[1.5.1.2:et] qokol[3.3.3.8:gargariza] lchdy[7.8.1.2:buphthalmum] qorshy[3.2.2.1:serva in vase vitreo] qokain[3.6.3.3:unge locum dolentem] qokain[3.4.1.2:exprime succum] chep[1.8.1.3:et] chotchdy[1.8.2.4:vel]
 <f115r.43,+P0>
   LAT : probatum est et fiat unguentum vel pulveriza misce simul pista et mortarium aquam rosaceam mel despumatum
   EVA : dcheo dain sheol qotchedy qokchedy qokchedy chotar orar oiin olchdy
@@ -20860,9 +20860,9 @@
   EVA : pcholchdy teody otey qo qokain qoteey tokain otedy totol rotydy
   MAP : pcholchdy[1.5.2.4:Deinde] teody[1.5.2.7:Contra] otey[2.3.3.8:vas vitreum] qo[4.9.2.5:onzias decem] qokain[3.6.1.8:pone in sole] qoteey[3.8.2.4:gargariza] tokain[8.9.3.1:De virtute:] otedy[2.5.1.4:alembicum] totol[8.3.3.5:Clavis:] rotydy[7.6.2.1:carduus arvensis]
 <f116r.8,+P0>
-  LAT : et liberabitur a morbo puncto lune per ablue distilla per alembicum unge locum dolentem patellam ferream pulverem herbam gariofili
+  LAT : et liberabitur a morbo puncto lune per ablue distilla per alembicum unge locum dolentem patellam ferream pulverem buphthalmum gariofili
   EVA : dar yteedy chedy qokeey qokain qotody oteedar otedy ldy lchedy
-  MAP : dar[5.2.1.8:et liberabitur a morbo] yteedy[6.4.3.3:puncto lune] chedy[1.1.1.7:per] qokeey[3.3.2.3:ablue] qokain[3.5.1.5:distilla per alembicum] qotody[3.6.3.2:unge locum dolentem] oteedar[2.6.3.5:patellam ferream] otedy[2.4.1.1:pulverem] ldy[7.8.1.2:herbam] lchedy[7.6.3.6:gariofili]
+  MAP : dar[5.2.1.8:et liberabitur a morbo] yteedy[6.4.3.3:puncto lune] chedy[1.1.1.7:per] qokeey[3.3.2.3:ablue] qokain[3.5.1.5:distilla per alembicum] qotody[3.6.3.2:unge locum dolentem] oteedar[2.6.3.5:patellam ferream] otedy[2.4.1.1:pulverem] ldy[7.8.1.2:buphthalmum] lchedy[7.6.3.6:gariofili]
 <f116r.9,+P0> [EOT]
   LAT : ablue celosia Accipe coque lento igne lixivium.
   EVA : qokeey lchey qokeedy qokain okeeylkaiin

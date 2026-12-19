@@ -18990,7 +18990,7 @@
     "r1": 7,
     "confidence": "VERIFIED",
     "gloss_tag": "HERBA [f39r-v]",
-    "description": "Растение с разворота f39r–f39v + банка f102v2.14 | Ботаника XV века: behen album; crocus; calendula | Линнеевские соответствия сохранены: f33r: Bladder Campion (Silene vulgaris); f39r: Crocus, Saffron (Crocus sativus v. Aquila)",
+    "description": "Растение с разворота f39r–f39v + банка f102v2.14 | Ботаника XV века: behen album; crocus; calendula; buphthalmum | Линнеевские соответствия сохранены: f33r: Bladder Campion (Silene vulgaris); f39r: Crocus, Saffron (Crocus sativus v. Aquila)",
     "total_occurrences": 44,
     "paragraph_starts": 0,
     "paragraph_ends": 1,
@@ -19077,6 +19077,12 @@
         "medieval_latin": "calendula",
         "notes": "Средневековое аптекарское соответствие для ноготкообразного растения",
         "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Leucanthemum vulgare",
+        "medieval_latin": "buphthalmum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
       }
     ]
   },
@@ -41661,7 +41667,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f46r]",
-    "description": "Узкий растительный якорь (Травник: f46r) | Ботаника: f46r: Oxeye Daisy (Leucanthemum vulgare)",
+    "description": "Узкий растительный якорь (Травник: f46r) | Ботаника XV века: buphthalmum | Линнеевские соответствия сохранены: f46r: Oxeye Daisy (Leucanthemum vulgare)",
     "total_occurrences": 12,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -41720,6 +41726,14 @@
     },
     "botanical_candidates": [
       "f46r: Oxeye Daisy (Leucanthemum vulgare)"
+    ],
+    "botanical_medieval": [
+      {
+        "linnaean": "Leucanthemum vulgare",
+        "medieval_latin": "buphthalmum",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      }
     ]
   },
   "8.4.2.8": {
@@ -43831,7 +43845,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f26r, f46r, f66r]",
-    "description": "Узкий растительный якорь (Травник: f26r, f46r, f66r) | Ботаника XV века: consolida minor | Линнеевские соответствия сохранены: f26r: Self-heal (Prunella vulgaris); f46r: Oxeye Daisy (Leucanthemum vulgare)",
+    "description": "Узкий растительный якорь (Травник: f26r, f46r, f66r) | Ботаника XV века: consolida minor; buphthalmum | Линнеевские соответствия сохранены: f26r: Self-heal (Prunella vulgaris); f46r: Oxeye Daisy (Leucanthemum vulgare)",
     "total_occurrences": 11,
     "paragraph_starts": 0,
     "paragraph_ends": 2,
@@ -43893,6 +43907,12 @@
       {
         "linnaean": "Prunella vulgaris",
         "medieval_latin": "consolida minor",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
+      },
+      {
+        "linnaean": "Leucanthemum vulgare",
+        "medieval_latin": "buphthalmum",
         "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
         "review_status": "needs_source_verification"
       }
@@ -58312,7 +58332,7 @@
     "r1": 7,
     "confidence": "ANCHORED",
     "gloss_tag": "HERBA[f9r, f14r, f38v]",
-    "description": "Узкий растительный якорь (Травник: f9r, f14r, f38v) | Ботаника XV века: lapathum; viperina | Линнеевские соответствия сохранены: f9r: Curly Dock (Rumex crispus); f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica)",
+    "description": "Узкий растительный якорь (Травник: f9r, f14r, f38v) | Ботаника XV века: lapathum; viperina; lysimachia | Линнеевские соответствия сохранены: f9r: Curly Dock (Rumex crispus); f14r: Black Salsify, Viper’s Grass (Scorzonera hispanica)",
     "total_occurrences": 5,
     "paragraph_starts": 0,
     "paragraph_ends": 0,
@@ -58378,6 +58398,12 @@
         "medieval_latin": "viperina",
         "notes": "Козелец в средневековой растительной терминологии",
         "review_status": "pending_review"
+      },
+      {
+        "linnaean": "Lythrum salicaria",
+        "medieval_latin": "lysimachia",
+        "notes": "Родовое средневековое латинское название; подтверждение конкретного вида по специализованным гербариям необходимо",
+        "review_status": "needs_source_verification"
       }
     ]
   },
