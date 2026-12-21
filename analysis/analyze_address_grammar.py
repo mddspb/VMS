@@ -45,7 +45,8 @@ def main():
                 except ValueError:
                     continue
                 if d.get("node_id") is not None:
-                    seq.append((w, d["code"]))
+                    addr = ".".join(str(int(part) + 1) for part in d["code"].split("."))
+                    seq.append((w, addr))
 
             if not seq:
                 continue
@@ -173,6 +174,8 @@ def main():
     report = "\n".join(
         [
             "### Статистика синтаксических ролей адресов",
+            "",
+            "Адреса показаны в 1-индексации (`R1.R2.R3.R4`), как в номенклаторе проекта.",
             "",
             "| Роль | Узлов в Top-100 | Вхождений | Примеры адресов |",
             "| :--- | ---: | ---: | :--- |",
