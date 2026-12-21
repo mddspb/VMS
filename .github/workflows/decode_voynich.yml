@@ -42,7 +42,12 @@ jobs:
           python resolve_sector_r3_verbs.py | tee -a docs/last_experiment.txt
           python resolve_grammar_frame_r1_r5_r8.py | tee -a docs/last_experiment.txt
           python export_latin_text.py | tee -a docs/last_experiment.txt
-          python analyze_corpus_statistics.py | tee -a docs/last_experiment.txt
+          python -m analysis.analyze_corpus_statistics | tee -a docs/last_experiment.txt
+          python -m analysis.verify_codec_mechanics | tee -a docs/last_experiment.txt
+          python -m analysis.benchmark_new_codec_generation | tee -a docs/last_experiment.txt
+          python -m analysis.test_book_cipher_invariants | tee -a docs/last_experiment.txt
+          python -m analysis.analyze_address_grammar | tee -a docs/last_experiment.txt
+          python -m analysis.analyze_ponzi_frequencies | tee -a docs/last_experiment.txt
 
       - name: Upload Artifacts (Full Decoded Text & Valves Registry)
         uses: actions/upload-artifact@v4
@@ -63,6 +68,12 @@ jobs:
             docs/SECTOR_R3_VERBS.md
             docs/GRAMMAR_FRAME_R1_R5_R8.md
             docs/STATISTICAL_VALIDATION.md
+            docs/STOPPER_PERIOD_ANALYSIS.md
+            docs/CODEC_GENERATION_BENCHMARK.md
+            docs/BOOK_CIPHER_INVARIANTS.md
+            docs/ADDRESS_GRAMMAR_ANALYSIS.md
+            docs/PONZI_FREQUENCIES.md
+            docs/address_syntax_graph.json
 
       - name: Commit generated files for GitHub Pages
         run: |

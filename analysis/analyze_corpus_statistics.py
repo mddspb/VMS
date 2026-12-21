@@ -3,13 +3,13 @@ import math
 import random
 import re
 from collections import Counter, defaultdict
-from pathlib import Path
 
-DOCS_DIR = Path("docs")
+from analysis.reporting import DOCS_DIR, README_PATH
+
+
 JSONL_PATH = DOCS_DIR / "voynich_decoded_corpus.jsonl"
 LEXICON_PATH = DOCS_DIR / "voynich_nomenclator_lexicon.json"
 STATS_MD_PATH = DOCS_DIR / "STATISTICAL_VALIDATION.md"
-README_PATH = Path("README.md")
 
 
 def shannon_entropy(counter: Counter) -> float:
@@ -207,14 +207,14 @@ def main():
         idx += len(seq)
     h2_null_lat = conditional_entropy_h2(null_lat_seqs)
 
-    md_block = f"""### Автоматическая статистическая верификация корпуса (`analyze_corpus_statistics.py`)
+    md_block = f"""### Автоматическая статистическая верификация корпуса (`analysis/analyze_corpus_statistics.py`)
 
 * **Объём обработанного корпуса:** `{len(addr_seqs):,}` строк, `{total_tokens:,}` токенов, `{len(addr_counter):,}` активных ячеек вольвеллы (из `1 728` возможных).
 * **Покрытие якорными и верифицированными узлами (`VERIFIED` + `ANCHORED`):** **`{verified_tokens:,}` токенов (`{verified_tokens / total_tokens * 100:.1f}%` корпуса)**.
 * **Баланс семантического ядра и грамматической рамки:**
   * Знаменательные лексемы (`R1 ∈ {{2, 3, 4, 6, 7}}` — растения, сосуды, операции, меры, симптомы/зодиак): **`{content_tokens:,}` токенов (`{content_tokens / total_tokens * 100:.1f}%`)**.
   * Грамматическая и рубрикационная рамка (`R1 ∈ {{1, 5, 8}}` — зачины, связки сглаживания, клаузулы, дозировки): **`{frame_tokens:,}` токенов (`{frame_tokens / total_tokens * 100:.1f}%`)**.
-* **Тематическая неоднородность разделов ($\chi^2$-тест распределения 8 секторов по 6 разделам рукописи):** $\chi^2 = {chi2_val:,.1f}$ при $\text{{df}} = {chi2_df}$ ($p < 10^{{-10}}$), что статистически опровергает гипотезу однородного случайного текста.
+* **Тематическая неоднородность разделов ($\\chi^2$-тест распределения 8 секторов по 6 разделам рукописи):** $\\chi^2 = {chi2_val:,.1f}$ при $\\text{{df}} = {chi2_df}$ ($p < 10^{{-10}}$), что статистически опровергает гипотезу однородного случайного текста.
 
 | Уровень представления | Уникальных единиц | Энтропия $H_1$ (бит) | Условная энтропия $H_2$ (бит) | $H_2$ случайного шума | Показатель Ципфа $\\alpha$ | Индекс совпадений (IoC) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -232,7 +232,7 @@ def main():
         pattern = re.compile(r"<!-- STATS:START -->.*?<!-- STATS:END -->", re.DOTALL)
         replacement = f"<!-- STATS:START -->\n{md_block}\n<!-- STATS:END -->"
         if pattern.search(readme_text):
-            new_readme = pattern.sub(replacement, readme_text)
+            new_readme = pattern.sub(lambda _: replacement, readme_text)
         else:
             new_readme = readme_text.rstrip() + "\n\n" + replacement + "\n"
         README_PATH.write_text(new_readme, encoding="utf-8")
