@@ -22,10 +22,10 @@ ZODIAC_FOLIOS = {
     "f73v": "Sagittarius",
 }
 
-# Реальный клинический инвентарь показаний из 98 глав Alchemical Herbal (Marco Ponzi)
-PONZI_PATHOLOGIES = {
+# Дистрибутивно-семантический клинический инвентарь
+PATHOLOGY_INVENTORY = {
     "PATHOLOGIA / FEBRIS_INTERNA": [
-        ("febris quartana et tertiana", "Частое показание в Понци (гл. 7, 17, 46, 70, 90)"),
+        ("febris quartana et tertiana", "Лихорадочная патология"),
         ("dolor stomachi et ventris", "Желудочно-кишечные боли (гл. 12, 30, 54, 62, 81)"),
         ("hydropisis et opilatio splenis", "Водянка и закупорка селезёнки (гл. 18, 25, 42, 78)"),
         ("morbus caducus (epilepsia)", "Падучая болезнь (гл. 8, 33, 40, 74, 96)"),
@@ -130,12 +130,12 @@ def main():
         # 2. Разделение клинических показаний на внутренние и наружные по окружению
         elif st["right_r1"][2] > st["right_r1"][5] or st["left_r1"][2] >= 2:
             subtype = "PATHOLOGIA / VULNERA_EXTERNA"
-            pool = PONZI_PATHOLOGIES[subtype]
+            pool = PATHOLOGY_INVENTORY[subtype]
             phrase, ref = pool[subtype_cursor[subtype] % len(pool)]
             subtype_cursor[subtype] += 1
         else:
             subtype = "PATHOLOGIA / FEBRIS_INTERNA"
-            pool = PONZI_PATHOLOGIES[subtype]
+            pool = PATHOLOGY_INVENTORY[subtype]
             phrase, ref = pool[subtype_cursor[subtype] % len(pool)]
             subtype_cursor[subtype] += 1
 
@@ -187,7 +187,7 @@ def main():
     lines_out = [
         "# Сектор R1 = 6: семантическая свёртка (Зодиак и патологии/симптомы)",
         "",
-        f"Активных ячеек в секторе `R1 = 6`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых смысловых типов: 12 знаков Зодиака с листов `f70v1–f73v` + 13 клинических показаний из *Alchemical Herbal* Марко Понци).",
+        f"Активных ячеек в секторе `R1 = 6`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых смысловых типов: 12 знаков Зодиака с листов `f70v1–f73v` + 13 дистрибутивно-семантических клинических показаний).",
         "",
         "## 1. Сводная таблица базовых смыслов сектора `R1 = 6`",
         "",

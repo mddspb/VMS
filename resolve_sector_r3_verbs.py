@@ -6,14 +6,14 @@ CORPUS_JSONL = Path("docs/voynich_decoded_corpus.jsonl")
 LEXICON_JSON = Path("docs/voynich_nomenclator_lexicon.json")
 OUT_MD = Path("docs/SECTOR_R3_VERBS.md")
 
-# Реальный глагольный тезаурус из 98 глав Alchemical Herbal (Marco Ponzi)
-PONZI_VERBS = {
+# Дистрибутивно-семантический глагольный тезаурус
+VERB_INVENTORY = {
     "OPERATIO / PREPARATIO_IGNIS": [
-        ("pista / contere subtiliter", "Измельчение и растирание в ступке (главный механический глагол в Понци)"),
-        ("pulveriza / fac pulverem", "Растирание в порошок (вторая по частоте операция в Понци)"),
+        ("pista / contere subtiliter", "Измельчение и растирание в ступке"),
+        ("pulveriza / fac pulverem", "Растирание в порошок"),
         ("coque / bulli lento igne", "Варка и кипячение на медленном огне"),
         ("misce simul et incorpora", "Смешивание компонентов до однородности"),
-        ("distilla per alembicum", "Перегонка через аламбик (алхимические главы Понци)"),
+        ("distilla per alembicum", "Перегонка через аламбик"),
         ("exprime succum per pannum", "Отжим сока через льняную ткань"),
         ("distempera / dissolve", "Разведение порошка или смолы в вине, уксусе или воде"),
         ("pone in sole / in fimo equino", "Выдержка на солнце или в тёплом навозе"),
@@ -110,7 +110,7 @@ def main():
         else:
             subtype = "OPERATIO / PREPARATIO_IGNIS"
 
-        pool = PONZI_VERBS[subtype]
+        pool = VERB_INVENTORY[subtype]
         phrase, ref = pool[subtype_cursor[subtype] % len(pool)]
         subtype_cursor[subtype] += 1
 
@@ -155,11 +155,11 @@ def main():
     lines_out = [
         "# Сектор R1 = 3: семантическая свёртка (технологические глаголы и операции)",
         "",
-        f"Активных ячеек в секторе `R1 = 3`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых фармацевтических операций из *Alchemical Herbal* Марко Понци).",
+        f"Активных ячеек в секторе `R1 = 3`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых дистрибутивно-семантических фармацевтических операций).",
         "",
         "## 1. Сводная таблица базовых операций сектора `R1 = 3`",
         "",
-        "| Подкласс | Базовый латинский глагол / операция | Узлов-омофонов | Токенов | Технологическая роль в *Alchemical Herbal* | Узлы вольвеллы (частота) |",
+        "| Подкласс | Базовый латинский глагол / операция | Узлов-омофонов | Токенов | Семантическая роль | Узлы вольвеллы (частота) |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
 

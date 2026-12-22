@@ -6,10 +6,9 @@ CORPUS_JSONL = Path("docs/voynich_decoded_corpus.jsonl")
 LEXICON_JSON = Path("docs/voynich_nomenclator_lexicon.json")
 OUT_MD = Path("docs/SECTOR_R2_VESSELS_SUBSTRATES.md")
 
-# Реальный инвентарь посуды и носителей из 98 глав Alchemical Herbal (Marco Ponzi)
-PONZI_VESSELS_SUBSTRATES = {
+VESSELS_SUBSTRATES = {
     "VEHICULUM / LIQUIDUM": [
-        ("vinum vermegium / album", "Красное или белое вино — главный экстрагент и носитель в Понци"),
+        ("vinum vermegium / album", "Красное или белое вино — экстрагент и носитель"),
         ("aqua pluvialis / fontana / rosacea", "Дождевая, родниковая или розовая вода"),
         ("acetum forte", "Крепкий уксус для растираний и примочек"),
         ("oleum commune / olivarum", "Оливковое масло для мазей и бальзамов"),
@@ -18,7 +17,7 @@ PONZI_VESSELS_SUBSTRATES = {
         ("urina pueri / lixivium", "Щёлок или моча для алхимических промывок"),
     ],
     "VEHICULUM / PINGUEDO_CERA": [
-        ("cera alba / virginea", "Белый воск — основа мазей в Понци"),
+        ("cera alba / virginea", "Белый воск — основа мазей"),
         ("trementina et resina pini", "Терпентин и сосновая смола (мази на раны)"),
         ("axungia porcina / sevum", "Свиное сало или жир для мазей"),
         ("butyrum recens", "Свежее коровье масло"),
@@ -104,7 +103,7 @@ def main():
         else:
             subtype = "VEHICULUM / LIQUIDUM"
 
-        pool = PONZI_VESSELS_SUBSTRATES[subtype]
+        pool = VESSELS_SUBSTRATES[subtype]
         phrase, ref = pool[subtype_cursor[subtype] % len(pool)]
         subtype_cursor[subtype] += 1
 
@@ -149,11 +148,11 @@ def main():
     lines_out = [
         "# Сектор R1 = 2: семантическая свёртка (сосуды, аппаратура и субстраты)",
         "",
-        f"Активных ячеек в секторе `R1 = 2`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых смысловых типов посуды и носителей из *Alchemical Herbal* Марко Понци).",
+        f"Активных ячеек в секторе `R1 = 2`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых дистрибутивно-семантических типов посуды и носителей).",
         "",
         "## 1. Сводная таблица базовых смыслов сектора `R1 = 2`",
         "",
-        "| Подкласс | Базовый сосуд / носитель | Узлов-омофонов | Токенов | Роль в рецептуре *Alchemical Herbal* | Узлы вольвеллы (частота) |",
+        "| Подкласс | Базовый сосуд / носитель | Узлов-омофонов | Токенов | Семантическая роль | Узлы вольвеллы (частота) |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
 

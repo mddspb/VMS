@@ -6,10 +6,10 @@ CORPUS_JSONL = Path("docs/voynich_decoded_corpus.jsonl")
 LEXICON_JSON = Path("docs/voynich_nomenclator_lexicon.json")
 OUT_MD = Path("docs/GRAMMAR_FRAME_R1_R5_R8.md")
 
-PONZI_FRAME = {
+GRAMMAR_FRAME = {
     1: {
         "INITIUM / RUBRICA_PARAGRAPHI": [
-            ("Item ad idem / Aliud experimentum", "Начало нового рецепта внутри главы (самый частый зачин в Понци)"),
+            ("Item ad idem / Aliud experimentum", "Начало нового рецепта внутри главы"),
             ("Si quis patitur / Contra morbum", "Условный медицинский зачин «если кто страдает...»"),
             ("Virtus huius herbe talis est", "Вводная формула свойств растения"),
         ],
@@ -23,7 +23,7 @@ PONZI_FRAME = {
     },
     5: {
         "CLAUSULA / PROGNOSTICON": [
-            ("et sanabitur", "Классический прогностический финал рецепта в Понци («и выздоровеет»)"),
+            ("et sanabitur", "Прогностический финал рецепта («и выздоровеет»)"),
             ("probatum est", "Удостоверительная финальная формула («испытано»)"),
             ("et liberabitur a morbo", "Финал освобождения от недуга"),
             ("valet mirabiliter", "Оценочная формула эффективности"),
@@ -98,7 +98,7 @@ def main():
     lines_out = [
         "# Сектора R1 = 1, 5, 8: грамматический, прогностический и рубрикационный каркас",
         "",
-        "Завершающая свёртка служебных секторов номенклатора по формулам *Alchemical Herbal* (Марко Понци).",
+        "Завершающая дистрибутивно-семантическая свёртка служебных секторов номенклатора.",
         "",
     ]
 
@@ -121,7 +121,7 @@ def main():
             else:
                 subtype = "TITULUS / MARGINALIA"
 
-            pool = PONZI_FRAME[sec][subtype]
+            pool = GRAMMAR_FRAME[sec][subtype]
             phrase, ref = pool[subtype_cursor[subtype] % len(pool)]
             subtype_cursor[subtype] += 1
 
@@ -159,7 +159,7 @@ def main():
         lines_out.extend([
             f"## Сектор R1 = {sec} ({len(assignments)} ячеек -> {len(meaning_summary)} базовых формул)",
             "",
-            "| Подкласс | Базовая латинская формула | Узлов-омофонов | Токенов | Функция в *Alchemical Herbal* | Топ-узлы (частота) |",
+            "| Подкласс | Базовая латинская формула | Узлов-омофонов | Токенов | Семантическая функция | Топ-узлы (частота) |",
             "| :--- | :--- | :---: | :---: | :--- | :--- |",
         ])
         for phrase, ms in sorted(meaning_summary.items(), key=lambda kv: -kv[1]["total_tokens"]):

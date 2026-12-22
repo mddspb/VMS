@@ -45,8 +45,8 @@ EXACT_LATIN = {
     "6.3.2.8": "sub signo Virginis",
 }
 
-# Прямая маппинг-таблица свёрнутых формул Понци в гладкую рецептурную латынь
-PONZI_GLOSS_CLEAN = {
+# Прямая маппинг-таблица свёрнутых семантических формул в гладкую рецептурную латынь
+SEMANTIC_GLOSS_CLEAN = {
     "tere / contere subtiliter": "contere subtiliter",
     "coque / bulli lento igne": "coque lento igne",
     "misce simul et incorpora": "misce simul",
@@ -171,11 +171,11 @@ MELOTHESIA_LATIN = {
     "Pisces": "dolorem pedum",
 }
 
-def clean_ponzi_phrase(raw: str) -> str:
+def clean_semantic_phrase(raw: str) -> str:
     if not raw:
         return ""
-    if raw in PONZI_GLOSS_CLEAN:
-        return PONZI_GLOSS_CLEAN[raw]
+    if raw in SEMANTIC_GLOSS_CLEAN:
+        return SEMANTIC_GLOSS_CLEAN[raw]
     if raw.startswith("Signum "):
         return f"sub signo {raw.split(' ', 1)[1]}"
     if "/" in raw:
@@ -203,12 +203,12 @@ def token_to_latin(addr: str, entry: dict) -> str:
     if addr in EXACT_LATIN:
         return EXACT_LATIN[addr]
 
-    # 3. Свёрнутые семантические поля секторов R1..R8 (из резолверов по Понци)
+    # 3. Свёрнутые семантические поля секторов R1..R8
     if "." in addr:
         sec = addr.split(".", 1)[0]
         hyp_key = f"r{sec}_hypothesis_latin"
         if entry.get(hyp_key):
-            return clean_ponzi_phrase(entry[hyp_key])
+            return clean_semantic_phrase(entry[hyp_key])
 
     gloss = entry.get("gloss_tag", "")
 

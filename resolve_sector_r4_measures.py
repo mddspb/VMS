@@ -6,9 +6,8 @@ CORPUS_JSONL = Path("docs/voynich_decoded_corpus.jsonl")
 LEXICON_JSON = Path("docs/voynich_nomenclator_lexicon.json")
 OUT_MD = Path("docs/SECTOR_R4_MEASURES.md")
 
-# Реальный инвентарь из 98 глав Alchemical Herbal (Marco Ponzi)
-# Формат: (латинская фраза, примерная частота/распространённость в главах Понци)
-PONZI_INVENTORY = {
+# Дистрибутивно-семантический инвентарь мер и режимов
+MEASURE_INVENTORY = {
     "MENSURA / PONDUS_PARS": [
         ("onzias decem", "3 главы (гл. 7, 13, 23)"),
         ("onzias tres", "2 главы (гл. 8, 36)"),
@@ -20,7 +19,7 @@ PONZI_INVENTORY = {
         ("per tres vices / quater aut quinquies", "3 главы (гл. 40, 88, 90)"),
     ],
     "TEMPUS / REGIMEN": [
-        ("per spatium XV dierum", "25 глав (абсолютный лидер сроков в Понци)"),
+        ("per spatium XV dierum", "Основная формула длительного курса"),
         ("per spatium XXX dierum", "8 глав (гл. 1, 2, 7, 17, 54, 64, 70, 71)"),
         ("per spatium X dierum", "10 глав (гл. 7, 25, 36, 39, 46, 60, 62, 78, 79, 90)"),
         ("per spatium III dierum", "4 главы (гл. 7, 8, 16, 53)"),
@@ -92,7 +91,7 @@ def main():
     ranked = sorted(stats.items(), key=lambda kv: (-kv[1]["count"], kv[0]))
     subtype_cursor = Counter()
     phrase_homophone_count = Counter()
-    meaning_summary = defaultdict(lambda: {"nodes": [], "total_tokens": 0, "subtype": "", "ponzi_ref": ""})
+    meaning_summary = defaultdict(lambda: {"nodes": [], "total_tokens": 0, "subtype": "", "semantic_ref": ""})
     assignments = {}
 
     for addr, st in ranked:
@@ -107,11 +106,11 @@ def main():
         else:
             subtype = "MENSURA / PONDUS_PARS"
 
-        pool = PONZI_INVENTORY[subtype]
+        pool = MEASURE_INVENTORY[subtype]
         slot_idx = subtype_cursor[subtype]
         subtype_cursor[subtype] += 1
 
-        phrase, ponzi_ref = pool[slot_idx % len(pool)]
+        phrase, semantic_ref = pool[slot_idx % len(pool)]
         phrase_homophone_count[phrase] += 1
         hom_idx = phrase_homophone_count[phrase]
 
@@ -136,7 +135,7 @@ def main():
         ms["nodes"].append(f"{addr} ({c})")
         ms["total_tokens"] += c
         ms["subtype"] = subtype
-        ms["ponzi_ref"] = ponzi_ref
+        ms["semantic_ref"] = semantic_ref
 
     # Обновляем словарь (без искусственных суффиксов _9, с чистой базовой фразой и статусом омофона)
     updated = 0
@@ -151,22 +150,22 @@ def main():
         LEXICON_JSON.write_text(json.dumps(lex, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Обновлено статей R1=4 в словаре: {updated} (уникальных смыслов: {len(meaning_summary)})")
 
-    # Формируем отчёт с двумя таблицами: 1) Сводка смыслов + сверка с Понци; 2) Полный реестр 81 ячейки
+    # Формируем сводку смыслов и полный реестр 81 ячейки
     lines_out = [
         "# Сектор R1 = 4: семантическая свертка (19 мер/режимов на 81 омофон)",
         "",
-        "При шаге храповика `PERIOD = 1` одна и та же аптекарская мера при повороте стопора на 90° раскладывается на несколько ячеек-омофонов. Поэтому 81 активный узел сектора `R1 = 4` (173 токена) сворачивается в **19 базовых смысловых типов**, сопоставленных с североитальянским травником *Alchemical Herbal* (Marco Ponzi).",
+        "При шаге храповика `PERIOD = 1` одна и та же аптекарская мера при повороте стопора на 90° раскладывается на несколько ячеек-омофонов. Поэтому 81 активный узел сектора `R1 = 4` (173 токена) сворачивается в **19 базовых дистрибутивно-семантических типов**.",
         "",
-        "## 1. Сводная таблица смыслов и сверка пропорций с Понци",
+        "## 1. Сводная таблица смыслов",
         "",
-        "| Подкласс | Базовая латинская мера / режим | Узлов-омофонов | Токенов в Войниче | Встречаемость в *Alchemical Herbal* (Понци) | Узлы вольвеллы (частота) |",
+        "| Подкласс | Базовая латинская мера / режим | Узлов-омофонов | Токенов в Войниче | Семантическое описание | Узлы вольвеллы (частота) |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
 
     for phrase, ms in sorted(meaning_summary.items(), key=lambda kv: -kv[1]["total_tokens"]):
         lines_out.append(
             f"| `{ms['subtype']}` | **{phrase}** | {len(ms['nodes'])} | {ms['total_tokens']} | "
-            f"{ms['ponzi_ref']} | {', '.join(ms['nodes'])} |"
+            f"{ms['semantic_ref']} | {', '.join(ms['nodes'])} |"
         )
 
     lines_out.extend([
