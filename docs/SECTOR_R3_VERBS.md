@@ -1,33 +1,33 @@
-# Сектор R1 = 3: семантическая свёртка (технологические глаголы и операции)
+# R1 = 3 Sector: Semantic Consolidation (Processing Verbs and Operations)
 
-Активных ячеек в секторе `R1 = 3`: **197** (свёрнуты в **18** базовых дистрибутивно-семантических фармацевтических операций).
+Active cells in sector `R1 = 3`: **197** (consolidated into **18** basic distributional-semantic pharmaceutical operations).
 
-## 1. Сводная таблица базовых операций сектора `R1 = 3`
+## 1. Summary of Base Operations in Sector `R1 = 3`
 
-| Подкласс | Базовый латинский глагол / операция | Узлов-омофонов | Токенов | Семантическая роль | Узлы вольвеллы (частота) |
+| Subclass | Base Latin verb / operation | Homophonic nodes | Tokens | Semantic role | Volvelle nodes (frequency) |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| `OPERATIO / APPLICATIO_USUS` | **bibe mane et sero** | 16 | 485 | Внутренний приём (питьё отвара или настоя) | 3.7.2.5 (114), 3.7.2.1 (92), 3.5.2.6 (69), 3.8.2.5 (44), 3.4.2.4 (36), 3.3.1.8 (31), 3.5.3.5 (22), 3.6.1.4 (17) ... (+8) |
-| `OPERATIO / APPLICATIO_USUS` | **unge locum dolentem** | 16 | 460 | Наружное втирание мази или масла | 3.4.1.3 (103), 3.6.3.3 (83), 3.5.2.8 (68), 3.3.3.7 (43), 3.6.1.3 (36), 3.6.3.2 (31), 3.7.1.1 (21), 3.7.2.8 (17) ... (+8) |
-| `OPERATIO / APPLICATIO_USUS` | **superpone / emplastra** | 16 | 436 | Наложение припарки или пластыря на рану/опухоль | 3.6.1.6 (101), 3.6.3.1 (77), 3.4.2.3 (63), 3.7.1.5 (43), 3.7.1.6 (36), 3.8.2.1 (26), 3.4.3.2 (20), 3.4.2.8 (16) ... (+8) |
-| `OPERATIO / APPLICATIO_USUS` | **lava / ablue** | 15 | 424 | Промывание ран, кожи или глаз | 3.3.2.3 (100), 3.6.3.4 (75), 3.4.2.5 (63), 3.6.1.2 (41), 3.5.2.7 (35), 3.7.3.3 (24), 3.9.3.5 (20), 3.5.2.3 (16) ... (+7) |
-| `OPERATIO / APPLICATIO_USUS` | **instilla in oculos / aures** | 15 | 408 | Закапывание сока или дистиллята в глаза и уши | 3.5.1.3 (97), 3.4.2.2 (73), 3.6.2.8 (60), 3.5.1.4 (39), 3.7.3.4 (33), 3.8.2.3 (24), 3.3.2.7 (18), 3.5.3.7 (16) ... (+7) |
-| `OPERATIO / APPLICATIO_USUS` | **tene in ore / gargariza** | 15 | 387 | Полоскание при зубной боли и недугах горла | 3.3.2.2 (95), 3.6.1.5 (72), 3.3.3.8 (48), 3.8.2.4 (38), 3.7.2.2 (32), 3.6.2.5 (23), 3.3.3.4 (17), 3.6.2.6 (16) ... (+7) |
-| `OPERATIO / PREPARATIO_IGNIS` | **pista / contere subtiliter** | 8 | 333 | Измельчение и растирание в ступке | 3.6.2.1 (119), 3.5.1.7 (97), 3.5.1.2 (55), 3.7.1.7 (35), 3.3.2.8 (12), 3.5.2.4 (8), 3.7.3.6 (4), 3.3.2.1 (3) |
-| `OPERATIO / PREPARATIO_IGNIS` | **pulveriza / fac pulverem** | 8 | 310 | Растирание в порошок | 3.6.3.5 (109), 3.5.3.1 (93), 3.9.1.2 (54), 3.7.3.5 (28), 3.7.1.2 (12), 3.6.2.4 (7), 3.8.1.1 (4), 3.7.2.6 (3) |
-| `OPERATIO / PREPARATIO_IGNIS` | **coque / bulli lento igne** | 8 | 301 | Варка и кипячение на медленном огне | 3.7.2.4 (107), 3.7.2.3 (91), 3.5.2.5 (53), 3.4.1.7 (26), 3.9.1.5 (12), 3.2.3.4 (5), 3.9.2.3 (4), 3.8.2.8 (3) |
-| `OPERATIO / PREPARATIO_IGNIS` | **misce simul et incorpora** | 8 | 280 | Смешивание компонентов до однородности | 3.4.1.4 (106), 3.4.2.6 (78), 3.1.1.5 (50), 3.8.1.8 (24), 3.9.2.4 (11), 3.9.1.1 (5), 3.1.2.2 (3), 3.9.3.8 (3) |
-| `OPERATIO / PREPARATIO_IGNIS` | **distilla per alembicum** | 8 | 264 | Перегонка через аламбик | 3.5.1.6 (103), 3.5.1.5 (77), 3.6.1.7 (46), 3.8.2.2 (20), 3.1.1.8 (9), 3.1.1.1 (4), 3.1.2.5 (3), 3.1.3.2 (2) |
-| `OPERATIO / PREPARATIO_IGNIS` | **exprime succum per pannum** | 8 | 254 | Отжим сока через льняную ткань | 3.6.2.2 (103), 3.4.1.2 (74), 3.3.1.7 (45), 3.5.1.8 (14), 3.2.1.4 (9), 3.3.1.3 (4), 3.2.1.3 (3), 3.2.1.1 (2) |
-| `OPERATIO / PREPARATIO_IGNIS` | **distempera / dissolve** | 8 | 244 | Разведение порошка или смолы в вине, уксусе или воде | 3.3.2.4 (101), 3.7.1.8 (69), 3.7.3.7 (45), 3.1.3.8 (13), 3.2.2.2 (8), 3.3.3.6 (4), 3.2.1.5 (3), 3.2.2.6 (1) |
-| `OPERATIO / PREPARATIO_IGNIS` | **pone in sole / in fimo equino** | 8 | 231 | Выдержка на солнце или в тёплом навозе | 3.4.2.7 (100), 3.6.1.8 (62), 3.4.3.7 (41), 3.2.2.3 (12), 3.5.1.1 (8), 3.5.2.1 (4), 3.3.1.4 (3), 3.2.2.7 (1) |
-| `OPERATIO / COLLECTIO_CONSERVATIO` | **accipe / recipe** | 10 | 156 | Рецептурный зачин «возьми» | 3.5.3.2 (106), 3.3.2.5 (14), 3.8.3.2 (12), 3.9.1.7 (8), 3.7.3.2 (5), 3.9.3.4 (4), 3.1.2.1 (2), 3.8.3.1 (2) ... (+2) |
-| `OPERATIO / COLLECTIO_CONSERVATIO` | **collige herbam / radicem** | 10 | 93 | Сбор растения или корня в нужное лунное окно | 3.2.1.8 (46), 3.8.1.2 (14), 3.7.3.1 (11), 3.9.1.3 (7), 3.9.1.4 (5), 3.1.1.2 (3), 3.1.2.4 (2), 3.9.1.6 (2) ... (+2) |
-| `OPERATIO / COLLECTIO_CONSERVATIO` | **dessicca in umbra** | 10 | 65 | Сушка травы в тени перед растиранием в порошок | 3.4.3.8 (23), 3.7.1.4 (13), 3.4.3.6 (10), 3.2.2.5 (6), 3.8.3.5 (4), 3.8.3.6 (3), 3.1.3.5 (2), 3.9.2.2 (2) ... (+2) |
-| `OPERATIO / COLLECTIO_CONSERVATIO` | **serva in vase vitreo** | 10 | 58 | Хранение готового средства в закрытом стеклянном сосуде | 3.6.3.8 (20), 3.6.1.1 (12), 3.2.2.1 (8), 3.1.3.1 (5), 3.8.3.7 (4), 3.9.2.1 (3), 3.3.1.1 (2), 3.9.2.8 (2) ... (+2) |
+| `OPERATIO / APPLICATIO_USUS` | **bibe mane et sero** | 16 | 485 | Internal administration (drinking a decoction or infusion) | 3.7.2.5 (114), 3.7.2.1 (92), 3.5.2.6 (69), 3.8.2.5 (44), 3.4.2.4 (36), 3.3.1.8 (31), 3.5.3.5 (22), 3.6.1.4 (17) ... (+8) |
+| `OPERATIO / APPLICATIO_USUS` | **unge locum dolentem** | 16 | 460 | External application of ointment or oil | 3.4.1.3 (103), 3.6.3.3 (83), 3.5.2.8 (68), 3.3.3.7 (43), 3.6.1.3 (36), 3.6.3.2 (31), 3.7.1.1 (21), 3.7.2.8 (17) ... (+8) |
+| `OPERATIO / APPLICATIO_USUS` | **superpone / emplastra** | 16 | 436 | Applying a poultice or plaster to a wound or swelling | 3.6.1.6 (101), 3.6.3.1 (77), 3.4.2.3 (63), 3.7.1.5 (43), 3.7.1.6 (36), 3.8.2.1 (26), 3.4.3.2 (20), 3.4.2.8 (16) ... (+8) |
+| `OPERATIO / APPLICATIO_USUS` | **lava / ablue** | 15 | 424 | Washing wounds, skin, or eyes | 3.3.2.3 (100), 3.6.3.4 (75), 3.4.2.5 (63), 3.6.1.2 (41), 3.5.2.7 (35), 3.7.3.3 (24), 3.9.3.5 (20), 3.5.2.3 (16) ... (+7) |
+| `OPERATIO / APPLICATIO_USUS` | **instilla in oculos / aures** | 15 | 408 | Instilling juice or distillate into the eyes or ears | 3.5.1.3 (97), 3.4.2.2 (73), 3.6.2.8 (60), 3.5.1.4 (39), 3.7.3.4 (33), 3.8.2.3 (24), 3.3.2.7 (18), 3.5.3.7 (16) ... (+7) |
+| `OPERATIO / APPLICATIO_USUS` | **tene in ore / gargariza** | 15 | 387 | Mouthwash or gargle for toothache and throat complaints | 3.3.2.2 (95), 3.6.1.5 (72), 3.3.3.8 (48), 3.8.2.4 (38), 3.7.2.2 (32), 3.6.2.5 (23), 3.3.3.4 (17), 3.6.2.6 (16) ... (+7) |
+| `OPERATIO / PREPARATIO_IGNIS` | **pista / contere subtiliter** | 8 | 333 | Grinding and pounding in a mortar | 3.6.2.1 (119), 3.5.1.7 (97), 3.5.1.2 (55), 3.7.1.7 (35), 3.3.2.8 (12), 3.5.2.4 (8), 3.7.3.6 (4), 3.3.2.1 (3) |
+| `OPERATIO / PREPARATIO_IGNIS` | **pulveriza / fac pulverem** | 8 | 310 | Grinding into powder | 3.6.3.5 (109), 3.5.3.1 (93), 3.9.1.2 (54), 3.7.3.5 (28), 3.7.1.2 (12), 3.6.2.4 (7), 3.8.1.1 (4), 3.7.2.6 (3) |
+| `OPERATIO / PREPARATIO_IGNIS` | **coque / bulli lento igne** | 8 | 301 | Cooking and boiling over low heat | 3.7.2.4 (107), 3.7.2.3 (91), 3.5.2.5 (53), 3.4.1.7 (26), 3.9.1.5 (12), 3.2.3.4 (5), 3.9.2.3 (4), 3.8.2.8 (3) |
+| `OPERATIO / PREPARATIO_IGNIS` | **misce simul et incorpora** | 8 | 280 | Mixing ingredients into a homogeneous preparation | 3.4.1.4 (106), 3.4.2.6 (78), 3.1.1.5 (50), 3.8.1.8 (24), 3.9.2.4 (11), 3.9.1.1 (5), 3.1.2.2 (3), 3.9.3.8 (3) |
+| `OPERATIO / PREPARATIO_IGNIS` | **distilla per alembicum** | 8 | 264 | Distillation in an alembic | 3.5.1.6 (103), 3.5.1.5 (77), 3.6.1.7 (46), 3.8.2.2 (20), 3.1.1.8 (9), 3.1.1.1 (4), 3.1.2.5 (3), 3.1.3.2 (2) |
+| `OPERATIO / PREPARATIO_IGNIS` | **exprime succum per pannum** | 8 | 254 | Expressing juice through linen | 3.6.2.2 (103), 3.4.1.2 (74), 3.3.1.7 (45), 3.5.1.8 (14), 3.2.1.4 (9), 3.3.1.3 (4), 3.2.1.3 (3), 3.2.1.1 (2) |
+| `OPERATIO / PREPARATIO_IGNIS` | **distempera / dissolve** | 8 | 244 | Dissolving powder or resin in wine, vinegar, or water | 3.3.2.4 (101), 3.7.1.8 (69), 3.7.3.7 (45), 3.1.3.8 (13), 3.2.2.2 (8), 3.3.3.6 (4), 3.2.1.5 (3), 3.2.2.6 (1) |
+| `OPERATIO / PREPARATIO_IGNIS` | **pone in sole / in fimo equino** | 8 | 231 | Maturing in the sun or in warm manure | 3.4.2.7 (100), 3.6.1.8 (62), 3.4.3.7 (41), 3.2.2.3 (12), 3.5.1.1 (8), 3.5.2.1 (4), 3.3.1.4 (3), 3.2.2.7 (1) |
+| `OPERATIO / COLLECTIO_CONSERVATIO` | **accipe / recipe** | 10 | 156 | Recipe incipit meaning “take” | 3.5.3.2 (106), 3.3.2.5 (14), 3.8.3.2 (12), 3.9.1.7 (8), 3.7.3.2 (5), 3.9.3.4 (4), 3.1.2.1 (2), 3.8.3.1 (2) ... (+2) |
+| `OPERATIO / COLLECTIO_CONSERVATIO` | **collige herbam / radicem** | 10 | 93 | Gathering a plant or root at the appropriate lunar phase | 3.2.1.8 (46), 3.8.1.2 (14), 3.7.3.1 (11), 3.9.1.3 (7), 3.9.1.4 (5), 3.1.1.2 (3), 3.1.2.4 (2), 3.9.1.6 (2) ... (+2) |
+| `OPERATIO / COLLECTIO_CONSERVATIO` | **dessicca in umbra** | 10 | 65 | Drying an herb in the shade before grinding it to powder | 3.4.3.8 (23), 3.7.1.4 (13), 3.4.3.6 (10), 3.2.2.5 (6), 3.8.3.5 (4), 3.8.3.6 (3), 3.1.3.5 (2), 3.9.2.2 (2) ... (+2) |
+| `OPERATIO / COLLECTIO_CONSERVATIO` | **serva in vase vitreo** | 10 | 58 | Storing the finished preparation in a sealed glass vessel | 3.6.3.8 (20), 3.6.1.1 (12), 3.2.2.1 (8), 3.1.3.1 (5), 3.8.3.7 (4), 3.9.2.1 (3), 3.3.1.1 (2), 3.9.2.8 (2) ... (+2) |
 
-## 2. Реестр ячеек сектора `R1 = 3`
+## 2. Register of Cells in Sector `R1 = 3`
 
-| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |
+| Node | Top form | Frequency | Status | Subclass | Latin meaning / homophone | Left R1 | Right R1 |
 | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | `3.6.2.1` | `qokeey` | 119 | `CORE` | `OPERATIO / PREPARATIO_IGNIS` | *pista / contere subtiliter* | R3:33, R1:32 | R1:33, R3:26 |
 | `3.7.2.5` | `qokeedy` | 114 | `CORE` | `OPERATIO / APPLICATIO_USUS` | *bibe mane et sero* | R3:46, R2:30 | R3:32, R1:28 |

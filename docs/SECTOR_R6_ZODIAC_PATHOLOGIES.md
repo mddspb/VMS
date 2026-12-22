@@ -1,38 +1,38 @@
-# Сектор R1 = 6: семантическая свёртка (Зодиак и патологии/симптомы)
+# R1 = 6 Sector: Semantic Consolidation (Zodiac and Conditions/Symptoms)
 
-Активных ячеек в секторе `R1 = 6`: **178** (свёрнуты в **23** базовых смысловых типов: 12 знаков Зодиака с листов `f70v1–f73v` + 13 дистрибутивно-семантических клинических показаний).
+Active cells in sector `R1 = 6`: **178** (consolidated into **23** base sense types: 12 zodiac signs on folios `f70v1–f73v` and 13 distributional-semantic clinical indications).
 
-## 1. Сводная таблица базовых смыслов сектора `R1 = 6`
+## 1. Summary of Base Senses in Sector `R1 = 6`
 
-| Подкласс | Базовый знак / патология | Узлов-омофонов | Токенов | Источник / локализация | Узлы вольвеллы (частота) |
+| Subclass | Base sign / condition | Homophonic nodes | Tokens | Source / location | Volvelle nodes (frequency) |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Punctum lune / Aspectus caelestis** | 29 | 488 | Астрономические и розеточные листы (f67r–f70r, f85r–f86v) | 6.1.2.8 (57), 6.3.3.6 (41), 6.2.2.3 (39), 6.4.2.7 (34), 6.4.3.1 (29), 6.5.3.4 (27), 6.3.2.6 (25), 6.2.1.8 (21) ... (+21) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Cancer** | 9 | 141 | Прямой лист Зодиака (Cancer:1) | 6.2.3.3 (65), 6.3.2.4 (29), 6.3.3.7 (17), 6.2.3.1 (7), 6.4.1.4 (7), 6.1.3.6 (6), 6.4.2.2 (5), 6.1.3.1 (3) ... (+1) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Sagittarius** | 6 | 119 | Прямой лист Зодиака (Sagittarius:1) | 6.1.3.8 (66), 6.5.3.6 (23), 6.1.3.5 (18), 6.4.3.2 (5), 6.5.2.7 (5), 6.2.2.7 (2) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Libra** | 8 | 85 | Прямой лист Зодиака (Libra:1) | 6.2.2.5 (29), 6.2.3.4 (19), 6.3.1.1 (11), 6.2.3.6 (8), 6.5.1.7 (7), 6.6.1.2 (4), 6.8.3.1 (4), 6.9.3.6 (3) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Taurus** | 3 | 81 | Прямой лист Зодиака (Taurus:1) | 6.2.3.8 (40), 6.4.1.6 (33), 6.6.2.1 (8) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Pisces** | 5 | 73 | Прямой лист Зодиака (Pisces:1) | 6.5.2.1 (34), 6.4.2.6 (17), 6.1.3.7 (12), 6.1.3.3 (6), 6.4.1.5 (4) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Aries** | 2 | 63 | Прямой лист Зодиака (Aries:1, Sagittarius:1) | 6.5.1.1 (37), 6.4.1.3 (26) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Scorpio** | 2 | 58 | Прямой лист Зодиака (Scorpio:1) | 6.3.1.3 (56), 6.2.1.2 (2) |
-| `PATHOLOGIA / VULNERA_EXTERNA` | **vulnera et fistulae antiquae** | 8 | 53 | Раны и застарелые свищи (гл. 2, 14, 32, 60, 87) | 6.3.2.3 (25), 6.6.1.6 (9), 6.5.1.2 (7), 6.7.2.7 (4), 6.5.3.7 (3), 6.4.2.5 (2), 6.9.1.6 (2), 6.9.2.4 (1) |
-| `PATHOLOGIA / VULNERA_EXTERNA` | **apostemata et tumores** | 7 | 38 | Нарывы и опухоли (гл. 6, 21, 39, 64, 92) | 6.3.1.8 (15), 6.4.2.3 (8), 6.3.1.4 (6), 6.2.1.3 (3), 6.6.1.8 (3), 6.4.3.5 (2), 6.1.2.4 (1) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Virgo** | 2 | 36 | Прямой лист Зодиака (Virgo:1) | 6.3.2.8 (32), 6.3.2.2 (4) |
-| `PATHOLOGIA / VULNERA_EXTERNA` | **scabies et pruritus cutis** | 7 | 35 | Чесотка и кожный зуд (гл. 13, 36, 53, 86) | 6.6.3.6 (14), 6.5.2.6 (8), 6.3.1.5 (5), 6.2.2.2 (3), 6.1.1.8 (2), 6.6.2.8 (2), 6.1.2.7 (1) |
-| `PATHOLOGIA / FEBRIS_INTERNA` | **febris quartana et tertiana** | 10 | 33 | Лихорадочная патология | 6.2.2.8 (14), 6.7.2.6 (5), 6.5.1.4 (3), 6.8.2.6 (3), 6.3.2.7 (2), 6.9.1.1 (2), 6.3.3.5 (1), 6.6.1.3 (1) ... (+2) |
-| `PATHOLOGIA / VULNERA_EXTERNA` | **dolor et caligo oculorum** | 7 | 32 | Боль и помутнение глаз (гл. 3, 15, 41, 79) | 6.3.2.5 (12), 6.1.3.4 (7), 6.9.2.5 (5), 6.2.3.2 (3), 6.1.2.3 (2), 6.6.3.3 (2), 6.6.1.4 (1) |
-| `PATHOLOGIA / VULNERA_EXTERNA` | **dolor dentium et gingivarum** | 7 | 31 | Зубная боль (гл. 27, 45, 71, 88) | 6.5.1.3 (11), 6.2.3.7 (7), 6.9.3.5 (5), 6.3.1.6 (3), 6.2.1.6 (2), 6.8.1.1 (2), 6.7.3.3 (1) |
-| `PATHOLOGIA / FEBRIS_INTERNA` | **dolor stomachi et ventris** | 10 | 30 | Желудочно-кишечные боли (гл. 12, 30, 54, 62, 81) | 6.3.3.3 (12), 6.6.3.4 (4), 6.5.1.8 (3), 6.9.2.1 (3), 6.4.2.1 (2), 6.9.1.5 (2), 6.4.3.4 (1), 6.6.1.7 (1) ... (+2) |
-| `PATHOLOGIA / VULNERA_EXTERNA` | **morsus serpentis et venenosi** | 7 | 29 | Укусы ядовитых тварей (гл. 1, 23, 58, 91) | 6.5.3.2 (10), 6.4.1.2 (7), 6.5.2.2 (4), 6.4.3.7 (3), 6.3.3.2 (2), 6.8.1.2 (2), 6.7.3.6 (1) |
-| `PATHOLOGIA / FEBRIS_INTERNA` | **hydropisis et opilatio splenis** | 10 | 28 | Водянка и закупорка селезёнки (гл. 18, 25, 42, 78) | 6.6.1.5 (10), 6.7.2.3 (4), 6.6.2.2 (3), 6.9.2.6 (3), 6.6.2.4 (2), 6.9.3.1 (2), 6.5.2.3 (1), 6.6.2.6 (1) ... (+2) |
-| `PATHOLOGIA / FEBRIS_INTERNA` | **morbus caducus (epilepsia)** | 10 | 26 | Падучая болезнь (гл. 8, 33, 40, 74, 96) | 6.3.2.1 (8), 6.7.2.4 (4), 6.6.2.5 (3), 6.9.3.4 (3), 6.7.3.2 (2), 6.9.3.2 (2), 6.5.2.4 (1), 6.7.2.5 (1) ... (+2) |
-| `PATHOLOGIA / FEBRIS_INTERNA` | **ictericia (morbus regius)** | 10 | 23 | Желтуха (гл. 28, 55, 65, 84) | 6.3.3.4 (6), 6.8.2.3 (4), 6.6.3.2 (3), 6.1.1.1 (2), 6.7.3.7 (2), 6.9.3.8 (2), 6.5.2.8 (1), 6.7.3.8 (1) ... (+2) |
-| `PATHOLOGIA / FEBRIS_INTERNA` | **tussis et dolor pectoris** | 9 | 21 | Кашель и грудные болезни (гл. 16, 37, 57, 89) | 6.4.2.4 (6), 6.8.2.8 (4), 6.6.3.7 (3), 6.1.2.6 (2), 6.8.2.7 (2), 6.1.1.2 (1), 6.5.3.5 (1), 6.8.1.5 (1) ... (+1) |
-| `PATHOLOGIA / FEBRIS_INTERNA` | **dolor capitis et vertigines** | 9 | 20 | Головная боль и головокружение (гл. 5, 22, 44, 93) | 6.6.3.1 (6), 6.1.3.2 (3), 6.6.3.8 (3), 6.2.2.1 (2), 6.8.3.2 (2), 6.1.1.3 (1), 6.5.3.8 (1), 6.8.2.2 (1) ... (+1) |
-| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Leo** | 1 | 7 | Прямой лист Зодиака (Leo:1) | 6.6.2.3 (7) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Punctum lune / Aspectus caelestis** | 29 | 488 | Astronomical and rosette folios (f67r–f70r, f85r–f86v) | 6.1.2.8 (57), 6.3.3.6 (41), 6.2.2.3 (39), 6.4.2.7 (34), 6.4.3.1 (29), 6.5.3.4 (27), 6.3.2.6 (25), 6.2.1.8 (21) ... (+21) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Cancer** | 9 | 141 | Direct zodiac folio (Cancer:1) | 6.2.3.3 (65), 6.3.2.4 (29), 6.3.3.7 (17), 6.2.3.1 (7), 6.4.1.4 (7), 6.1.3.6 (6), 6.4.2.2 (5), 6.1.3.1 (3) ... (+1) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Sagittarius** | 6 | 119 | Direct zodiac folio (Sagittarius:1) | 6.1.3.8 (66), 6.5.3.6 (23), 6.1.3.5 (18), 6.4.3.2 (5), 6.5.2.7 (5), 6.2.2.7 (2) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Libra** | 8 | 85 | Direct zodiac folio (Libra:1) | 6.2.2.5 (29), 6.2.3.4 (19), 6.3.1.1 (11), 6.2.3.6 (8), 6.5.1.7 (7), 6.6.1.2 (4), 6.8.3.1 (4), 6.9.3.6 (3) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Taurus** | 3 | 81 | Direct zodiac folio (Taurus:1) | 6.2.3.8 (40), 6.4.1.6 (33), 6.6.2.1 (8) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Pisces** | 5 | 73 | Direct zodiac folio (Pisces:1) | 6.5.2.1 (34), 6.4.2.6 (17), 6.1.3.7 (12), 6.1.3.3 (6), 6.4.1.5 (4) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Aries** | 2 | 63 | Direct zodiac folio (Aries:1, Sagittarius:1) | 6.5.1.1 (37), 6.4.1.3 (26) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Scorpio** | 2 | 58 | Direct zodiac folio (Scorpio:1) | 6.3.1.3 (56), 6.2.1.2 (2) |
+| `PATHOLOGIA / VULNERA_EXTERNA` | **vulnera et fistulae antiquae** | 8 | 53 | Wounds and chronic fistulas (chapters 2, 14, 32, 60, 87) | 6.3.2.3 (25), 6.6.1.6 (9), 6.5.1.2 (7), 6.7.2.7 (4), 6.5.3.7 (3), 6.4.2.5 (2), 6.9.1.6 (2), 6.9.2.4 (1) |
+| `PATHOLOGIA / VULNERA_EXTERNA` | **apostemata et tumores** | 7 | 38 | Abscesses and tumors (chapters 6, 21, 39, 64, 92) | 6.3.1.8 (15), 6.4.2.3 (8), 6.3.1.4 (6), 6.2.1.3 (3), 6.6.1.8 (3), 6.4.3.5 (2), 6.1.2.4 (1) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Virgo** | 2 | 36 | Direct zodiac folio (Virgo:1) | 6.3.2.8 (32), 6.3.2.2 (4) |
+| `PATHOLOGIA / VULNERA_EXTERNA` | **scabies et pruritus cutis** | 7 | 35 | Scabies and pruritus (chapters 13, 36, 53, 86) | 6.6.3.6 (14), 6.5.2.6 (8), 6.3.1.5 (5), 6.2.2.2 (3), 6.1.1.8 (2), 6.6.2.8 (2), 6.1.2.7 (1) |
+| `PATHOLOGIA / FEBRIS_INTERNA` | **febris quartana et tertiana** | 10 | 33 | Febrile conditions | 6.2.2.8 (14), 6.7.2.6 (5), 6.5.1.4 (3), 6.8.2.6 (3), 6.3.2.7 (2), 6.9.1.1 (2), 6.3.3.5 (1), 6.6.1.3 (1) ... (+2) |
+| `PATHOLOGIA / VULNERA_EXTERNA` | **dolor et caligo oculorum** | 7 | 32 | Eye pain and blurred vision (chapters 3, 15, 41, 79) | 6.3.2.5 (12), 6.1.3.4 (7), 6.9.2.5 (5), 6.2.3.2 (3), 6.1.2.3 (2), 6.6.3.3 (2), 6.6.1.4 (1) |
+| `PATHOLOGIA / VULNERA_EXTERNA` | **dolor dentium et gingivarum** | 7 | 31 | Toothache (chapters 27, 45, 71, 88) | 6.5.1.3 (11), 6.2.3.7 (7), 6.9.3.5 (5), 6.3.1.6 (3), 6.2.1.6 (2), 6.8.1.1 (2), 6.7.3.3 (1) |
+| `PATHOLOGIA / FEBRIS_INTERNA` | **dolor stomachi et ventris** | 10 | 30 | Gastrointestinal pain (chapters 12, 30, 54, 62, 81) | 6.3.3.3 (12), 6.6.3.4 (4), 6.5.1.8 (3), 6.9.2.1 (3), 6.4.2.1 (2), 6.9.1.5 (2), 6.4.3.4 (1), 6.6.1.7 (1) ... (+2) |
+| `PATHOLOGIA / VULNERA_EXTERNA` | **morsus serpentis et venenosi** | 7 | 29 | Bites from snakes and venomous creatures (chapters 1, 23, 58, 91) | 6.5.3.2 (10), 6.4.1.2 (7), 6.5.2.2 (4), 6.4.3.7 (3), 6.3.3.2 (2), 6.8.1.2 (2), 6.7.3.6 (1) |
+| `PATHOLOGIA / FEBRIS_INTERNA` | **hydropisis et opilatio splenis** | 10 | 28 | Dropsy and splenic obstruction (chapters 18, 25, 42, 78) | 6.6.1.5 (10), 6.7.2.3 (4), 6.6.2.2 (3), 6.9.2.6 (3), 6.6.2.4 (2), 6.9.3.1 (2), 6.5.2.3 (1), 6.6.2.6 (1) ... (+2) |
+| `PATHOLOGIA / FEBRIS_INTERNA` | **morbus caducus (epilepsia)** | 10 | 26 | Epilepsy (chapters 8, 33, 40, 74, 96) | 6.3.2.1 (8), 6.7.2.4 (4), 6.6.2.5 (3), 6.9.3.4 (3), 6.7.3.2 (2), 6.9.3.2 (2), 6.5.2.4 (1), 6.7.2.5 (1) ... (+2) |
+| `PATHOLOGIA / FEBRIS_INTERNA` | **ictericia (morbus regius)** | 10 | 23 | Jaundice (chapters 28, 55, 65, 84) | 6.3.3.4 (6), 6.8.2.3 (4), 6.6.3.2 (3), 6.1.1.1 (2), 6.7.3.7 (2), 6.9.3.8 (2), 6.5.2.8 (1), 6.7.3.8 (1) ... (+2) |
+| `PATHOLOGIA / FEBRIS_INTERNA` | **tussis et dolor pectoris** | 9 | 21 | Cough and chest complaints (chapters 16, 37, 57, 89) | 6.4.2.4 (6), 6.8.2.8 (4), 6.6.3.7 (3), 6.1.2.6 (2), 6.8.2.7 (2), 6.1.1.2 (1), 6.5.3.5 (1), 6.8.1.5 (1) ... (+1) |
+| `PATHOLOGIA / FEBRIS_INTERNA` | **dolor capitis et vertigines** | 9 | 20 | Headache and vertigo (chapters 5, 22, 44, 93) | 6.6.3.1 (6), 6.1.3.2 (3), 6.6.3.8 (3), 6.2.2.1 (2), 6.8.3.2 (2), 6.1.1.3 (1), 6.5.3.8 (1), 6.8.2.2 (1) ... (+1) |
+| `ASTROLOGIA / SIGNUM_ZODIACI` | **Signum Leo** | 1 | 7 | Direct zodiac folio (Leo:1) | 6.6.2.3 (7) |
 
-## 2. Реестр ячеек сектора `R1 = 6` (ядро `CORE` и первые омофоны)
+## 2. Register of Cells in Sector `R1 = 6` (`CORE` and Initial Homophones)
 
-| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |
+| Node | Top form | Frequency | Status | Subclass | Latin meaning / homophone | Left R1 | Right R1 |
 | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | `6.1.3.8` | `ykeey` | 66 | `CORE` | `ASTROLOGIA / SIGNUM_ZODIACI` | *Signum Sagittarius* | R1:14, R6:2 | R1:31, R2:8 |
 | `6.2.3.3` | `ytal` | 65 | `CORE` | `ASTROLOGIA / SIGNUM_ZODIACI` | *Signum Cancer* | R1:13, R2:8 | R1:32, R5:11 |

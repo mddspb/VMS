@@ -127,16 +127,16 @@ For example, in `f1r.1`, the addresses of `ar`, `ataiin`, `shol`, and `shory` ma
 An exhaustive sweep of `STOPPER_PERIOD` regimes on the `H` transcription is reproduced by [`analysis/verify_codec_mechanics.py`](analysis/verify_codec_mechanics.py). The table below is automatically updated via local execution and GitHub Actions.
 
 <!-- STOPPER_STATS:START -->
-### Summary Metrics Across Nomenclator Sectors (`R1 = 1..8`)
+### Summary of Metrics by Nomenclator Sector (`R1 = 1..8`)
 
-Regimes tested: 21; H-transcription corpus lines: 5,216. `(max)` marks the column maximum.
+Modes tested: 21; lines in transcription corpus H: 5,216. The `(max)` marker indicates the maximum in the corresponding column.
 
 Maximum address entropy $H_1$: **9.1099 bits** at `PERIOD=1`.
-Complete formulas across all regimes: **163**.
-Share of `dain/daiin` in `R1=5` across all regimes: **100.0%**.
-Overlap `f111r ↔ f111v` denotes the count of unique addresses occurring on both folios; this is a set intersection across full folios rather than positionally matched tokens.
+Complete formulas in every mode: **163**.
+The proportion of `dain/daiin` in `R1=5` is stable across modes at **100.0%**.
+The `f111r ↔ f111v` match counts unique addresses appearing on both folios; it is the intersection of the complete folio sets, not the number of positionally aligned tokens.
 
-| `PERIOD` | Active Cells (of 1,728) | Address Entropy $H_1$ (bits) | Shared Unique Addresses (`f111r ∩ f111v`) | Pure Botanical Anchors (`R1=7`) | Zodiacal Anchors (`R1=6`) | Complete Formulas (`7+3+5`) | `dain/daiin` in `R1=5` |
+| `PERIOD` | Active cells (of 1,728) | Entropy $H_1$ (bits) | Shared unique addresses (`f111r ∩ f111v`) | Pure botanical anchors (`R1=7`) | Zodiac anchors (`R1=6`) | Complete formulas (`7+3+5`) | `dain/daiin` in `R1=5` |
 | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | **`1` (baseline)** | 1,405 | 9.1099 (max) | 157 | 25 | 41 (max) | 163 | 100.0% |
 | `2` | 1,409 | 9.1094 | 163 | 22 | 40 | 163 | 100.0% |
@@ -171,11 +171,11 @@ Overlap `f111r ↔ f111v` denotes the count of unique addresses occurring on bot
 ## Automatically Updated Analytical Tables
 
 <!-- CODEC_BENCHMARK:START -->
-### Comparison of Corpus, Round-Trip, and Generation
+### Corpus, Round-Trip, and Generation Comparison
 
-Slice: up to the first 15,000 words of the corpus; generation is deterministic (`seed=42`).
+Sample: the first 15,000 corpus words; generation is reproducible (`seed=42`).
 
-| Metric | Original ZL3b | Round-Trip Codec | Autonomous Generation |
+| Metric | Original ZL3b | Round-trip codec | Autonomous generation |
 | :--- | ---: | ---: | ---: |
 | H1 (bits) | 3.8571 | 3.8797 | 3.8608 |
 | H2 (bits) | 2.2538 | 2.5337 | 2.4723 |
@@ -185,47 +185,47 @@ Slice: up to the first 15,000 words of the corpus; generation is deterministic (
 <!-- CODEC_BENCHMARK:END -->
 
 <!-- BOOK_INVARIANTS:START -->
-### Entropy and Codec Invariants
+### Codec Entropy and Invariants
 
-| Level | Unique Units | Entropy $H_1$ (bits) |
+| Level | Unique units | Entropy $H_1$ (bits) |
 | :--- | ---: | ---: |
 | EVA words | 7,929 | 10.4415 |
 | Addresses (of 1,728) | 1,396 | 9.0679 |
 | Rosette nodes (of 216) | 216 | 7.3131 |
 
-### Audit of Labels and Repeated Sequences
+### Label and Repeated-Sequence Audit
 
-| Indicator | Value |
+| Measure | Value |
 | :--- | ---: |
-| Standalone labels (`@Lz`, `@Ln`, `@Lf`) | 541 |
+| Isolated labels (`@Lz`, `@Ln`, `@Lf`) | 541 |
 | Tokens in labels | 586 |
 | Unique addresses in labels | 239 |
-| Overlaps with top-20 frequent addresses | 32 (5.5%) |
-| Repeated address trigrams (occurring $\ge 3$ times) | 47 |
+| Overlap with top 20 frequent addresses | 32 (5.5%) |
+| Repeated address trigrams (at least 3 occurrences) | 47 |
 <!-- BOOK_INVARIANTS:END -->
 
 <!-- ADDRESS_GRAMMAR:START -->
-### Statistics of Syntactic Address Roles
+### Statistics for Address Syntactic Roles
 
-Addresses are shown in 1-based indexing (`R1.R2.R3.R4`), matching the project nomenclator.
+Addresses use 1-based indexing (`R1.R2.R3.R4`), as in the project nomenclator.
 
-| Role | Nodes in Top-100 | Occurrences | Example Addresses |
+| Role | Nodes in Top 100 | Occurrences | Example addresses |
 | :--- | ---: | ---: | :--- |
 | CONTENT_NOMINAL | 77 | 11,665 | 5.1.1.7, 5.1.1.5, 1.7.3.8 |
 | CORE_FUNCTIONAL | 9 | 2,129 | 1.6.1.4, 1.6.1.6, 5.2.2.2 |
 | INITIATOR_PREP_CONJ | 8 | 1,121 | 1.6.1.1, 3.4.1.3, 3.4.1.4 |
 | TERMINATOR_VERB_END | 6 | 1,369 | 5.3.2.3, 5.4.2.6, 5.2.1.8 |
 
-### Bigram Directionality and the `1.3.*` Zone
+### Bigram Directionality and Zone `1.3.*`
 
-| Indicator | Value |
+| Measure | Value |
 | :--- | ---: |
 | Stable address bigrams (`n ≥ 5`) | 583 |
 | Strictly directional (`≥ 3:1`) | 582 (99.8%) |
 | Unique addresses in zone `1.3.*` | 24 |
 | Total occurrences in zone `1.3.*` | 1,001 |
-| In main body text (`BODY`) | 1,000 |
-| In standalone labels (`SOLO_LABEL`) | 1 |
+| Main text (`BODY`) | 1,000 |
+| Labels (`SOLO_LABEL`) | 1 |
 <!-- ADDRESS_GRAMMAR:END -->
 
 
@@ -365,20 +365,20 @@ python -m analysis.analyze_address_grammar | tee -a docs/last_experiment.txt
 ```
 
 <!-- STATS:START -->
-### Automated Statistical Verification of the Corpus (`analysis/analyze_corpus_statistics.py`)
+### Automated Statistical Validation of the Corpus (`analysis/analyze_corpus_statistics.py`)
 
-* **Processed Corpus Volume:** `5,146` lines, `36,525` tokens, `1,407` active volvelle cells (out of `1,728` possible).
-* **Coverage by Anchored and Verified Nodes (`VERIFIED` + `ANCHORED`):** **`9,410` tokens (`25.8%` of the corpus)**.
-* **Balance Between Semantic Core and Grammatical Frame:**
+* **Processed corpus size:** `5,146` lines, `36,525` tokens, and `1,407` active volvelle cells (of `1,728` possible).
+* **Coverage by verified and anchored nodes (`VERIFIED` + `ANCHORED`):** **`9,410` tokens (`25.8%` of the corpus)**.
+* **Balance between semantic content and grammatical framing:**
   * Content lexemes (`R1 ∈ {2, 3, 4, 6, 7}` — plants, vessels, operations, measures, symptoms/zodiac): **`17,953` tokens (`49.2%`)**.
-  * Grammatical and rubrication frame (`R1 ∈ {1, 5, 8}` — initiators, smoothing connectives, clauses, dosages): **`18,572` tokens (`50.8%`)**.
-* **Thematic Heterogeneity Across Sections ($\chi^2$ test of 8 sectors across 6 manuscript sections):** $\chi^2 = 3,378.8$ at $	ext{df} = 35$ ($p < 10^{-10}$), statistically rejecting the null hypothesis of a homogeneous random text.
+  * Grammatical and rubrication framework (`R1 ∈ {1, 5, 8}` — incipits, smoothing links, clauses, dosages): **`18,572` tokens (`50.8%`)**.
+* **Thematic heterogeneity across sections (a $\chi^2$ test of the distribution of eight sectors across six manuscript sections):** $\chi^2 = 3,378.8$ with $\text{df} = 35$ ($p < 10^{-10}$), statistically rejecting the hypothesis of homogeneous random text.
 
-| Representation Level | Unique Units | Entropy $H_1$ (bits) | Conditional Entropy $H_2$ (bits) | Random Baseline $H_2$ | Zipf Exponent $lpha$ | Index of Coincidence (IoC) |
+| Representation level | Unique units | Entropy $H_1$ (bits) | Conditional entropy $H_2$ (bits) | Random-noise $H_2$ | Zipf exponent $\alpha$ | Index of coincidence (IoC) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **1a. EVA (character level)** | `26` | `3.8596` | `2.0918` | — | — | `0.07726` |
 | **1b. EVA (word-form level)** | `8,081` | `10.4668` | — | — | `0.9116` | `0.00315` |
-| **2. Volvelle Addresses (`R1.R2.R3.R4`)** | `1,407` | `9.1091` | `5.0837` | `5.6024` | `0.7474` | `0.00292` |
-| **3. Reconstructed Latin (post-homophone folding)** | `194` | `5.6247` | `5.0687` | `5.3064` | `1.7921` | `0.03703` |
+| **2. Volvelle addresses (`R1.R2.R3.R4`)** | `1,407` | `9.1091` | `5.0837` | `5.6024` | `0.7474` | `0.00292` |
+| **3. Latin text (after homophone consolidation)** | `194` | `5.6247` | `5.0687` | `5.3064` | `1.7921` | `0.03703` |
 
 <!-- STATS:END -->

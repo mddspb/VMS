@@ -1,11 +1,11 @@
-### Сравнение корпуса, round-trip и генерации
+### Corpus, Round-Trip, and Generation Comparison
 
-Срез: до 15,000 первых слов корпуса; генерация воспроизводима (`seed=42`).
+Sample: the first 15,000 corpus words; generation is reproducible (`seed=42`).
 
-| Метрика | Оригинал ZL3b | Round-trip кодек | Автономная генерация |
+| Metric | Original ZL3b | Round-trip codec | Autonomous generation |
 | :--- | ---: | ---: | ---: |
-| H1 (бит) | 3.8571 | 3.8797 | 3.8608 |
-| H2 (бит) | 2.2538 | 2.5337 | 2.4723 |
-| Средняя длина слова | 4.91 | 6.89 | 7.64 |
+| H1 (bits) | 3.8571 | 3.8797 | 3.8608 |
+| H2 (bits) | 2.2538 | 2.5337 | 2.4723 |
+| Mean word length | 4.91 | 6.89 | 7.64 |
 | TTR | 0.3077 | 0.2187 | 0.2905 |
-| Уникальных слов | 4616 | 3245 | 4357 |
+| Unique words | 4616 | 3245 | 4357 |

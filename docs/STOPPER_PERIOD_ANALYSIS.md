@@ -1,15 +1,15 @@
-### Сводная таблица метрик по секторам номенклатора (`R1 = 1..8`)
+### Summary of Metrics by Nomenclator Sector (`R1 = 1..8`)
 
-Проверено режимов: 21; строк корпуса транскрипции H: 5,216. Пометка `(max)` указывает максимум соответствующего столбца.
+Modes tested: 21; lines in transcription corpus H: 5,216. The `(max)` marker indicates the maximum in the corresponding column.
 
-Максимальная энтропия адресов $H_1$: **9.1099 бит** при `PERIOD=1`.
-Полных формул во всех режимах: **163**.
-Доля `dain/daiin` в `R1=5` во всех режимах: **100.0%**.
-Совпадение `f111r ↔ f111v` — число уникальных адресов, встречающихся на обоих фолио; это пересечение множеств по полным фолио, а не количество совпавших по позиции токенов.
+Maximum address entropy $H_1$: **9.1099 bits** at `PERIOD=1`.
+Complete formulas in every mode: **163**.
+The proportion of `dain/daiin` in `R1=5` is stable across modes at **100.0%**.
+The `f111r ↔ f111v` match counts unique addresses appearing on both folios; it is the intersection of the complete folio sets, not the number of positionally aligned tokens.
 
-| `PERIOD` | Активных ячеек (из 1 728) | Энтропия $H_1$ (бит) | Общих уникальных адресов (`f111r ∩ f111v`) | Чистые ботанические якоря (`R1=7`) | Зодиакальные якоря (`R1=6`) | Полные формулы (`7+3+5`) | `dain/daiin` в `R1=5` |
+| `PERIOD` | Active cells (of 1,728) | Entropy $H_1$ (bits) | Shared unique addresses (`f111r ∩ f111v`) | Pure botanical anchors (`R1=7`) | Zodiac anchors (`R1=6`) | Complete formulas (`7+3+5`) | `dain/daiin` in `R1=5` |
 | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| **`1` (базовый)** | 1,405 | 9.1099 (max) | 157 | 25 | 41 (max) | 163 | 100.0% |
+| **`1` (baseline)** | 1,405 | 9.1099 (max) | 157 | 25 | 41 (max) | 163 | 100.0% |
 | `2` | 1,409 | 9.1094 | 163 | 22 | 40 | 163 | 100.0% |
 | `3` | 1,406 | 9.1088 | 163 | 26 | 35 | 163 | 100.0% |
 | `4` | 1,404 | 9.1069 | 147 | 29 (max) | 38 | 163 | 100.0% |

@@ -1,33 +1,33 @@
-# Сектор R1 = 2: семантическая свёртка (сосуды, аппаратура и субстраты)
+# R1 = 2 Sector: Semantic Consolidation (Vessels, Equipment, and Substrates)
 
-Активных ячеек в секторе `R1 = 2`: **213** (свёрнуты в **18** базовых дистрибутивно-семантических типов посуды и носителей).
+Active cells in sector `R1 = 2`: **213** (consolidated into **18** basic distributional-semantic types of vessels and vehicles).
 
-## 1. Сводная таблица базовых смыслов сектора `R1 = 2`
+## 1. Summary of Base Senses in Sector `R1 = 2`
 
-| Подкласс | Базовый сосуд / носитель | Узлов-омофонов | Токенов | Семантическая роль | Узлы вольвеллы (частота) |
+| Subclass | Base vessel / vehicle | Homophonic nodes | Tokens | Semantic role | Volvelle nodes (frequency) |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| `VAS / INSTRUMENTUM` | **vas vitreum bene obturatum** | 17 | 1084 | Стеклянный герметично закрытый сосуд | 2.1.1.5 (302), 2.3.3.8 (118), 2.5.1.6 (97), 2.3.1.1 (86), 2.2.1.4 (76), 2.6.1.2 (69), 2.3.3.4 (64), 2.2.1.7 (60) ... (+9) |
-| `VAS / INSTRUMENTUM` | **alembicus / cucurbita** | 17 | 1046 | Перегонный куб / аламбик для дистилляции | 2.7.3.7 (284), 2.6.1.5 (112), 2.4.1.3 (92), 2.5.1.4 (86), 2.4.1.1 (74), 2.6.2.2 (69), 2.2.2.2 (63), 2.8.2.2 (60) ... (+9) |
-| `VAS / INSTRUMENTUM` | **olla rudis / terrea** | 16 | 1014 | Неглазурованный глиняный горшок для варки | 2.9.1.2 (276), 2.5.1.2 (107), 2.7.2.1 (92), 2.4.1.2 (83), 2.2.3.5 (72), 2.7.2.2 (69), 2.7.1.8 (63), 2.6.2.5 (52) ... (+8) |
-| `VAS / INSTRUMENTUM` | **mortarium et pistillum** | 16 | 994 | Ступка и пестик для измельчения | 2.6.3.4 (275), 2.2.3.7 (103), 2.3.3.7 (91), 2.6.1.8 (81), 2.4.2.2 (70), 2.6.1.7 (68), 2.3.2.4 (62), 2.7.1.5 (52) ... (+8) |
-| `VAS / INSTRUMENTUM` | **pannus lineus subtilissimus** | 16 | 861 | Тонкая льняная ткань для процеживания | 2.5.1.3 (156), 2.6.2.1 (102), 2.4.1.4 (90), 2.4.3.8 (79), 2.2.3.4 (69), 2.7.1.6 (67), 2.5.1.7 (62), 2.2.2.4 (51) ... (+8) |
-| `VAS / INSTRUMENTUM` | **patella / sartago ferrea** | 16 | 812 | Железная сковорода или чаша для выпаривания | 2.6.1.6 (125), 2.4.3.7 (100), 2.5.1.5 (90), 2.6.1.4 (78), 2.5.3.2 (69), 2.7.1.7 (67), 2.6.1.3 (61), 2.3.1.4 (49) ... (+8) |
-| `VEHICULUM / LIQUIDUM` | **vinum vermegium / album** | 16 | 415 | Красное или белое вино — экстрагент и носитель | 2.2.3.8 (134), 2.4.2.4 (74), 2.5.2.6 (54), 2.2.1.5 (35), 2.6.2.6 (26), 2.1.1.6 (18), 2.8.2.3 (14), 2.4.1.6 (12) ... (+8) |
-| `VEHICULUM / LIQUIDUM` | **aqua pluvialis / fontana / rosacea** | 16 | 356 | Дождевая, родниковая или розовая вода | 2.5.2.5 (89), 2.4.2.6 (71), 2.3.2.1 (49), 2.6.3.6 (35), 2.2.3.3 (23), 2.1.3.8 (17), 2.8.2.4 (14), 2.8.3.6 (12) ... (+8) |
-| `VEHICULUM / LIQUIDUM` | **acetum forte** | 16 | 329 | Крепкий уксус для растираний и примочек | 2.4.1.7 (83), 2.5.3.1 (61), 2.6.3.1 (44), 2.8.1.2 (31), 2.7.1.2 (23), 2.7.2.5 (17), 2.6.2.3 (13), 2.3.2.6 (11) ... (+8) |
-| `VEHICULUM / LIQUIDUM` | **oleum commune / olivarum** | 16 | 308 | Оливковое масло для мазей и бальзамов | 2.2.2.1 (78), 2.3.1.7 (58), 2.3.2.2 (40), 2.2.3.1 (27), 2.3.3.3 (22), 2.7.1.4 (16), 2.8.3.2 (13), 2.5.3.4 (11) ... (+8) |
-| `VEHICULUM / LIQUIDUM` | **mel despumatum** | 16 | 301 | Очищенный мёд (электуарии и пластыри) | 2.4.2.7 (77), 2.3.1.8 (57), 2.4.2.8 (39), 2.3.1.3 (27), 2.4.1.5 (22), 2.5.2.4 (15), 2.9.2.7 (13), 2.7.2.4 (11) ... (+8) |
-| `VEHICULUM / LIQUIDUM` | **lac caprinum / mulieris** | 15 | 292 | Козье или женское молоко (глазные и мягкие составы) | 2.2.1.8 (76), 2.1.1.8 (56), 2.4.3.6 (38), 2.2.2.3 (26), 2.5.3.7 (20), 2.7.1.3 (15), 2.1.1.4 (12), 2.8.2.1 (11) ... (+7) |
-| `VEHICULUM / LIQUIDUM` | **urina pueri / lixivium** | 15 | 288 | Щёлок или моча для алхимических промывок | 2.4.2.3 (76), 2.3.2.3 (55), 2.5.2.3 (36), 2.4.3.4 (26), 2.9.1.4 (20), 2.6.3.3 (14), 2.1.3.2 (12), 2.8.2.5 (11) ... (+7) |
-| `VEHICULUM / PINGUEDO_CERA` | **cera alba / virginea** | 1 | 74 | Белый воск — основа мазей | 2.4.2.5 (74) |
-| `VEHICULUM / PINGUEDO_CERA` | **trementina et resina pini** | 1 | 24 | Терпентин и сосновая смола (мази на раны) | 2.5.1.8 (24) |
-| `VEHICULUM / PINGUEDO_CERA` | **axungia porcina / sevum** | 1 | 21 | Свиное сало или жир для мазей | 2.6.2.4 (21) |
-| `VEHICULUM / PINGUEDO_CERA` | **butyrum recens** | 1 | 11 | Свежее коровье масло | 2.5.3.3 (11) |
-| `VEHICULUM / PINGUEDO_CERA` | **farina hordei / tritici** | 1 | 7 | Ячменная или пшеничная мука для припарок (emplastra) | 2.7.3.6 (7) |
+| `VAS / INSTRUMENTUM` | **vas vitreum bene obturatum** | 17 | 1084 | A tightly sealed glass vessel | 2.1.1.5 (302), 2.3.3.8 (118), 2.5.1.6 (97), 2.3.1.1 (86), 2.2.1.4 (76), 2.6.1.2 (69), 2.3.3.4 (64), 2.2.1.7 (60) ... (+9) |
+| `VAS / INSTRUMENTUM` | **alembicus / cucurbita** | 17 | 1046 | A still or alembic for distillation | 2.7.3.7 (284), 2.6.1.5 (112), 2.4.1.3 (92), 2.5.1.4 (86), 2.4.1.1 (74), 2.6.2.2 (69), 2.2.2.2 (63), 2.8.2.2 (60) ... (+9) |
+| `VAS / INSTRUMENTUM` | **olla rudis / terrea** | 16 | 1014 | An unglazed earthenware pot for boiling | 2.9.1.2 (276), 2.5.1.2 (107), 2.7.2.1 (92), 2.4.1.2 (83), 2.2.3.5 (72), 2.7.2.2 (69), 2.7.1.8 (63), 2.6.2.5 (52) ... (+8) |
+| `VAS / INSTRUMENTUM` | **mortarium et pistillum** | 16 | 994 | Mortar and pestle for grinding | 2.6.3.4 (275), 2.2.3.7 (103), 2.3.3.7 (91), 2.6.1.8 (81), 2.4.2.2 (70), 2.6.1.7 (68), 2.3.2.4 (62), 2.7.1.5 (52) ... (+8) |
+| `VAS / INSTRUMENTUM` | **pannus lineus subtilissimus** | 16 | 861 | Fine linen cloth for straining | 2.5.1.3 (156), 2.6.2.1 (102), 2.4.1.4 (90), 2.4.3.8 (79), 2.2.3.4 (69), 2.7.1.6 (67), 2.5.1.7 (62), 2.2.2.4 (51) ... (+8) |
+| `VAS / INSTRUMENTUM` | **patella / sartago ferrea** | 16 | 812 | An iron pan or bowl for evaporation | 2.6.1.6 (125), 2.4.3.7 (100), 2.5.1.5 (90), 2.6.1.4 (78), 2.5.3.2 (69), 2.7.1.7 (67), 2.6.1.3 (61), 2.3.1.4 (49) ... (+8) |
+| `VEHICULUM / LIQUIDUM` | **vinum vermegium / album** | 16 | 415 | Red or white wine as an extracting solvent and vehicle | 2.2.3.8 (134), 2.4.2.4 (74), 2.5.2.6 (54), 2.2.1.5 (35), 2.6.2.6 (26), 2.1.1.6 (18), 2.8.2.3 (14), 2.4.1.6 (12) ... (+8) |
+| `VEHICULUM / LIQUIDUM` | **aqua pluvialis / fontana / rosacea** | 16 | 356 | Rainwater, spring water, or rosewater | 2.5.2.5 (89), 2.4.2.6 (71), 2.3.2.1 (49), 2.6.3.6 (35), 2.2.3.3 (23), 2.1.3.8 (17), 2.8.2.4 (14), 2.8.3.6 (12) ... (+8) |
+| `VEHICULUM / LIQUIDUM` | **acetum forte** | 16 | 329 | Strong vinegar for grinding and compresses | 2.4.1.7 (83), 2.5.3.1 (61), 2.6.3.1 (44), 2.8.1.2 (31), 2.7.1.2 (23), 2.7.2.5 (17), 2.6.2.3 (13), 2.3.2.6 (11) ... (+8) |
+| `VEHICULUM / LIQUIDUM` | **oleum commune / olivarum** | 16 | 308 | Common or olive oil for ointments and balms | 2.2.2.1 (78), 2.3.1.7 (58), 2.3.2.2 (40), 2.2.3.1 (27), 2.3.3.3 (22), 2.7.1.4 (16), 2.8.3.2 (13), 2.5.3.4 (11) ... (+8) |
+| `VEHICULUM / LIQUIDUM` | **mel despumatum** | 16 | 301 | Clarified honey for electuaries and plasters | 2.4.2.7 (77), 2.3.1.8 (57), 2.4.2.8 (39), 2.3.1.3 (27), 2.4.1.5 (22), 2.5.2.4 (15), 2.9.2.7 (13), 2.7.2.4 (11) ... (+8) |
+| `VEHICULUM / LIQUIDUM` | **lac caprinum / mulieris** | 15 | 292 | Goat's or human milk for ophthalmic and other mild preparations | 2.2.1.8 (76), 2.1.1.8 (56), 2.4.3.6 (38), 2.2.2.3 (26), 2.5.3.7 (20), 2.7.1.3 (15), 2.1.1.4 (12), 2.8.2.1 (11) ... (+7) |
+| `VEHICULUM / LIQUIDUM` | **urina pueri / lixivium** | 15 | 288 | Lye or urine for alchemical washing | 2.4.2.3 (76), 2.3.2.3 (55), 2.5.2.3 (36), 2.4.3.4 (26), 2.9.1.4 (20), 2.6.3.3 (14), 2.1.3.2 (12), 2.8.2.5 (11) ... (+7) |
+| `VEHICULUM / PINGUEDO_CERA` | **cera alba / virginea** | 1 | 74 | White wax as an ointment base | 2.4.2.5 (74) |
+| `VEHICULUM / PINGUEDO_CERA` | **trementina et resina pini** | 1 | 24 | Turpentine and pine resin for wound ointments | 2.5.1.8 (24) |
+| `VEHICULUM / PINGUEDO_CERA` | **axungia porcina / sevum** | 1 | 21 | Pork lard or animal fat for ointments | 2.6.2.4 (21) |
+| `VEHICULUM / PINGUEDO_CERA` | **butyrum recens** | 1 | 11 | Fresh butter | 2.5.3.3 (11) |
+| `VEHICULUM / PINGUEDO_CERA` | **farina hordei / tritici** | 1 | 7 | Barley or wheat flour for poultices (emplastra) | 2.7.3.6 (7) |
 
-## 2. Реестр ячеек сектора `R1 = 2`
+## 2. Register of Cells in Sector `R1 = 2`
 
-| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |
+| Node | Top form | Frequency | Status | Subclass | Latin meaning / homophone | Left R1 | Right R1 |
 | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | `2.1.1.5` | `ol` | 302 | `CORE` | `VAS / INSTRUMENTUM` | *vas vitreum bene obturatum* | R1:124, R2:53 | R1:178, R2:54 |
 | `2.7.3.7` | `ol` | 284 | `CORE` | `VAS / INSTRUMENTUM` | *alembicus / cucurbita* | R1:88, R2:73 | R1:166, R2:47 |

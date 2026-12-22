@@ -1,9 +1,9 @@
-# Хрестоматия реконструированного латинского текста Рукописи Войнича (MS 408)
+# Anthology of Reconstructed Latin Text from the Voynich Manuscript (MS 408)
 
-Подборка ключевых листов из всех основных разделов компендиума с параллельным латинским текстом (`LAT`) и исходной транскрипцией EVA (`H`).
+A selection of key folios from the compendium's major sections, with reconstructed Latin (`LAT`) alongside the original EVA transcription (`H`).
 
 ---
-## I. Пролог компендиума (f1r)
+## I. Compendium Prologue (f1r)
 
 * **`<f1r.1,@P0>` [PARA]**: **Et puncto lune vel cum donec et**  
   *EVA:* `fachys ykal ar ataiin shol shory cthres kor sholdy`
@@ -57,7 +57,7 @@
   *EVA:* `ycheey okeey oky daiin okchey kokaiin chol dchy dal`
 
 ---
-## II. Травник: solatrum mortale — Белладонна (f1v)
+## II. Herbal: solatrum mortale — Belladonna (f1v)
 
 * **`<f1v.1,@P0>` [PARA]**: **Vel et alembicum per vel et**  
   *EVA:* `kchsy chydaiin olo tchey char cfhar am`
@@ -81,7 +81,7 @@
   *EVA:* `taor chotchey dal chodys chody pol chodar`
 
 ---
-## II. Травник: crocus / calendula — Шафран и Ноготки (f39v)
+## II. Herbal: crocus / calendula — Saffron and Pot Marigold (f39v)
 
 * **`<f39v.1,@P0>` [PARA]**: **Recipe cum vel per alembicum donec per trementinam vel in olla rudi cum valet mirabiliter et et sanabitur**  
   *EVA:* `pdair chdy fdykain or air sheykaiiin ofchy kar or aiin dolky sh dy`
@@ -113,7 +113,7 @@
   *EVA:* `tar aiin okaiin cholody`
 
 ---
-## II. Травник: iusquiamus — Белена чёрная (f48r)
+## II. Herbal: iusquiamus — Black Henbane (f48r)
 
 * **`<f48r.1,@P0>` [PARA]**: **Donec puncto lune pannum lineum et sanabitur donec sub signo Tauri ollam rudem vinum vermegium**  
   *EVA:* `pshdaiin ypchdy opchey dal sheodaiin sheokeol ykeeody olaiin opaldy`
@@ -135,7 +135,7 @@
   *EVA:* `yteched ar olkey okeoam`
 
 ---
-## III. Зодиак и Мелотезия: Pisces / Aries — Рыбы и Овен (f70v2)
+## III. Zodiac and Melothesia: Pisces / Aries (f70v2)
 
 * **`<f70v2.1,@Cc>`**: **vas vitreum et liberabitur a morbo patellam ferream sub signo Pisces cum acetum forte vinum vermegium et pannum lineum valet mirabiliter carduus aquam rosaceam et per oleum olivarum per sub signo Pisces consolida maior et donec per et ollam rudem vel butyrum recens cum et lixivium per et cessabit dolor oleum olivarum per alembicum aquam rosaceam centaurea De virtute: cum patellam ferream mel despumatum**  
   *EVA:* `okcheo dar otey ykeey tchy otsheo oteotey shey shecth opcheoldair dateey sal ody choteey choeteedy oteoteot sho yteos alain sheodaly aiin cholkal chokear oteody cholaiin oteeoal al sheeos okey chol dy otees cho olar otoaiin oteeody sos todaiin chokain otalal oteeam`
@@ -189,7 +189,7 @@
   *EVA:* `otalam`
 
 ---
-## IV. Бальнеология: De Balneis — Лечебные ванны (f78r)
+## IV. Balneology: De Balneis — Therapeutic Baths (f78r)
 
 * **`<f78r.1,@Lt>`**: **pannum lineum**  
   *EVA:* `okchdldlo`
@@ -243,7 +243,7 @@
   *EVA:* `sokeedy keol lorain olkeey raiin`
 
 ---
-## V. Карта 9 розеток: Круговые реестры вольвеллы (f86v4)
+## V. Nine-Rosette Map: Circular Volvelle Registers (f86v4)
 
 * **`<f86v4.1,@Cc>`**: **acetum forte in vase vitreo per donec et patellam ferream exprime succum et solatrum mortale aquam rosaceam et et liberabitur a morbo unge locum dolentem cum in mortario cum mel despumatum cum et vas vitreum per lac caprinum pulverem et vel conyza aquam rosaceam et cum et per superpone emplastrum mortarium per superpone emplastrum et liberabitur a morbo ollam rudem consolida maior et liberabitur a morbo**  
   *EVA:* `opos os sheody pch ar odsheo qody cheepchdy lpchedy olkar shdar dchdor qopcher ches os eeedar odaiin pcheodar chdair orarorchy shar opchsey otedy chy chedy sarshed odar sheey scheor al cheefar shetchy qoteol otor shar qoteshy do ofor arar dl`
@@ -265,7 +265,7 @@
   *EVA:* `dar oleey ol yy`
 
 ---
-## V. Карта 9 розеток: Сводный антидотарий (f86v6)
+## V. Nine-Rosette Map: Consolidated Antidote Collection (f86v6)
 
 * **`<f86v6.1,@P0>` [PARA]**: **Contra ollam rudem vel donec aquam rosaceam donec vas vitreum mel despumatum distempera misce simul**  
   *EVA:* `pcheypchdar opory ches aiin ofy chedy otedalol orairody qotchdaiin qopy`
@@ -319,7 +319,7 @@
   *EVA:* `yteedy qokar olkar qodar ykaiin or okeeeey ofchedy qokaiin araram`
 
 ---
-## VI. Звёздные рецепты: Начало тетради прописей (f103r)
+## VI. Astral Recipes: Beginning of the Recipe Quire (f103r)
 
 * **`<f103r.1,@P0>` [PARA]**: **Primum cum puncto lune pannum lineum viperina instilla dessicca in umbra donec tussis et dolor pectoris et sanabitur ollam rudem et sanabitur**  
   *EVA:* `pchedal shdy ytechypchy otey lshey qoteey qotal shedy yshdal dain okal daldy`
@@ -373,7 +373,7 @@
   *EVA:* `dar shey qokain chckhey chey kain chedal okeeey qoodain okain oteey ol`
 
 ---
-## VI. Звёздные рецепты: Параллельная редакция рецептов (f111v)
+## VI. Astral Recipes: Parallel Recipe Version (f111v)
 
 * **`<f111v.1,@P0>` [PARA]**: **Vel instilla donec aquam rosaceam herbam donec patellam ferream per herbam**  
   *EVA:* `koshey qokal chckheal opcheodair alkain sheokain cheok okeal shedy ralchy`

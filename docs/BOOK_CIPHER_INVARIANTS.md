@@ -1,17 +1,17 @@
-### Энтропия и инварианты кодека
+### Codec Entropy and Invariants
 
-| Уровень | Уникальных единиц | Энтропия $H_1$ (бит) |
+| Level | Unique units | Entropy $H_1$ (bits) |
 | :--- | ---: | ---: |
-| Слова EVA | 7,929 | 10.4415 |
-| Адреса (из 1 728) | 1,396 | 9.0679 |
-| Узлы розеток (из 216) | 216 | 7.3131 |
+| EVA words | 7,929 | 10.4415 |
+| Addresses (of 1,728) | 1,396 | 9.0679 |
+| Rosette nodes (of 216) | 216 | 7.3131 |
 
-### Аудит подписей и повторяющихся последовательностей
+### Label and Repeated-Sequence Audit
 
-| Показатель | Значение |
+| Measure | Value |
 | :--- | ---: |
-| Одиночных подписей (`@Lz`, `@Ln`, `@Lf`) | 541 |
-| Токенов в подписях | 586 |
-| Уникальных адресов в подписях | 239 |
-| Пересечений с топ-20 частых адресов | 32 (5.5%) |
-| Повторяющихся триграмм адресов (не менее 3 раз) | 47 |
+| Isolated labels (`@Lz`, `@Ln`, `@Lf`) | 541 |
+| Tokens in labels | 586 |
+| Unique addresses in labels | 239 |
+| Overlap with top 20 frequent addresses | 32 (5.5%) |
+| Repeated address trigrams (at least 3 occurrences) | 47 |

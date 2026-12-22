@@ -1,34 +1,34 @@
-# Сектор R1 = 4: семантическая свертка (19 мер/режимов на 81 омофон)
+# R1 = 4 Sector: Semantic Consolidation (19 Measures/Regimens across 81 Homophones)
 
-При шаге храповика `PERIOD = 1` одна и та же аптекарская мера при повороте стопора на 90° раскладывается на несколько ячеек-омофонов. Поэтому 81 активный узел сектора `R1 = 4` (173 токена) сворачивается в **19 базовых дистрибутивно-семантических типов**.
+With the ratchet step set to `PERIOD = 1`, the same pharmaceutical measure maps to several homophonic cells as the stopper turns by 90°. Accordingly, the 81 active nodes in sector `R1 = 4` (173 tokens) are consolidated into **19 basic distributional-semantic types**.
 
-## 1. Сводная таблица смыслов
+## 1. Summary of Senses
 
-| Подкласс | Базовая латинская мера / режим | Узлов-омофонов | Токенов в Войниче | Семантическое описание | Узлы вольвеллы (частота) |
+| Subclass | Base Latin measure / regimen | Homophonic nodes | Voynich tokens | Semantic description | Volvelle nodes (frequency) |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| `MENSURA / PONDUS_PARS` | **onzias decem** | 7 | 26 | 3 главы (гл. 7, 13, 23) | 4.9.2.5 (19), 4.6.3.1 (2), 4.1.2.5 (1), 4.5.1.7 (1), 4.7.2.1 (1), 4.8.3.6 (1), 4.9.3.1 (1) |
-| `MENSURA / PONDUS_PARS` | **onzias tres** | 6 | 24 | 2 главы (гл. 8, 36) | 4.2.3.3 (18), 4.6.3.4 (2), 4.1.3.4 (1), 4.5.3.2 (1), 4.7.2.2 (1), 4.8.3.7 (1) |
-| `TEMPUS / REGIMEN` | **per spatium XV dierum** | 4 | 17 | Основная формула длительного курса | 4.8.2.2 (13), 4.7.1.8 (2), 4.3.3.4 (1), 4.7.1.7 (1) |
-| `TEMPUS / REGIMEN` | **per spatium XXX dierum** | 4 | 15 | 8 глав (гл. 1, 2, 7, 17, 54, 64, 70, 71) | 4.1.2.8 (11), 4.7.2.7 (2), 4.5.1.6 (1), 4.7.3.2 (1) |
-| `MENSURA / PONDUS_PARS` | **mediam unziam** | 6 | 10 | 10 глав (гл. 80–96, самая частая доза) | 4.3.1.3 (4), 4.6.3.5 (2), 4.2.2.2 (1), 4.6.1.1 (1), 4.7.2.6 (1), 4.8.3.8 (1) |
-| `MENSURA / PONDUS_PARS` | **onzam unam** | 6 | 9 | 2 главы (гл. 71, 92) | 4.2.1.8 (3), 4.8.1.3 (2), 4.2.2.3 (1), 4.6.1.3 (1), 4.7.2.8 (1), 4.9.1.3 (1) |
-| `MENSURA / PONDUS_PARS` | **mediam libram** | 6 | 9 | 2 главы (гл. 8, 71) | 4.3.2.8 (3), 4.8.1.8 (2), 4.3.2.5 (1), 4.6.1.8 (1), 4.7.3.1 (1), 4.9.2.1 (1) |
-| `MENSURA / PONDUS_PARS` | **unum quartum** | 6 | 9 | 2 главы (гл. 83, 90) | 4.8.3.2 (3), 4.8.2.8 (2), 4.3.2.6 (1), 4.6.2.2 (1), 4.7.3.4 (1), 4.9.2.2 (1) |
-| `MENSURA / PONDUS_PARS` | **totidem / cuiuslibet rei** | 6 | 8 | 2 главы (гл. 36, 68) | 4.9.1.2 (3), 4.1.1.2 (1), 4.4.2.3 (1), 4.6.3.6 (1), 4.7.3.7 (1), 4.9.2.6 (1) |
-| `TEMPUS / REGIMEN` | **per spatium X dierum** | 4 | 7 | 10 глав (гл. 7, 25, 36, 39, 46, 60, 62, 78, 79, 90) | 4.5.1.3 (3), 4.8.1.7 (2), 4.5.2.5 (1), 4.8.2.5 (1) |
-| `TEMPUS / REGIMEN` | **per spatium III dierum** | 4 | 7 | 4 главы (гл. 7, 8, 16, 53) | 4.5.3.1 (3), 4.8.2.6 (2), 4.5.2.8 (1), 4.8.3.4 (1) |
-| `MENSURA / PONDUS_PARS` | **per tres vices / quater aut quinquies** | 6 | 7 | 3 главы (гл. 40, 88, 90) | 4.4.2.5 (2), 4.1.1.5 (1), 4.5.1.2 (1), 4.7.1.4 (1), 4.8.2.7 (1), 4.9.2.8 (1) |
-| `TEMPUS / REGIMEN` | **per spatium V dierum** | 4 | 6 | 4 главы (гл. 22, 37, 41, 45) | 4.6.1.5 (3), 4.1.2.1 (1), 4.5.3.5 (1), 4.9.2.3 (1) |
-| `MENSURA / VOLUMEN` | **duos cyatos** | 2 | 4 | 1 глава (гл. 13) | 4.7.2.4 (3), 4.5.2.6 (1) |
-| `MENSURA / VOLUMEN` | **unam branchatam** | 2 | 4 | 1 глава (гл. 21) | 4.9.3.5 (3), 4.8.3.1 (1) |
-| `TEMPUS / REGIMEN` | **in mane et in sero / ieiuno stomacho** | 3 | 4 | 6+ глав (гл. 30, 44, 57, 58, 62 и др.) | 4.3.2.3 (2), 4.1.2.2 (1), 4.6.2.5 (1) |
-| `TEMPUS / REGIMEN` | **per spatium trium / unius horarum** | 3 | 4 | 3 главы (гл. 15, 40, 69) | 4.6.3.7 (2), 4.2.2.4 (1), 4.7.1.6 (1) |
-| `MENSURA / VOLUMEN` | **uno bochali** | 1 | 2 | 1 глава (гл. 92) | 4.3.2.7 (2) |
-| `MENSURA / VOLUMEN` | **unum modicum** | 1 | 1 | 5 глав (гл. 52, 79, 81, 86, 90) | 4.1.3.8 (1) |
+| `MENSURA / PONDUS_PARS` | **onzias decem** | 7 | 26 | 3 chapters (7, 13, 23) | 4.9.2.5 (19), 4.6.3.1 (2), 4.1.2.5 (1), 4.5.1.7 (1), 4.7.2.1 (1), 4.8.3.6 (1), 4.9.3.1 (1) |
+| `MENSURA / PONDUS_PARS` | **onzias tres** | 6 | 24 | 2 chapters (8, 36) | 4.2.3.3 (18), 4.6.3.4 (2), 4.1.3.4 (1), 4.5.3.2 (1), 4.7.2.2 (1), 4.8.3.7 (1) |
+| `TEMPUS / REGIMEN` | **per spatium XV dierum** | 4 | 17 | The principal formula for an extended course | 4.8.2.2 (13), 4.7.1.8 (2), 4.3.3.4 (1), 4.7.1.7 (1) |
+| `TEMPUS / REGIMEN` | **per spatium XXX dierum** | 4 | 15 | 8 chapters (1, 2, 7, 17, 54, 64, 70, 71) | 4.1.2.8 (11), 4.7.2.7 (2), 4.5.1.6 (1), 4.7.3.2 (1) |
+| `MENSURA / PONDUS_PARS` | **mediam unziam** | 6 | 10 | 10 chapters (80–96; the most frequent dose) | 4.3.1.3 (4), 4.6.3.5 (2), 4.2.2.2 (1), 4.6.1.1 (1), 4.7.2.6 (1), 4.8.3.8 (1) |
+| `MENSURA / PONDUS_PARS` | **onzam unam** | 6 | 9 | 2 chapters (71, 92) | 4.2.1.8 (3), 4.8.1.3 (2), 4.2.2.3 (1), 4.6.1.3 (1), 4.7.2.8 (1), 4.9.1.3 (1) |
+| `MENSURA / PONDUS_PARS` | **mediam libram** | 6 | 9 | 2 chapters (8, 71) | 4.3.2.8 (3), 4.8.1.8 (2), 4.3.2.5 (1), 4.6.1.8 (1), 4.7.3.1 (1), 4.9.2.1 (1) |
+| `MENSURA / PONDUS_PARS` | **unum quartum** | 6 | 9 | 2 chapters (83, 90) | 4.8.3.2 (3), 4.8.2.8 (2), 4.3.2.6 (1), 4.6.2.2 (1), 4.7.3.4 (1), 4.9.2.2 (1) |
+| `MENSURA / PONDUS_PARS` | **totidem / cuiuslibet rei** | 6 | 8 | 2 chapters (36, 68) | 4.9.1.2 (3), 4.1.1.2 (1), 4.4.2.3 (1), 4.6.3.6 (1), 4.7.3.7 (1), 4.9.2.6 (1) |
+| `TEMPUS / REGIMEN` | **per spatium X dierum** | 4 | 7 | 10 chapters (7, 25, 36, 39, 46, 60, 62, 78, 79, 90) | 4.5.1.3 (3), 4.8.1.7 (2), 4.5.2.5 (1), 4.8.2.5 (1) |
+| `TEMPUS / REGIMEN` | **per spatium III dierum** | 4 | 7 | 4 chapters (7, 8, 16, 53) | 4.5.3.1 (3), 4.8.2.6 (2), 4.5.2.8 (1), 4.8.3.4 (1) |
+| `MENSURA / PONDUS_PARS` | **per tres vices / quater aut quinquies** | 6 | 7 | 3 chapters (40, 88, 90) | 4.4.2.5 (2), 4.1.1.5 (1), 4.5.1.2 (1), 4.7.1.4 (1), 4.8.2.7 (1), 4.9.2.8 (1) |
+| `TEMPUS / REGIMEN` | **per spatium V dierum** | 4 | 6 | 4 chapters (22, 37, 41, 45) | 4.6.1.5 (3), 4.1.2.1 (1), 4.5.3.5 (1), 4.9.2.3 (1) |
+| `MENSURA / VOLUMEN` | **duos cyatos** | 2 | 4 | 1 chapter (13) | 4.7.2.4 (3), 4.5.2.6 (1) |
+| `MENSURA / VOLUMEN` | **unam branchatam** | 2 | 4 | 1 chapter (21) | 4.9.3.5 (3), 4.8.3.1 (1) |
+| `TEMPUS / REGIMEN` | **in mane et in sero / ieiuno stomacho** | 3 | 4 | 6 or more chapters (30, 44, 57, 58, 62, and others) | 4.3.2.3 (2), 4.1.2.2 (1), 4.6.2.5 (1) |
+| `TEMPUS / REGIMEN` | **per spatium trium / unius horarum** | 3 | 4 | 3 chapters (15, 40, 69) | 4.6.3.7 (2), 4.2.2.4 (1), 4.7.1.6 (1) |
+| `MENSURA / VOLUMEN` | **uno bochali** | 1 | 2 | 1 chapter (92) | 4.3.2.7 (2) |
+| `MENSURA / VOLUMEN` | **unum modicum** | 1 | 1 | 5 chapters (52, 79, 81, 86, 90) | 4.1.3.8 (1) |
 
-## 2. Полный реестр 81 ячейки сектора R1 = 4
+## 2. Complete Register of 81 Cells in Sector R1 = 4
 
-| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |
+| Node | Top form | Frequency | Status | Subclass | Latin meaning / homophone | Left R1 | Right R1 |
 | :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |
 | `4.9.2.5` | `qo` | 19 | `CORE` | `MENSURA / PONDUS_PARS` | *onzias decem* | R1:6, R2:4 | R1:6, R2:5 |
 | `4.2.3.3` | `qo` | 18 | `CORE` | `MENSURA / PONDUS_PARS` | *onzias tres* | R1:8, R2:3 | R1:11, R3:4 |
