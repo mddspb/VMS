@@ -16,7 +16,7 @@ def main():
     lex_path = out_dir / "voynich_nomenclator_lexicon.json"
     lexicon = json.loads(lex_path.read_text(encoding="utf-8"))
 
-    # Часть 3: Обогащение сектора R1 = 7 и кластеризация глаголов R1 = 3
+    # Part 3: Enrich sector R1 = 7 and cluster verbs in R1 = 3
     enriched_count = 0
     for addr, entry in lexicon.items():
         if entry.get("r1") != 7:
@@ -48,11 +48,11 @@ def main():
                     item["medieval_latin"] for item in botanical_entries
                 )
                 entry["description"] += (
-                    f" | Ботаника XV века: {medieval_names}"
-                    f" | Линнеевские соответствия сохранены: {'; '.join(uniq[:2])}"
+                    f" | Fifteenth-century botany: {medieval_names}"
+                    f" | Linnaean equivalents retained: {'; '.join(uniq[:2])}"
                 )
             else:
-                entry["description"] += f" | Ботаника: {'; '.join(uniq[:2])}"
+                entry["description"] += f" | Botany: {'; '.join(uniq[:2])}"
             enriched_count += 1
 
     lex_path.write_text(json.dumps(lexicon, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -82,8 +82,8 @@ def main():
                     elif nb.startswith("2."):
                         verb_forms_r2[addr][nb] += 1
 
-    print(f"Ботанический индекс сохранён. Обогащено узлов R1=7: {enriched_count}")
-    print("\n=== ТОП-25 ГЛАГОЛОВ ОБРАБОТКИ (R1=3) И ИХ ОКРУЖЕНИЕ (R1=7, R1=2) ===")
+    print(f"Botanical index saved. Enriched R1=7 nodes: {enriched_count}")
+    print("\n=== TOP 25 PROCESSING VERBS (R1=3) AND THEIR CONTEXT (R1=7, R1=2) ===")
     for addr, cnt in verb_cnt.most_common(25):
         top_w = verb_forms[addr].most_common(1)[0][0]
         h_list = []
@@ -92,7 +92,7 @@ def main():
             b_tag = f" ({bot[0].split(': ')[1].split(' (')[0]})" if bot else ""
             h_list.append(f"{h_addr}{b_tag}x{h_c}")
         v_list = [f"{v_addr}x{v_c}" for v_addr, v_c in verb_forms_r2[addr].most_common(2)]
-        print(f"  {addr:7s} ({top_w:8s}) | {cnt:3d}x | Травы: {', '.join(h_list) or '-':35s} | Сосуды/формы: {', '.join(v_list) or '-'}")
+        print(f"  {addr:7s} ({top_w:8s}) | {cnt:3d}x | Herbs: {', '.join(h_list) or '-':35s} | Vessels/forms: {', '.join(v_list) or '-'}")
 
 if __name__ == "__main__":
     main()

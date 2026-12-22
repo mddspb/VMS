@@ -6,32 +6,32 @@ CORPUS_JSONL = Path("docs/voynich_decoded_corpus.jsonl")
 LEXICON_JSON = Path("docs/voynich_nomenclator_lexicon.json")
 OUT_MD = Path("docs/SECTOR_R4_MEASURES.md")
 
-# Дистрибутивно-семантический инвентарь мер и режимов
+# Distributional-semantic inventory of measures and regimens
 MEASURE_INVENTORY = {
     "MENSURA / PONDUS_PARS": [
-        ("onzias decem", "3 главы (гл. 7, 13, 23)"),
-        ("onzias tres", "2 главы (гл. 8, 36)"),
-        ("mediam unziam", "10 глав (гл. 80–96, самая частая доза)"),
-        ("onzam unam", "2 главы (гл. 71, 92)"),
-        ("mediam libram", "2 главы (гл. 8, 71)"),
-        ("unum quartum", "2 главы (гл. 83, 90)"),
-        ("totidem / cuiuslibet rei", "2 главы (гл. 36, 68)"),
-        ("per tres vices / quater aut quinquies", "3 главы (гл. 40, 88, 90)"),
+        ("onzias decem", "3 chapters (7, 13, 23)"),
+        ("onzias tres", "2 chapters (8, 36)"),
+        ("mediam unziam", "10 chapters (80–96; the most frequent dose)"),
+        ("onzam unam", "2 chapters (71, 92)"),
+        ("mediam libram", "2 chapters (8, 71)"),
+        ("unum quartum", "2 chapters (83, 90)"),
+        ("totidem / cuiuslibet rei", "2 chapters (36, 68)"),
+        ("per tres vices / quater aut quinquies", "3 chapters (40, 88, 90)"),
     ],
     "TEMPUS / REGIMEN": [
-        ("per spatium XV dierum", "Основная формула длительного курса"),
-        ("per spatium XXX dierum", "8 глав (гл. 1, 2, 7, 17, 54, 64, 70, 71)"),
-        ("per spatium X dierum", "10 глав (гл. 7, 25, 36, 39, 46, 60, 62, 78, 79, 90)"),
-        ("per spatium III dierum", "4 главы (гл. 7, 8, 16, 53)"),
-        ("per spatium V dierum", "4 главы (гл. 22, 37, 41, 45)"),
-        ("in mane et in sero / ieiuno stomacho", "6+ глав (гл. 30, 44, 57, 58, 62 и др.)"),
-        ("per spatium trium / unius horarum", "3 главы (гл. 15, 40, 69)"),
+        ("per spatium XV dierum", "The principal formula for an extended course"),
+        ("per spatium XXX dierum", "8 chapters (1, 2, 7, 17, 54, 64, 70, 71)"),
+        ("per spatium X dierum", "10 chapters (7, 25, 36, 39, 46, 60, 62, 78, 79, 90)"),
+        ("per spatium III dierum", "4 chapters (7, 8, 16, 53)"),
+        ("per spatium V dierum", "4 chapters (22, 37, 41, 45)"),
+        ("in mane et in sero / ieiuno stomacho", "6 or more chapters (30, 44, 57, 58, 62, and others)"),
+        ("per spatium trium / unius horarum", "3 chapters (15, 40, 69)"),
     ],
     "MENSURA / VOLUMEN": [
-        ("duos cyatos", "1 глава (гл. 13)"),
-        ("unam branchatam", "1 глава (гл. 21)"),
-        ("uno bochali", "1 глава (гл. 92)"),
-        ("unum modicum", "5 глав (гл. 52, 79, 81, 86, 90)"),
+        ("duos cyatos", "1 chapter (13)"),
+        ("unam branchatam", "1 chapter (21)"),
+        ("uno bochali", "1 chapter (92)"),
+        ("unum modicum", "5 chapters (52, 79, 81, 86, 90)"),
     ],
 }
 
@@ -98,7 +98,7 @@ def main():
         c = max(1, st["count"])
         end_ratio = st["end_pos"] / c
 
-        # 3 чистых, статистически наполненных класса (без протекания носителей R1=2)
+        # Three clean, statistically supported classes (excluding leakage from R1=2 vehicles)
         if end_ratio >= 0.35 or st["existing_gloss"] == "TEMPUS / REGIMEN":
             subtype = "TEMPUS / REGIMEN"
         elif st["right_r1"][7] > st["right_r1"][3] and st["right_r1"][7] > 0:
@@ -137,7 +137,7 @@ def main():
         ms["subtype"] = subtype
         ms["semantic_ref"] = semantic_ref
 
-    # Обновляем словарь (без искусственных суффиксов _9, с чистой базовой фразой и статусом омофона)
+    # Update the lexicon without artificial _9 suffixes, retaining the base phrase and homophone status
     updated = 0
     for addr, info in assignments.items():
         if addr in lex and isinstance(lex[addr], dict):
@@ -148,17 +148,17 @@ def main():
             updated += 1
     if LEXICON_JSON.exists():
         LEXICON_JSON.write_text(json.dumps(lex, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Обновлено статей R1=4 в словаре: {updated} (уникальных смыслов: {len(meaning_summary)})")
+    print(f"Updated R1=4 lexicon entries: {updated} ({len(meaning_summary)} distinct senses)")
 
-    # Формируем сводку смыслов и полный реестр 81 ячейки
+    # Build the sense summary and complete register of 81 cells
     lines_out = [
-        "# Сектор R1 = 4: семантическая свертка (19 мер/режимов на 81 омофон)",
+        "# R1 = 4 Sector: Semantic Consolidation (19 Measures/Regimens across 81 Homophones)",
         "",
-        "При шаге храповика `PERIOD = 1` одна и та же аптекарская мера при повороте стопора на 90° раскладывается на несколько ячеек-омофонов. Поэтому 81 активный узел сектора `R1 = 4` (173 токена) сворачивается в **19 базовых дистрибутивно-семантических типов**.",
+        "With the ratchet step set to `PERIOD = 1`, the same pharmaceutical measure maps to several homophonic cells as the stopper turns by 90°. Accordingly, the 81 active nodes in sector `R1 = 4` (173 tokens) are consolidated into **19 basic distributional-semantic types**.",
         "",
-        "## 1. Сводная таблица смыслов",
+        "## 1. Summary of Senses",
         "",
-        "| Подкласс | Базовая латинская мера / режим | Узлов-омофонов | Токенов в Войниче | Семантическое описание | Узлы вольвеллы (частота) |",
+        "| Subclass | Base Latin measure / regimen | Homophonic nodes | Voynich tokens | Semantic description | Volvelle nodes (frequency) |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
 
@@ -170,9 +170,9 @@ def main():
 
     lines_out.extend([
         "",
-        "## 2. Полный реестр 81 ячейки сектора R1 = 4",
+        "## 2. Complete Register of 81 Cells in Sector R1 = 4",
         "",
-        "| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |",
+        "| Node | Top form | Frequency | Status | Subclass | Latin meaning / homophone | Left R1 | Right R1 |",
         "| :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |",
     ])
 
@@ -185,7 +185,7 @@ def main():
         )
 
     OUT_MD.write_text("\n".join(lines_out) + "\n", encoding="utf-8")
-    print(f"Сохранена свёрнутая таблица ({len(meaning_summary)} смыслов -> {len(assignments)} ячеек): {OUT_MD}")
+    print(f"Saved consolidated table ({len(meaning_summary)} senses -> {len(assignments)} cells): {OUT_MD}")
 
 if __name__ == "__main__":
     main()

@@ -7,14 +7,14 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 def normalize_latin_15c(text: str) -> list[str]:
-    """Приводит латинский текст к орфографической норме XV века (v->u, j->i, ae/oe->e)."""
+    """Normalize Latin orthography to fifteenth-century conventions (v->u, j->i, ae/oe->e)."""
     text = text.upper()
     text = text.replace("J", "I").replace("V", "U")
     text = text.replace("AE", "E").replace("OE", "E")
     return re.findall(r"[A-Z]{1,20}", text)
 
 def unpack_csv_bibles(payload_dir: Path):
-    """Автоматически извлекает канонические книги из CSV-файлов scrollmapper/bible_databases."""
+    """Automatically extract canonical books from the scrollmapper/bible_databases CSV files."""
     targets = {
         "Psalms": "01_psalterium.txt",
         "Genesis": "02_genesis.txt",
@@ -47,7 +47,7 @@ def unpack_csv_bibles(payload_dir: Path):
                     break
 
 def build_text_syntax_profile(words: list[str], top_k: int = 100) -> dict | None:
-    """Строит объективный дистрибутивный профиль текста (аналогично analyze_address_grammar.py)."""
+    """Build an objective distributional profile of a text, following analyze_address_grammar.py."""
     word_cnt = Counter(words)
     tot_words = len(words)
     if tot_words < 200:
@@ -133,7 +133,7 @@ def score_similarity(voynich_graph: dict, cand: dict) -> float:
 def main():
     graph_path = Path("docs/address_syntax_graph.json")
     if not graph_path.exists():
-        print("Ошибка: не найден docs/address_syntax_graph.json. Сначала запусти analyze_address_grammar.py")
+        print("Error: docs/address_syntax_graph.json was not found. Run analyze_address_grammar.py first.")
         sys.exit(1)
 
     voynich_graph = json.loads(graph_path.read_text(encoding="utf-8"))
@@ -144,11 +144,11 @@ def main():
 
     txt_files = sorted(payload_dir.glob("*.txt"))
     if not txt_files:
-        print("Папка payload/ пуста.")
+        print("The payload/ directory is empty.")
         sys.exit(0)
 
     report_lines = [
-        f"=== СРАВНЕНИЕ ГРАФА АДРЕСОВ ВОЙНИЧА С КАНОНИЧЕСКИМИ ТЕКСТАМИ ({len(txt_files)} книг) ===\n"
+        f"=== COMPARING THE VOYNICH ADDRESS GRAPH WITH CANONICAL TEXTS ({len(txt_files)} books) ===\n"
     ]
     results = []
     for fp in txt_files:
@@ -163,10 +163,10 @@ def main():
     results.sort(reverse=True, key=lambda x: x[0])
     for sim, name, prof in results:
         block = (
-            f"Кандидат: {name:34s} | Индекс сходства: {sim:5.2f}%\n"
-            f"  Слов: {prof['total_words']} (уник. {prof['unique_words']}) | H1={prof['entropy_h1']} | Асимметрия={prof['asymmetry_ratio']*100:.1f}%\n"
-            f"  Роли Top-100: {prof['roles']}\n"
-            f"  Топ-10 форм (орф. XV в.): {', '.join(prof['top15_words'][:10])}\n"
+            f"Candidate: {name:34s} | Similarity: {sim:5.2f}%\n"
+            f"  Words: {prof['total_words']} (unique: {prof['unique_words']}) | H1={prof['entropy_h1']} | Asymmetry={prof['asymmetry_ratio']*100:.1f}%\n"
+            f"  Top-100 roles: {prof['roles']}\n"
+            f"  Top 10 forms (15th-century orthography): {', '.join(prof['top15_words'][:10])}\n"
         )
         report_lines.append(block)
 

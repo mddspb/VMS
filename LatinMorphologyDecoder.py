@@ -7,9 +7,9 @@ from RosetteVolvelleCodec import RosetteVolvelleCodec
 
 class LatinMorphologyCodec:
     """
-    Высокоуровневый морфологический декодер поверх RosetteVolvelleCodec.
-    Преобразует координаты узлов (r1, r2, r3, r4) в согласованные латинские словоформы
-    через откалиброванное наборное поле 9 розеток x 8 секторов (docs/calibrated_grid_72.json).
+    High-level morphological decoder built on RosetteVolvelleCodec.
+    Maps node coordinates (r1, r2, r3, r4) to inflected Latin forms
+    using a calibrated 9-rosette x 8-sector grid (docs/calibrated_grid_72.json).
     """
 
     def __init__(self, grid_path: str = "docs/calibrated_grid_72.json", use_rosette_graph: bool = True):
@@ -89,19 +89,19 @@ def validate_pools_and_zodiac(corpus_path: str = "voynich_corpus.txt"):
             elif folio == "f70v2":
                 zodiac_lines.append((locus, decoded_tokens))
 
-    print("=== ВАЛИДАЦИЯ МОРФОЛОГИЧЕСКОГО КОДЕКА: БАССЕЙНЫ (f75v) ===")
+    print("=== MORPHOLOGICAL CODEC VALIDATION: BATHS (f75v) ===")
     for locus, toks in pools_lines[:24]:
         lat = " ".join(t["latin_word"] for t in toks)
         orig = " ".join(t["word"] for t in toks)
         tags = " ".join(f"{t['latin_word']}({t['latin_tag']})" for t in toks)
-        print(f"  [{locus:6s}] {lat:36s} | разбор: {tags} <- ({orig})")
+        print(f"  [{locus:6s}] {lat:36s} | analysis: {tags} <- ({orig})")
 
-    print("\n=== ВАЛИДАЦИЯ МОРФОЛОГИЧЕСКОГО КОДЕКА: НИМФЫ ЗОДИАКА (f70v2) ===")
+    print("\n=== MORPHOLOGICAL CODEC VALIDATION: ZODIAC NYMPHS (f70v2) ===")
     for locus, toks in zodiac_lines[:20]:
         lat = " ".join(t["latin_word"] for t in toks)
         orig = " ".join(t["word"] for t in toks)
         tags = " ".join(f"{t['latin_word']}({t['latin_tag']})" for t in toks)
-        print(f"  [{locus:6s}] {lat:36s} | разбор: {tags} <- ({orig})")
+        print(f"  [{locus:6s}] {lat:36s} | analysis: {tags} <- ({orig})")
 
 
 if __name__ == "__main__":

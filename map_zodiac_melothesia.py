@@ -3,18 +3,18 @@ from collections import defaultdict
 from pathlib import Path
 
 MELOTHESIA = {
-    "f70v2": "Aries (Голова / Глаза / Лихорадка)",
-    "f70v1": "Pisces (Стопы / Флегма)",
-    "f71r": "Taurus (Шея / Горло)",
-    "f71v": "Gemini (Плечи / Руки / Лёгкие)",
-    "f72r1": "Cancer (Грудь / Желудок)",
-    "f72r2": "Leo (Сердце / Спина)",
-    "f72r3": "Virgo (Живот / Кишечник)",
-    "f72v3": "Libra (Поясница / Почки)",
-    "f72v2": "Scorpio (Пах / Мочевой пузырь)",
-    "f72v1": "Sagittarius (Бёдра / Печень)",
-    "f73r": "Capricorn (Колени / Суставы)",
-    "f73v": "Aquarius (Голени / Кровь)",
+    "f70v2": "Aries (head / eyes / fever)",
+    "f70v1": "Pisces (feet / phlegm)",
+    "f71r": "Taurus (neck / throat)",
+    "f71v": "Gemini (shoulders / arms / lungs)",
+    "f72r1": "Cancer (chest / stomach)",
+    "f72r2": "Leo (heart / back)",
+    "f72r3": "Virgo (abdomen / intestines)",
+    "f72v3": "Libra (lower back / kidneys)",
+    "f72v2": "Scorpio (groin / bladder)",
+    "f72v1": "Sagittarius (thighs / liver)",
+    "f73r": "Capricorn (knees / joints)",
+    "f73v": "Aquarius (shins / blood)",
 }
 
 def main():
@@ -34,7 +34,7 @@ def main():
                     if t["addr"].startswith("6."):
                         addr_signs[t["addr"]].add(fol)
 
-    print("=== МЕЛОТЕЗИЧЕСКАЯ ПРИВЯЗКА УЗЛОВ СЕКТОРА R1=6 К ЗНАКАМ ЗОДИАКА ===")
+    print("=== MELOTHESIC MAPPING OF R1=6 NODES TO THE ZODIAC SIGNS ===")
     updated = 0
     for addr in sorted(addr_signs.keys()):
         signs = sorted(addr_signs[addr])
@@ -42,14 +42,14 @@ def main():
             e = lexicon[addr]
             top_w = e["eva_forms"][0]["form"] if e["eva_forms"] else "?"
             mel_str = "; ".join(MELOTHESIA[s] for s in signs)
-            print(f"  {addr:7s} ({top_w:8s}) | Всего:{e['total_occurrences']:2d}x | {e['gloss_tag']:15s} => {mel_str}")
-            if "Мелотезия:" not in e["description"]:
-                e["description"] += f" | Мелотезия: {mel_str}"
+            print(f"  {addr:7s} ({top_w:8s}) | Total:{e['total_occurrences']:2d}x | {e['gloss_tag']:15s} => {mel_str}")
+            if "Melothesia:" not in e["description"]:
+                e["description"] += f" | Melothesia: {mel_str}"
                 e["melothesia_signs"] = [MELOTHESIA[s] for s in signs]
                 updated += 1
 
     lex_path.write_text(json.dumps(lexicon, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\nОбновлено статей сектора R1=6 с точной зодиакальной локализацией: {updated}")
+    print(f"\nUpdated {updated} R1=6 entries with precise zodiacal locations")
 
 if __name__ == "__main__":
     main()

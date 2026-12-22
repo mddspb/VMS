@@ -72,20 +72,20 @@ def main():
         p_ros = (st["sec"]["rosettes"] + st["sec"]["zodiac"]) / tot
 
         if p_start >= 0.35 and st["at_para_start"] >= 2:
-            return "RUBRICA / CAPUT", "Заголовочный рубрикатор параграфа / рецепта (Caput / Nota / Item)"
+            return "RUBRICA / CAPUT", "Heading or rubric for a paragraph or recipe (Caput / Nota / Item)"
         if p_ros >= 0.35 and (st["sec"]["rosettes"] + st["sec"]["zodiac"]) >= 2:
-            return "MODUS / GRADUS", "Специальный термин шкалы, фазы или деления (Розеточная карта / Зодиак)"
+            return "MODUS / GRADUS", "Special term for a scale, phase, or division (rosette map / zodiac)"
         if p_fin >= 0.25 and st["near_final_r5"] >= 2:
-            return "TEMPUS / REGIMEN", "Режим приёма / длительность лечения (дни, утро/вечер) перед финалом R1=5"
+            return "TEMPUS / REGIMEN", "Administration schedule or treatment duration (days, morning/evening) before the R1=5 ending"
         if p_ing >= 0.55 and st["near_ingred_r2_r7"] >= 2:
-            return "MENSURA / PARS", "Мера веса, объёма или пропорция при ингредиенте (унция, горсть, часть)"
+            return "MENSURA / PARS", "Measure of weight, volume, or ingredient proportion (ounce, handful, part)"
         if r1 == "8":
-            return "DOSE / RUBRICA", "Аптекарская дозировка или структурный маркер раздела"
-        return "TERM / SPEC", "Специальный модификатор / редкий технический термин (сектор R1=4)"
+            return "DOSE / RUBRICA", "Pharmaceutical dosage or structural section marker"
+        return "TERM / SPEC", "Special modifier or uncommon technical term (R1=4 sector)"
 
-    for target_r1, title in [("4", "СЕКТОР R1=4 (81 ЯЧЕЙКА: СПЕЦИАЛЬНЫЕ ТЕРМИНЫ, МЕРЫ, ПРОПОРЦИИ)"),
-                             ("8", "СЕКТОР R1=8 (131 ЯЧЕЙКА: РУБРИКАТОРЫ, ДОЗИРОВКИ, РЕЖИМ ПРИЁМА)")]:
-        print(f"\n=== {title} — ТОП-20 УЗЛОВ ===")
+    for target_r1, title in [("4", "R1=4 SECTOR (81 CELLS: SPECIAL TERMS, MEASURES, PROPORTIONS)"),
+                             ("8", "R1=8 SECTOR (131 CELLS: RUBRICS, DOSAGES, ADMINISTRATION SCHEDULES)")]:
+        print(f"\n=== {title} — TOP 20 NODES ===")
         items = [(a, s) for a, s in stats.items() if a.startswith(f"{target_r1}.")]
         items.sort(key=lambda x: -x[1]["total"])
         for addr, st in items[:20]:
@@ -93,9 +93,9 @@ def main():
             top_w = st["forms"].most_common(1)[0][0]
             r_nb = st["right_nbr"].most_common(1)[0][0] if st["right_nbr"] else "-"
             print(
-                f"  {addr:7s} ({top_w:9s}) | {st['total']:2d}x | Нач:{st['at_para_start']:2d} Ингр:{st['near_ingred_r2_r7']:2d} "
-                f"Фин:{st['near_final_r5']:2d} Роз/Зод:{st['sec']['rosettes']+st['sec']['zodiac']:2d} "
-                f"=> {tag:16s} | Справа: {r_nb}"
+                f"  {addr:7s} ({top_w:9s}) | {st['total']:2d}x | Start:{st['at_para_start']:2d} Ingr:{st['near_ingred_r2_r7']:2d} "
+                f"End:{st['near_final_r5']:2d} Ros/Zod:{st['sec']['rosettes']+st['sec']['zodiac']:2d} "
+                f"=> {tag:16s} | Right: {r_nb}"
             )
 
     updated = 0
@@ -108,7 +108,7 @@ def main():
                 updated += 1
 
     lex_path.write_text(json.dumps(lexicon, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\nВ словаре {lex_path} уточнено статей секторов R1=4 и R1=8: {updated}")
+    print(f"\nRefined {updated} R1=4 and R1=8 entries in {lex_path}")
 
 if __name__ == "__main__":
     main()

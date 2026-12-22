@@ -9,34 +9,34 @@ OUT_MD = Path("docs/GRAMMAR_FRAME_R1_R5_R8.md")
 GRAMMAR_FRAME = {
     1: {
         "INITIUM / RUBRICA_PARAGRAPHI": [
-            ("Item ad idem / Aliud experimentum", "Начало нового рецепта внутри главы"),
-            ("Si quis patitur / Contra morbum", "Условный медицинский зачин «если кто страдает...»"),
-            ("Virtus huius herbe talis est", "Вводная формула свойств растения"),
+            ("Item ad idem / Aliud experimentum", "Opening of a new recipe within a chapter"),
+            ("Si quis patitur / Contra morbum", "Conditional medical incipit: “if anyone suffers…”"),
+            ("Virtus huius herbe talis est", "Introductory formula describing a plant's properties"),
         ],
         "CONIUNCTIO / PRAEPOSITIO": [
-            ("et / atque", "Соединительный союз внутри перечня ингредиентов"),
-            ("cum / in", "Инструментальный и локативный предлог («с вином», «в сосуде»)"),
-            ("vel / aut", "Разделительный союз для взаимозаменяемых носителей"),
-            ("donec / quousque", "Временной союз «до тех пор пока не уварится / не высохнет»"),
-            ("super / per", "Предлог направления и длительности"),
+            ("et / atque", "Coordinating conjunction within an ingredient list"),
+            ("cum / in", "Instrumental or locative preposition (with wine; in a vessel)"),
+            ("vel / aut", "Disjunctive conjunction for interchangeable vehicles"),
+            ("donec / quousque", "Temporal conjunction meaning “until reduced or dried”"),
+            ("super / per", "Preposition indicating direction or duration"),
         ],
     },
     5: {
         "CLAUSULA / PROGNOSTICON": [
-            ("et sanabitur", "Прогностический финал рецепта («и выздоровеет»)"),
-            ("probatum est", "Удостоверительная финальная формула («испытано»)"),
-            ("et liberabitur a morbo", "Финал освобождения от недуга"),
-            ("valet mirabiliter", "Оценочная формула эффективности"),
-            ("et cessabit dolor", "Финал прекращения боли"),
-            ("et fiat unguentum / pulvis", "Итоговая формула получения лекарственной формы"),
+            ("et sanabitur", "Prognostic recipe ending (“and the patient will recover”)"),
+            ("probatum est", "Attestation formula (“it has been tested”)"),
+            ("et liberabitur a morbo", "Ending indicating relief from an illness"),
+            ("valet mirabiliter", "Evaluative formula of efficacy"),
+            ("et cessabit dolor", "Ending indicating the cessation of pain"),
+            ("et fiat unguentum / pulvis", "Concluding formula for producing a dosage form"),
         ],
     },
     8: {
         "TITULUS / MARGINALIA": [
-            ("Herba / Capitulum", "Заголовок главы или параграфа травника"),
-            ("De virtute et collectione", "Рубрика о свойствах и времени сбора"),
-            ("Nota / Experimentum", "Маргинальная пометка писца / практика"),
-            ("Clavis / Ordo volvelle", "Служебный ключ переключения или разметки"),
+            ("Herba / Capitulum", "Herbal chapter or paragraph heading"),
+            ("De virtute et collectione", "Rubric on properties and collection time"),
+            ("Nota / Experimentum", "Scribal or practical marginal note"),
+            ("Clavis / Ordo volvelle", "Control key for switching or indexing"),
         ],
     },
 }
@@ -96,9 +96,9 @@ def main():
             st["count"] = lex[addr].get("total_occurrences", 1)
 
     lines_out = [
-        "# Сектора R1 = 1, 5, 8: грамматический, прогностический и рубрикационный каркас",
+        "# R1 = 1, 5, 8 Sectors: Grammatical, Prognostic, and Rubrication Framework",
         "",
-        "Завершающая дистрибутивно-семантическая свёртка служебных секторов номенклатора.",
+        "Final distributional-semantic consolidation of the nomenclator's functional sectors.",
         "",
     ]
 
@@ -157,9 +157,9 @@ def main():
                 total_updated += 1
 
         lines_out.extend([
-            f"## Сектор R1 = {sec} ({len(assignments)} ячеек -> {len(meaning_summary)} базовых формул)",
+            f"## Sector R1 = {sec} ({len(assignments)} cells -> {len(meaning_summary)} base formulas)",
             "",
-            "| Подкласс | Базовая латинская формула | Узлов-омофонов | Токенов | Семантическая функция | Топ-узлы (частота) |",
+            "| Subclass | Base Latin formula | Homophonic nodes | Tokens | Semantic function | Top nodes (frequency) |",
             "| :--- | :--- | :---: | :---: | :--- | :--- |",
         ])
         for phrase, ms in sorted(meaning_summary.items(), key=lambda kv: -kv[1]["total_tokens"]):
@@ -173,7 +173,7 @@ def main():
     if LEXICON_JSON.exists():
         LEXICON_JSON.write_text(json.dumps(lex, ensure_ascii=False, indent=2), encoding="utf-8")
     OUT_MD.write_text("\n".join(lines_out) + "\n", encoding="utf-8")
-    print(f"Обновлено статей R1 in (1, 5, 8): {total_updated}. Отчёт сохранён: {OUT_MD}")
+    print(f"Updated {total_updated} entries in R1 sectors 1, 5, and 8. Report saved to {OUT_MD}")
 
 if __name__ == "__main__":
     main()

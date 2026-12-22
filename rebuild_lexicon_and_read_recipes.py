@@ -12,29 +12,29 @@ def main():
     lexicon = json.loads(lex_path.read_text(encoding="utf-8"))
 
     r1_domains = {
-        "1": "Сектор 1: Глаголы зачина, базовые предикаты действия и служебные связки",
-        "2": "Сектор 2: Аптекарские сосуды (albarelli), жидкие/порошковые формы и предлоги",
-        "3": "Сектор 3: Технологические глаголы обработки сырья (COQUE, TERE, MISCE, APPLICA)",
-        "4": "Сектор 4: Специальные термины, меры и редкие модификаторы",
-        "5": "Сектор 5: Целевые предлоги (contra/ad) и финальные клаузулы (sanabitur/probatum)",
-        "6": "Сектор 6: Симптомы/болезни (SYMPT), астромедицинские метки (ASTRO) и качества",
-        "7": "Сектор 7: Собственные имена растений и растительного сырья — Simplicia + Ботаника",
-        "8": "Сектор 8: Рубрикаторы, заголовки, дозировки и инициаторы параграфов",
+        "1": "Sector 1: incipit verbs, basic action predicates, and function words",
+        "2": "Sector 2: pharmaceutical vessels (albarelli), liquid and powdered forms, and prepositions",
+        "3": "Sector 3: processing verbs for raw materials (COQUE, TERE, MISCE, APPLICA)",
+        "4": "Sector 4: specialized terms, measures, and uncommon modifiers",
+        "5": "Sector 5: prepositions of purpose (contra/ad) and final clauses (sanabitur/probatum)",
+        "6": "Sector 6: symptoms and conditions (SYMPT), astromedical markers (ASTRO), and qualities",
+        "7": "Sector 7: plant names and plant materials — Simplicia and botany",
+        "8": "Sector 8: rubrics, headings, dosages, and paragraph incipits",
     }
 
     by_r1 = defaultdict(list)
     for addr, entry in lexicon.items():
         by_r1[str(entry["r1"])].append(entry)
 
-    # 1. Пересобираем NOMENCLATOR_LEXICON.md
+    # 1. Rebuild NOMENCLATOR_LEXICON.md
     md_lines = [
-        "# Сводный словарь-номенклатор Рукописи Войнича (`R1.R2.R3.R4`) — Полная редакция",
+        "# Consolidated Voynich Manuscript Nomenclator (`R1.R2.R3.R4`) — Complete Edition",
         "",
-        f"Всего активных ячеек номенклатора в корпусе (версия H): **{len(lexicon)}** из `1 728` возможных (`8 × 9 × 3 × 8`).",
+        f"Active nomenclator cells in the corpus (H version): **{len(lexicon)}** of `1,728` possible (`8 × 9 × 3 × 8`).",
         "",
-        "## Сводка по 8 секторам внешней розетки (`R1 = 1..8`)",
+        "## Summary of the Eight Outer Rosette Sectors (`R1 = 1..8`)",
         "",
-        "| Сектор `R1` | Домен и грамматическая роль | Активных ячеек | Всего словоупотреблений |",
+        "| `R1` Sector | Domain and grammatical role | Active cells | Total occurrences |",
         "|---|---|---:|---:|",
     ]
     for r1_key in sorted(r1_domains.keys()):
@@ -49,7 +49,7 @@ def main():
             "---",
             f"## {r1_domains[r1_key]}",
             "",
-            "| Адрес | Топ-формы EVA | Всего | Нач / Кон | Глосс | Расшифровка, ботанические и аптекарские якоря |",
+            "| Address | Top EVA forms | Total | Start / End | Gloss | Interpretation, botanical, and pharmaceutical anchors |",
             "|---|---|---:|---:|---|---|",
         ])
         for e in entries[:45]:
@@ -62,7 +62,7 @@ def main():
 
     out_md.write_text("\n".join(md_lines), encoding="utf-8")
 
-    # 2. Обновляем JSONL и TXT корпуса свежими глоссами и собираем превью рецептов
+    # 2. Update the corpus JSONL and TXT with the latest glosses and prepare recipe previews
     updated_records = []
     preview_lines = defaultdict(list)
     target_folios = {"f103r", "f111v"}
@@ -103,16 +103,16 @@ def main():
         for r in updated_records:
             f_j.write(json.dumps(r, ensure_ascii=False) + "\n")
 
-    print(f"Обновлены файлы: {out_md}, {out_txt}, {jsonl_path}")
+    print(f"Updated files: {out_md}, {out_txt}, {jsonl_path}")
 
-    # 3. Выводим живой перевод первых 12 строк f103r (первые 3 рецепта) и первых 8 строк f111v
+    # 3. Print an updated translation of the first 12 lines of f103r (three recipes) and first 8 lines of f111v
     for fol, limit in [("f103r", 12), ("f111v", 8)]:
-        print(f"\n================ КОНТРОЛЬНОЕ ЧТЕНИЕ [{fol}] (С ОБОГАЩЁННЫМ СЛОВАРЁМ) ================")
+        print(f"\n================ CHECK READING [{fol}] (WITH ENRICHED LEXICON) ================")
         for rec in preview_lines[fol][:limit]:
-            fl = " [НАЧАЛО РЕЦЕПТА]" if rec["is_paragraph_start"] else ""
+            fl = " [RECIPE START]" if rec["is_paragraph_start"] else ""
             if rec["has_end_of_thought"]:
-                fl += " [КОНЕЦ <$>]"
-            print(f"\nСтрока {rec['locus']}{fl}:")
+                fl += " [END <$>]"
+            print(f"\nLine {rec['locus']}{fl}:")
             parts = []
             for t in rec["tokens"]:
                 entry = lexicon.get(t["addr"], {})

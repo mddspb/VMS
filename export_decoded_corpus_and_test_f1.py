@@ -123,7 +123,7 @@ def main():
             total_lines += 1
             total_tokens += len(seq)
 
-            # Записываем в JSONL
+            # Write to JSONL
             rec_obj = {
                 "folio": folio,
                 "locus": locus,
@@ -133,7 +133,7 @@ def main():
             }
             f_jsonl.write(json.dumps(rec_obj, ensure_ascii=False) + "\n")
 
-            # Записываем в TXT
+            # Write to TXT
             flags = []
             if is_paragraph_start:
                 flags.append("PARA_START")
@@ -147,21 +147,21 @@ def main():
             if folio in blind_test_folios:
                 blind_test_output[folio].append((locus, is_paragraph_start, has_end_of_thought, seq))
 
-    print(f"Выгрузка всего корпуса завершена:")
-    print(f"  - {out_txt} ({total_lines} строк, {total_tokens} декодированных токенов)")
+    print("Corpus export complete:")
+    print(f"  - {out_txt} ({total_lines} lines, {total_tokens} decoded tokens)")
     print(f"  - {out_jsonl}")
 
-    # Выводим слепой тест первого разворота (f1r и f1v)
+    # Print a blind test of the first opening (f1r and f1v)
     for fol in ["f1r", "f1v"]:
-        print(f"\n================ СЛЕПОЙ ТЕСТ: ЛИСТ [{fol}] ================")
+        print(f"\n================ BLIND TEST: FOLIO [{fol}] ================")
         for locus, is_p, is_eot, seq in blind_test_output[fol]:
             fl = []
             if is_p:
-                fl.append("НАЧАЛО АБЗАЦА")
+                fl.append("PARAGRAPH START")
             if is_eot:
-                fl.append("КОНЕЦ МЫСЛИ <$>")
+                fl.append("THOUGHT END <$>")
             f_s = f" [{' | '.join(fl)}]" if fl else ""
-            print(f"\nСтрока {locus}{f_s}:")
+            print(f"\nLine {locus}{f_s}:")
             print("  " + "  |  ".join(f"{t['eva']} [{t['addr']}] ({t['gloss']})" for t in seq))
 
 

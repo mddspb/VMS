@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 from medieval_botany import extract_linnaean_names, resolve_medieval_botany
 
-# Точные латинские эквиваленты для прямых структурных якорей верхнего уровня
+# Exact Latin equivalents for direct high-level structural anchors
 EXACT_LATIN = {
     "1.5.1.7": "Recipe",
     "1.5.2.4": "Deinde",
@@ -45,7 +45,7 @@ EXACT_LATIN = {
     "6.3.2.8": "sub signo Virginis",
 }
 
-# Прямая маппинг-таблица свёрнутых семантических формул в гладкую рецептурную латынь
+# Direct mapping of consolidated semantic formulas to fluent recipe Latin
 SEMANTIC_GLOSS_CLEAN = {
     "tere / contere subtiliter": "contere subtiliter",
     "coque / bulli lento igne": "coque lento igne",
@@ -183,7 +183,7 @@ def clean_semantic_phrase(raw: str) -> str:
     return raw
 
 def token_to_latin(addr: str, entry: dict) -> str:
-    # 1. Растения и минералы (R1 = 7) всегда имеют высший приоритет по визуальным якорям
+    # 1. Plants and minerals (R1 = 7) always take precedence when supported by visual anchors
     bot_list = entry.get("botanical_candidates", [])
     if bot_list:
         species_names = extract_linnaean_names(bot_list[0])
@@ -199,11 +199,11 @@ def token_to_latin(addr: str, entry: dict) -> str:
             if resolved:
                 return resolved["medieval_latin"]
 
-    # 2. Прямые подтверждённые якоря верхнего уровня
+    # 2. Directly attested high-level anchors
     if addr in EXACT_LATIN:
         return EXACT_LATIN[addr]
 
-    # 3. Свёрнутые семантические поля секторов R1..R8
+    # 3. Consolidated semantic fields from sectors R1..R8
     if "." in addr:
         sec = addr.split(".", 1)[0]
         hyp_key = f"r{sec}_hypothesis_latin"
@@ -212,7 +212,7 @@ def token_to_latin(addr: str, entry: dict) -> str:
 
     gloss = entry.get("gloss_tag", "")
 
-    # 4. Мелотезия для симптомов
+    # 4. Melothesia for symptoms
     mel_list = entry.get("melothesia_signs", [])
     if mel_list and gloss.startswith("SYMPT"):
         sign = mel_list[0].split(" (")[0]
@@ -228,7 +228,7 @@ def token_to_latin(addr: str, entry: dict) -> str:
 def format_latin_sentence(words: list[str], is_para_start: bool, is_eot: bool) -> str:
     if not words:
         return ""
-    # Убираем дублирующиеся подряд одинаковые фразы/слова, возникающие при омофонических повторах
+    # Remove consecutive duplicate phrases or words caused by homophonic repetition
     cleaned = []
     for w in words:
         if cleaned and cleaned[-1].lower() == w.lower():
@@ -250,16 +250,16 @@ def main():
     out_md = out_dir / "voynich_latin_chrestomathy.md"
 
     key_folios = {
-        "f1r": "I. Пролог компендиума (f1r)",
-        "f1v": "II. Травник: solatrum mortale — Белладонна (f1v)",
-        "f39v": "II. Травник: crocus / calendula — Шафран и Ноготки (f39v)",
-        "f48r": "II. Травник: iusquiamus — Белена чёрная (f48r)",
-        "f70v2": "III. Зодиак и Мелотезия: Pisces / Aries — Рыбы и Овен (f70v2)",
-        "f78r": "IV. Бальнеология: De Balneis — Лечебные ванны (f78r)",
-        "f86v4": "V. Карта 9 розеток: Круговые реестры вольвеллы (f86v4)",
-        "f86v6": "V. Карта 9 розеток: Сводный антидотарий (f86v6)",
-        "f103r": "VI. Звёздные рецепты: Начало тетради прописей (f103r)",
-        "f111v": "VI. Звёздные рецепты: Параллельная редакция рецептов (f111v)",
+        "f1r": "I. Compendium Prologue (f1r)",
+        "f1v": "II. Herbal: solatrum mortale — Belladonna (f1v)",
+        "f39v": "II. Herbal: crocus / calendula — Saffron and Pot Marigold (f39v)",
+        "f48r": "II. Herbal: iusquiamus — Black Henbane (f48r)",
+        "f70v2": "III. Zodiac and Melothesia: Pisces / Aries (f70v2)",
+        "f78r": "IV. Balneology: De Balneis — Therapeutic Baths (f78r)",
+        "f86v4": "V. Nine-Rosette Map: Circular Volvelle Registers (f86v4)",
+        "f86v6": "V. Nine-Rosette Map: Consolidated Antidote Collection (f86v6)",
+        "f103r": "VI. Astral Recipes: Beginning of the Recipe Quire (f103r)",
+        "f111v": "VI. Astral Recipes: Parallel Recipe Version (f111v)",
     }
     chrestomathy = {k: [] for k in key_folios}
 
@@ -307,11 +307,11 @@ def main():
             if fol in chrestomathy:
                 chrestomathy[fol].append((rec["locus"], f_str, lat_line, eva_line))
 
-    # Формируем хрестоматию ключевых листов для научной статьи
+    # Build an anthology of key folios for the research article
     md_lines = [
-        "# Хрестоматия реконструированного латинского текста Рукописи Войнича (MS 408)",
+        "# Anthology of Reconstructed Latin Text from the Voynich Manuscript (MS 408)",
         "",
-        "Подборка ключевых листов из всех основных разделов компендиума с параллельным латинским текстом (`LAT`) и исходной транскрипцией EVA (`H`).",
+        "A selection of key folios from the compendium's major sections, with reconstructed Latin (`LAT`) alongside the original EVA transcription (`H`).",
         "",
     ]
     for fol, title in key_folios.items():
@@ -326,9 +326,9 @@ def main():
         md_lines.append("")
 
     out_md.write_text("\n".join(md_lines), encoding="utf-8")
-    print(f"Готово! Экспортировано {total_lines} строк открытого латинского текста:")
-    print(f"  1. Полный корпус (все листы f1r–f116v): {out_txt}")
-    print(f"  2. Хрестоматия для научной статьи:      {out_md}")
+    print(f"Done. Exported {total_lines} lines of reconstructed Latin text:")
+    print(f"  1. Complete corpus (folios f1r–f116v): {out_txt}")
+    print(f"  2. Research article anthology:          {out_md}")
 
 if __name__ == "__main__":
     main()

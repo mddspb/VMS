@@ -64,16 +64,16 @@ def main():
         p_herb = st["sec"]["herbal"] / tot
 
         if p_r5 >= 0.22 and st["near_contra_r5"] >= 3:
-            return "SYMPT / MORBUS", "Симптом / показание к лечению (рядом с целевым предлогом R1=5 contra/ad)"
+            return "SYMPT / MORBUS", "Symptom or treatment indication (near the R1=5 purpose prepositions contra/ad)"
         if p_bal >= 0.28 and st["sec"]["balneo"] >= 4:
-            return "ANAT / BALNEUM", "Анатомический термин / состояние тела в бальнеологии (f75r–f84v)"
+            return "ANAT / BALNEUM", "Anatomical term or bodily condition in the balneological section (f75r–f84v)"
         if p_zod >= 0.25 and st["sec"]["zodiac"] >= 3:
-            return "ASTRO / TEMPUS", "Астромедицинский маркер / время сбора или фаза Зодиака"
+            return "ASTRO / TEMPUS", "Astromedical marker, collection time, or zodiacal phase"
         if p_herb >= 0.45:
-            return "QUAL / HUMOR", "Гуморальное качество растения (горячий / холодный / сухой / влажный)"
-        return "QUAL / MODIF", "Фармацевтическое свойство или модификатор состояния сырья"
+            return "QUAL / HUMOR", "Humoral quality of a plant (hot / cold / dry / moist)"
+        return "QUAL / MODIF", "Pharmaceutical property or modifier of the raw material"
 
-    print("=== ТОП-25 УЗЛОВ СЕКТОРА R1=6 (КАЧЕСТВА, СИМПТОМЫ, АНАТОМИЯ И АСТРОЛОГИЯ) ===")
+    print("=== TOP 25 NODES IN R1=6 (QUALITIES, SYMPTOMS, ANATOMY, AND ASTROLOGY) ===")
     r6_items = sorted(q_stats.items(), key=lambda x: -x[1]["total"])
     updated = 0
     for addr, st in r6_items[:25]:
@@ -85,22 +85,22 @@ def main():
             b_short = bot[0].split(": ")[1].split(" (")[0] if bot else h_a
             h_names.append(f"{b_short}({h_c})")
         print(
-            f"  {addr:7s} ({top_w:8s}) | {st['total']:2d}x | Трав:{st['sec']['herbal']:2d} Бан:{st['sec']['balneo']:2d} "
-            f"Зод:{st['sec']['zodiac']:2d} Рец:{st['sec']['recipes']:2d} УЦели:{st['near_contra_r5']:2d} "
-            f"=> {tag:15s} | Травы: {', '.join(h_names) or '-'}"
+            f"  {addr:7s} ({top_w:8s}) | {st['total']:2d}x | Herbal:{st['sec']['herbal']:2d} Balneo:{st['sec']['balneo']:2d} "
+            f"Zodiac:{st['sec']['zodiac']:2d} Recipes:{st['sec']['recipes']:2d} NearGoal:{st['near_contra_r5']:2d} "
+            f"=> {tag:15s} | Herbs: {', '.join(h_names) or '-'}"
         )
 
     for addr, st in q_stats.items():
         if addr in lexicon and st["total"] >= 3:
             tag, desc = classify_r6(addr, st)
             z_lbls = lexicon[addr].get("zodiac_labels", [])
-            z_note = f" (Зодиак: {', '.join(z_lbls[:2])})" if z_lbls else ""
+            z_note = f" (Zodiac: {', '.join(z_lbls[:2])})" if z_lbls else ""
             lexicon[addr]["gloss_tag"] = tag
             lexicon[addr]["description"] = desc + z_note
             updated += 1
 
     lex_path.write_text(json.dumps(lexicon, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\nВ словаре {lex_path} уточнено статей сектора R1=6: {updated}")
+    print(f"\nRefined {updated} R1=6 entries in {lex_path}")
 
 if __name__ == "__main__":
     main()

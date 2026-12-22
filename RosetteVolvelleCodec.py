@@ -4,14 +4,14 @@ from pathlib import Path
 
 class RosetteVolvelleCodec:
     """
-    Кодек: Карта 9 Розеток (f85r-f86v, связный граф 3x3) -> Вольвелла (f57v).
-    Выход: 216 омофонических узлов (9 омофонов x 24 класса букв) на 8 входных каналов.
+    Codec: Nine-Rosette Map (f85r-f86v, connected 3x3 graph) -> Volvelle (f57v).
+    Output: 216 homophonic nodes (9 homophones x 24 letter classes) across 8 input channels.
     """
 
     def __init__(self, use_rosette_graph: bool = True):
         self.use_rosette_graph = use_rosette_graph
 
-        # Топология графа 9 розеток (f85r-f86v): сетка 3x3
+        # Nine-rosette graph topology (f85r-f86v): 3x3 grid
         self.ROSETTE_ADJACENCY = {
             0: {1, 3, 4},
             1: {0, 2, 4},
@@ -24,7 +24,7 @@ class RosetteVolvelleCodec:
             8: {4, 5, 7},
         }
 
-        # --- КОЛЬЦО 2: 9 шин (0..8) ---
+        # --- RING 2: 9 buses (0..8) ---
         self.RING_2_BUS = {
             'k': 0, 'chk': 0, 'shk': 0, 'kch': 0, 'ksh': 0, 'lk': 0, 'rk': 0,
             'ckh': 0, 'chckh': 0, 'shckh': 0,
@@ -42,25 +42,25 @@ class RosetteVolvelleCodec:
             '': 4,
         }
 
-        # --- КОЛЬЦО 3: 3 концентрические зоны (0..2) ---
+        # --- RING 3: 3 concentric zones (0..2) ---
         self.RING_3_ZONE = {
-            # Зона 0 (o / a)
+            # Zone 0 (o / a)
             'a': 0, 'o': 0, 'eo': 0, 'eeo': 0, 'ea': 0, 'oa': 0, 'ao': 0,
             'ol': 0, 'al': 0, 'or': 0, 'ar': 0, 'od': 0, 'ad': 0,
             'ara': 0, 'aro': 0, 'oro': 0, 'ora': 0, 'oda': 0, 'odo': 0,
             'aira': 0, 'airo': 0, 'oai': 0, 'aai': 0, 'olai': 0, 'orai': 0,
-            # Зона 1 (e)
+            # Zone 1 (e)
             'e': 1, 'ee': 1, 'eee': 1, 'ei': 1, 'eei': 1,
             'ed': 1, 'eed': 1, 'eda': 1, 'edo': 1, 'eeda': 1, 'eedo': 1,
             'eol': 1, 'eor': 1, 'eeol': 1, 'eeor': 1,
             'ey': 1, 'eey': 1, 'es': 1, 'ees': 1, 'ech': 1, 'eech': 1,
             'oe': 1, 'oee': 1, 'eea': 1, 'eeea': 1, 'eeeo': 1, 'eoai': 1,
-            # Зона 2 (прямой / i / транзитные маркеры)
+            # Zone 2 (direct / i / transit markers)
             '': 2, 'i': 2, 'ii': 2, 'iii': 2, 'ai': 2, 'aii': 2, 'oi': 2, 'oo': 2,
             'y': 2, 's': 2, 'ch': 2, 'sh': 2, 'd': 2, 'l': 2, 'r': 2,
         }
 
-        # --- КОЛЬЦО 4: 8 секторных индексов (0..7) ---
+        # --- RING 4: 8 sector indices (0..7) ---
         self.RING_4_INDEX = {
             'r': 0, 'ir': 0, 'air': 0, 'aiir': 0, 'dar': 0, 'dor': 0, 'dir': 0, 'kar': 0, 'tar': 0, 'par': 0, 'lar': 0, 'lor': 0, 'or': 0, 'ar': 0,
             'l': 1, 'il': 1, 'ail': 1, 'aiil': 1, 'dal': 1, 'dol': 1, 'dil': 1, 'kal': 1, 'tal': 1, 'kol': 1, 'tol': 1, 'lal': 1, 'lol': 1, 'chol': 1, 'ol': 1, 'al': 1,
@@ -72,7 +72,7 @@ class RosetteVolvelleCodec:
             'ry': 7, 'ery': 7, 's': 7, 'es': 7, 'dry': 7, 'k': 7, 't': 7, 'p': 7, 'f': 7, 'g': 7, 'x': 7,
         }
 
-        # --- КОЛЬЦО 1: 8 входных каналов (0..7) ---
+        # --- RING 1: 8 input channels (0..7) ---
         self.RING_1_ENTRY = {
             '': 0,
             'o': 1, 'ol': 1, 'or': 1,
@@ -159,10 +159,10 @@ class RosetteVolvelleCodec:
             7: [('s', 4), ('ry', 3), ('es', 2), ('ery', 2), ('k', 1)],
         }
 
-    # ---------- УПРАВЛЕНИЕ ----------
+    # ---------- CONTROL ----------
 
     def reset_full(self, stopper_idx: int = 0, to_center: bool = True):
-        """Установка вольвеллы на заданный стопор (0..3) и при необходимости в центральную розетку (4)."""
+        """Set the volvelle to the specified stopper (0..3), optionally using the central rosette (4)."""
         self._step_counter = 0
         self._stopper_index = stopper_idx % 4
         self._last_word = ''
@@ -173,16 +173,16 @@ class RosetteVolvelleCodec:
         self.reset_full(stopper_idx=0, to_center=True)
 
     def shift_soft(self):
-        """Мягкий сдвиг на маркере конца блока <$>: щелчок на следующий стопор."""
+        """Advance gently at the block-end marker <$>, clicking to the next stopper."""
         self._stopper_index = (self._stopper_index + 1) % 4
         self._step_counter += 1
 
     def line_reset(self):
-        """Фиксация каретки на изолированном токене 'm' (режим HOLD)."""
+        """Hold the carriage on the isolated token 'm' (HOLD mode)."""
         pass
 
     def apply_control_token(self, token: str) -> dict | None:
-        """Выполняет управляющую команду одиночного символа (на полях *L0/@L0 или внутри строки)."""
+        """Execute a single-character control command (in the *L0/@L0 margins or within a line)."""
         ch = token.lower().strip()
         if ch not in self.CONTROL_SINGLES:
             return None
@@ -215,7 +215,7 @@ class RosetteVolvelleCodec:
         }
 
     def detect_gallows_command(self, word: str) -> tuple[int | None, bool]:
-        """Возвращает (stopper_idx, is_compound) по виселице в слове или (None, False)."""
+        """Return (stopper_idx, is_compound) for a gallows character in a word, or (None, False)."""
         w = word.lower().strip()
         for comp, st_idx in self.COMPOUND_GALLOWS.items():
             if comp in w:
@@ -226,7 +226,7 @@ class RosetteVolvelleCodec:
         return None, False
 
     def apply_line_terminal(self, last_word: str) -> str:
-        """Применяет правило финального ограничителя последнего слова в строке."""
+        """Apply the final-stop rule to the last word of a line."""
         w = last_word.lower().strip()
         if w.endswith(('m', 'g', 'n')):
             return 'HOLD'
@@ -286,7 +286,7 @@ class RosetteVolvelleCodec:
             if matched_prefix_zone is not None and len(w) <= 6:
                 r3 = matched_prefix_zone
             else:
-                raise ValueError(f"Розетка: неизвестная зона '{w}' в слове '{word}'")
+                raise ValueError(f"Rosette: unknown zone '{w}' in word '{word}'")
 
         active_rosette, transit_shift = self._step_rosette_graph(r2)
         eff_r3 = (r3 + transit_shift) % 3
@@ -434,7 +434,7 @@ class RosetteVolvelleCodec:
         eff_r3 = rem // 8
         r4 = rem % 8
 
-        # Обратный шаг по графу 9 розеток: синхронизируем _current_rosette и компенсируем transit_shift
+        # Reverse one step in the nine-rosette graph: synchronize _current_rosette and compensate for transit_shift
         _, transit_shift = self._step_rosette_graph(r2)
         raw_r3 = (eff_r3 - transit_shift) % 3
 
@@ -443,7 +443,7 @@ class RosetteVolvelleCodec:
             p2 = self.REV_R2[r2]
             p3 = self.REV_R3[raw_r3]
             p4 = self.REV_R4[r4]
-            # Если суффикс начинается на ту же букву, что и зона (напр. 'i' + 'in'), убираем дубль зоны
+            # If the suffix begins with the zone's letter (e.g. 'i' + 'in'), remove the duplicate zone letter
             if p3 == 'i' and p4.startswith('i'):
                 p3 = ''
             return f"{p1}{p2}{p3}{p4}"
@@ -475,7 +475,7 @@ class RosetteVolvelleCodec:
             json.dump(config, f, ensure_ascii=False, indent=2)
             
 def _split_compound_voynich_word(word: str) -> list[str]:
-    """Разбивает слипшееся без пробела слово (например, dalqokar -> ['dal', 'qokar'])."""
+    """Split a concatenated word without spaces (e.g. dalqokar -> ['dal', 'qokar'])."""
     w = word.lower()
     if len(w) <= 7:
         return [w]

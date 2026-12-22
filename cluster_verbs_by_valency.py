@@ -9,7 +9,7 @@ def main():
 
     lexicon = json.loads(lex_path.read_text(encoding="utf-8"))
 
-    # Классификация известных форм R1=2 (жидкости vs порошки/мази)
+    # Classify known R1=2 forms (liquids vs. powders/ointments)
     liquids_r2 = {"2.2.3.8", "2.4.3.3", "2.2.1.7", "2.2.3.7", "2.6.1.5", "2.6.1.8"}
     powders_r2 = {"2.4.1.1", "2.4.2.7", "2.4.3.5", "2.4.3.7", "2.2.1.4"}
 
@@ -75,18 +75,18 @@ def main():
         p_pow = st["r2_pow"] / tot
 
         if p_goal >= 0.16:
-            return "VERB / APPLICA-DA", "Глагол применения/назначения (приложи / дай / натри перед целью R1=5)"
+            return "VERB / APPLICA-DA", "Application or administration verb (apply / give / rub on before R1=5 target)"
         if p_mix >= 0.14:
-            return "VERB / MISCE-ADDE", "Глагол соединения (смешай / добавь между двумя компонентами)"
+            return "VERB / MISCE-ADDE", "Combining verb (mix / add between two components)"
         if p_liq > p_pow * 1.4 and st["r2_liq"] >= 4:
-            return "VERB / COQUE-INFUNDE", "Глагол жидкостной обработки (свари / настои в воде или масле)"
+            return "VERB / COQUE-INFUNDE", "Liquid-processing verb (boil / infuse in water or oil)"
         if p_pow >= p_liq and st["r2_pow"] >= 3:
-            return "VERB / TERE-CONTERE", "Глагол измельчения (разотри / истолки в порошок или мазь)"
+            return "VERB / TERE-CONTERE", "Grinding verb (grind or pound into powder or ointment)"
         if r1 == "3":
-            return "VERB / PRAEPARA", "Общий технологический глагол обработки сырья (класс qok-)"
-        return "VERB / FAC-EST", "Базовый предикат действия / состояния (класс R1=1)"
+            return "VERB / PRAEPARA", "General processing verb for raw materials (qok- class)"
+        return "VERB / FAC-EST", "Basic action or state predicate (R1=1 class)"
 
-    print("=== ТОП-20 ТЕХНОЛОГИЧЕСКИХ ГЛАГОЛОВ (СЕКТОР R1=3) С КЛАСТЕРИЗАЦИЕЙ ПО ВАЛЕНТНОСТИ ===")
+    print("=== TOP 20 PROCESSING VERBS (R1=3 SECTOR), CLUSTERED BY VALENCY ===")
     r3_items = [(a, s) for a, s in verb_stats.items() if a.startswith("3.")]
     r3_items.sort(key=lambda x: -x[1]["total"])
 
@@ -100,11 +100,11 @@ def main():
             b_short = bot[0].split(": ")[1].split(" (")[0] if bot else h_a
             h_names.append(f"{b_short}({h_c})")
         print(
-            f"  {addr:7s} ({top_w:8s}) | {st['total']:3d}x | Жидк:{st['r2_liq']:2d} Пор:{st['r2_pow']:2d} "
-            f"Между:{st['between_ingredients']:2d} ДоЦели:{st['before_goal_r5']:2d} => {tag:19s} | Травы: {', '.join(h_names) or '-'}"
+            f"  {addr:7s} ({top_w:8s}) | {st['total']:3d}x | Liquid:{st['r2_liq']:2d} Powder:{st['r2_pow']:2d} "
+            f"Between:{st['between_ingredients']:2d} Pre-goal:{st['before_goal_r5']:2d} => {tag:19s} | Herbs: {', '.join(h_names) or '-'}"
         )
 
-    # Обновляем все глаголы R1=3 и R1=1 в словаре
+    # Update all R1=3 and R1=1 verbs in the lexicon
     for addr, st in verb_stats.items():
         if addr in lexicon and st["total"] >= 5:
             tag, desc = classify_verb(addr, st)
@@ -114,7 +114,7 @@ def main():
                 updated += 1
 
     lex_path.write_text(json.dumps(lexicon, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"\nВ словаре {lex_path} обновлено глагольных статей: {updated}")
+    print(f"\nUpdated {updated} verb entries in {lex_path}")
 
 if __name__ == "__main__":
     main()

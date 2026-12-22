@@ -8,28 +8,28 @@ OUT_MD = Path("docs/SECTOR_R2_VESSELS_SUBSTRATES.md")
 
 VESSELS_SUBSTRATES = {
     "VEHICULUM / LIQUIDUM": [
-        ("vinum vermegium / album", "Красное или белое вино — экстрагент и носитель"),
-        ("aqua pluvialis / fontana / rosacea", "Дождевая, родниковая или розовая вода"),
-        ("acetum forte", "Крепкий уксус для растираний и примочек"),
-        ("oleum commune / olivarum", "Оливковое масло для мазей и бальзамов"),
-        ("mel despumatum", "Очищенный мёд (электуарии и пластыри)"),
-        ("lac caprinum / mulieris", "Козье или женское молоко (глазные и мягкие составы)"),
-        ("urina pueri / lixivium", "Щёлок или моча для алхимических промывок"),
+        ("vinum vermegium / album", "Red or white wine as an extracting solvent and vehicle"),
+        ("aqua pluvialis / fontana / rosacea", "Rainwater, spring water, or rosewater"),
+        ("acetum forte", "Strong vinegar for grinding and compresses"),
+        ("oleum commune / olivarum", "Common or olive oil for ointments and balms"),
+        ("mel despumatum", "Clarified honey for electuaries and plasters"),
+        ("lac caprinum / mulieris", "Goat's or human milk for ophthalmic and other mild preparations"),
+        ("urina pueri / lixivium", "Lye or urine for alchemical washing"),
     ],
     "VEHICULUM / PINGUEDO_CERA": [
-        ("cera alba / virginea", "Белый воск — основа мазей"),
-        ("trementina et resina pini", "Терпентин и сосновая смола (мази на раны)"),
-        ("axungia porcina / sevum", "Свиное сало или жир для мазей"),
-        ("butyrum recens", "Свежее коровье масло"),
-        ("farina hordei / tritici", "Ячменная или пшеничная мука для припарок (emplastra)"),
+        ("cera alba / virginea", "White wax as an ointment base"),
+        ("trementina et resina pini", "Turpentine and pine resin for wound ointments"),
+        ("axungia porcina / sevum", "Pork lard or animal fat for ointments"),
+        ("butyrum recens", "Fresh butter"),
+        ("farina hordei / tritici", "Barley or wheat flour for poultices (emplastra)"),
     ],
     "VAS / INSTRUMENTUM": [
-        ("vas vitreum bene obturatum", "Стеклянный герметично закрытый сосуд"),
-        ("alembicus / cucurbita", "Перегонный куб / аламбик для дистилляции"),
-        ("olla rudis / terrea", "Неглазурованный глиняный горшок для варки"),
-        ("mortarium et pistillum", "Ступка и пестик для измельчения"),
-        ("pannus lineus subtilissimus", "Тонкая льняная ткань для процеживания"),
-        ("patella / sartago ferrea", "Железная сковорода или чаша для выпаривания"),
+        ("vas vitreum bene obturatum", "A tightly sealed glass vessel"),
+        ("alembicus / cucurbita", "A still or alembic for distillation"),
+        ("olla rudis / terrea", "An unglazed earthenware pot for boiling"),
+        ("mortarium et pistillum", "Mortar and pestle for grinding"),
+        ("pannus lineus subtilissimus", "Fine linen cloth for straining"),
+        ("patella / sartago ferrea", "An iron pan or bowl for evaporation"),
     ],
 }
 
@@ -92,10 +92,10 @@ def main():
     for addr, st in ranked:
         c = max(1, st["count"])
 
-        # Позиционная классификация внутри R1 = 2:
-        # 1. Перед/после глаголов варки/дистилляции (R1=3) с привязкой к мерам (R1=4) -> VAS / INSTRUMENTUM
-        # 2. В паре с наружными патологиями (R1=6) -> VEHICULUM / PINGUEDO_CERA
-        # 3. Основной жидкий экстрагент рядом с травами (R1=7) -> VEHICULUM / LIQUIDUM
+        # Positional classification within R1 = 2:
+        # 1. Before or after boiling/distillation verbs (R1=3), with measures (R1=4) -> VAS / INSTRUMENTUM
+        # 2. Paired with external conditions (R1=6) -> VEHICULUM / PINGUEDO_CERA
+        # 3. Primary liquid extractant adjacent to herbs (R1=7) -> VEHICULUM / LIQUIDUM
         if st["left_r1"][4] > 0 or (st["left_r1"][3] > st["right_r1"][7] and st["right_r1"][5] > 0):
             subtype = "VAS / INSTRUMENTUM"
         elif st["right_r1"][6] > st["right_r1"][7] and st["right_r1"][6] > 0:
@@ -143,16 +143,16 @@ def main():
             updated += 1
     if LEXICON_JSON.exists():
         LEXICON_JSON.write_text(json.dumps(lex, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Обновлено статей R1=2 в словаре: {updated} (базовых смыслов: {len(meaning_summary)})")
+    print(f"Updated R1=2 lexicon entries: {updated} ({len(meaning_summary)} base senses)")
 
     lines_out = [
-        "# Сектор R1 = 2: семантическая свёртка (сосуды, аппаратура и субстраты)",
+        "# R1 = 2 Sector: Semantic Consolidation (Vessels, Equipment, and Substrates)",
         "",
-        f"Активных ячеек в секторе `R1 = 2`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых дистрибутивно-семантических типов посуды и носителей).",
+        f"Active cells in sector `R1 = 2`: **{len(assignments)}** (consolidated into **{len(meaning_summary)}** basic distributional-semantic types of vessels and vehicles).",
         "",
-        "## 1. Сводная таблица базовых смыслов сектора `R1 = 2`",
+        "## 1. Summary of Base Senses in Sector `R1 = 2`",
         "",
-        "| Подкласс | Базовый сосуд / носитель | Узлов-омофонов | Токенов | Семантическая роль | Узлы вольвеллы (частота) |",
+        "| Subclass | Base vessel / vehicle | Homophonic nodes | Tokens | Semantic role | Volvelle nodes (frequency) |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
 
@@ -165,9 +165,9 @@ def main():
 
     lines_out.extend([
         "",
-        "## 2. Реестр ячеек сектора `R1 = 2`",
+        "## 2. Register of Cells in Sector `R1 = 2`",
         "",
-        "| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |",
+        "| Node | Top form | Frequency | Status | Subclass | Latin meaning / homophone | Left R1 | Right R1 |",
         "| :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |",
     ])
 
@@ -180,7 +180,7 @@ def main():
         )
 
     OUT_MD.write_text("\n".join(lines_out) + "\n", encoding="utf-8")
-    print(f"Сохранена свёрнутая таблица сектора R1=2: {OUT_MD}")
+    print(f"Saved consolidated table for sector R1=2: {OUT_MD}")
 
 if __name__ == "__main__":
     main()

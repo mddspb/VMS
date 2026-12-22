@@ -1,18 +1,18 @@
-# Аналитические скрипты
+# Analytical Scripts
 
-Основные отчётные скрипты запускаются из корня репозитория как Python-модули. Они читают `voynich_corpus.txt` или исходный HTML в корне и обновляют обозначенные машинно-генерируемые блоки README. Подробные отчёты сохраняются в `docs/`.
+The primary reporting scripts are executed from the repository root as Python modules. They read `voynich_corpus.txt` or the source HTML in the root directory and update the designated machine-generated blocks in `README.md`. Detailed reports are saved in `docs/`.
 
-| Скрипт | Назначение | Результат |
+| Script | Purpose | Output |
 | :--- | :--- | :--- |
-| `verify_codec_mechanics.py` | Перебор периодов стопора и сравнение метрик декодирования | Таблица в блоке `STOPPER_STATS`; `docs/STOPPER_PERIOD_ANALYSIS.md` |
-| `benchmark_new_codec_generation.py` | Сравнение корпуса, round-trip кодека и синтетической генерации | Блок `CODEC_BENCHMARK`; `docs/CODEC_GENERATION_BENCHMARK.md` |
-| `test_book_cipher_invariants.py` | Энтропия слов, адресов и узлов; аудит подписей и повторяющихся триграмм | Блок `BOOK_INVARIANTS`; `docs/BOOK_CIPHER_INVARIANTS.md` |
-| `analyze_address_grammar.py` | Позиционные роли адресов, направленность биграмм и зона `1.3.*` | Блок `ADDRESS_GRAMMAR`; JSON-граф и `docs/ADDRESS_GRAMMAR_ANALYSIS.md` |
-| `analyze_corpus_statistics.py` | Энтропия, индекс совпадений, показатель Ципфа и тематическая неоднородность корпуса | Блок `STATS`; `docs/STATISTICAL_VALIDATION.md` |
+| `verify_codec_mechanics.py` | Sweeps stopper ratchet periods and compares decoding metrics | Table in the `STOPPER_STATS` block; `docs/STOPPER_PERIOD_ANALYSIS.md` |
+| `benchmark_new_codec_generation.py` | Compares the original corpus, round-trip codec output, and synthetic generation | `CODEC_BENCHMARK` block; `docs/CODEC_GENERATION_BENCHMARK.md` |
+| `test_book_cipher_invariants.py` | Computes word, address, and node entropies; audits standalone labels and repeated trigrams | `BOOK_INVARIANTS` block; `docs/BOOK_CIPHER_INVARIANTS.md` |
+| `analyze_address_grammar.py` | Analyzes positional address roles, bigram directionality, and the `1.3.*` zone | `ADDRESS_GRAMMAR` block; JSON graph and `docs/ADDRESS_GRAMMAR_ANALYSIS.md` |
+| `analyze_corpus_statistics.py` | Computes entropy, index of coincidence, Zipf exponent, and cross-section heterogeneity | `STATS` block; `docs/STATISTICAL_VALIDATION.md` |
 
-Общая статистика корпуса включена в основной workflow и запускается из корня репозитория командой `python -m analysis.analyze_corpus_statistics`.
+Overall corpus statistics are integrated into the main workflow and executed from the repository root via `python -m analysis.analyze_corpus_statistics`.
 
-Запуск отчётов локально:
+Running the reports locally:
 
 ```bash
 python -m analysis.verify_codec_mechanics

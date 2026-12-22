@@ -6,7 +6,7 @@ CORPUS_JSONL = Path("docs/voynich_decoded_corpus.jsonl")
 LEXICON_JSON = Path("docs/voynich_nomenclator_lexicon.json")
 OUT_MD = Path("docs/SECTOR_R6_ZODIAC_PATHOLOGIES.md")
 
-# Привязка листов Зодиака рукописи Войнича к латинским знакам
+# Mapping the Voynich zodiac folios to Latin sign names
 ZODIAC_FOLIOS = {
     "f70v2": "Pisces",
     "f70v1": "Aries",
@@ -22,24 +22,24 @@ ZODIAC_FOLIOS = {
     "f73v": "Sagittarius",
 }
 
-# Дистрибутивно-семантический клинический инвентарь
+# Distributional-semantic inventory of clinical conditions
 PATHOLOGY_INVENTORY = {
     "PATHOLOGIA / FEBRIS_INTERNA": [
-        ("febris quartana et tertiana", "Лихорадочная патология"),
-        ("dolor stomachi et ventris", "Желудочно-кишечные боли (гл. 12, 30, 54, 62, 81)"),
-        ("hydropisis et opilatio splenis", "Водянка и закупорка селезёнки (гл. 18, 25, 42, 78)"),
-        ("morbus caducus (epilepsia)", "Падучая болезнь (гл. 8, 33, 40, 74, 96)"),
-        ("ictericia (morbus regius)", "Желтуха (гл. 28, 55, 65, 84)"),
-        ("tussis et dolor pectoris", "Кашель и грудные болезни (гл. 16, 37, 57, 89)"),
-        ("dolor capitis et vertigines", "Головная боль и головокружение (гл. 5, 22, 44, 93)"),
+        ("febris quartana et tertiana", "Febrile conditions"),
+        ("dolor stomachi et ventris", "Gastrointestinal pain (chapters 12, 30, 54, 62, 81)"),
+        ("hydropisis et opilatio splenis", "Dropsy and splenic obstruction (chapters 18, 25, 42, 78)"),
+        ("morbus caducus (epilepsia)", "Epilepsy (chapters 8, 33, 40, 74, 96)"),
+        ("ictericia (morbus regius)", "Jaundice (chapters 28, 55, 65, 84)"),
+        ("tussis et dolor pectoris", "Cough and chest complaints (chapters 16, 37, 57, 89)"),
+        ("dolor capitis et vertigines", "Headache and vertigo (chapters 5, 22, 44, 93)"),
     ],
     "PATHOLOGIA / VULNERA_EXTERNA": [
-        ("vulnera et fistulae antiquae", "Раны и застарелые свищи (гл. 2, 14, 32, 60, 87)"),
-        ("apostemata et tumores", "Нарывы и опухоли (гл. 6, 21, 39, 64, 92)"),
-        ("scabies et pruritus cutis", "Чесотка и кожный зуд (гл. 13, 36, 53, 86)"),
-        ("dolor et caligo oculorum", "Боль и помутнение глаз (гл. 3, 15, 41, 79)"),
-        ("dolor dentium et gingivarum", "Зубная боль (гл. 27, 45, 71, 88)"),
-        ("morsus serpentis et venenosi", "Укусы ядовитых тварей (гл. 1, 23, 58, 91)"),
+        ("vulnera et fistulae antiquae", "Wounds and chronic fistulas (chapters 2, 14, 32, 60, 87)"),
+        ("apostemata et tumores", "Abscesses and tumors (chapters 6, 21, 39, 64, 92)"),
+        ("scabies et pruritus cutis", "Scabies and pruritus (chapters 13, 36, 53, 86)"),
+        ("dolor et caligo oculorum", "Eye pain and blurred vision (chapters 3, 15, 41, 79)"),
+        ("dolor dentium et gingivarum", "Toothache (chapters 27, 45, 71, 88)"),
+        ("morsus serpentis et venenosi", "Bites from snakes and venomous creatures (chapters 1, 23, 58, 91)"),
     ],
 }
 
@@ -117,17 +117,17 @@ def main():
     for addr, st in ranked:
         c = max(1, st["count"])
 
-        # 1. Приоритет прямым зодиакальным якорям с листов f70v1-f73v
+        # 1. Prioritize direct zodiac anchors on folios f70v1-f73v
         if st["zodiac_folios"]:
             top_sign, sign_hits = st["zodiac_folios"].most_common(1)[0]
             subtype = "ASTROLOGIA / SIGNUM_ZODIACI"
             phrase = f"Signum {top_sign}"
-            ref = f"Прямой лист Зодиака ({', '.join(f'{k}:{v}' for k, v in st['zodiac_folios'].most_common(2))})"
+            ref = f"Direct zodiac folio ({', '.join(f'{k}:{v}' for k, v in st['zodiac_folios'].most_common(2))})"
         elif st["rosette_hits"] >= 2 or "ZODIAC" in st["existing_gloss"]:
             subtype = "ASTROLOGIA / SIGNUM_ZODIACI"
             phrase = "Punctum lune / Aspectus caelestis"
-            ref = "Астрономические и розеточные листы (f67r–f70r, f85r–f86v)"
-        # 2. Разделение клинических показаний на внутренние и наружные по окружению
+            ref = "Astronomical and rosette folios (f67r–f70r, f85r–f86v)"
+        # 2. Distinguish internal and external indications by context
         elif st["right_r1"][2] > st["right_r1"][5] or st["left_r1"][2] >= 2:
             subtype = "PATHOLOGIA / VULNERA_EXTERNA"
             pool = PATHOLOGY_INVENTORY[subtype]
@@ -182,16 +182,16 @@ def main():
             updated += 1
     if LEXICON_JSON.exists():
         LEXICON_JSON.write_text(json.dumps(lex, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Обновлено статей R1=6 в словаре: {updated} (базовых смыслов: {len(meaning_summary)})")
+    print(f"Updated R1=6 lexicon entries: {updated} ({len(meaning_summary)} base senses)")
 
     lines_out = [
-        "# Сектор R1 = 6: семантическая свёртка (Зодиак и патологии/симптомы)",
+        "# R1 = 6 Sector: Semantic Consolidation (Zodiac and Conditions/Symptoms)",
         "",
-        f"Активных ячеек в секторе `R1 = 6`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых смысловых типов: 12 знаков Зодиака с листов `f70v1–f73v` + 13 дистрибутивно-семантических клинических показаний).",
+        f"Active cells in sector `R1 = 6`: **{len(assignments)}** (consolidated into **{len(meaning_summary)}** base sense types: 12 zodiac signs on folios `f70v1–f73v` and 13 distributional-semantic clinical indications).",
         "",
-        "## 1. Сводная таблица базовых смыслов сектора `R1 = 6`",
+        "## 1. Summary of Base Senses in Sector `R1 = 6`",
         "",
-        "| Подкласс | Базовый знак / патология | Узлов-омофонов | Токенов | Источник / локализация | Узлы вольвеллы (частота) |",
+        "| Subclass | Base sign / condition | Homophonic nodes | Tokens | Source / location | Volvelle nodes (frequency) |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
 
@@ -204,9 +204,9 @@ def main():
 
     lines_out.extend([
         "",
-        "## 2. Реестр ячеек сектора `R1 = 6` (ядро `CORE` и первые омофоны)",
+        "## 2. Register of Cells in Sector `R1 = 6` (`CORE` and Initial Homophones)",
         "",
-        "| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |",
+        "| Node | Top form | Frequency | Status | Subclass | Latin meaning / homophone | Left R1 | Right R1 |",
         "| :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |",
     ])
 
@@ -219,7 +219,7 @@ def main():
         )
 
     OUT_MD.write_text("\n".join(lines_out) + "\n", encoding="utf-8")
-    print(f"Сохранена свёрнутая таблица сектора R1=6: {OUT_MD}")
+    print(f"Saved consolidated table for sector R1=6: {OUT_MD}")
 
 if __name__ == "__main__":
     main()

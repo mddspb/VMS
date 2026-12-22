@@ -6,31 +6,31 @@ CORPUS_JSONL = Path("docs/voynich_decoded_corpus.jsonl")
 LEXICON_JSON = Path("docs/voynich_nomenclator_lexicon.json")
 OUT_MD = Path("docs/SECTOR_R3_VERBS.md")
 
-# Дистрибутивно-семантический глагольный тезаурус
+# Distributional-semantic verb thesaurus
 VERB_INVENTORY = {
     "OPERATIO / PREPARATIO_IGNIS": [
-        ("pista / contere subtiliter", "Измельчение и растирание в ступке"),
-        ("pulveriza / fac pulverem", "Растирание в порошок"),
-        ("coque / bulli lento igne", "Варка и кипячение на медленном огне"),
-        ("misce simul et incorpora", "Смешивание компонентов до однородности"),
-        ("distilla per alembicum", "Перегонка через аламбик"),
-        ("exprime succum per pannum", "Отжим сока через льняную ткань"),
-        ("distempera / dissolve", "Разведение порошка или смолы в вине, уксусе или воде"),
-        ("pone in sole / in fimo equino", "Выдержка на солнце или в тёплом навозе"),
+        ("pista / contere subtiliter", "Grinding and pounding in a mortar"),
+        ("pulveriza / fac pulverem", "Grinding into powder"),
+        ("coque / bulli lento igne", "Cooking and boiling over low heat"),
+        ("misce simul et incorpora", "Mixing ingredients into a homogeneous preparation"),
+        ("distilla per alembicum", "Distillation in an alembic"),
+        ("exprime succum per pannum", "Expressing juice through linen"),
+        ("distempera / dissolve", "Dissolving powder or resin in wine, vinegar, or water"),
+        ("pone in sole / in fimo equino", "Maturing in the sun or in warm manure"),
     ],
     "OPERATIO / APPLICATIO_USUS": [
-        ("bibe mane et sero", "Внутренний приём (питьё отвара или настоя)"),
-        ("unge locum dolentem", "Наружное втирание мази или масла"),
-        ("superpone / emplastra", "Наложение припарки или пластыря на рану/опухоль"),
-        ("lava / ablue", "Промывание ран, кожи или глаз"),
-        ("instilla in oculos / aures", "Закапывание сока или дистиллята в глаза и уши"),
-        ("tene in ore / gargariza", "Полоскание при зубной боли и недугах горла"),
+        ("bibe mane et sero", "Internal administration (drinking a decoction or infusion)"),
+        ("unge locum dolentem", "External application of ointment or oil"),
+        ("superpone / emplastra", "Applying a poultice or plaster to a wound or swelling"),
+        ("lava / ablue", "Washing wounds, skin, or eyes"),
+        ("instilla in oculos / aures", "Instilling juice or distillate into the eyes or ears"),
+        ("tene in ore / gargariza", "Mouthwash or gargle for toothache and throat complaints"),
     ],
     "OPERATIO / COLLECTIO_CONSERVATIO": [
-        ("accipe / recipe", "Рецептурный зачин «возьми»"),
-        ("collige herbam / radicem", "Сбор растения или корня в нужное лунное окно"),
-        ("dessicca in umbra", "Сушка травы в тени перед растиранием в порошок"),
-        ("serva in vase vitreo", "Хранение готового средства в закрытом стеклянном сосуде"),
+        ("accipe / recipe", "Recipe incipit meaning “take”"),
+        ("collige herbam / radicem", "Gathering a plant or root at the appropriate lunar phase"),
+        ("dessicca in umbra", "Drying an herb in the shade before grinding it to powder"),
+        ("serva in vase vitreo", "Storing the finished preparation in a sealed glass vessel"),
     ],
 }
 
@@ -99,10 +99,10 @@ def main():
     for addr, st in ranked:
         c = max(1, st["count"])
 
-        # Позиционная классификация глаголов внутри R1 = 3:
-        # 1. В начале строки или рядом с астрологическими/лунными условиями (R1=6, R1=4) -> COLLECTIO_CONSERVATIO
-        # 2. Ближе к концу строки или перед финалами (R1=5) и патологиями (R1=6) -> APPLICATIO_USUS
-        # 3. Основной технологический блок рядом с травами (R1=7) и сосудами (R1=2) -> PREPARATIO_IGNIS
+        # Positional classification of verbs within R1 = 3:
+        # 1. At line onset or near astrological/lunar conditions (R1=6, R1=4) -> COLLECTIO_CONSERVATIO
+        # 2. Near line endings or before final markers (R1=5) and conditions (R1=6) -> APPLICATIO_USUS
+        # 3. Main processing sequence near herbs (R1=7) and vessels (R1=2) -> PREPARATIO_IGNIS
         if st["start_pos"] / c >= 0.35 or st["left_r1"][6] > st["left_r1"][2]:
             subtype = "OPERATIO / COLLECTIO_CONSERVATIO"
         elif st["end_pos"] / c >= 0.35 or st["right_r1"][5] > st["right_r1"][7]:
@@ -150,16 +150,16 @@ def main():
             updated += 1
     if LEXICON_JSON.exists():
         LEXICON_JSON.write_text(json.dumps(lex, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Обновлено статей R1=3 в словаре: {updated} (базовых глаголов: {len(meaning_summary)})")
+    print(f"Updated R1=3 lexicon entries: {updated} ({len(meaning_summary)} base verbs)")
 
     lines_out = [
-        "# Сектор R1 = 3: семантическая свёртка (технологические глаголы и операции)",
+        "# R1 = 3 Sector: Semantic Consolidation (Processing Verbs and Operations)",
         "",
-        f"Активных ячеек в секторе `R1 = 3`: **{len(assignments)}** (свёрнуты в **{len(meaning_summary)}** базовых дистрибутивно-семантических фармацевтических операций).",
+        f"Active cells in sector `R1 = 3`: **{len(assignments)}** (consolidated into **{len(meaning_summary)}** basic distributional-semantic pharmaceutical operations).",
         "",
-        "## 1. Сводная таблица базовых операций сектора `R1 = 3`",
+        "## 1. Summary of Base Operations in Sector `R1 = 3`",
         "",
-        "| Подкласс | Базовый латинский глагол / операция | Узлов-омофонов | Токенов | Семантическая роль | Узлы вольвеллы (частота) |",
+        "| Subclass | Base Latin verb / operation | Homophonic nodes | Tokens | Semantic role | Volvelle nodes (frequency) |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
 
@@ -172,9 +172,9 @@ def main():
 
     lines_out.extend([
         "",
-        "## 2. Реестр ячеек сектора `R1 = 3`",
+        "## 2. Register of Cells in Sector `R1 = 3`",
         "",
-        "| Узел | Топ-форма | Частота | Статус | Подкласс | Латинское значение / омофон | Левые R1 | Правые R1 |",
+        "| Node | Top form | Frequency | Status | Subclass | Latin meaning / homophone | Left R1 | Right R1 |",
         "| :--- | :--- | :---: | :---: | :--- | :--- | :--- | :--- |",
     ])
 
@@ -187,7 +187,7 @@ def main():
         )
 
     OUT_MD.write_text("\n".join(lines_out) + "\n", encoding="utf-8")
-    print(f"Сохранена свёрнутая таблица сектора R1=3: {OUT_MD}")
+    print(f"Saved consolidated table for sector R1=3: {OUT_MD}")
 
 if __name__ == "__main__":
     main()

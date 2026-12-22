@@ -7,7 +7,7 @@ from RosetteVolvelleCodec import RosetteVolvelleCodec, _split_compound_voynich_w
 from match_canonical_keybook import normalize_latin_15c
 
 def run_true_codec_stream(corpus_path: Path):
-    """Прогоняет корпус строго по штатному алгоритму RosetteVolvelleCodec.py в 1-based координатах."""
+    """Process the corpus with the standard RosetteVolvelleCodec.py algorithm using 1-based coordinates."""
     codec = RosetteVolvelleCodec(use_rosette_graph=True)
     line_pattern = re.compile(r"^<(f\d+[rv]\d*)\.([^;>]+)(?:;([^>]+))?>\s+(.*)$")
 
@@ -133,8 +133,8 @@ def run_true_codec_stream(corpus_path: Path):
     asym = sum(1 for (a, b), c in bigrams.items() if c >= 5 and max(c, bigrams.get((b, a), 0)) / max(1, min(c, bigrams.get((b, a), 0))) >= 3.0)
     chk = sum(1 for c in bigrams.values() if c >= 5)
 
-    print(f"=== ИСТИННЫЙ ПОТОК RosetteVolvelleCodec (1-BASED) ===")
-    print(f"Токенов: {tot} | Уникальных 1-based адресов: {len(addr_cnt)} | H1={h1:.4f} | Направленность биграмм: {asym}/{chk} ({asym/max(1,chk)*100:.1f}%)")
+    print("=== RosetteVolvelleCodec STREAM (1-BASED) ===")
+    print(f"Tokens: {tot} | Unique 1-based addresses: {len(addr_cnt)} | H1={h1:.4f} | Bigram directionality: {asym}/{chk} ({asym/max(1,chk)*100:.1f}%)")
     return addr_cnt, addr_pos, out_nb, samples
 
 def main():
@@ -157,7 +157,7 @@ def main():
         all_words = normalize_latin_15c(" ".join(t for _, t in books_verses[bkey]))
         real_bigrams = set(zip(all_words, all_words[1:]))
 
-        # 1. Прямая 1-based координатная сетка (Глава 1..8 -> R1=1..8)
+        # 1. Direct 1-based coordinate grid (Book 1..8 -> R1=1..8)
         chapters = defaultdict(list)
         for c, t in books_verses[bkey]:
             chapters[c].append(normalize_latin_15c(t))
@@ -174,7 +174,7 @@ def main():
         valid_bg = sum(cnt for a, nd in out_nb.items() for b, cnt in nd.items() if cnt >= 5 and a in grid_1b and b in grid_1b and (grid_1b[a], grid_1b[b]) in real_bigrams)
         tot_bg = sum(cnt for a, nd in out_nb.items() for b, cnt in nd.items() if cnt >= 5 and a in grid_1b and b in grid_1b)
 
-        print(f"\n--- {bkey} (1-based сетка: {len(grid_1b)} ячеек | Биграммы: {valid_bg/max(1,tot_bg)*100:.2f}%) ---")
+        print(f"\n--- {bkey} (1-based grid: {len(grid_1b)} cells | Bigrams: {valid_bg/max(1,tot_bg)*100:.2f}%) ---")
         print("  f1r.1: " + " ".join(grid_1b.get(a, f"[{a}]") for _, a in samples["INTRO_F1R"][0][2]))
         if samples["ZODIAC_CIRCLE"]:
             print("  @Cc  : " + " ".join(grid_1b.get(a, f"[{a}]") for _, a in samples["ZODIAC_CIRCLE"][0][2][:10]))

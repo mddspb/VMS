@@ -207,21 +207,21 @@ def main():
         idx += len(seq)
     h2_null_lat = conditional_entropy_h2(null_lat_seqs)
 
-    md_block = f"""### Автоматическая статистическая верификация корпуса (`analysis/analyze_corpus_statistics.py`)
+    md_block = f"""### Automated Statistical Validation of the Corpus (`analysis/analyze_corpus_statistics.py`)
 
-* **Объём обработанного корпуса:** `{len(addr_seqs):,}` строк, `{total_tokens:,}` токенов, `{len(addr_counter):,}` активных ячеек вольвеллы (из `1 728` возможных).
-* **Покрытие якорными и верифицированными узлами (`VERIFIED` + `ANCHORED`):** **`{verified_tokens:,}` токенов (`{verified_tokens / total_tokens * 100:.1f}%` корпуса)**.
-* **Баланс семантического ядра и грамматической рамки:**
-  * Знаменательные лексемы (`R1 ∈ {{2, 3, 4, 6, 7}}` — растения, сосуды, операции, меры, симптомы/зодиак): **`{content_tokens:,}` токенов (`{content_tokens / total_tokens * 100:.1f}%`)**.
-  * Грамматическая и рубрикационная рамка (`R1 ∈ {{1, 5, 8}}` — зачины, связки сглаживания, клаузулы, дозировки): **`{frame_tokens:,}` токенов (`{frame_tokens / total_tokens * 100:.1f}%`)**.
-* **Тематическая неоднородность разделов ($\\chi^2$-тест распределения 8 секторов по 6 разделам рукописи):** $\\chi^2 = {chi2_val:,.1f}$ при $\\text{{df}} = {chi2_df}$ ($p < 10^{{-10}}$), что статистически опровергает гипотезу однородного случайного текста.
+* **Processed corpus size:** `{len(addr_seqs):,}` lines, `{total_tokens:,}` tokens, and `{len(addr_counter):,}` active volvelle cells (of `1,728` possible).
+* **Coverage by verified and anchored nodes (`VERIFIED` + `ANCHORED`):** **`{verified_tokens:,}` tokens (`{verified_tokens / total_tokens * 100:.1f}%` of the corpus)**.
+* **Balance between semantic content and grammatical framing:**
+  * Content lexemes (`R1 ∈ {{2, 3, 4, 6, 7}}` — plants, vessels, operations, measures, symptoms/zodiac): **`{content_tokens:,}` tokens (`{content_tokens / total_tokens * 100:.1f}%`)**.
+  * Grammatical and rubrication framework (`R1 ∈ {{1, 5, 8}}` — incipits, smoothing links, clauses, dosages): **`{frame_tokens:,}` tokens (`{frame_tokens / total_tokens * 100:.1f}%`)**.
+* **Thematic heterogeneity across sections (a $\\chi^2$ test of the distribution of eight sectors across six manuscript sections):** $\\chi^2 = {chi2_val:,.1f}$ with $\\text{{df}} = {chi2_df}$ ($p < 10^{{-10}}$), statistically rejecting the hypothesis of homogeneous random text.
 
-| Уровень представления | Уникальных единиц | Энтропия $H_1$ (бит) | Условная энтропия $H_2$ (бит) | $H_2$ случайного шума | Показатель Ципфа $\\alpha$ | Индекс совпадений (IoC) |
+| Representation level | Unique units | Entropy $H_1$ (bits) | Conditional entropy $H_2$ (bits) | Random-noise $H_2$ | Zipf exponent $\\alpha$ | Index of coincidence (IoC) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **1a. EVA (уровень символов)** | `{len(eva_chars)}` | `{h1_eva_char:.4f}` | `{h2_eva_char:.4f}` | — | — | `{ioc_eva_char:.5f}` |
-| **1b. EVA (уровень словоформ)** | `{len(eva_word_counter):,}` | `{h1_eva_word:.4f}` | — | — | `{zipf_eva:.4f}` | `{ioc_eva_word:.5f}` |
-| **2. Адреса вольвеллы (`R1.R2.R3.R4`)** | `{len(addr_counter):,}` | `{h1_addr:.4f}` | `{h2_addr:.4f}` | `{h2_null_addr:.4f}` | `{zipf_addr:.4f}` | `{ioc_addr:.5f}` |
-| **3. Латинский текст (после свёртки омофонов)** | `{len(latin_counter):,}` | `{h1_lat:.4f}` | `{h2_lat:.4f}` | `{h2_null_lat:.4f}` | `{zipf_lat:.4f}` | `{ioc_lat:.5f}` |
+| **1a. EVA (character level)** | `{len(eva_chars)}` | `{h1_eva_char:.4f}` | `{h2_eva_char:.4f}` | — | — | `{ioc_eva_char:.5f}` |
+| **1b. EVA (word-form level)** | `{len(eva_word_counter):,}` | `{h1_eva_word:.4f}` | — | — | `{zipf_eva:.4f}` | `{ioc_eva_word:.5f}` |
+| **2. Volvelle addresses (`R1.R2.R3.R4`)** | `{len(addr_counter):,}` | `{h1_addr:.4f}` | `{h2_addr:.4f}` | `{h2_null_addr:.4f}` | `{zipf_addr:.4f}` | `{ioc_addr:.5f}` |
+| **3. Latin text (after homophone consolidation)** | `{len(latin_counter):,}` | `{h1_lat:.4f}` | `{h2_lat:.4f}` | `{h2_null_lat:.4f}` | `{zipf_lat:.4f}` | `{ioc_lat:.5f}` |
 """
 
     STATS_MD_PATH.write_text(md_block, encoding="utf-8")
