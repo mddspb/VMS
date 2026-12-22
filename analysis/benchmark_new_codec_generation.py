@@ -24,10 +24,10 @@ def calc_text_metrics(words: list[str]) -> dict:
             bigram_counts[(padded[i], padded[i + 1])] += 1
             total_bigrams += 1
 
-    # Энтропия 1-го порядка H1
+    # First-order entropy H1
     h1 = -sum((c / total_chars) * math.log2(c / total_chars) for c in char_counts.values())
 
-    # Условная энтропия 2-го порядка H2 = H(X_t | X_{t-1})
+    # Second-order conditional entropy H2 = H(X_t | X_{t-1})
     first_char_totals = Counter()
     for (c1, _), cnt in bigram_counts.items():
         first_char_totals[c1] += cnt
@@ -72,11 +72,11 @@ def run_generation_benchmark(corpus_path: Path):
             clean = re.sub(r"[.,]+", " ", clean)
             real_words.extend(w.lower() for w in re.findall(r"[a-zA-Z]+", clean))
 
-    # Берём эталонный срез из первых 15 000 слов манускрипта
+    # Use the first 15,000 manuscript words as the reference sample
     sample_real = real_words[:15000]
     real_stats = calc_text_metrics(sample_real)
 
-    # 1. Биективная реконструкция через новый кодек (Round-Trip)
+    # 1. Bijective reconstruction with the new codec (round trip)
     dec_codec = RosetteVolvelleCodec(use_rosette_graph=True)
     enc_codec = RosetteVolvelleCodec(use_rosette_graph=True)
     reconstructed = []
@@ -95,7 +95,7 @@ def run_generation_benchmark(corpus_path: Path):
             pass
     roundtrip_stats = calc_text_metrics(reconstructed)
 
-    # 2. Автономная генерация без словаря (Random Walk по графу 3x3 + вольвелла)
+    # 2. Autonomous generation without a lexicon (random walk on the 3x3 graph and volvelle)
     rng = random.Random(42)
     gen_codec = RosetteVolvelleCodec(use_rosette_graph=True)
     synthetic = []
@@ -104,18 +104,18 @@ def run_generation_benchmark(corpus_path: Path):
     control_pool = ['y', 'o', 's', 'l', 'r', 'd']
 
     for step in range(15000):
-        # Каждые ~45 слов — сброс по виселице
+        # Reset at a gallows approximately every 45 words
         if step % 45 == 0:
             gen_codec.reset_full(stopper_idx=rng.randint(0, 3), to_center=rng.choice([True, False]))
             cur_bus = 4
-        # Редкий одиночный управляющий токен (~3.5% токенов, как в реальной рукописи)
+        # Infrequent isolated control token (~3.5% of tokens, as in the manuscript)
         if rng.random() < 0.035:
             ctrl = rng.choice(control_pool)
             gen_codec.apply_control_token(ctrl)
             synthetic.append(ctrl)
             continue
 
-        # Шаг по графу 3x3 розеток
+        # Step through the 3x3 rosette graph
         neighbors = list(gen_codec.ROSETTE_ADJACENCY[cur_bus]) + [cur_bus, cur_bus]
         cur_bus = rng.choice(neighbors)
         r3 = rng.choices([0, 1, 2], weights=[0.42, 0.36, 0.22])[0]
@@ -132,23 +132,23 @@ def run_generation_benchmark(corpus_path: Path):
 
     synth_stats = calc_text_metrics(synthetic)
 
-    print("=== СРАВНЕНИЕ ОБНОВЛЁННОГО КОДЕКА С ЭТАЛОНОМ РУКОПИСИ ВОЙНИЧА (15 000 СЛОВ) ===")
-    print(f"{'Метрика':22s} | {'Оригинал ZL3b':16s} | {'Round-Trip кодек':16s} | {'Автономная генерация':20s}")
+    print("=== COMPARING THE UPDATED CODEC WITH THE VOYNICH MANUSCRIPT REFERENCE (15,000 WORDS) ===")
+    print(f"{'Metric':22s} | {'Original ZL3b':16s} | {'Round-trip codec':16s} | {'Autonomous generation':20s}")
     print("-" * 82)
     for key in ("H1", "H2", "avg_word_len", "TTR", "unique"):
         print(
             f"  {key:20s} | {str(real_stats[key]):16s} | {str(roundtrip_stats[key]):16s} | {str(synth_stats[key]):20s}"
         )
-    print("\nТоп-5 слов оригинала:      ", real_stats["top5"])
-    print("Топ-5 слов Round-Trip:     ", roundtrip_stats["top5"])
-    print("Топ-5 слов авто-генерации: ", synth_stats["top5"])
+    print("\nTop five words in original:      ", real_stats["top5"])
+    print("Top five words in round trip:    ", roundtrip_stats["top5"])
+    print("Top five words in generated text:", synth_stats["top5"])
 
     metrics = (
-        ("H1 (бит)", "H1"),
-        ("H2 (бит)", "H2"),
-        ("Средняя длина слова", "avg_word_len"),
+        ("H1 (bits)", "H1"),
+        ("H2 (bits)", "H2"),
+        ("Mean word length", "avg_word_len"),
         ("TTR", "TTR"),
-        ("Уникальных слов", "unique"),
+        ("Unique words", "unique"),
     )
     rows = [
         f"| {label} | {real_stats[key]} | {roundtrip_stats[key]} | {synth_stats[key]} |"
@@ -156,11 +156,11 @@ def run_generation_benchmark(corpus_path: Path):
     ]
     report = "\n".join(
         [
-            "### Сравнение корпуса, round-trip и генерации",
+            "### Corpus, Round-Trip, and Generation Comparison",
             "",
-            f"Срез: до {len(sample_real):,} первых слов корпуса; генерация воспроизводима (`seed=42`).",
+            f"Sample: the first {len(sample_real):,} corpus words; generation is reproducible (`seed=42`).",
             "",
-            "| Метрика | Оригинал ZL3b | Round-trip кодек | Автономная генерация |",
+            "| Metric | Original ZL3b | Round-trip codec | Autonomous generation |",
             "| :--- | ---: | ---: | ---: |",
             *rows,
         ]

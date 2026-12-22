@@ -145,7 +145,7 @@ def evaluate_period(lines: list[dict], period: int) -> dict:
 
         if is_recipes:
             recipe_lines += 1
-            # Строка содержит полный рецепт/формулу: Растение (7) + Глагол (3) + Клаузула/Цель (5)
+            # A line contains a complete recipe/formula: plant (7) + verb (3) + clause/goal (5)
             if {7, 3, 5}.issubset(line_r1_classes):
                 complete_formula_lines += 1
 
@@ -155,7 +155,7 @@ def evaluate_period(lines: list[dict], period: int) -> dict:
     total_tok = sum(addr_counts.values())
     h1 = -sum((c / total_tok) * math.log2(c / total_tok) for c in addr_counts.values())
 
-    # Чистые ботанические якоря в R1=7 (>= 2 вхождений в Травнике, >= 50% на одном листе, есть в рецептах)
+    # Pure botanical anchors in R1=7 (>= 2 Herbal occurrences, >= 50% on one folio, and present in recipes)
     pure_bot = sum(
         1 for code, f_cnts in r7_folio_counts.items()
         if sum(f_cnts.values()) >= 2
@@ -163,7 +163,7 @@ def evaluate_period(lines: list[dict], period: int) -> dict:
         and (f_cnts.most_common(1)[0][1] / sum(f_cnts.values())) >= 0.50
     )
 
-    # Узлы R1=6, локализованные строго в 1–2 знаках Зодиака
+    # R1=6 nodes localized strictly to one or two zodiac signs
     zodiac_anchors = sum(1 for fols in r6_zodiac_folios.values() if 1 <= len(fols) <= 2)
     shared_f111 = len(set(f111r_codes) & set(f111v_codes))
 
@@ -182,13 +182,13 @@ def evaluate_period(lines: list[dict], period: int) -> dict:
 def main():
     corpus_path = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("voynich_corpus.txt")
     if not corpus_path.exists():
-        sys.exit(f"Файл {corpus_path} не найден.")
+        sys.exit(f"File not found: {corpus_path}")
 
     lines = parse_corpus_lines(corpus_path)
-    print(f"Загружено строк (H): {len(lines)}\n")
+    print(f"Loaded lines (H): {len(lines)}\n")
     header = (
-        f"{'PERIOD':<7} | {'Ячеек':<6} | {'H1 (бит)':<9} | {'Общих уник.':<11} | "
-        f"{'Бот.R1=7':<9} | {'Зод.R1=6':<9} | {'Форм.7+3+5':<10} | {'dain R1=5'}"
+        f"{'PERIOD':<7} | {'Cells':<6} | {'H1 (bits)':<9} | {'Shared unique':<11} | "
+        f"{'Bot.R1=7':<9} | {'Zod.R1=6':<9} | {'Form.7+3+5':<10} | {'dain R1=5'}"
     )
     print(header)
     print("-" * len(header))
@@ -207,11 +207,11 @@ def main():
     best_zod = max(results, key=lambda x: x["zodiac_anchors"])
     best_h1 = max(results, key=lambda x: x["h1"])
 
-    print("\n=== СВОДКА МАКСИМУМОВ ПО МЕТРИКАМ ===")
-    print(f"  Макс. энтропия адресов (H1):              PERIOD = {best_h1['period']} ({best_h1['h1']:.4f})")
-    print(f"  Макс. общих уникальных адресов (f111r/v): PERIOD = {best_f111['period']} ({best_f111['shared_f111']})")
-    print(f"  Макс. чистых ботанических якорей (R7):  PERIOD = {best_bot['period']} ({best_bot['pure_bot']})")
-    print(f"  Макс. зодиакальных якорей (R6):         PERIOD = {best_zod['period']} ({best_zod['zodiac_anchors']})")
+    print("\n=== METRIC MAXIMA SUMMARY ===")
+    print(f"  Maximum address entropy (H1):              PERIOD = {best_h1['period']} ({best_h1['h1']:.4f})")
+    print(f"  Maximum shared unique addresses (f111r/v): PERIOD = {best_f111['period']} ({best_f111['shared_f111']})")
+    print(f"  Maximum pure botanical anchors (R7):       PERIOD = {best_bot['period']} ({best_bot['pure_bot']})")
+    print(f"  Maximum zodiac anchors (R6):               PERIOD = {best_zod['period']} ({best_zod['zodiac_anchors']})")
 
     max_values = {
         key: max(result[key] for result in results)
@@ -220,19 +220,19 @@ def main():
     formula_values = sorted({result["formula_lines"] for result in results})
     dain_values = sorted({result["dain_pct"] for result in results})
     formula_summary = (
-        f"Полных формул во всех режимах: **{formula_values[0]}**."
+        f"Complete formulas in every mode: **{formula_values[0]}**."
         if len(formula_values) == 1
-        else f"Число полных формул варьируется от **{formula_values[0]}** до **{formula_values[-1]}**."
+        else f"The number of complete formulas ranges from **{formula_values[0]}** to **{formula_values[-1]}**."
     )
     dain_summary = (
-        f"Доля `dain/daiin` в `R1=5` во всех режимах: **{dain_values[0]:.1f}%**."
+        f"The proportion of `dain/daiin` in `R1=5` is stable across modes at **{dain_values[0]:.1f}%**."
         if len(dain_values) == 1
-        else f"Доля `dain/daiin` в `R1=5` варьируется от **{dain_values[0]:.1f}%** до **{dain_values[-1]:.1f}%**."
+        else f"The proportion of `dain/daiin` in `R1=5` ranges from **{dain_values[0]:.1f}%** to **{dain_values[-1]:.1f}%**."
     )
     rows = []
     for result in results:
         period = result["period"]
-        period_label = "**`1` (базовый)**" if period == "1" else f"`{period}`"
+        period_label = "**`1` (baseline)**" if period == "1" else f"`{period}`"
         values = (
             ("active", f"{result['active']:,}"),
             ("h1", f"{result['h1']:.4f}"),
@@ -251,17 +251,17 @@ def main():
 
     report = "\n".join(
         [
-            "### Сводная таблица метрик по секторам номенклатора (`R1 = 1..8`)",
+            "### Summary of Metrics by Nomenclator Sector (`R1 = 1..8`)",
             "",
-            f"Проверено режимов: {len(results)}; строк корпуса транскрипции H: {len(lines):,}. "
-            "Пометка `(max)` указывает максимум соответствующего столбца.",
+            f"Modes tested: {len(results)}; lines in transcription corpus H: {len(lines):,}. "
+            "The `(max)` marker indicates the maximum in the corresponding column.",
             "",
-            f"Максимальная энтропия адресов $H_1$: **{best_h1['h1']:.4f} бит** при `PERIOD={best_h1['period']}`.",
+            f"Maximum address entropy $H_1$: **{best_h1['h1']:.4f} bits** at `PERIOD={best_h1['period']}`.",
             formula_summary,
             dain_summary,
-            "Совпадение `f111r ↔ f111v` — число уникальных адресов, встречающихся на обоих фолио; это пересечение множеств по полным фолио, а не количество совпавших по позиции токенов.",
+            "The `f111r ↔ f111v` match counts unique addresses appearing on both folios; it is the intersection of the complete folio sets, not the number of positionally aligned tokens.",
             "",
-            "| `PERIOD` | Активных ячеек (из 1 728) | Энтропия $H_1$ (бит) | Общих уникальных адресов (`f111r ∩ f111v`) | Чистые ботанические якоря (`R1=7`) | Зодиакальные якоря (`R1=6`) | Полные формулы (`7+3+5`) | `dain/daiin` в `R1=5` |",
+            "| `PERIOD` | Active cells (of 1,728) | Entropy $H_1$ (bits) | Shared unique addresses (`f111r ∩ f111v`) | Pure botanical anchors (`R1=7`) | Zodiac anchors (`R1=6`) | Complete formulas (`7+3+5`) | `dain/daiin` in `R1=5` |",
             "| :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
             *rows,
         ]
