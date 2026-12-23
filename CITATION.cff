@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, nomenclator lexicon, or reconstructed corpus in your research, please cite it as below."
+type: software
+title: "Voynich Manuscript (Beinecke MS 408) Nine-Rosette Volvelle Transducer and Nomenclator Corpus"
+version: 1.0.0
+date-released: 2027-01-05
+authors:
+  - family-names: "MARKOV"
+    given-names: "DMITRII"
+repository-code: "https://github.com/mddspb/VMS"
+license: MIT
+keywords:
+  - "Voynich Manuscript"
+  - "Beinecke MS 408"
+  - "historical cryptanalysis"
+  - "nomenclator"
+  - "volvelle"
+  - "finite-state transducer"
+  - "computational linguistics"
+abstract: >-
+  Deterministic four-stage counter transducer and computational verification pipeline
+  modeling the Voynich Manuscript (Beinecke MS 408) as a state-dependent Renaissance
+  nomenclator driven by a nine-rosette volvelle (folios f85r-f86v). Maps all 36,525
+  EVA tokens onto 1,407 active cells of an 8x9x3x8 coordinate grid, restores bigram
+  conditional entropy from 2.0918 to 5.0837 bits, and provides the complete decoded
+  interlinear corpus, nomenclator lexicon, and Latin reconstruction across f1r-f116v.

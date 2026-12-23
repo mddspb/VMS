@@ -245,7 +245,7 @@ All outputs produced by the automated pipeline are saved in the `docs/` director
 * **[`docs/STOPPER_PERIOD_ANALYSIS.md`](docs/STOPPER_PERIOD_ANALYSIS.md)** — full comparison table across ratchet periods.
 * **[`docs/CODEC_GENERATION_BENCHMARK.md`](docs/CODEC_GENERATION_BENCHMARK.md)** and **[`docs/BOOK_CIPHER_INVARIANTS.md`](docs/BOOK_CIPHER_INVARIANTS.md)** — generation benchmark and invariant metrics.
 * **[`docs/ADDRESS_GRAMMAR_ANALYSIS.md`](docs/ADDRESS_GRAMMAR_ANALYSIS.md)** — syntactic roles of addresses and bigram directionality.
-* **[`docs/article.tex`](docs/article.tex)** — publication-ready LaTeX preprint of the paper.
+
 
 ## Positional-Metrological Annotation of Sector `R1 = 4` (`resolve_sector_r4_measures.py`)
 
