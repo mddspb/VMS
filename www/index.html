@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voynich MS 408 — Nine-Rosette Volvelle Simulator &amp; Corpus Explorer</title>
+  <style>
+    :root {
+      --bg: #f6f1e7;
+      --card: #fffdf8;
+      --ink: #231f1a;
+      --muted: #6b6155;
+      --border: #d8ccb8;
+      --accent: #8b3a2b;
+      --accent-soft: #f3e4df;
+      --gold: #b5832b;
+      --r1: #8b3a2b;
+      --r2: #2b5c8b;
+      --r3: #2b7a4b;
+      --r4: #7a5c2b;
+      --r5: #6a3d8a;
+      --r6: #9e4770;
+      --r7: #2c6e49;
+      --r8: #4a5568;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    header {
+      background: #231f1a;
+      color: #f6f1e7;
+      padding: 1.4rem 2rem;
+      border-bottom: 3px solid var(--gold);
+    }
+    header h1 {
+      margin: 0 0 0.35rem 0;
+      font-size: 1.45rem;
+      font-weight: 600;
+    }
+    header p {
+      margin: 0;
+      color: #d3c7b4;
+      font-size: 0.92rem;
+    }
+    .status-bar {
+      background: #ece3d3;
+      border-bottom: 1px solid var(--border);
+      padding: 0.55rem 2rem;
+      font-size: 0.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 0.8rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #d9b6ae;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 1.5rem auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 1.5rem;
+    }
+    @media (max-width: 960px) {
+      .container { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      box-shadow: 0 2px 6px rgba(35, 31, 26, 0.05);
+    }
+    .card h2 {
+      margin: 0 0 0.9rem 0;
+      font-size: 1.1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      color: var(--accent);
+    }
+    .volvelle-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    .stopper-ring {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.4rem;
+      width: 100%;
+    }
+    .stopper-box {
+      text-align: center;
+      padding: 0.45rem 0.25rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 0.8rem;
+      background: #faf6ee;
+      transition: all 0.15s ease;
+    }
+    .stopper-box.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+      font-weight: 700;
+      box-shadow: 0 2px 6px rgba(139, 58, 43, 0.35);
+    }
+    .rosette-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 88px);
+      grid-template-rows: repeat(3, 88px);
+      gap: 12px;
+      padding: 14px;
+      background: #efe7d6;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      position: relative;
+    }
+    .rosette-node {
+      border-radius: 50%;
+      border: 2px solid #8a7962;
+      background: #fffdf8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.82rem;
+      transition: all 0.18s ease;
+      cursor: default;
+    }
+    .rosette-node strong { font-size: 1rem; }
+    .rosette-node.center { border-style: dashed; }
+    .rosette-node.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: #4f1d14;
+      transform: scale(1.08);
+      box-shadow: 0 0 14px rgba(139, 58, 43, 0.5);
+    }
+    .addr-display {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.5rem;
+      width: 100%;
+      margin-top: 0.4rem;
+    }
+    .ring-cell {
+      background: #faf6ee;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    .ring-cell .lbl { font-size: 0.72rem; color: var(--muted); display: block; }
+    .ring-cell .val { font-size: 1.25rem; font-weight: 700; color: var(--accent); }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+    select, input[type="text"], button {
+      font-family: inherit;
+      font-size: 0.88rem;
+      padding: 0.45rem 0.7rem;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+    }
+    button {
+      cursor: pointer;
+      background: #efe7d6;
+      font-weight: 600;
+    }
+    button:hover { background: #e3d6be; }
+    button.primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    button.primary:hover { background: #6f2c20; }
+    .token-stream {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1rem 0;
+      padding: 0.85rem;
+      background: #faf6ee;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      min-height: 84px;
+    }
+    .tok-card {
+      padding: 0.4rem 0.65rem;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+      transition: all 0.12s ease;
+    }
+    .tok-card:hover { border-color: var(--accent); }
+    .tok-card.selected {
+      border: 2px solid var(--accent);
+      background: var(--accent-soft);
+      transform: translateY(-2px);
+    }
+    .tok-eva { font-family: monospace; font-weight: 700; font-size: 0.95rem; display: block; }
+    .tok-addr { font-family: monospace; font-size: 0.75rem; color: var(--muted); display: block; }
+    .tok-gloss { font-style: italic; font-size: 0.82rem; color: #1f4e3d; display: block; }
+    .latin-box {
+      background: #f2ece1;
+      border-left: 4px solid var(--accent);
+      padding: 0.75rem 1rem;
+      border-radius: 0 6px 6px 0;
+      margin-top: 0.75rem;
+    }
+    .latin-box .title { font-size: 0.78rem; text-transform: uppercase; color: var(--muted); letter-spacing: 0.04em; }
+    .latin-box .text { font-size: 1.02rem; font-style: italic; margin-top: 0.25rem; }
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.45rem 0.6rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th { background: #f2ece1; font-weight: 600; }
+    .mono { font-family: monospace; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Voynich Manuscript (Beinecke MS 408) — Nine-Rosette Volvelle Simulator</h1>
+    <p>Interactive Four-Stage Counter Transducer (R1.R2.R3.R4), Single-Tooth Ratchet (STOPPER_PERIOD = 1), and Corpus Explorer (f1r–f116v)</p>
+  </header>
+
+  <div class="status-bar">
+    <div>
+      <span class="badge" id="dataStatus">Initializing built-in chrestomathy presets...</span>
+      <span id="corpusStats" style="margin-left: 0.6rem; color: var(--muted);"></span>
+    </div>
+    <div>
+      <label style="font-size: 0.8rem; color: var(--muted);">
+        Optional local load (<code>.jsonl</code> / <code>.json</code>):
+        <input type="file" id="fileLoader" accept=".json,.jsonl" multiple style="font-size: 0.78rem; padding: 0.2rem;" />
+      </label>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- Left Column: Physical Volvelle State Visualizer -->
+    <div class="card">
+      <h2>1. Nine-Rosette Volvelle State (f85r–f86v)</h2>
+      <div class="volvelle-wrap">
+        <div style="width: 100%;">
+          <div style="font-size: 0.78rem; color: var(--muted); margin-bottom: 0.3rem;">
+            Cardinal Stopper Quadrant (<code>s_t</code>, 90° click per word):
+          </div>
+          <div class="stopper-ring" id="stopperRing">
+            <div class="stopper-box active" data-s="0">North (0)<br><small>k / ckh</small></div>
+            <div class="stopper-box" data-s="1">West (1)<br><small>t / cth</small></div>
+            <div class="stopper-box" data-s="2">South (2)<br><small>p / cph</small></div>
+            <div class="stopper-box" data-s="3">East (3)<br><small>f / cfh</small></div>
+          </div>
+        </div>
+
+        <div class="rosette-grid" id="rosetteGrid">
+          <div class="rosette-node" data-r="1"><strong>R2 = 1</strong><span>NW</span></div>
+          <div class="rosette-node" data-r="2"><strong>R2 = 2</strong><span>N</span></div>
+          <div class="rosette-node" data-r="3"><strong>R2 = 3</strong><span>NE</span></div>
+          <div class="rosette-node" data-r="4"><strong>R2 = 4</strong><span>W</span></div>
+          <div class="rosette-node center active" data-r="5"><strong>R2 = 5</strong><span>Center</span></div>
+          <div class="rosette-node" data-r="6"><strong>R2 = 6</strong><span>E</span></div>
+          <div class="rosette-node" data-r="7"><strong>R2 = 7</strong><span>SW</span></div>
+          <div class="rosette-node" data-r="8"><strong>R2 = 8</strong><span>S</span></div>
+          <div class="rosette-node" data-r="9"><strong>R2 = 9</strong><span>SE</span></div>
+        </div>
+
+        <div class="addr-display">
+          <div class="ring-cell"><span class="lbl">R1 (Sector)</span><span class="val" id="valR1">—</span></div>
+          <div class="ring-cell"><span class="lbl">R2 (Rosette)</span><span class="val" id="valR2">—</span></div>
+          <div class="ring-cell"><span class="lbl">R3 (Phase)</span><span class="val" id="valR3">—</span></div>
+          <div class="ring-cell"><span class="lbl">R4 (Ring)</span><span class="val" id="valR4">—</span></div>
+        </div>
+
+        <div style="width: 100%; font-size: 0.85rem; background: #faf6ee; border: 1px solid var(--border); border-radius: 6px; padding: 0.65rem;">
+          <div><strong>Step Counter (<code>c_t</code>):</strong> <span id="stepCounter">0</span></div>
+          <div><strong>Active Sector Class:</strong> <span id="sectorDesc">—</span></div>
+          <div><strong>Current Token Gloss:</strong> <span id="currentGloss" style="color: var(--accent); font-weight: 600;">—</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Step-by-Step Line Decoder & Lexicon Explorer -->
+    <div class="card">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab('decoder', this)">2. Line-by-Line Ratchet Decoder</button>
+        <button class="tab-btn" onclick="switchTab('lexicon', this)">3. Nomenclator Grid Explorer (1,407 Cells)</button>
+      </div>
+
+      <!-- Tab 1: Decoder -->
+      <div id="tab-decoder">
+        <div class="controls">
+          <label for="presetSelect"><strong>Select Folio / Line:</strong></label>
+          <select id="presetSelect" onchange="loadSelectedLine()"></select>
+          <button onclick="stepPrev()">◀ Prev Word</button>
+          <button class="primary" onclick="stepNext()">Next Word (Click 90°) ▶</button>
+          <button onclick="resetPlayback()">↺ Reset</button>
+        </div>
+
+        <div style="font-size: 0.82rem; color: var(--muted);">
+          Click any token below or press <strong>Next Word</strong> to advance the single-tooth ratchet (<code>STOPPER_PERIOD = 1</code>):
+        </div>
+
+        <div class="token-stream" id="tokenStream"></div>
+
+        <div class="latin-box">
+          <div class="title">Reconstructed Latin Pharmaceutical Clause (<span id="activeLocus">—</span>)</div>
+          <div class="text" id="fullLatinText">—</div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Lexicon Explorer -->
+      <div id="tab-lexicon" style="display: none;">
+        <div class="controls">
+          <select id="sectorFilter" onchange="renderLexiconTable()">
+            <option value="all">All Sectors (R1 = 1..8)</option>
+            <option value="1">R1 = 1: Initiators &amp; Connectives</option>
+            <option value="2">R1 = 2: Vessels &amp; Carriers</option>
+            <option value="3">R1 = 3: Processing Verbs (qok-)</option>
+            <option value="4">R1 = 4: Measures &amp; Durations</option>
+            <option value="5">R1 = 5: Prognostic Clauses (dar/daiin)</option>
+            <option value="6">R1 = 6: Pathologies &amp; Zodiac (y-)</option>
+            <option value="7">R1 = 7: Botanical Simplicia (l-/r-/s-)</option>
+            <option value="8">R1 = 8: Rubricators &amp; Weights (p-/t-/f-)</option>
+          </select>
+          <input type="text" id="lexSearch" placeholder="Search address (e.g. 3.6.2.1), EVA, or Latin..." oninput="renderLexiconTable()" style="flex: 1;" />
+        </div>
+        <div style="max-height: 430px; overflow-y: auto; border: 1px solid var(--border); border-radius: 6px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Address</th>
+                <th>Sector</th>
+                <th>Latin Gloss</th>
+                <th>Sample EVA Forms</th>
+                <th>Freq</th>
+              </tr>
+            </thead>
+            <tbody id="lexiconBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const SECTOR_NAMES = {
+      1: "R1 = 1 — Initiators, predicates, connectives",
+      2: "R1 = 2 — Vessels, dosage forms, carriers",
+      3: "R1 = 3 — Processing & application verbs (qok-)",
+      4: "R1 = 4 — Proportions, graduations, durations",
+      5: "R1 = 5 — Target prepositions & prognostic clauses (dar/daiin)",
+      6: "R1 = 6 — Pathologies, zodiac, qualities (y-)",
+      7: "R1 = 7 — Botanical simplicia (l-/r-/s-)",
+      8: "R1 = 8 — Rubricators, weights, regimen (p-/t-/f-)"
+    };
+
+    const BUILTIN_LINES = [
+      {
+        locus: "<f86v4.8,+P0> (Nine-Rosette Foldout)",
+        latin: "et fiat unguentum in olla rudi Recipe vas vitreum aquam rosaceam lixivium cum ollam rudem per et sanabitur",
+        tokens: [
+          { eva: "daiin", addr: "5.4.2.7", gloss: "et fiat unguentum", s: 0 },
+          { eva: "ol", addr: "2.2.1.3", gloss: "in olla rudi", s: 1 },
+          { eva: "keedy", addr: "1.5.1.7", gloss: "Recipe", s: 2 },
+          { eva: "otar", addr: "2.4.2.1", gloss: "vas vitreum", s: 3 },
+          { eva: "olshedy", addr: "2.2.3.8", gloss: "aquam rosaceam", s: 0 },
+          { eva: "okol", addr: "2.6.1.4", gloss: "lixivium", s: 1 },
+          { eva: "aiin", addr: "1.7.2.2", gloss: "cum", s: 2 },
+          { eva: "okal", addr: "2.2.1.5", gloss: "ollam rudem", s: 3 },
+          { eva: "cheockhy", addr: "1.8.1.4", gloss: "per", s: 0 },
+          { eva: "shoy", addr: "1.7.1.7", gloss: "et", s: 1 },
+          { eva: "daiin", addr: "5.4.2.8", gloss: "et sanabitur", s: 2 }
+        ]
+      },
+      {
+        locus: "<f103r.14,+P0> (Starred Recipes)",
+        latin: "mortarium et vel coque lento igne unge locum dolentem et gariofili cum donec coque lento igne",
+        tokens: [
+          { eva: "okain", addr: "2.4.1.3", gloss: "mortarium", s: 0 },
+          { eva: "shekain", addr: "1.7.1.7", gloss: "et", s: 1 },
+          { eva: "chedy", addr: "1.3.2.5", gloss: "vel", s: 2 },
+          { eva: "qokeechy", addr: "3.6.2.1", gloss: "coque lento igne", s: 3 },
+          { eva: "qoky", addr: "3.5.1.4", gloss: "unge locum dolentem", s: 0 },
+          { eva: "shey", addr: "1.7.1.7", gloss: "et", s: 1 },
+          { eva: "lol", addr: "7.4.2.3", gloss: "gariofili", s: 2 },
+          { eva: "aiin", addr: "1.7.2.2", gloss: "cum", s: 3 },
+          { eva: "chey", addr: "1.4.3.1", gloss: "donec", s: 0 },
+          { eva: "eekain", addr: "1.8.1.2", gloss: "per", s: 1 },
+          { eva: "chcthy", addr: "1.4.3.2", gloss: "donec", s: 2 },
+          { eva: "qoky", addr: "3.6.2.1", gloss: "coque lento igne", s: 3 }
+        ]
+      },
+      {
+        locus: "<f1v.2,+P0> (Herbal: solatrum mortale)",
+        latin: "sub signo Scorpionis per in vase vitreo ollam rudem solatrum mortale mortarium donec",
+        tokens: [
+          { eva: "yteey", addr: "6.8.1.2", gloss: "sub signo Scorpionis", s: 1 },
+          { eva: "char", addr: "1.8.1.4", gloss: "per", s: 2 },
+          { eva: "or", addr: "2.4.2.2", gloss: "in vase vitreo", s: 3 },
+          { eva: "ochydcho", addr: "2.2.1.5", gloss: "ollam rudem", s: 0 },
+          { eva: "lkody", addr: "7.3.3.6", gloss: "solatrum mortale", s: 1 },
+          { eva: "okodar", addr: "2.4.1.3", gloss: "mortarium", s: 2 },
+          { eva: "chody", addr: "1.4.3.1", gloss: "donec", s: 3 }
+        ]
+      },
+      {
+        locus: "<f48r.6,+P0> (Herbal: iusquiamus)",
+        latin: "origanum iusquiamus vulnera et fistulae antiquae distempera thymus superpone emplastrum pannum lineum per sub signo Tauri et cessabit dolor",
+        tokens: [
+          { eva: "alshey", addr: "7.2.1.4", gloss: "origanum", s: 0 },
+          { eva: "lkeedy", addr: "7.1.1.6", gloss: "iusquiamus", s: 1 },
+          { eva: "ytchedy", addr: "6.4.2.1", gloss: "vulnera et fistulae antiquae", s: 2 },
+          { eva: "qokedy", addr: "3.7.2.3", gloss: "distempera", s: 3 },
+          { eva: "lotal", addr: "7.5.1.2", gloss: "thymus", s: 0 },
+          { eva: "qotol", addr: "3.8.1.6", gloss: "superpone emplastrum", s: 1 },
+          { eva: "otal", addr: "2.3.1.7", gloss: "pannum lineum", s: 2 },
+          { eva: "ched", addr: "1.8.1.4", gloss: "per", s: 3 },
+          { eva: "key", addr: "1.5.1.1", gloss: "Item", s: 0 },
+          { eva: "ykeey", addr: "6.5.1.1", gloss: "sub signo Tauri", s: 1 },
+          { eva: "daldy", addr: "5.4.1.5", gloss: "et cessabit dolor", s: 2 }
+        ]
+      }
+    ];
+
+    let corpusLines = [...BUILTIN_LINES];
+    let lexiconEntries = [];
+    let currentLineIdx = 0;
+    let currentTokenIdx = 0;
+
+    function buildDefaultLexiconFromLines(lines) {
+      const map = new Map();
+      lines.forEach(line => {
+        line.tokens.forEach(t => {
+          if (!map.has(t.addr)) {
+            map.set(t.addr, {
+              address: t.addr,
+              r1: parseInt(t.addr.split(".")[0], 10),
+              gloss: t.gloss,
+              variants: new Set([t.eva]),
+              freq: 1
+            });
+          } else {
+            const entry = map.get(t.addr);
+            entry.variants.add(t.eva);
+            entry.freq += 1;
+          }
+        });
+      });
+      return Array.from(map.values()).map(e => ({
+        ...e,
+        variants: Array.from(e.variants).join(", ")
+      }));
+    }
+
+    function populateLineSelect() {
+      const sel = document.getElementById("presetSelect");
+      sel.innerHTML = "";
+      corpusLines.slice(0, 300).forEach((line, idx) => {
+        const opt = document.createElement("option");
+        opt.value = idx;
+        opt.textContent = `${line.locus} — ${line.tokens.map(t => t.eva).join(" ").slice(0, 48)}`;
+        sel.appendChild(opt);
+      });
+    }
+
+    function loadSelectedLine() {
+      const sel = document.getElementById("presetSelect");
+      currentLineIdx = parseInt(sel.value, 10) || 0;
+      currentTokenIdx = 0;
+      renderLine();
+    }
+
+    function renderLine() {
+      const line = corpusLines[currentLineIdx];
+      if (!line) return;
+
+      document.getElementById("activeLocus").textContent = line.locus;
+      document.getElementById("fullLatinText").textContent = line.latin;
+
+      const stream = document.getElementById("tokenStream");
+      stream.innerHTML = "";
+
+      line.tokens.forEach((tok, idx) => {
+        const card = document.createElement("div");
+        card.className = "tok-card" + (idx === currentTokenIdx ? " selected" : "");
+        card.onclick = () => {
+          currentTokenIdx = idx;
+          renderLine();
+        };
+        card.innerHTML = `
+          <span class="tok-eva">${tok.eva}</span>
+          <span class="tok-addr">[${tok.addr}]</span>
+          <span class="tok-gloss">${tok.gloss}</span>
+        `;
+        stream.appendChild(card);
+      });
+
+      updateVolvelleVisuals(line.tokens[currentTokenIdx], currentTokenIdx);
+    }
+
+    function updateVolvelleVisuals(tok, stepIdx) {
+      if (!tok) return;
+      const parts = tok.addr.split(".").map(n => parseInt(n, 10));
+      const [r1, r2, r3, r4] = parts;
+      const stopper = typeof tok.s === "number" ? tok.s : (stepIdx % 4);
+
+      document.getElementById("valR1").textContent = r1 || "—";
+      document.getElementById("valR2").textContent = r2 || "—";
+      document.getElementById("valR3").textContent = r3 || "—";
+      document.getElementById("valR4").textContent = r4 || "—";
+      document.getElementById("stepCounter").textContent = stepIdx;
+      document.getElementById("sectorDesc").textContent = SECTOR_NAMES[r1] || "—";
+      document.getElementById("currentGloss").textContent = `${tok.eva} -> ${tok.gloss}`;
+
+      document.querySelectorAll(".stopper-box").forEach(el => {
+        el.classList.toggle("active", parseInt(el.dataset.s, 10) === stopper);
+      });
+      document.querySelectorAll(".rosette-node").forEach(el => {
+        el.classList.toggle("active", parseInt(el.dataset.r, 10) === r2);
+      });
+    }
+
+    function stepNext() {
+      const line = corpusLines[currentLineIdx];
+      if (!line) return;
+      if (currentTokenIdx < line.tokens.length - 1) {
+        currentTokenIdx += 1;
+        renderLine();
+      }
+    }
+
+    function stepPrev() {
+      if (currentTokenIdx > 0) {
+        currentTokenIdx -= 1;
+        renderLine();
+      }
+    }
+
+    function resetPlayback() {
+      currentTokenIdx = 0;
+      renderLine();
+    }
+
+    function switchTab(tab, btn) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("tab-decoder").style.display = tab === "decoder" ? "block" : "none";
+      document.getElementById("tab-lexicon").style.display = tab === "lexicon" ? "block" : "none";
+      if (tab === "lexicon") renderLexiconTable();
+    }
+
+    function renderLexiconTable() {
+      const sectorVal = document.getElementById("sectorFilter").value;
+      const query = document.getElementById("lexSearch").value.trim().toLowerCase();
+      const tbody = document.getElementById("lexiconBody");
+      tbody.innerHTML = "";
+
+      const filtered = lexiconEntries.filter(item => {
+        if (sectorVal !== "all" && String(item.r1) !== sectorVal) return false;
+        if (!query) return true;
+        return (
+          item.address.toLowerCase().includes(query) ||
+          item.gloss.toLowerCase().includes(query) ||
+          item.variants.toLowerCase().includes(query)
+        );
+      });
+
+      filtered.slice(0, 250).forEach(item => {
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td class="mono"><strong>${item.address}</strong></td>
+          <td>R1 = ${item.r1}</td>
+          <td><em>${item.gloss}</em></td>
+          <td class="mono">${item.variants}</td>
+          <td>${item.freq}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    function parseJsonlCorpus(text) {
+      const lines = text.split(/\r?\n/).filter(Boolean);
+      const parsed = [];
+      for (const raw of lines) {
+        try {
+          const obj = JSON.parse(raw);
+          const toks = (obj.tokens || obj.words || []).map((t, i) => ({
+            eva: t.eva || t.token || t.word || "",
+            addr: t.address || t.addr || "1.1.1.1",
+            gloss: t.gloss || t.latin || t.tag || "",
+            s: typeof t.stopper === "number" ? t.stopper : (i % 4)
+          }));
+          if (toks.length > 0) {
+            parsed.push({
+              locus: obj.locus || obj.folio || `Line ${parsed.length + 1}`,
+              latin: obj.latin || toks.map(t => t.gloss).join(" "),
+              tokens: toks
+            });
+          }
+        } catch (_) {}
+      }
+      return parsed;
+    }
+
+    function parseLexiconJson(obj) {
+      const entries = Array.isArray(obj) ? obj : Object.entries(obj).map(([k, v]) => ({ address: k, ...v }));
+      return entries.map(e => {
+        const addr = e.address || e.addr || "1.1.1.1";
+        const variants = Array.isArray(e.eva_variants)
+          ? e.eva_variants.join(", ")
+          : (Array.isArray(e.variants) ? e.variants.join(", ") : (e.variants || e.eva || ""));
+        return {
+          address: addr,
+          r1: parseInt(addr.split("."), 10) || 1,
+          gloss: e.gloss || e.latin || e.primary_gloss || "",
+          variants,
+          freq: e.frequency || e.freq || e.count || 1
+        };
+      });
+    }
+
+    async function tryAutoLoadRepoData() {
+      const statusEl = document.getElementById("dataStatus");
+      const statsEl = document.getElementById("corpusStats");
+      try {
+        const [lexRes, corpRes] = await Promise.all([
+          fetch("../docs/voynich_nomenclator_lexicon.json"),
+          fetch("../docs/voynich_decoded_corpus.jsonl")
+        ]);
+        if (lexRes.ok) {
+          const lexData = await lexRes.json();
+          const parsedLex = parseLexiconJson(lexData);
+          if (parsedLex.length > 0) lexiconEntries = parsedLex;
+        }
+        if (corpRes.ok) {
+          const corpText = await corpRes.text();
+          const parsedCorp = parseJsonlCorpus(corpText);
+          if (parsedCorp.length > 0) corpusLines = parsedCorp;
+        }
+        if (lexRes.ok || corpRes.ok) {
+          statusEl.textContent = "Loaded full repository datasets (../docs/)";
+          statsEl.textContent = `${corpusLines.length.toLocaleString()} lines | ${lexiconEntries.length.toLocaleString()} active cells`;
+          populateLineSelect();
+          renderLine();
+          return;
+        }
+      } catch (_) {}
+      statusEl.textContent = "Built-in chrestomathy mode (open via HTTP or load .json/.jsonl)";
+      statsEl.textContent = `${corpusLines.length} sample lines | ${lexiconEntries.length} sample cells`;
+    }
+
+    document.getElementById("fileLoader").addEventListener("change", async (e) => {
+      const files = Array.from(e.target.files || []);
+      for (const f of files) {
+        const text = await f.text();
+        if (f.name.endsWith(".jsonl")) {
+          const parsed = parseJsonlCorpus(text);
+          if (parsed.length > 0) corpusLines = parsed;
+        } else if (f.name.endsWith(".json")) {
+          const data = JSON.parse(text);
+          const parsed = parseLexiconJson(data);
+          if (parsed.length > 0) lexiconEntries = parsed;
+        }
+      }
+      document.getElementById("dataStatus").textContent = "Loaded local files";
+      document.getElementById("corpusStats").textContent = `${corpusLines.length.toLocaleString()} lines | ${lexiconEntries.length.toLocaleString()} active cells`;
+      populateLineSelect();
+      renderLine();
+    });
+
+    lexiconEntries = buildDefaultLexiconFromLines(BUILTIN_LINES);
+    populateLineSelect();
+    renderLine();
+    tryAutoLoadRepoData();
+  </script>
+</body>
+</html>
+
+
+
