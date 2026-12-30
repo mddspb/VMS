@@ -4,6 +4,7 @@ type: software
 title: "Voynich Manuscript (Beinecke MS 408) Nine-Rosette Volvelle Transducer and Nomenclator Corpus"
 version: 1.0.0
 date-released: 2026-12-30
+doi: "10.5281/zenodo.25796553"
 authors:
   - family-names: "Markov"
     given-names: "Dmitrii"
@@ -32,4 +33,5 @@ preferred-citation:
       given-names: "Dmitrii"
   year: 2026
   month: 12
-  url: "https://github.com/mddspb/VMS"
+  doi: "10.5281/zenodo.25796553"
+  url: "https://doi.org"
