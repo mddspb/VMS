@@ -1,4 +1,5 @@
 # Decipherment of the Voynich Manuscript (MS 408): Nine-Rosette Volvelle and Four-Stage Nomenclator
+[![DOI](https://zenodo.org)](https://doi.org)
 
 A research repository dedicated to the cryptanalysis, algorithmic decoding, and lexico-semantic reconstruction of the **Voynich Manuscript (Beinecke MS 408)**.
 
